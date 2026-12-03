@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-03",
-"batch": "QS 2027 ranks 1-50",
+"updated": "2026-12-04",
+"batch": "QS 2027 ranks 1-60",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -9983,6 +9983,1742 @@
 {
 "t": "Taught Postgraduate FAQs",
 "u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
+}
+]
+}
+]
+},
+{
+"id": "umich",
+"name": "University of Michigan-Ann Arbor",
+"short": "Michigan",
+"city": "Ann Arbor, MI",
+"country": "USA",
+"rank": {
+"overall": "51",
+"dsai": "51-100",
+"cs": "=52"
+},
+"courses": [
+{
+"id": "um-cse",
+"name": "MS / MSE Computer Science & Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "How to Apply (CSE)",
+"u": "https://cse.engin.umich.edu/academics/graduate/admissions/apply/"
+}
+],
+"note": "Fall entry only; apply through Rackham Graduate School. Offers go out from January through April."
+},
+{
+"id": "um-ece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Apply for MS/PhD (ECE)",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/"
+}
+],
+"note": "Includes computer engineering areas; same 15 Jan College of Engineering deadline."
+},
+{
+"id": "um-ds",
+"name": "MS Data Science (Rackham, run with Statistics)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Data Science Master's Application",
+"u": "https://lsa.umich.edu/stats/masters_students/prospective-masters-students/data-science-masters-application.html"
+}
+],
+"note": "Fall only (no winter admission). Programme code 02279; you must list prerequisite courses and upload their syllabi."
+},
+{
+"id": "um-msi",
+"name": "Master of Science in Information (HCI / Data Science tracks)",
+"deg": "MSI",
+"deadlines": [
+{
+"l": "Final deadline (international)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.si.umich.edu/programs/degree-programs/master-science-information"
+},
+{
+"t": "Admissions & Deadlines",
+"u": "https://www.si.umich.edu/programs/msi/admissions/msi-admissions"
+}
+],
+"note": "School of Information; paths include HCI/UX and Data Science, Analytics & Visualisation. No GRE. TOEFL 102+ (25+ each) recommended; exempt if your whole degree was taught in English."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Where to find it"
+],
+"rows": [
+[
+"Tuition (non-resident, per term)",
+"Set by school and credit load; use the Registrar's tuition search for 2026-27"
+]
+],
+"links": [
+{
+"t": "Tuition & Fees Search (Registrar)",
+"u": "https://ro.umich.edu/tuition-residency/tuition-fees"
+}
+],
+"foot": "Michigan publishes rates by school, residency and credit hours rather than per programme."
+},
+"notes": [
+"All four close on 15 Jan 2027 for Fall 2027. Michigan's CSE and ECE pages show a bot-verification screen to automated tools; the deadline here comes from Michigan Engineering's official deadlines page.",
+"Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
+"Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Engineering Graduate Deadlines",
+"u": "https://www.engin.umich.edu/admissions/graduate-professional/deadlines/"
+}
+]
+}
+]
+},
+{
+"id": "cityu",
+"name": "City University of Hong Kong",
+"short": "CityUHK",
+"city": "Hong Kong",
+"country": "Hong Kong",
+"rank": {
+"overall": "=52",
+"dsai": "51-100",
+"cs": "=67"
+},
+"courses": [
+{
+"id": "cityu-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53"
+},
+{
+"t": "2027/28 Tuition Fee",
+"u": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p53.htm"
+}
+],
+"note": "1 year full-time, 30 credits; classes mostly on weekday evenings. Rolling review until places are filled."
+},
+{
+"id": "cityu-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75"
+},
+{
+"t": "2027/28 Tuition Fee",
+"u": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p75.htm"
+}
+],
+"note": "1 year full-time, 31 credits; classes mostly on weekday evenings."
+},
+{
+"id": "cityu-cyber",
+"name": "MSc Cybersecurity",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p91"
+},
+{
+"t": "2027/28 Tuition Fee",
+"u": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p91.htm"
+}
+],
+"note": "1 year full-time, 31 credits; classes mostly on weekday evenings."
+},
+{
+"id": "cityu-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70"
+},
+{
+"t": "2027/28 Tuition Fee",
+"u": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p70.htm"
+}
+],
+"note": "1 year full-time, 30 credits; classes on weekday evenings and Saturday afternoons."
+},
+{
+"id": "cityu-cie",
+"name": "MSc Computer and Information Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p59"
+},
+{
+"t": "2027/28 Tuition Fee",
+"u": "https://www.cityu.edu.hk/sgs/tuitionfee/sf_p59.htm"
+}
+],
+"note": "1 year full-time (1.5 years with the industrial research option); daytime and evening classes."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"Non-local tuition per credit (2027/28 intake)"
+],
+"rows": [
+[
+"MSc Computer Science",
+"HK$10,100"
+],
+[
+"MSc Artificial Intelligence",
+"HK$12,900"
+],
+[
+"MSc Cybersecurity",
+"HK$12,800"
+],
+[
+"MSc Data Science",
+"HK$11,400"
+],
+[
+"MSc Computer and Information Engineering",
+"HK$9,300"
+]
+],
+"links": [
+{
+"t": "Taught Master's Programme List",
+"u": "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/list"
+}
+],
+"foot": "Each course's fee link shows the official per-credit rate; the rate stays fixed for your whole study."
+},
+"notes": [
+"Applications opened 15 Sep 2026 and are reviewed on a rolling basis, so apply early even though deadlines run to Feb-May 2027.",
+"English: TOEFL or IELTS 6.0 overall (university minimum); departments may ask for more.",
+"Left out: Digital Commerce & Computing, AI for Sciences, Brain Computing & AI, Biostatistics, the business-school IS/AI programmes and Electrical & Electronic Engineering."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Information Sessions",
+"u": "https://www.cityu.edu.hk/pg/news-and-events/information-session"
+}
+]
+}
+]
+},
+{
+"id": "korea",
+"name": "Korea University",
+"short": "Korea U",
+"city": "Seoul",
+"country": "South Korea",
+"rank": {
+"overall": "=52",
+"dsai": "51-100",
+"cs": "=82"
+},
+"courses": [
+{
+"id": "ku-cse",
+"name": "MS Computer Science & Engineering (Graduate School)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "International round closed (for Spring & Fall 2027)",
+"d": "2026-09-10"
+}
+],
+"links": [
+{
+"t": "Graduate School Departments",
+"u": "https://graduate2.korea.ac.kr/department/major.html"
+}
+],
+"note": "College of Informatics. Document review counts 100%; the department may add an oral interview."
+},
+{
+"id": "ku-ai",
+"name": "MS Artificial Intelligence (Graduate School)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "International round closed (for Spring & Fall 2027)",
+"d": "2026-09-10"
+}
+],
+"links": [
+{
+"t": "Graduate School Departments",
+"u": "https://graduate2.korea.ac.kr/department/major.html"
+}
+],
+"note": "College of Informatics. Same Graduate School international admission round."
+}
+],
+"fees": {
+"cols": [
+"Expense (Engineering, 2026 rates)",
+"Amount (KRW)"
+],
+"rows": [
+[
+"Tuition per semester (master's)",
+"7,392,000"
+],
+[
+"Entrance fee (first semester)",
+"1,142,000"
+],
+[
+"Application fee",
+"120,000 (+7,000 commission)"
+]
+],
+"links": [
+{
+"t": "Tuition Fee (Graduate School)",
+"u": "https://graduate2.korea.ac.kr/admission/tuition.html"
+}
+],
+"foot": "A master's is normally four semesters."
+},
+"notes": [
+"Korea University's single international round for both Spring 2027 and Fall 2027 entry ran 1-10 Sep 2026, so it has closed; if the pattern holds, the next round will be around September 2027 (for 2028 entry).",
+"Evaluation is 100% documents for international applicants, with an interview at the department's discretion.",
+"Left out: AI Cyber Security and other professional graduate schools."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Admission Schedule (Graduate School)",
+"u": "https://graduate2.korea.ac.kr/admission/schedule.html"
+}
+]
+}
+]
+},
+{
+"id": "ntu-tw",
+"name": "National Taiwan University",
+"short": "NTU (Taiwan)",
+"city": "Taipei",
+"country": "Taiwan",
+"rank": {
+"overall": "54",
+"dsai": "51-100",
+"cs": "=88"
+},
+"courses": [
+{
+"id": "ntutw-csie",
+"name": "MS Computer Science & Information Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Department of CSIE",
+"u": "https://www.csie.ntu.edu.tw/"
+}
+],
+"note": "About 150 master's students admitted a year (all routes). NTU's pages don't confirm the master's is English-taught; check the department's requirements in the application system."
+},
+{
+"id": "ntutw-ginm",
+"name": "MS Networking and Multimedia",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Graduate Institute of Networking & Multimedia",
+"u": "https://www.inm.ntu.edu.tw/main.php?lang=en"
+}
+],
+"note": "Has enough English-taught courses to graduate; areas include networking, multimedia, data science & AI and systems."
+},
+{
+"id": "ntutw-ds",
+"name": "MS Data Science (Data Science Degree Program)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Data Science Degree Program",
+"u": "https://ds.ntu.edu.tw/"
+}
+],
+"note": "College of EECS. Check the language of instruction with the programme."
+}
+],
+"fees": {
+"cols": [
+"Expense (international students)",
+"Amount"
+],
+"rows": [
+[
+"Graduate tuition per semester, EECS",
+"TWD 60,720 (about US$2,024)"
+]
+],
+"links": [
+{
+"t": "Tuition Fees",
+"u": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/"
+}
+],
+"foot": "NTU bills each semester; the figures are for reference and set by the Office of Academic Affairs."
+},
+"notes": [
+"September 2027 entry: Round 1 closed 19 Nov 2026; Round 2 (the last) runs 1 Dec 2026-28 Jan 2027 (4 pm Taiwan time).",
+"Tuition is very low by international standards, but check each department's language and document requirements in NTU's application system.",
+"Left out: TIGP AI of Things (PhD only) and electrical engineering institutes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "International Degree Students (rounds & guidelines)",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
+},
+{
+"t": "College of EECS Programmes",
+"u": "https://admissions.ntu.edu.tw/colleges/college-of-electrical-engineering-computer-science/"
+}
+]
+}
+]
+},
+{
+"id": "cmu",
+"name": "Carnegie Mellon University",
+"short": "CMU",
+"city": "Pittsburgh, PA",
+"country": "USA",
+"rank": {
+"overall": "55",
+"dsai": "5",
+"cs": "3"
+},
+"courses": [
+{
+"id": "cmu-mscs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.csd.cmu.edu/education/master/index.html"
+}
+],
+"note": "School of Computer Science (SCS). The Applied Study option includes a required internship."
+},
+{
+"id": "cmu-msml",
+"name": "MS Machine Learning",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters"
+}
+],
+"note": "Machine Learning Department; an Applied Study option with a required internship exists."
+},
+{
+"id": "cmu-mcds",
+"name": "Master of Computational Data Science (MCDS)",
+"deg": "MCDS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://lti.cmu.edu/academics/masters-programs/mcds.html"
+}
+],
+"note": "Language Technologies Institute; required internship."
+},
+{
+"id": "cmu-msaii",
+"name": "MS Artificial Intelligence and Innovation (MSAII)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://lti.cmu.edu/academics/masters-programs/msaii.html"
+}
+],
+"note": "LTI; required internship."
+},
+{
+"id": "cmu-miis",
+"name": "MS Intelligent Information Systems (MIIS)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://lti.cmu.edu/academics/masters-programs/miis.html"
+}
+],
+"note": "LTI; required internship."
+},
+{
+"id": "cmu-mlt",
+"name": "MS Language Technologies (MLT)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://lti.cmu.edu/academics/masters-programs/mlt.html"
+}
+],
+"note": "LTI's research master's in NLP and language technologies."
+},
+{
+"id": "cmu-mscv",
+"name": "MS Computer Vision",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "http://www.ri.cmu.edu/MSCV"
+}
+],
+"note": "Robotics Institute (part of SCS); required internship."
+},
+{
+"id": "cmu-msr",
+"name": "MS Robotics (research)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ri.cmu.edu/ri_static_content.html?menu_id=322"
+}
+],
+"note": "Robotics Institute (part of SCS); research master's."
+},
+{
+"id": "cmu-mrsd",
+"name": "Master of Robotic Systems Development (MRSD)",
+"deg": "MRSD",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://mrsd.ri.cmu.edu/"
+}
+],
+"note": "Robotics Institute professional master's; required internship."
+},
+{
+"id": "cmu-mse",
+"name": "Master of Software Engineering",
+"deg": "MSWE",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://mse.isri.cmu.edu/applicants/mse-as/index.html"
+}
+],
+"note": "Software and Societal Systems Department. No early (discounted-fee) deadline for MSE; Applied Study has a required internship."
+},
+{
+"id": "cmu-privacy",
+"name": "Master's in Privacy Engineering and AI Governance",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early deadline (passed)",
+"d": "2026-11-18"
+},
+{
+"l": "Final deadline",
+"d": "2026-12-09"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://privacy.cs.cmu.edu/masters/index.html"
+}
+],
+"note": "SCS; Applied Study option has a required internship."
+},
+{
+"id": "cmu-mhci",
+"name": "Master of Human-Computer Interaction (MHCI)",
+"deg": "MHCI",
+"deadlines": [
+{
+"l": "Final and only deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.hcii.cmu.edu/academics/mhci"
+}
+],
+"note": "HCI Institute; its own application and a single 15 Jan deadline."
+},
+{
+"id": "cmu-msece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early review deadline",
+"d": "2026-12-15"
+},
+{
+"l": "Submission deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ece.cmu.edu/academics/ms-ece/index.html"
+},
+{
+"t": "Concentrations",
+"u": "https://www.ece.cmu.edu/academics/ms-ece/concentrations.html"
+}
+],
+"note": "College of Engineering; Standard or Advanced Study programme, Pittsburgh or Silicon Valley."
+},
+{
+"id": "cmu-msaie",
+"name": "MS Artificial Intelligence Engineering - ECE",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Early review deadline",
+"d": "2026-12-15"
+},
+{
+"l": "Submission deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ece.cmu.edu/academics/ms-ai/index.html"
+},
+{
+"t": "Requirements",
+"u": "https://www.ece.cmu.edu/academics/ms-ai/requirements.html"
+}
+],
+"note": "ECE's AI engineering master's."
+},
+{
+"id": "cmu-msis",
+"name": "MS Information Security (INI)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Final deadline",
+"d": "2027-01-29"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.cmu.edu/ini/academics/msis/index.html"
+}
+],
+"note": "Information Networking Institute; 3- or 4-semester options (Standard/Applied/Advanced). GRE not used for Fall 2027; IELTS 7 minimum."
+},
+{
+"id": "cmu-msin",
+"name": "MS Information Networking (INI)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Final deadline",
+"d": "2027-01-29"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.cmu.edu/ini/academics/msin/index.html"
+}
+],
+"note": "Information Networking Institute; same study options and requirements as MSIS."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27)",
+"Amount"
+],
+"rows": [
+[
+"SCS master's tuition",
+"$62,200 a year ($31,100 per semester)"
+],
+[
+"College of Engineering (ECE, INI) master's tuition",
+"$61,510 a year"
+],
+[
+"SCS application fee",
+"$100 per programme ($80 before the early deadline)"
+]
+],
+"links": [
+{
+"t": "SCS Graduate Tuition 2026-27",
+"u": "https://www.cmu.edu/sfs/tuition/graduate/scs.html"
+},
+{
+"t": "Engineering Graduate Tuition 2026-27",
+"u": "https://www.cmu.edu/sfs/tuition/graduate/cit.html"
+}
+],
+"foot": "CMU says actual rates can vary by programme; master's programmes generally offer no financial aid."
+},
+"notes": [
+"SCS master's: early deadline 18 Nov 2026 (passed, gave the $80 fee) and final deadline 9 Dec 2026, 3 pm EST; MHCI 15 Jan 2027. You can apply to any number of SCS master's (fee per programme).",
+"ECE MS: early review 15 Dec 2026, submission deadline 15 Jan 2027. INI: priority 1 Dec 2026 (passed), final 29 Jan 2027.",
+"Many SCS programmes now require an internship (MSCS/MS ML Applied Study, MCDS, MIIS, MSAII, MSCV, MRSD, Privacy Applied, MSE Applied).",
+"Left out: Product Management (business school), Learning Engineering, Automated Science, Computational Biology, the online MSE, MS Mobile & IoT (bicoastal) and Heinz College IS-management degrees."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "SCS Graduate Admissions (deadlines, fees, FAQ)",
+"u": "https://www.cs.cmu.edu/education/graduate-admissions"
+},
+{
+"t": "SCS Master's Programmes",
+"u": "https://www.cs.cmu.edu/education/masters/"
+},
+{
+"t": "ECE Graduate Application Deadlines",
+"u": "https://www.ece.cmu.edu/admissions/graduate-application-deadlines.html"
+},
+{
+"t": "INI How to Apply",
+"u": "https://www.cmu.edu/ini/admissions/howtoapply.html"
+}
+]
+}
+]
+},
+{
+"id": "malaya",
+"name": "Universiti Malaya",
+"short": "UM",
+"city": "Kuala Lumpur",
+"country": "Malaysia",
+"rank": {
+"overall": "56",
+"dsai": "51-100",
+"cs": "=86"
+},
+"courses": [
+{
+"id": "um-mai",
+"name": "Master of Artificial Intelligence (Coursework)",
+"deg": "MAI",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://fsktm.um.edu.my/master-of-artificial-intelligence-coursework"
+}
+],
+"note": "42 credits incl. a 10-credit AI research project; 2 semesters + 1 special semester minimum. One intake a year (September/October)."
+},
+{
+"id": "um-mds",
+"name": "Master of Data Science (Coursework)",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://fsktm.um.edu.my/master-of-data-science-coursework"
+}
+],
+"note": "42 credits incl. a 10-credit research project. Intakes in March and October."
+},
+{
+"id": "um-mcyber",
+"name": "Master of Cyber Security (Coursework)",
+"deg": "MCyber",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://fsktm.um.edu.my/master-of-cyber-security-coursework"
+}
+],
+"note": "43 credits incl. a 10-credit research project."
+},
+{
+"id": "um-mcs",
+"name": "Master of Computer Science (Applied Computing) (Mixed Mode)",
+"deg": "MCS",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://fsktm.um.edu.my/master-of-computer-science-applied-computing-mixed-mode"
+}
+],
+"note": "Mixed mode (coursework + research), 42 credits. Intakes in March and October."
+},
+{
+"id": "um-mse",
+"name": "Master of Software Engineering (Software Technology) (Mixed Mode)",
+"deg": "MSWE",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://fsktm.um.edu.my/master-of-software-engineering-software-technology-mixed-mode"
+}
+],
+"note": "Mixed mode, 42 credits; same fee as the Applied Computing MCS."
+}
+],
+"fees": {
+"cols": [
+"Course (non-citizen, 2026/2027 intake)",
+"Whole programme"
+],
+"rows": [
+[
+"Master of Data Science",
+"RM 41,663.80"
+],
+[
+"Master of Cyber Security",
+"RM 48,073.30"
+],
+[
+"Master of Artificial Intelligence",
+"RM 48,073.00"
+],
+[
+"Master of Computer Science (Applied Computing) / Software Engineering",
+"RM 43,265.80 each"
+],
+[
+"Application fee (international)",
+"RM 300"
+]
+],
+"links": [
+{
+"t": "FSKTM Postgraduate Fees, International 2026/2027 (PDF)",
+"u": "https://fsktm.um.edu.my/fsktm/doc/postgraduate/fees/Fees_PG_NC.pdf"
+}
+],
+"foot": "Totals assume the minimum study period; 6% service tax and accommodation are extra."
+},
+"notes": [
+"March 2027 intake (coursework): applications 7 Sep 2026-30 Jan 2027. The October 2027 window hasn't been posted yet; the AI master's only admits in September/October.",
+"Among the most affordable options so far: about RM 42-48k for the whole programme.",
+"Left out: the research-only Master of Computer Science and non-computing faculties' data programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply (application periods)",
+"u": "https://study.um.edu.my/how-to-apply"
+},
+{
+"t": "FSKTM Postgraduate FAQ (PDF)",
+"u": "https://fsktm.um.edu.my/fsktm/doc/postgraduate/FAQ.pdf"
+}
+]
+}
+]
+},
+{
+"id": "bristol",
+"name": "University of Bristol",
+"short": "Bristol",
+"city": "Bristol",
+"country": "UK",
+"rank": {
+"overall": "57",
+"dsai": "101-200",
+"cs": "=111"
+},
+"courses": [
+{
+"id": "bris-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Overseas deadline (may close earlier)",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Entry & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-artificial-intelligence/"
+}
+],
+"note": "School of Engineering Mathematics & Technology. Needs a strong 2:1 (65%+) in a numerate science, CS or engineering. English profile C."
+},
+{
+"id": "bris-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Overseas deadline (may close earlier)",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Entry & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science/"
+}
+],
+"note": "Taught at Temple Quarter. Needs a strong 2:1 (65%+) in a numerate science, CS or engineering. English profile C."
+},
+{
+"id": "bris-cyber-inf",
+"name": "MSc Cyber Security (Infrastructures Security)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Overseas deadline (may close earlier)",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Entry & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-cyber-security-infrastructures-security/"
+}
+],
+"note": "School of Computer Science. Needs a 2:1 in CS, EE/electronics or security. English profile D."
+},
+{
+"id": "bris-cyber-sw",
+"name": "MSc Cyber Security (Software Security)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Overseas deadline (may close earlier)",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Entry & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-cyber-security-software-security/"
+}
+],
+"note": "School of Computer Science. Needs a 2:1 in CS, EE, security or software engineering. English profile D."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"Overseas fee, 2027/28 (1 year)"
+],
+"rows": [
+[
+"MSc Artificial Intelligence",
+"£36,700"
+],
+[
+"MSc Data Science",
+"£37,900"
+],
+[
+"MSc Cyber Security (both)",
+"£38,000"
+]
+],
+"links": [
+{
+"t": "Postgraduate Programmes (search)",
+"u": "https://www.bristol.ac.uk/study/postgraduate/search/"
+}
+],
+"foot": "Each course page lists home and overseas fees."
+},
+"notes": [
+"Overseas deadline 12 Aug 2027, but places are allocated continuously from Sep 2026 and courses may close early when full; apply early.",
+"The UK government's Spärck AI scholarship (full funding for AI master's) reopens in early 2027 and is mentioned on the AI page.",
+"Left out: MSc Computer Science and Human-Centred AI (conversion courses that don't accept CS graduates), Robotics, Engineering with AI, and the business, finance, health, environment and governance AI/data programmes."
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Admissions Statements",
+"u": "https://www.bristol.ac.uk/study/postgraduate/admissions-statements/"
+}
+]
+}
+]
+},
+{
+"id": "nyu",
+"name": "New York University",
+"short": "NYU",
+"city": "New York City, NY",
+"country": "USA",
+"rank": {
+"overall": "58",
+"dsai": "21",
+"cs": "=22"
+},
+"courses": [
+{
+"id": "nyu-mscs",
+"name": "MS Computer Science (Courant)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-12"
+}
+],
+"links": [
+{
+"t": "Admission & Deadlines (GSAS)",
+"u": "https://gsas.nyu.edu/admissions/arc/programs/computer-science.html"
+}
+],
+"note": "Courant Institute. GRE optional; spring entry also possible (1 Nov)."
+},
+{
+"id": "nyu-msis",
+"name": "MS Information Systems (Courant)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-12"
+}
+],
+"links": [
+{
+"t": "Admission & Deadlines (GSAS)",
+"u": "https://gsas.nyu.edu/admissions/arc/programs/computer-science.html"
+}
+],
+"note": "Courant. A short video statement is optional but highly recommended."
+},
+{
+"id": "nyu-mscei",
+"name": "MS Computing, Entrepreneurship & Innovation (Courant)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-12"
+}
+],
+"links": [
+{
+"t": "Admissions",
+"u": "https://cs.nyu.edu/ms-cei/admissions.html"
+}
+],
+"note": "Courant; one admissions cycle a year. GRE recommended but not required."
+},
+{
+"id": "nyu-mssc",
+"name": "MS Scientific Computing (joint, Courant)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Strongly recommended deadline",
+"d": "2027-02-12"
+},
+{
+"l": "Final deadline",
+"d": "2027-05-01"
+}
+],
+"links": [
+{
+"t": "Admission & Deadlines (GSAS)",
+"u": "https://gsas.nyu.edu/admissions/arc/programs/computer-science.html"
+}
+],
+"note": "Joint programme with Mathematics."
+},
+{
+"id": "nyu-msds",
+"name": "MS Data Science (Center for Data Science)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-12"
+}
+],
+"links": [
+{
+"t": "Admission Requirements",
+"u": "https://cds.nyu.edu/admissions/masters-in-data-science-admissions-req/admissions-requirements/"
+}
+],
+"note": "Center for Data Science."
+},
+{
+"id": "nyu-tcs",
+"name": "MS Computer Science (Tandon, Brooklyn)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority consideration (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "General consideration",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://engineering.nyu.edu/academics/programs/computer-science-ms"
+}
+],
+"note": "Tandon School of Engineering; 30 credits. Focus areas include AI/ML, cybersecurity, data science, algorithms, software engineering and systems."
+},
+{
+"id": "nyu-tcyber",
+"name": "MS Cybersecurity (Tandon)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority consideration (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "General consideration",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://engineering.nyu.edu/academics/programs/cybersecurity-ms"
+}
+],
+"note": "Tandon; 30 credits, optional thesis."
+},
+{
+"id": "nyu-tce",
+"name": "MS Computer Engineering (Tandon)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority consideration (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "General consideration",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://engineering.nyu.edu/academics/programs/computer-engineering-ms"
+}
+],
+"note": "Tandon ECE; thesis or project options."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Where to find it"
+],
+"rows": [
+[
+"Tuition (charged per credit/point)",
+"NYU Bursar's 2026-27 tuition schedule"
+],
+[
+"GSAS master's length",
+"32-44 points depending on programme"
+]
+],
+"links": [
+{
+"t": "Tuition & Fees (NYU Bursar)",
+"u": "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html"
+},
+{
+"t": "GSAS Tuition & Fees",
+"u": "https://gsas.nyu.edu/admissions/financial-aid/tuition-fees.html"
+}
+],
+"foot": "NYU charges per credit and differs by school (Courant/GSAS vs Tandon)."
+},
+"notes": [
+"Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
+"Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
+"Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Tandon Deposit & Offer Dates",
+"u": "https://engineering.nyu.edu/admissions/graduate/admitted-students/submit-your-deposit-and-accept-your-offer"
+}
+]
+}
+]
+},
+{
+"id": "kuleuven",
+"name": "KU Leuven",
+"short": "KU Leuven",
+"city": "Leuven",
+"country": "Belgium",
+"rank": {
+"overall": "59",
+"dsai": "51-100",
+"cs": "63"
+},
+"courses": [
+{
+"id": "kul-cs",
+"name": "Master of Engineering: Computer Science (Leuven)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (Indian nationals)",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52364422/diploma_omschrijving"
+},
+{
+"t": "Admission Requirements",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52364422/toelatingsvoorwaarden"
+}
+],
+"note": "2 years (120 ECTS), six specialisations. Needs an engineering or CS bachelor's with strong maths; GRE required for non-EEA degrees, plus a key-data summary and a self-test."
+},
+{
+"id": "kul-mai",
+"name": "Master of Artificial Intelligence (Leuven)",
+"deg": "MAI",
+"deadlines": [
+{
+"l": "Application deadline (non-EEA)",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016880/diploma_omschrijving"
+},
+{
+"t": "Admission Requirements",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016880/toelatingsvoorwaarden"
+},
+{
+"t": "Application (programme page)",
+"u": "https://wms.cs.kuleuven.be/cs/studeren/master-artificial-intelligence/application"
+}
+],
+"note": "1-year advanced master's (60 ECTS) with tracks (e.g. engineering & CS, big data analytics). Needs a 4-year degree with computing experience; GRE required for non-EEA degrees."
+}
+],
+"fees": {
+"cols": [
+"Expense (Indian nationals, 2027-2028)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, Engineering: Computer Science",
+"€11,889.40 a year"
+],
+[
+"Tuition, Master of Artificial Intelligence",
+"€11,889.40"
+]
+],
+"links": [
+{
+"t": "Tuition Fee Calculator",
+"u": "https://icts.kuleuven.be/apps/tuitionfees"
+}
+],
+"foot": "From KU Leuven's official calculator (60-credit year); recalculated from mid-March on your actual credits."
+},
+"notes": [
+"Deadline for Indian nationals: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
+"Both programmes require a GRE score from applicants whose degree is from outside the EEA/UK/Switzerland.",
+"Left out: AI in Business and Industry (Bruges), Statistics & Data Science, Information Management and the Dutch-taught programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Application Window Tool",
+"u": "https://www.kuleuven.be/application-windows"
+},
+{
+"t": "Apply to KU Leuven",
+"u": "https://www.kuleuven.be/english/apply"
+}
+]
+}
+]
+},
+{
+"id": "uva",
+"name": "University of Amsterdam",
+"short": "UvA",
+"city": "Amsterdam",
+"country": "Netherlands",
+"rank": {
+"overall": "60",
+"dsai": "51-100",
+"cs": "62"
+},
+"courses": [
+{
+"id": "uva-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission"
+}
+],
+"note": "2 years (120 EC), very competitive; no pre-master."
+},
+{
+"id": "uva-ds",
+"name": "MSc Information Studies: Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/data-science"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission"
+}
+],
+"note": "1 year (60 EC)."
+},
+{
+"id": "uva-se",
+"name": "MSc Software Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/software-engineering"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/software-engineering/application-and-admission"
+}
+],
+"note": "1 year (60 EC)."
+},
+{
+"id": "uva-sne",
+"name": "MSc Security and Network Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/security-and-network-engineering"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/security-and-network-engineering/application-and-admission"
+}
+],
+"note": "Intensive 1 year (60 EC), hands-on projects with companies and institutes."
+},
+{
+"id": "uva-hci",
+"name": "MSc Information Studies: Human-Computer Interaction",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/information-studies-human-computer-interaction"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/information-studies-human-computer-interaction/application-and-admission"
+}
+],
+"note": "1 year (60 EC)."
+},
+{
+"id": "uva-cls",
+"name": "MSc Computational Science (joint with VU)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/computational-science"
+},
+{
+"t": "Application & Admission",
+"u": "https://www.uva.nl/en/masters/masters-programmes/computational-science/application-and-admission"
+}
+],
+"note": "2 years (120 EC)."
+}
+],
+"fees": {
+"cols": [
+"Faculty of Science (non-EEA, 2027-2028)",
+"Institutional fee per year"
+],
+"rows": [
+[
+"1-year master's (Data Science, Software Eng, SNE, HCI)",
+"€34,200"
+],
+[
+"2-year master's (AI)",
+"€26,000"
+],
+[
+"Computational Science (joint)",
+"€26,000"
+]
+],
+"links": [
+{
+"t": "Tuition Fees (UvA)",
+"u": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+}
+],
+"foot": "Open the 'Faculty of Science' section on the fee page for these rates."
+},
+"notes": [
+"Non-EU/EEA deadline for all six: 31 Jan 2027 (23:59 CET). Applying for a UvA scholarship means an earlier deadline.",
+"UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
+"Left out: MSc Computer Science (joint degree; you apply through VU Amsterdam), Logic, Business IT, Behavioural/Cultural data programmes and the business-school data science master's."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "UvA Master's Programmes",
+"u": "https://www.uva.nl/en/masters/masters-programmes"
 }
 ]
 }
