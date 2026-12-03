@@ -76,6 +76,13 @@
 "MIT has no standalone master's in CS, Data Science or AI open to outside applicants for 2027. EECS admits to the doctoral programme, and every student earns the SM along the way.",
 "The EECS admissions page labels its 1 Dec 2026 deadline as for 'September 2026' entry; MIT's graduate office lists the deadline as 1 December, so treat it as the Fall 2027 deadline."
 ],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -237,6 +244,13 @@
 "notes": [
 "Stanford allows only one graduate application per year, so choose one of CS, Statistics or ICME.",
 "Autumn 2027 entry only for outside applicants; the spring dates on these pages are for current Stanford students."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+}
 ],
 "pages": [
 {
@@ -418,6 +432,13 @@
 "SEAS master's students cannot get financial aid from SEAS; plan for loans, savings or outside scholarships.",
 "Fall entry only with one deadline (1 Dec 2026) and no late applications. Harvard accepts up to three applications to different programmes per year."
 ],
+"recheck": [
+{
+"w": "2027-28 cost of attendance (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://gsas.harvard.edu/apply/cost-attendance-2026-2027"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -500,6 +521,7 @@
 "Caltech CS, CMS and Applied & Computational Mathematics admit to the PhD only; there is no terminal master's and no integrated master's + PhD, so no course is listed.",
 "Kept on the site so it isn't re-added by mistake when later batches are researched."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -948,6 +970,7 @@
 "One application per year with up to two course choices; the second choice is only reviewed if the first is unsuccessful or waitlisted.",
 "References can arrive shortly after the round closes. Visa applicants are advised to apply by 18 June 2027 at the latest."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -1151,6 +1174,7 @@
 "notes": [
 "October 2027 start only. Oxford's part-time Software Engineering and Software & Systems Security MScs are left out because they don't lead to a student visa."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -1417,6 +1441,7 @@
 "notes": [
 "Applying by the course funding deadline (8 Dec 2026; 6 Jan 2027 for Scientific Computing) is what puts you in the Cambridge scholarship competitions, including Gates Cambridge."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -1964,6 +1989,7 @@
 "You can apply to at most two UCL graduate courses per cycle.",
 "Computer Science department courses take no late applications; UCL advises visa and scholarship applicants to apply early."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -2164,6 +2190,7 @@
 "ETH says applicants from India below the published minimum average have no prospect of success.",
 "The ETH Excellence Scholarship (ESOP) has to be applied for in this same November window."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -2525,6 +2552,13 @@
 "MComp tracks accept GATE scores in place of the GRE for Indian graduates.",
 "The old MComp AI Specialisation stopped admitting in January 2025; the Master of Computing in AI replaces it."
 ],
+"recheck": [
+{
+"w": "MSc Computer Engineering: January 2028 intake dates",
+"x": "Applications open around July 2027",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/overview/"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -2770,6 +2804,7 @@
 "HKU asks for TOEFL/IELTS only if your degree was not taught and examined in English (see the admission requirements page).",
 "Left out: MSc(Eng) Robotics & Intelligent Systems, a mechanical robotics engineering degree."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -3041,6 +3076,13 @@
 "CCDS courses need IELTS 6.5 / TOEFL iBT 100, or a certificate that your degree was taught in English; EEE and PACE ask for IELTS 6.0 / TOEFL iBT 85-90.",
 "NTU's admission guide also lists a January intake for CCDS courses (applications 1 Mar-31 May 2027); the course pages don't say which CCDS courses run it, so check before relying on it."
 ],
+"recheck": [
+{
+"w": "Which CCDS courses take a January intake",
+"x": "Ask CCDS or recheck the course pages",
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -3127,6 +3169,13 @@
 "PKU has one English-taught master's in our fields; its data science and big-data master's are taught in Chinese.",
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education) and uploaded with the application. Final-year students upload a letter confirming the expected graduation date.",
 "You can apply to at most two programmes or majors."
+],
+"recheck": [
+{
+"w": "Official 2027 tuition list for science master's",
+"x": "The 2027 CS guide already gives RMB 50,000 a year",
+"u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf"
+}
 ],
 "pages": [
 {
@@ -3236,6 +3285,7 @@
 "Overseas degrees must be authenticated by CSCSE before Tsinghua's 2027 registration date, or the admission is cancelled.",
 "Left out: the English-taught master's in Electronic Information (electrical engineering)."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -3466,6 +3516,13 @@
 "Every Penn Engineering master's has the same dates: early deadline 1 Nov 2026 (passed) and regular deadline 1 Feb 2027. Applications are reviewed on a rolling basis and all decisions come by 1 April.",
 "The GRE is optional for all Penn Engineering master's.",
 "Left out: the online MSE programmes and MAS-CS (built for non-CS graduates)."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring/summer",
+"u": "https://srfs.upenn.edu/costs-budgeting/seas"
+}
 ],
 "pages": [
 {
@@ -3722,6 +3779,13 @@
 "Cornell is not ranked in the QS Data Science & AI table.",
 "Left out: Cornell Tech's MEng Data Science & Decision Analytics (focused on business decisions) and the online AI master's."
 ],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -3831,6 +3895,7 @@
 "Yale's master's degrees are generally not funded; you pay tuition or find outside funding.",
 "Yale waives TOEFL/IELTS if your undergraduate college taught mainly in English and you studied there for at least three years, which usually covers an English-medium Indian bachelor's."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -4011,6 +4076,7 @@
 "CUHK admits on a rolling basis, so earlier rounds have more places left.",
 "Left out: MSc Financial Technology, Data Science & Business Statistics, Business Analytics and the other domain-specific data courses."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -4152,6 +4218,13 @@
 "Applying from India counts as 'offshore', and offshore deadlines are about two months earlier than onshore ones. Term 1 2027 has closed; Term 2 (25 Feb 2027) and Term 3 (10 Jun 2027) are open.",
 "UNSW moves to a new flex-semester calendar from 2028, so the length of study may change depending on when you start.",
 "Left out: UNSW's Master of Data Science and Master of Cyber Security, which are now online only."
+],
+"recheck": [
+{
+"w": "2027 fees (2026 indicative fees shown)",
+"x": "Check before applying",
+"u": "https://www.unsw.edu.au/study/how-to-apply/fees"
+}
 ],
 "pages": [
 {
@@ -4307,6 +4380,13 @@
 "notes": [
 "All three courses take Fall and Spring starts; the Spring 2027 deadlines have passed.",
 "No GRE is required for any of the three courses."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+}
 ],
 "pages": [
 {
@@ -4468,6 +4548,13 @@
 "notes": [
 "Berkeley asks Indian applicants for TOEFL or IELTS; the MIMS page names India in its list.",
 "Left out: the online Master of Information & Data Science (MIDS) and the business-analytics Master of Analytics."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in summer",
+"u": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+}
 ],
 "pages": [
 {
@@ -4673,6 +4760,7 @@
 "The EPFL Master Excellence Fellowship (CHF 10,000 per semester) is only open to applications submitted by 15 Dec 2026.",
 "Left out: Financial Engineering, Digital Humanities, Statistics, Robotics (microengineering) and Communication Systems (no longer listed)."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -4940,6 +5028,13 @@
 "All five courses close on 2 Jan 2027 for the March intake. IT, Software Engineering and Information Systems also take a July intake (closes 31 May 2027).",
 "English: IELTS 6.5 with no band below 6.0, or previous study taught and assessed entirely in English (see the English requirements page).",
 "Left out: the online-only Master of AI and Master of Cyber Security, Business Analytics, Bioinformatics and Digital Infrastructure Engineering."
+],
+"recheck": [
+{
+"w": "2027 fees (2026 indicative fees shown)",
+"x": "Check before applying",
+"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/fees-and-payments"
+}
 ],
 "pages": [
 {
@@ -5221,6 +5316,7 @@
 "Applied Data Science and Applied AI have their own deadlines; apply by 26 Jan 2027 if you need a visa.",
 "Left out: Computational Analysis & Public Policy, Financial Mathematics, Biomedical Informatics and the online Applied Data Science programme."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -5482,7 +5578,7 @@
 ],
 [
 "MSc Information Engineering (Heilbronn)",
-"Not on its TUM page; TUM master's tuition is €4,000 or €6,000 a semester (€4,600 or €6,800 from winter 2027/28)"
+"Not published on its page; TUM master's tuition is €4,000 or €6,000 a semester (€4,600 or €6,800 from winter 2027/28)"
 ],
 [
 "Semester fee (student union)",
@@ -5501,6 +5597,13 @@
 "Indian applicants need three extra things: an APS certificate (APS New Delhi), a uni-assist preliminary documentation (VPD), and a GRE or GATE score (GATE CS for the computing courses). Start APS early.",
 "Winter 2027/28 applications run 1 Feb-31 May 2027. The summer 2027 window (1 Oct-30 Nov 2026) has closed.",
 "Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg."
+],
+"recheck": [
+{
+"w": "MSc Information Engineering (Heilbronn) tuition",
+"x": "Not on its course page",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc"
+}
 ],
 "pages": [
 {
@@ -5642,6 +5745,7 @@
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education); this is checked at registration.",
 "Fudan's other English-taught master's are in non-computing fields."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -5747,6 +5851,7 @@
 "Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, so the ECE MEng (deadline 21 Dec 2026) is the only computing master's open.",
 "Left out: the ORFE master's (operations research & financial engineering)."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -5930,6 +6035,7 @@
 "Semester 1 2027 closed on 1 Dec 2026. Semester 2 (August 2027) closes 29 May 2027, and courses can close earlier if they fill.",
 "Left out: the standard Master of Computer Science (for people with no computing background), Digital Health & Data Science, and the Technology & Digital Strategy MBA."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -6102,6 +6208,7 @@
 "ANU converts every grade to its 7-point GPA scale and ranks applicants, so meeting the minimum does not guarantee a place.",
 "Left out: the standard Master of Computing (for non-computing graduates), Business Information Systems, Applied Cybernetics and Statistical Data Analysis."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -6249,6 +6356,13 @@
 "notes": [
 "All three courses close on 15 Dec 2026 for Fall 2027 international applicants.",
 "Left out: MSc CS Bioinformatics, the general Electrical Engineering master's, and the Management in Analytics degree."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/graduate-fees"
+}
 ],
 "pages": [
 {
@@ -6422,6 +6536,13 @@
 "English (all four courses): IELTS Academic 6.5 with no band below 6.0, TOEFL iBT 79, or PTE 58.",
 "You can apply directly to Monash or through an authorised Monash education agent.",
 "Left out: Business Information Systems, Health Data Analytics and Bioinformatics."
+],
+"recheck": [
+{
+"w": "International closing dates (Feb and Jul 2027 intakes)",
+"x": "Monash doesn't publish them; courses can close early",
+"u": "https://www.monash.edu/study/how-to-apply/application-process/international-students"
+}
 ],
 "pages": [
 {
@@ -6612,6 +6733,13 @@
 "MScAC closed on 1 Dec 2026 for Fall 2027; Fall 2028 applications open in October 2027.",
 "All three courses use the School of Graduate Studies online application. Check your Indian degree in U of T's International Credentials Equivalencies tool.",
 "Left out: ECE MASc (research, all of ECE; deadline 7 Jan 2027), Health Informatics, and the other Master of Information concentrations (library, archives, policy)."
+],
+"recheck": [
+{
+"w": "Fees for a September 2027 start",
+"x": "Posted later in the cycle",
+"u": "https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/"
+}
 ],
 "pages": [
 {
@@ -6829,6 +6957,7 @@
 "English: TOEFL iBT 80 (old scale) or IELTS 6.5 with all bands 5.5+; not needed if your bachelor's was taught in English.",
 "Left out: MPhil Computer Science & Engineering (research), the business-school MSc Information Systems Management and Information & Cybersecurity Management, Telecommunications, and the HKUST(Guangzhou) campus programmes."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -6920,7 +7049,7 @@
 "u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
 }
 ],
-"note": "Year 1 is taught in English when any student needs it; Year 2 options are AI, Systems & Data (IASD) or Modelling, Optimisation & Decision (MODO). Needs a 3-year bachelor's in computer science or maths. No international Year 1 date is published yet."
+"note": "Year 1 is taught in English when any student needs it; Year 2 options are AI, Systems & Data (IASD) or Modelling, Optimisation & Decision (MODO). Needs a 3-year bachelor's in computer science or maths. Year 1 dates for 2027: not published yet."
 },
 {
 "id": "psl-iasd",
@@ -6985,6 +7114,13 @@
 "The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
 "Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks."
+],
+"recheck": [
+{
+"w": "Dauphine Year 1 (Computer Science) 2027 application dates",
+"x": "Last year: 17 Feb-16 Mar",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
+}
 ],
 "pages": [
 {
@@ -7426,6 +7562,7 @@
 "Most Informatics courses ask for IELTS 7.0 (6.5 in three bands, 6.0 in the fourth); a degree taught in English counts only from Edinburgh's approved list of non-majority-English-country universities.",
 "Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt)."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -7556,6 +7693,7 @@
 "Master's applicants must be non-Chinese citizens holding a bachelor's equivalent to a Chinese bachelor's degree.",
 "Left out: the SJTU Paris Elite Institute programmes (taught in French) and Global College's EE, ICE and control majors."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -7777,6 +7915,7 @@
 "English: Band B, i.e. IELTS 7.0 with 6.5 in each skill (or TOEFL 100 with 25 writing, 23 others).",
 "Left out: Robotics (Department of Engineering), AI for Science, AI for Health, Health Data Science, Urban Informatics, Computational Finance, Financial Mathematics with Data Science, Statistics and Complex Systems & Data Modelling."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -7903,6 +8042,13 @@
 "Language: TOEFL iBT 80, IELTS 6.0 or TEPS 269, or official proof that your whole bachelor's was taught in English (or Korean). The international application is handled centrally by SNU, not the departments.",
 "SNU's pages don't confirm that every course in these master's is taught in English; ask the department before applying.",
 "Left out: Industrial Engineering, Mechanical and other engineering majors, and the Korean-only programmes."
+],
+"recheck": [
+{
+"w": "Fall 2027 international graduate guide and dates",
+"x": "Expected early March 2027 window",
+"u": "https://en.snu.ac.kr/admission/graduate/application"
+}
 ],
 "pages": [
 {
@@ -8069,6 +8215,13 @@
 "Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; entry is April 2028, or October 2027 in some departments.",
 "All applicants must send an official TOEFL score; most IST lectures have been taught in English since April 2026.",
 "Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes."
+],
+"recheck": [
+{
+"w": "AY2028 summer entrance exam guidelines",
+"x": "Applications expected late May-early June 2027",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
+}
 ],
 "pages": [
 {
@@ -8443,6 +8596,7 @@
 "Submit only one application to the Department of Computer Science; you can hold only one offer there. English: IELTS 7.0 with no skill below 6.5.",
 "Left out: Robotics (Electrical & Electronic Engineering), the business, social, urban, environmental and health Data Science pathways, Business Analytics & AI, Statistics and Computational Linguistics."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -8615,6 +8769,7 @@
 "English: IELTS 6.5 with 6.0 in each band (UQ lists other accepted tests). Apply directly to UQ or through an approved agent.",
 "Left out: Master of Information Technology (only for non-IT graduates), Master of Computer Science (Management), Business Analytics and Quantum Technology."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -8743,6 +8898,13 @@
 "Language for these departments: TOEFL iBT 71, IELTS 5.5, TOEIC 750 or TEPS 285, or Korean TOPIK level 3 (substitutions allowed per the guideline). The guide doesn't say courses are fully English-taught; check with the department.",
 "Applicants for the international track must show funds of at least KRW 22 million.",
 "Left out: Electrical and Electronic Engineering (EE-focused) and other departments."
+],
+"recheck": [
+{
+"w": "Detailed Fall 2027 admission guideline",
+"x": "Comes out in March 2027 (window 6-13 Apr)",
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do"
+}
 ],
 "pages": [
 {
@@ -8902,6 +9064,7 @@
 "GRE is not required for the 2027 cycle. Indian degrees need TOEFL, IELTS, PTE or Duolingo; materials must be submitted by you, not an agent.",
 "Left out: Business Analytics, Financial Engineering, Electrical Engineering, Operations Research, Management Science, the online/CVN degrees and the CS@CU Bridge programme."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -9080,6 +9243,13 @@
 "English at B2 level or above (IELTS/TOEFL/TOEIC/Cambridge) is required; exempt if your previous programme was taught in English. Use the IP Paris portal unless the platform finder sends you to MonMaster.",
 "Left out: Foundations of CS (MPRI), Operational Research, Parallel & Distributed Systems and Quantum tracks (national-track, research-oriented), and Digital Skills for Health."
 ],
+"recheck": [
+{
+"w": "2027-28 fees (2026-27 shown)",
+"x": "Indexed to inflation each year",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -9235,6 +9405,13 @@
 "Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
 "Left out: MS Electrical Engineering, MS in Analytics, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes."
 ],
+"recheck": [
+{
+"w": "MS Computer Engineering deadline",
+"x": "No fixed deadline; the portal may close when full",
+"u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/computer-engineering/index.html"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -9372,6 +9549,7 @@
 "UBC's minimum is usually a B+ average (76% at UBC); check the international credentials list for India.",
 "Left out: MASc ECE (research), Master of Engineering Leadership and the Statistics MSc."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -9525,6 +9703,7 @@
 "Master's applicants must be under 35. Admission is competitive, with a video interview; contacting a supervisor first is strongly encouraged.",
 "Left out: Data Science (iMDS) at the business school, Electronic Information/Integrated Circuits, Control Science, and the Chinese-taught programmes."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -9645,6 +9824,7 @@
 "All three ask international applicants for the GRE General Test. English: IELTS 7.0 (6.5 each) or TOEFL iBT 100 (22 each); a degree taught in English in India does not exempt you.",
 "Left out: Robotics (Mechanical Engineering), Electrical Engineering and Applied Mathematics."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -9747,6 +9927,7 @@
 "English: TOEFL iBT 87 (4.5 on the scale used from 21 Jan 2026) or IELTS Academic 7.0; exempt only if your degree is from a country where English is the sole language of instruction. Admits below TOEFL 100 (5.0) / IELTS 7.5 must take UCLA's ESL placement exam on arrival.",
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -9991,6 +10172,7 @@
 "If your bachelor's wasn't taught in English you must meet PolyU's minimum English requirement (see each programme's Admission Requirements).",
 "Left out: MSc Metaverse Technology, AI for Architectural & Habitat Design, Intelligent Construction, and the business/finance analytics programmes."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -10128,6 +10310,7 @@
 "Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -10303,6 +10486,7 @@
 "English: TOEFL or IELTS 6.0 overall (university minimum); departments may ask for more.",
 "Left out: Digital Commerce & Computing, AI for Sciences, Brain Computing & AI, Biostatistics, the business-school IS/AI programmes and Electrical & Electronic Engineering."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -10398,6 +10582,18 @@
 "SK Global Scholarship (Indian citizens eligible, AI/IT track incl. CSE and AI): entrance fee, full tuition for 4 semesters, KRW 1.5M a month living allowance, airfare and insurance; up to 10 AI/IT places per cohort. No application fee.",
 "SK has its own spring round for Fall entry: the Fall 2026 guide set online applications for 3-31 Mar 2026, recommendation letters by 15 Apr (emailed by the recommender) and results on 4 Jun. Expect about March 2027 for Fall 2027; the 2027 guide isn't posted yet (download the current guide from the SK page). SK applicants need TOEFL 71, IELTS 5.5, CEFR B2, TEPS 326 or TOPIK 3 unless their bachelor's was taught in English.",
 "Left out: AI Cyber Security and other professional graduate schools."
+],
+"recheck": [
+{
+"w": "SK Global Scholarship 2027 guide and dates",
+"x": "Expected around March 2027",
+"u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
+},
+{
+"w": "Next regular international round (2028 entry)",
+"x": "Expected around September 2027",
+"u": "https://graduate2.korea.ac.kr/admission/schedule.html"
+}
 ],
 "pages": [
 {
@@ -10537,6 +10733,7 @@
 "Tuition is very low by international standards, but check each department's language and document requirements in NTU's application system.",
 "Left out: TIGP AI of Things (PhD only) and electrical engineering institutes."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -10976,6 +11173,7 @@
 "Many SCS programmes now require an internship (MSCS/MS ML Applied Study, MCDS, MIIS, MSAII, MSCV, MRSD, Privacy Applied, MSE Applied).",
 "Left out: Product Management (business school), Learning Engineering, Automated Science, Computational Biology, the online MSE, MS Mobile & IoT (bicoastal) and Heinz College IS-management degrees."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -11147,6 +11345,13 @@
 "Among the most affordable options so far: about RM 42-48k for the whole programme.",
 "Left out: the research-only Master of Computer Science and non-computing faculties' data programmes."
 ],
+"recheck": [
+{
+"w": "October 2027 intake application window",
+"x": "AI master's admits only in Sep/Oct",
+"u": "https://study.um.edu.my/how-to-apply"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -11279,6 +11484,13 @@
 "Overseas deadline 12 Aug 2027, but places are allocated continuously from Sep 2026 and courses may close early when full; apply early.",
 "The UK government's Spärck AI scholarship (full funding for AI master's) reopens in early 2027 and is mentioned on the AI page.",
 "Left out: MSc Computer Science and Human-Centred AI (conversion courses that don't accept CS graduates), Robotics, Engineering with AI, and the business, finance, health, environment and governance AI/data programmes."
+],
+"recheck": [
+{
+"w": "Spärck AI scholarship 2027 round",
+"x": "Reopens in early 2027",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-artificial-intelligence/"
+}
 ],
 "pages": [
 {
@@ -11517,6 +11729,13 @@
 "Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
 "Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's."
 ],
+"recheck": [
+{
+"w": "Center for Data Science tuition rate",
+"x": "In NYU's 2026-27 Tuition & Fees PDF (couldn't download it automatically)",
+"u": "https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -11644,6 +11863,7 @@
 "All three require a GRE score (Statistics & Data Science also accepts GMAT) from applicants whose degree is from outside the EEA/UK/Switzerland. For Statistics & Data Science, English needs TOEFL 94 or IELTS 7.0 (6.5 reading); an English-taught Indian degree does not exempt you.",
 "Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management and the Dutch-taught programmes."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -11863,6 +12083,7 @@
 "UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
 "Left out: Logic, Business IT, Behavioural/Cultural data programmes and the business-school data science master's."
 ],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",

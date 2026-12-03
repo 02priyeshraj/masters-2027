@@ -69,7 +69,8 @@ nav.views a{display:inline-flex;align-items:center;gap:7px;font:600 .88rem var(-
 nav.views a[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
 .iconbtn{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
 .iconbtn:hover{color:var(--ink);border-color:var(--line-2)}
-@media (max-width:620px){.bar-right{width:100%;margin-left:0}nav.views{flex:1}nav.views a{flex:1;justify-content:center}}
+@media (max-width:620px){.bar-right{width:100%;margin-left:0}nav.views{flex:1;min-width:0}nav.views a{flex:1;justify-content:center;padding:7px 6px;gap:5px;font-size:.82rem}}
+@media (max-width:420px){nav.views a>.ic{display:none}}
 
 /* ---------- summary ---------- */
 .summary{display:grid;grid-template-columns:1.35fr repeat(3,minmax(0,1fr));gap:12px;padding-block:20px 4px}
@@ -118,6 +119,21 @@ input.date{font:600 .86rem var(--f-mono);padding:7px 9px;border:1px solid var(--
 .filters .sel{width:100%}
 .filters .reset{font:600 .84rem var(--f-body);color:var(--link);background:none;border:0;cursor:pointer;padding:9px 6px}
 .count{color:var(--ink-3);font-size:.84rem;margin:14px 2px 0}
+/* ---------- not published / recheck ---------- */
+.np{background:var(--warm-soft);border:1px solid color-mix(in srgb,var(--warm) 35%,transparent);border-radius:var(--r);padding:14px 16px}
+.np ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.np li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start}
+.np li>.ic{color:var(--warm);margin-top:3px}
+.np .w{font-weight:600}
+.np .x{display:block;font-size:.84rem;color:var(--ink-2)}
+.np .tagnp{display:inline-block;font:700 .64rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--warm);margin-right:6px}
+.np a{font-size:.84rem;display:inline-flex;align-items:center;gap:4px}
+.rgroup{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-top:14px;box-shadow:var(--shadow);overflow:hidden}
+.rgroup h3{font-size:1.02rem;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--raised)}
+.rgroup h3 a{color:inherit;text-decoration:none}.rgroup h3 a:hover{text-decoration:underline}
+.rgroup .np{border:0;border-radius:0;background:transparent}
+.rintro{margin-top:4px;color:var(--ink-2);font-size:.9rem}
+nav.views a .nb{font:700 .7rem var(--f-mono);background:var(--warm-soft);color:var(--warm);border-radius:999px;padding:1px 7px}
 
 /* ---------- deadlines: college groups ---------- */
 .dgroup{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-top:14px;box-shadow:var(--shadow);overflow:hidden}
@@ -189,9 +205,10 @@ input.date{font:600 .86rem var(--f-mono);padding:7px 9px;border:1px solid var(--
 .markbar .k{font:700 .7rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
 @media (max-width:720px){.phead{grid-template-columns:1fr}.phead .ranks{min-width:0}}
 .sec{margin-top:30px}
-.sec>.sh{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sec>.sh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:12px}
 .sec>.sh .shi{width:32px;height:32px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
-.sec>.sh h3{font-size:1.25rem;font-weight:800;color:var(--title)}
+.sec>.sh h3{font-size:1.25rem;font-weight:800;color:var(--title);flex:0 1 auto}
+@media (max-width:520px){.sec>.sh>span.aside{flex-basis:100%;margin-left:42px}}
 .sec>.sh .aside{margin-left:auto;font-size:.8rem;color:var(--ink-3)}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
 .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-sm)}
@@ -285,6 +302,7 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
       <nav class="views" aria-label="Views">
         <a href="#deadlines" data-view="deadlines"><svg class="ic sm"><use href="#i-cal"/></svg>Deadlines</a>
         <a href="#colleges" data-view="colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
+        <a href="#recheck" data-view="recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Recheck<span class="nb" id="nRecheck"></span></a>
       </nav>
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme"><svg class="ic lg"><use href="#i-moon"/></svg></button>
     </div>
@@ -313,6 +331,7 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
 
   <section id="v-colleges" aria-label="Colleges" hidden><div id="cardsView"></div></section>
   <section id="v-college" aria-label="College" hidden><div id="detail"></div></section>
+  <section id="v-recheck" aria-label="Not published yet" hidden><div id="recheckView"></div></section>
 
   <footer class="page"><svg class="ic sm"><use href="#i-info"/></svg><span id="srcnote"></span></footer>
 </main>
@@ -400,7 +419,7 @@ function groupHtml(g){
 function crowHtml(c){
   const st=statusOf(c),ap=appliedOn(c);
   const first=c.links[0];
-  const dls=c.deadlines.length?c.deadlines.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):`<div class="dl"><span class="lab">${esc(c.tag||"No deadline published")}</span></div>`;
+  const dls=c.deadlines.length?c.deadlines.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
   return `<div class="crow${st==="Do not have to apply"?" dim":""}">
     <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}</div></div>
     <div class="dlist">${dls}<div>${pill(c)}</div></div>
@@ -434,6 +453,17 @@ function cardHtml(col){
 
 /* ---------- College page ---------- */
 const currentCollege=()=>{const m=location.hash.match(/^#college-([a-z0-9-]+)$/);return m&&DATA?DATA.colleges.find(c=>c.id===m[1]):null};
+const npItems=col=>{const it=(col.recheck||[]).slice();const have=new Set(it.map(x=>x.w));
+  if(!it.length)COURSES.filter(c=>c.college===col&&!c.deadlines.length&&!c.tag).forEach(c=>{const w=`${c.name}: application deadline`;if(!have.has(w))it.push({w,x:"No date on the official site yet",u:c.links[0]&&c.links[0].u})});return it};
+const npList=its=>`<ul>${its.map(r=>`<li>${I("i-clock","sm")}<span><span class="tagnp">Not published</span><span class="w">${esc(r.w)}</span><span class="x">${esc(r.x||"")}${r.u?` · ${EXT("",r.u,"",`Recheck on official page${I("i-ext","sm")}`)}`:""}</span></span></li>`).join("")}</ul>`;
+function npHtml(col,sec){const its=npItems(col);if(!its.length)return"";
+  return `<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">Recheck later · last checked ${esc(fmt(DATA.updated))}</span></div><div class="np">${npList(its)}</div></section>`}
+function renderRecheck(){const el=document.getElementById("recheckView");if(!DATA)return;
+  const groups=DATA.colleges.map(col=>({col,its:npItems(col)})).filter(g=>g.its.length);const n=groups.reduce((a,g)=>a+g.its.length,0);
+  document.getElementById("nRecheck").textContent=n||"";
+  el.innerHTML=`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${n} item${n===1?"":"s"} at ${groups.length} college${groups.length===1?"":"s"}</span></div>
+  <p class="rintro">These dates, fees and details weren't on the official sites when last checked (${esc(fmt(DATA.updated))}). Open each page again later to see if they're out.</p>
+  ${groups.map(g=>`<div class="rgroup"><h3><a href="#college-${esc(g.col.id)}">${esc(g.col.name)}</a></h3><div class="np">${npList(g.its)}</div></div>`).join("")}</section>`}
 const GICON={"Apply":"i-send","Requirements":"i-shield","Visa & Arrival":"i-plane","Arrival":"i-plane","Fees":"i-coin"};
 function renderDetail(){
   const col=currentCollege(),el=document.getElementById("detail");
@@ -442,6 +472,8 @@ function renderDetail(){
   el.innerHTML=`<div class="crumbs"><a href="#colleges">${I("i-back","sm")}Colleges</a><span>/</span><span>${esc(col.country)}</span></div>
   <div class="phead"><div><h2>${esc(col.name)}</h2><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${col.route?` · <b>${esc(col.route)}</b>`:""}</div></div>${ranksHtml(col.rank)}
     <div class="markbar"><span class="k">Mark this college</span><div class="seg" role="group" aria-label="Mark this college">${ST.map(s=>`<button type="button" class="v-${STKEY[s]}" data-mark="${esc(s)}" aria-pressed="${mk===s}">${I(STICON[s],"sm")}${esc(s)}</button>`).join("")}</div>${mk?`<button class="reset" type="button" data-mark="">Clear mark</button>`:""}</div></div>
+
+  ${npHtml(col,true)}
 
   <section class="sec"><div class="sh"><span class="shi">${I("i-coin")}</span><h3>Fee Structure</h3></div><div class="panel">
     <div class="tablewrap"><table><thead><tr>${col.fees.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${col.fees.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
@@ -462,7 +494,7 @@ function courseHtml(c){
   if(main){const d=daysTo(main.d);
     dl=`<div class="dlbox${n?" h-"+urg(d):""}"><div class="k">${I("i-cal","sm")}${esc(main.l)}</div><div class="big${n?"":" gone"}">${esc(fmt(main.d))}</div><div class="row2">${pill(c)}<span class="k" style="margin:0">${esc(parse(main.d).toLocaleDateString("en-GB",{weekday:"long"}))}</span></div>
       ${c.deadlines.length>1?`<div class="others">${c.deadlines.filter(x=>x!==main).map(x=>`<span class="${daysTo(x.d)<0?"gone":""}">${esc(x.l)}: <b class="mono">${esc(fmt(x.d))}</b></span>`).join("")}</div>`:""}</div>`}
-  else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published")}</div></div>`;
+  else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published yet")}</div></div>`;
   return `<article class="course">
     <div class="main">
       <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4></div>
@@ -492,7 +524,7 @@ function renderSummary(){
   const fs=document.getElementById("fStatus").value;
   document.querySelectorAll(".tile[data-filter]").forEach(t=>t.setAttribute("aria-pressed",String(t.dataset.filter===fs)));
 }
-function renderAll(keepScroll){const y=window.scrollY;renderSummary();renderBoard();renderCards();renderDetail();if(keepScroll!==false)window.scrollTo(0,y)}
+function renderAll(keepScroll){const y=window.scrollY;renderSummary();renderBoard();renderCards();renderDetail();renderRecheck();if(keepScroll!==false)window.scrollTo(0,y)}
 
 /* ---------- Events ---------- */
 document.addEventListener("change",e=>{
@@ -530,11 +562,12 @@ paintThemeBtn();
 
 function route(){
   const h=location.hash;
-  const v=h==="#colleges"?"colleges":/^#college-/.test(h)?"college":"deadlines";
+  const v=h==="#colleges"?"colleges":h==="#recheck"?"recheck":/^#college-/.test(h)?"college":"deadlines";
   document.getElementById("v-deadlines").hidden=v!=="deadlines";
   document.getElementById("v-colleges").hidden=v!=="colleges";
   document.getElementById("v-college").hidden=v!=="college";
-  document.getElementById("summary").hidden=v==="college";
+  document.getElementById("v-recheck").hidden=v!=="recheck";
+  document.getElementById("summary").hidden=v==="college"||v==="recheck";
   const nav=v==="college"?"colleges":v;
   document.querySelectorAll("nav.views a").forEach(a=>{if(a.dataset.view===nav)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   if(v==="college"){if(DATA&&!currentCollege()){location.hash="colleges";return}renderDetail()}
