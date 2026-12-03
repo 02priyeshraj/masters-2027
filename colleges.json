@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-03",
-"batch": "QS 2027 ranks 1-30",
+"batch": "QS 2027 ranks 1-40",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -6279,6 +6279,2360 @@
 {
 "t": "International Student Services",
 "u": "https://www.mcgill.ca/internationalstudents/"
+}
+]
+}
+]
+},
+{
+"id": "monash",
+"name": "Monash University",
+"short": "Monash",
+"city": "Melbourne (Clayton)",
+"country": "Australia",
+"rank": {
+"overall": "31",
+"dsai": "48",
+"cs": "51"
+},
+"courses": [
+{
+"id": "mon-ai",
+"name": "Master of Artificial Intelligence",
+"deg": "MAI",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true#entry-requirements-2"
+},
+{
+"t": "How to Apply & 2027 Fee",
+"u": "https://www.monash.edu/study/courses/find-a-course/artificial-intelligence-c6007?international=true#application-fees"
+}
+],
+"note": "1.5 years with an IT-related bachelor's (Python, algorithms, databases, OS/networks, calculus, linear algebra, probability), otherwise 2 years. Needs a 60% average."
+},
+{
+"id": "mon-ds",
+"name": "Master of Data Science",
+"deg": "MDS",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true#entry-requirements-2"
+},
+{
+"t": "How to Apply & 2027 Fee",
+"u": "https://www.monash.edu/study/courses/find-a-course/data-science-c6004?international=true#application-fees"
+}
+],
+"note": "1.5 years with an IT/engineering/science degree that included Python, databases, algorithms and maths, otherwise 2 years. Needs a 60% average."
+},
+{
+"id": "mon-it",
+"name": "Master of Information Technology",
+"deg": "MIT",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true#entry-requirements-2"
+},
+{
+"t": "How to Apply & 2027 Fee",
+"u": "https://www.monash.edu/study/courses/find-a-course/information-technology-c6001?international=true#application-fees"
+}
+],
+"note": "1.5 years with a computing degree that covered Java and Python, algorithms, architecture, OS/networks and databases, otherwise 2 years. Needs a 60% average."
+},
+{
+"id": "mon-cyber",
+"name": "Master of Cybersecurity",
+"deg": "MCyber",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002?international=true"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002?international=true#entry-requirements-2"
+},
+{
+"t": "How to Apply & 2027 Fee",
+"u": "https://www.monash.edu/study/courses/find-a-course/cybersecurity-c6002?international=true#application-fees"
+}
+],
+"note": "1.5 years with a CS/software/computer-systems or electronics degree (incl. systems analysis and databases), otherwise 2 years. Needs a 60% average."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"2027 international fee (per 48 credit points = 1 full-time year)",
+"Length"
+],
+"rows": [
+[
+"Master of Artificial Intelligence",
+"A$60,040",
+"1.5-2 years"
+],
+[
+"Master of Data Science",
+"A$57,540",
+"1.5-2 years"
+],
+[
+"Master of Information Technology",
+"A$57,540",
+"1.5-2 years"
+],
+[
+"Master of Cybersecurity",
+"A$60,040",
+"1.5-2 years"
+]
+],
+"links": [
+{
+"t": "Course Fees & Study Costs",
+"u": "https://www.monash.edu/study/fees-scholarships/fees"
+}
+],
+"foot": "Monash says fees are subject to change each year. Each course page's Applications and Fees section shows the 2027 figure."
+},
+"notes": [
+"Monash publishes no single closing date for international applications. It says some courses close months before the start date, so apply early; intakes are February and July.",
+"English (all four courses): IELTS Academic 6.5 with no band below 6.0, TOEFL iBT 79, or PTE 58.",
+"You can apply directly to Monash or through an authorised Monash education agent.",
+"Left out: Business Information Systems, Health Data Analytics and Bioinformatics."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Graduate Direct Application (international)",
+"u": "https://www.monash.edu/admissions/apply/international-pg"
+},
+{
+"t": "International Application Process",
+"u": "https://www.monash.edu/study/how-to-apply/application-process/international-students"
+},
+{
+"t": "Applying Through an Education Agent",
+"u": "https://www.monash.edu/study/how-to-apply/application-process/international-students/applying-through-an-education-agent"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "Scholarships",
+"u": "https://www.monash.edu/study/fees-scholarships/scholarships"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Student Visa",
+"u": "https://www.monash.edu/students/support/international/visa"
+},
+{
+"t": "Accept Your Offer",
+"u": "https://www.monash.edu/study/how-to-apply/application-process/international-students/after-you-apply/accept-your-offer"
+}
+]
+}
+]
+},
+{
+"id": "toronto",
+"name": "University of Toronto",
+"short": "U of T",
+"city": "Toronto",
+"country": "Canada",
+"rank": {
+"overall": "32",
+"dsai": "13",
+"cs": "13"
+},
+"courses": [
+{
+"id": "uoft-mscac",
+"name": "MSc in Applied Computing (MScAC)",
+"deg": "MScAC",
+"deadlines": [
+{
+"l": "Fall 2027 applications closed",
+"d": "2026-12-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://mscac.utoronto.ca/"
+},
+{
+"t": "Concentrations",
+"u": "https://mscac.utoronto.ca/concentrations/"
+},
+{
+"t": "Entry Requirements & Application",
+"u": "https://mscac.utoronto.ca/apply/"
+}
+],
+"note": "16 months: 8 months of courses plus an 8-month paid applied-research internship. Concentrations include AI, Computer Science, Data Science and Quantum Computing. Needs B+ in the final year; GRE recommended for non-Canadian degrees."
+},
+{
+"id": "uoft-ecemeng",
+"name": "MEng Electrical & Computer Engineering",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Co-op stream, Fall 2027",
+"d": "2027-02-08"
+},
+{
+"l": "Fall 2027 (international)",
+"d": "2027-04-15"
+},
+{
+"l": "Winter 2028 start",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ece.utoronto.ca/graduates/admission/ece-meng-degree-start-your-future/"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://www.ece.utoronto.ca/graduates/"
+},
+{
+"t": "Minimum Admission Requirements",
+"u": "https://www.ece.utoronto.ca/graduates/minimum-admission-requirements/"
+}
+],
+"note": "Course-based, 12 months full-time or 16-24 months extended full-time. Has a Computer Engineering emphasis and a Data Analytics & Machine Learning emphasis. Needs a mid-B average in the final year."
+},
+{
+"id": "uoft-mi",
+"name": "Master of Information (Human-Centred Data Science / Information Systems & Design / UX Design)",
+"deg": "MI",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://ischool.utoronto.ca/master-of-information/"
+},
+{
+"t": "Admission Requirements & Deadlines",
+"u": "https://ischool.utoronto.ca/future-students/apply-to-masters-programs/"
+},
+{
+"t": "Human-Centred Data Science",
+"u": "https://ischool.utoronto.ca/master-of-information/human-centred-data-science/"
+},
+{
+"t": "Information Systems & Design",
+"u": "https://ischool.utoronto.ca/master-of-information/information-systems-and-design/"
+}
+],
+"note": "2 years; you rank two of eight concentrations. Needs a mid-B (3.3/4.0) average; English tests are high: IELTS 7.5 (writing 7.5, speaking 7.0) or TOEFL 107. Application fee C$135."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"International tuition",
+"Basis"
+],
+"rows": [
+[
+"MSc Applied Computing",
+"About C$90,050",
+"Whole 16-month programme, September 2026 start (incl. C$2,200 pre-programme fee)"
+],
+[
+"MEng Electrical & Computer Engineering",
+"C$76,090",
+"Full-time, 2026-27 (incl. incidental fees)"
+],
+[
+"Master of Information",
+"C$46,080 a year",
+"2026-27 (C$47,460 planned for 2027-28)"
+]
+],
+"links": [
+{
+"t": "MScAC Programme Fees",
+"u": "https://mscac.utoronto.ca/apply/#program-fees"
+},
+{
+"t": "Engineering Graduate Tuition",
+"u": "https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/"
+},
+{
+"t": "U of T Tuition Fee Report 2026-27 (PDF; MI in Table D4)",
+"u": "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf"
+}
+],
+"foot": "Fees for a September 2027 start will be posted later and are likely to be a few percent higher."
+},
+"notes": [
+"The research MSc in Computer Science does not accept international applicants: U of T asks international students to apply to the direct-entry PhD instead. The CS department's Fall 2027 cycle has also closed.",
+"MScAC closed on 1 Dec 2026 for Fall 2027; Fall 2028 applications open in October 2027.",
+"All three courses use the School of Graduate Studies online application. Check your Indian degree in U of T's International Credentials Equivalencies tool.",
+"Left out: ECE MASc (research, all of ECE; deadline 7 Jan 2027), Health Informatics, and the other Master of Information concentrations (library, archives, policy)."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "SGS Online Application",
+"u": "https://admissions.sgs.utoronto.ca/apply/"
+},
+{
+"t": "SGS Admissions FAQ",
+"u": "https://www.sgs.utoronto.ca/admissions/frequently-asked-questions-faqs/"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Proficiency Testing",
+"u": "https://www.sgs.utoronto.ca/future-students/admission-application-requirements/english-language-proficiency-testing/"
+},
+{
+"t": "CS Department FAQ (MSc not open to internationals)",
+"u": "https://web.cs.toronto.edu/graduate/faq"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Centre for International Experience",
+"u": "https://studentlife.utoronto.ca/department/centre-for-international-experience/"
+}
+]
+}
+]
+},
+{
+"id": "hkust",
+"name": "The Hong Kong University of Science and Technology",
+"short": "HKUST",
+"city": "Hong Kong",
+"country": "Hong Kong",
+"rank": {
+"overall": "33",
+"dsai": "25",
+"cs": "33"
+},
+"courses": [
+{
+"id": "hkust-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Round 2",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai"
+}
+],
+"note": "1 year full-time. Needs a bachelor's in computer engineering, computer science or a related discipline."
+},
+{
+"id": "hkust-bdt",
+"name": "MSc Big Data Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Round 2",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt"
+}
+],
+"note": "1 year full-time. Needs a bachelor's in computer engineering, computer science, mathematics or a related area."
+},
+{
+"id": "hkust-it",
+"name": "MSc Information Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Round 2",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it"
+}
+],
+"note": "1 year full-time. Needs a bachelor's in computer engineering, computer science or a related area."
+},
+{
+"id": "hkust-aie",
+"name": "MEng AI and Entrepreneurship",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Round 2",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/meng-aie"
+}
+],
+"note": "2 years full-time; the second year is a year-long internship (or startup) in Shanghai. Needs a CS/computer engineering bachelor's."
+},
+{
+"id": "hkust-ddm",
+"name": "MSc Data-Driven Modeling",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-01"
+},
+{
+"l": "Round 2",
+"d": "2027-02-15"
+},
+{
+"l": "Round 3",
+"d": "2027-04-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ddm"
+}
+],
+"note": "1 year full-time, run by the Physics and Mathematics departments. Needs a science or engineering bachelor's."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"Programme fee (2027/28 intake, full-time)",
+"Length"
+],
+"rows": [
+[
+"MSc Artificial Intelligence",
+"HK$400,000",
+"1 year"
+],
+[
+"MSc Big Data Technology",
+"HK$350,000",
+"1 year"
+],
+[
+"MSc Information Technology",
+"HK$320,000",
+"1 year"
+],
+[
+"MEng AI and Entrepreneurship",
+"HK$540,000",
+"2 years"
+],
+[
+"MSc Data-Driven Modeling",
+"HK$286,000",
+"1 year"
+],
+[
+"Application fee",
+"HK$600 (HK$550 for Data-Driven Modeling)",
+"-"
+]
+],
+"links": [
+{
+"t": "Scholarships & Fees (Graduate School)",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees"
+}
+],
+"foot": "HKUST quotes one fee for the whole programme; each course page lists it."
+},
+"notes": [
+"The computing courses take applications in two rounds: Round 1 closed 1 Dec 2026, Round 2 closes 1 Mar 2027. Admission is rolling, so apply early in Round 2.",
+"English: TOEFL iBT 80 (old scale) or IELTS 6.5 with all bands 5.5+; not needed if your bachelor's was taught in English.",
+"Left out: MPhil Computer Science & Engineering (research), the business-school MSc Information Systems Management and Information & Cybersecurity Management, Telecommunications, and the HKUST(Guangzhou) campus programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/how-to-apply"
+},
+{
+"t": "Online Application",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/online-application"
+},
+{
+"t": "Documents Required",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/documents-required"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Admission Requirements",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/admission-requirements"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Applying for a Student Visa",
+"u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/after-getting-an-offer/applying-student-visa"
+}
+]
+}
+]
+},
+{
+"id": "psl",
+"name": "Université PSL (Paris Sciences & Lettres)",
+"short": "PSL",
+"city": "Paris",
+"country": "France",
+"rank": {
+"overall": "34",
+"dsai": "51-100",
+"cs": "=76"
+},
+"courses": [
+{
+"id": "psl-phdtrack",
+"name": "PSL PhD Track in Computer Science (funded master's + PhD)",
+"deg": "MS+PhD",
+"deadlines": [
+{
+"l": "Applications close",
+"d": "2026-12-14"
+}
+],
+"links": [
+{
+"t": "Course Details & Funding",
+"u": "https://www.psl.eu/en/education/choose-your-program/phd-track-in-computer-science/"
+},
+{
+"t": "2027/28 PhD Tracks Call",
+"u": "https://www.psl.eu/en/article/psl-phd-tracks-applications-open-until-14-december-2026/"
+}
+],
+"note": "5 years: the 2-year research master (M1 then M2 in IASD, MODO or MPRI) and then a PhD. €12,000 a year during the master's; a doctoral salary after. Taught in English; shortlisted candidates get a remote interview."
+},
+{
+"id": "psl-cs",
+"name": "Master's in Computer Science (2 years, from Year 1: Computer Science, Decision-Making & Data)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details (PSL)",
+"u": "https://www.psl.eu/en/training/choose-your-training/master/computer-science/"
+},
+{
+"t": "Programme Page (Dauphine-PSL)",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science"
+},
+{
+"t": "Year 1 Admissions",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
+}
+],
+"note": "Year 1 is taught in English when any student needs it; Year 2 options are AI, Systems & Data (IASD) or Modelling, Optimisation & Decision (MODO). Needs a 3-year bachelor's in computer science or maths. No international Year 1 date is published yet."
+},
+{
+"id": "psl-iasd",
+"name": "Master's Year 2: Artificial Intelligence, Systems, Data (IASD)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "1st session closes",
+"d": "2027-06-07"
+},
+{
+"l": "2nd session closes",
+"d": "2027-08-23"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data"
+},
+{
+"t": "Admissions & Dates",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/admissions"
+}
+],
+"note": "1-year direct entry for holders of a 4-year (240 ECTS) degree in computer science or maths-with-CS, so a 4-year Indian B.Tech/BE can apply. Session 1 opens 26 Mar 2027."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU students, 2026-27)",
+"Amount"
+],
+"rows": [
+[
+"Tuition with the partial exemption (ask for it at enrolment)",
+"€255 a year"
+],
+[
+"Tuition if you do not ask for the exemption",
+"€3,950 a year"
+],
+[
+"Student life contribution (CVEC)",
+"€105 a year"
+],
+[
+"PhD Track scholarship (master's years)",
+"€12,000 a year"
+]
+],
+"links": [
+{
+"t": "Dauphine Tuition Fees (French)",
+"u": "https://dauphine.psl.eu/formations/scolarite/droits-et-tarifs"
+}
+],
+"foot": "The Computer Science master's is a French national diploma, so Dauphine lets non-EU students pay the national rate if they request it with reasons at enrolment."
+},
+"notes": [
+"Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
+"The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
+"Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Dauphine: How International Students Apply",
+"u": "https://dauphine.psl.eu/en/international/come-study-at-dauphine/international-students/how-to-apply"
+},
+{
+"t": "PSL Application Portal (PhD Tracks)",
+"u": "https://espacecandidature.psl.eu/s/login/?language=en_US"
+},
+{
+"t": "PSL Graduate Admissions",
+"u": "https://www.psl.eu/en/admission/applications/admissions-to-masters-programmes/"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "PSL Scholarships for Graduate Students",
+"u": "https://www.psl.eu/en/admission/scholarships-and-grants-for-graduate-students/"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "PSL Welcome Desk",
+"u": "https://www.psl.eu/en/student-life/services-and-support/welcome-desk/"
+}
+]
+}
+]
+},
+{
+"id": "edinburgh",
+"name": "The University of Edinburgh",
+"short": "Edinburgh",
+"city": "Edinburgh",
+"country": "UK",
+"rank": {
+"overall": "35",
+"dsai": "30",
+"cs": "=22"
+},
+"courses": [
+{
+"id": "ed-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-03-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCAINTL1F&year=2027"
+}
+],
+"note": "Needs a 2:1 in informatics, CS, maths, physics, EE or similar, programming, and about 30 ECTS of maths incl. probability and statistics."
+},
+{
+"id": "ed-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-03-31"
+},
+{
+"l": "Round 2",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCCMPSI1F&year=2027"
+}
+],
+"note": "Needs a 2:1 in a related subject, programming, and about 30 ECTS of maths."
+},
+{
+"id": "ed-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-03-31"
+},
+{
+"l": "Round 2",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCDATSC1F&year=2027"
+}
+],
+"note": "Needs a 2:1 in a quantitative subject, programming, and solid maths (linear algebra, calculus, probability)."
+},
+{
+"id": "ed-cyber",
+"name": "MSc Cyber Security, Privacy and Trust",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-03-31"
+},
+{
+"l": "Round 2",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCCSPTR1F&year=2027"
+}
+],
+"note": "Needs a 2:1 in informatics, CS, maths, EE or another quantitative subject."
+},
+{
+"id": "ed-di",
+"name": "MSc Design Informatics",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-03-31"
+},
+{
+"l": "Round 2",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCDESIN1F&year=2027"
+}
+],
+"note": "Human-centred design of data-driven and AI systems (HCI). Needs a 2:1 in CS, informatics, engineering, psychology or similar."
+},
+{
+"id": "ed-hpc",
+"name": "MSc High Performance Computing (EPCC)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-08-16"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/187-high-performance-computing"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/187-high-performance-computing#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/187-high-performance-computing#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCHPCMP1F&year=2027"
+}
+],
+"note": "Run by EPCC, Edinburgh's supercomputing centre. Needs a 2:1 in CS, physics, maths or engineering. IELTS 7.0 with 6.0 in each band."
+},
+{
+"id": "ed-hpcds",
+"name": "MSc High Performance Computing with Data Science (EPCC)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-08-16"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/871-high-performance-computing-with-data-science"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/871-high-performance-computing-with-data-science#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/871-high-performance-computing-with-data-science#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCHPCDS1F&year=2027"
+}
+],
+"note": "HPC plus data-science courses. Needs a 2:1 in CS, physics, maths or engineering. IELTS 7.0 with 6.0 in each band."
+},
+{
+"id": "ed-statds",
+"name": "MSc Statistics with Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2026-12-15"
+},
+{
+"l": "Round 2",
+"d": "2027-03-31"
+},
+{
+"l": "Round 3",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCSTADS1F&year=2027"
+}
+],
+"note": "School of Mathematics. Needs a 2:1 in a numerate subject (CS counts). IELTS 6.5 with 6.0 in each band."
+},
+{
+"id": "ed-statai",
+"name": "MSc Statistics with Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2026-12-15"
+},
+{
+"l": "Round 2",
+"d": "2027-03-31"
+},
+{
+"l": "Round 3",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/1153-statistics-with-artificial-intelligence"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/1153-statistics-with-artificial-intelligence#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/1153-statistics-with-artificial-intelligence#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCSTWAT1F&year=2027"
+}
+],
+"note": "School of Mathematics. Needs a 2:1 in a quantitative subject (CS counts). IELTS 6.5 with 6.0 in each band."
+},
+{
+"id": "ed-slp",
+"name": "MSc Speech and Language Processing",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Batch 1 (passed)",
+"d": "2026-11-26"
+},
+{
+"l": "Batch 2",
+"d": "2027-01-28"
+},
+{
+"l": "Batch 3",
+"d": "2027-04-01"
+},
+{
+"l": "Batch 4",
+"d": "2027-05-06"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/290-speech-and-language-processing"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/290-speech-and-language-processing#entry-requirements"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/290-speech-and-language-processing#applying"
+},
+{
+"t": "2027/8 Fee Table",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught-campus-fees?programme_code=PTMSCSLANP1F&year=2027"
+}
+],
+"note": "NLP and speech technology, run with Informatics; about 30-35 places, mostly filled in the first three batches. IELTS 7.0 with 6.5 in each band."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"International fee, 2027/8 (1 year full-time)"
+],
+"rows": [
+[
+"AI, Computer Science, Data Science, Cyber Security, Design Informatics, Speech & Language Processing",
+"£47,680"
+],
+[
+"High Performance Computing, HPC with Data Science",
+"£41,160"
+],
+[
+"Statistics with Data Science, Statistics with AI",
+"£34,860"
+],
+[
+"Application fee",
+"None"
+],
+[
+"Tuition deposit after an offer",
+"£1,500 (counts towards fees)"
+]
+],
+"links": [
+{
+"t": "Tuition Fee Deposits",
+"u": "https://www.ed.ac.uk/studying/postgraduate/fees-finance/tuition/tuition-fee-deposits"
+},
+{
+"t": "Living Costs",
+"u": "https://study.ed.ac.uk/postgraduate/fees-funding/living-costs"
+}
+],
+"foot": "Each course's fee link opens Edinburgh's official 2027/8 fee table. Edinburgh estimates living costs at about £18,504 a year."
+},
+"notes": [
+"India: a 2:1 means 60% / 8.0 CGPA, or 55% / 7.0 if your university is on Edinburgh's Indian universities list.",
+"Informatics courses use selection rounds (31 Mar, then 31 May 2027); Statistics courses had a 15 Dec round too. Edinburgh considers at most 3 applications per person and there is no application fee.",
+"Most Informatics courses ask for IELTS 7.0 (6.5 in three bands, 6.0 in the fourth); a degree taught in English counts only from Edinburgh's approved list of non-majority-English-country universities.",
+"Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt)."
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Indian Universities List",
+"u": "https://study.ed.ac.uk/postgraduate/indian-universities-list"
+},
+{
+"t": "English Language Requirements",
+"u": "https://study.ed.ac.uk/postgraduate/applying/entry-requirements/english-language"
+}
+]
+}
+]
+},
+{
+"id": "sjtu",
+"name": "Shanghai Jiao Tong University",
+"short": "SJTU",
+"city": "Shanghai",
+"country": "China",
+"rank": {
+"overall": "36",
+"dsai": "=23",
+"cs": "30"
+},
+"courses": [
+{
+"id": "sjtu-cs",
+"name": "Master's in Computer Science & Technology (School of Computer Science, English-taught)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship, round 1",
+"d": "2026-12-15"
+},
+{
+"l": "CSC Scholarship, final",
+"d": "2027-02-15"
+},
+{
+"l": "Shanghai Gov. & SJTU scholarships",
+"d": "2027-03-31"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "2027 Graduate Admissions (programme catalogue)",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+},
+{
+"t": "2027 Master's Programmes in English (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+}
+],
+"note": "2.5 years at the Minhang campus. Research fields include computer systems, software and theory, computer applications, and advanced architecture & chips."
+},
+{
+"id": "sjtu-gc",
+"name": "Master's in Computer Science & Technology / Electronic Information - Computer Technology (Global College)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship, round 1",
+"d": "2026-12-15"
+},
+{
+"l": "CSC Scholarship, final",
+"d": "2027-02-15"
+},
+{
+"l": "Shanghai Gov. & SJTU scholarships",
+"d": "2027-03-31"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "2027 Graduate Admissions (programme catalogue)",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+},
+{
+"t": "2027 Master's Programmes in English (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+}
+],
+"note": "2.5 years, taught in English by SJTU's Global College (which also runs EE, ICE and control programmes). Higher fee than the School of Computer Science route."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 entry)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, School of Computer Science",
+"RMB 80,000 a year"
+],
+[
+"Tuition, Global College",
+"RMB 100,000 a year"
+],
+[
+"Application fee",
+"RMB 800 (non-refundable)"
+]
+],
+"links": [
+{
+"t": "2027 International Graduate Admissions Guide (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
+}
+],
+"foot": "Tuition is listed per year in SJTU's 2027 English-taught master's catalogue. Scholarship holders may have some or all of it covered."
+},
+"notes": [
+"Deadlines depend on funding: Chinese Government Scholarship 15 Dec 2026 (first round) and 15 Feb 2027 (final); Shanghai Government and SJTU scholarships 31 Mar 2027; self-funded 31 May 2027. Entry is September 2027.",
+"English: IELTS 6.0 (5.5 each), TOEFL iBT 85 (old scale) or GRE 320; India is not on SJTU's list of English-speaking countries, so Indian applicants need a test score.",
+"Master's applicants must be non-Chinese citizens holding a bachelor's equivalent to a Chinese bachelor's degree.",
+"Left out: the SJTU Paris Elite Institute programmes (taught in French) and Global College's EE, ICE and control majors."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Online Application System",
+"u": "http://apply.sjtu.edu.cn"
+},
+{
+"t": "How to Apply",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/application"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Language Requirements (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/818821a41c6a8dd0dea02bb9eaf7269a.pdf"
+}
+]
+}
+]
+},
+{
+"id": "kcl",
+"name": "King's College London",
+"short": "KCL",
+"city": "London",
+"country": "UK",
+"rank": {
+"overall": "37",
+"dsai": "=45",
+"cs": "46"
+},
+"courses": [
+{
+"id": "kcl-ac",
+"name": "MSc Advanced Computing",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "First deadline",
+"d": "2027-03-09"
+},
+{
+"l": "Final deadline (international)",
+"d": "2027-07-25"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc/entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-computing-msc/fees"
+}
+],
+"note": "Pick modules across advanced CS topics. Needs a high 2:1 (65%+) in CS or a quantitative subject."
+},
+{
+"id": "kcl-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "First deadline",
+"d": "2027-03-09"
+},
+{
+"l": "Final deadline (international)",
+"d": "2027-07-25"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/artificial-intelligence-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/artificial-intelligence-msc/entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/artificial-intelligence-msc/fees"
+}
+],
+"note": "Needs a high 2:1 (65%+) in CS or a quantitative subject (maths, statistics, physics, engineering)."
+},
+{
+"id": "kcl-ase",
+"name": "MSc Advanced Software Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "First deadline",
+"d": "2027-03-09"
+},
+{
+"l": "Final deadline (international)",
+"d": "2027-07-25"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-software-engineering-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-software-engineering-msc/entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/advanced-software-engineering-msc/fees"
+}
+],
+"note": "Needs a high 2:1 (65%+) in Computer Science or Software Engineering specifically."
+},
+{
+"id": "kcl-cyber",
+"name": "MSc Cyber Security",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "First deadline",
+"d": "2027-03-09"
+},
+{
+"l": "Final deadline (international)",
+"d": "2027-07-25"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/cyber-security-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/cyber-security-msc/entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/cyber-security-msc/fees"
+}
+],
+"note": "Needs a high 2:1 (65%+) in CS or a quantitative subject, plus calculus, linear algebra and programming."
+},
+{
+"id": "kcl-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "First deadline",
+"d": "2027-03-09"
+},
+{
+"l": "Final deadline (international)",
+"d": "2027-07-25"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/data-science-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/data-science-msc/entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/data-science-msc/fees"
+}
+],
+"note": "Needs a high 2:1 (65%+) in CS or a quantitative subject, plus maths and programming; options include Maths-department statistics modules."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027/28 entry)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, all five courses (international)",
+"£42,900 a year"
+],
+[
+"Application fee",
+"£130 (non-refundable)"
+],
+[
+"Deposit after an offer (international)",
+"£2,000"
+]
+],
+"links": [
+{
+"t": "Postgraduate Taught Fees & Funding",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/fees-and-funding"
+}
+],
+"foot": "All five are 1-year full-time courses, so the yearly fee is the full tuition."
+},
+"notes": [
+"First deadline 9 Mar 2027; after that King's keeps accepting applications until places fill, with a final international deadline of 25 Jul 2027. Apply by March to be safe.",
+"English: Band B, i.e. IELTS 7.0 with 6.5 in each skill (or TOEFL 100 with 25 writing, 23 others).",
+"Left out: Robotics (Department of Engineering), AI for Science, AI for Health, Health Data Science, Urban Informatics, Computational Finance, Financial Mathematics with Data Science, Statistics and Complex Systems & Data Modelling."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/how-to-apply"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Requirements (Band B)",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/how-to-apply/entry-requirements/english-language-requirements"
+}
+]
+}
+]
+},
+{
+"id": "snu",
+"name": "Seoul National University",
+"short": "SNU",
+"city": "Seoul",
+"country": "South Korea",
+"rank": {
+"overall": "38",
+"dsai": "29",
+"cs": "47"
+},
+"courses": [
+{
+"id": "snu-cse",
+"name": "MS Computer Science & Engineering",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "International Graduate Admission (CSE)",
+"u": "https://cse.snu.ac.kr/en/admissions/international/graduate"
+}
+],
+"note": "College of Engineering. Master's applicants go through document review, an oral exam and an interview."
+},
+{
+"id": "snu-ece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Graduate Curriculum (ECE)",
+"u": "https://ece.snu.ac.kr/en/academics/graduate/curriculum"
+},
+{
+"t": "Graduation Requirements",
+"u": "https://ece.snu.ac.kr/en/academics/graduate/requirements"
+}
+],
+"note": "College of Engineering; covers computer engineering alongside electrical engineering."
+},
+{
+"id": "snu-ii",
+"name": "MS Intelligence and Information (AI)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Department of Intelligence and Information",
+"u": "https://convergence.snu.ac.kr/en/intl_inf_intro/"
+}
+],
+"note": "Graduate School of Convergence Science and Technology; AI-focused department."
+},
+{
+"id": "snu-gsds",
+"name": "MS Data Science (Graduate School of Data Science)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "GSDS Admissions (Korean)",
+"u": "https://gsds.snu.ac.kr/academics/acadmic-admission/"
+}
+],
+"note": "The GSDS site is mostly in Korean; the programme is listed in SNU's international graduate guide."
+}
+],
+"fees": {
+"cols": [
+"Programme",
+"Tuition for the first semester (2026 rates)"
+],
+"rows": [
+[
+"College of Engineering (CSE, ECE)",
+"KRW 3,997,000"
+],
+[
+"Graduate School of Convergence Science & Technology",
+"KRW 4,187,000"
+],
+[
+"Graduate School of Data Science",
+"KRW 4,686,000"
+],
+[
+"Application fee",
+"KRW 90,000"
+]
+],
+"links": [
+{
+"t": "Spring 2027 Graduate Guide for International Students (PDF; Appendix 2)",
+"u": "https://en.snu.ac.kr/webdata/uploads/eng/file/2026/06/2027Spring_graduate_eng.pdf"
+}
+],
+"foot": "SNU charges per semester; a master's is normally four semesters. SNU says the table is subject to change."
+},
+"notes": [
+"SNU hasn't published the Fall 2027 international guide yet. The Fall 2026 online application ran 3-5 Mar 2026, so expect a short window in early March 2027; the Spring 2028 round is usually in July.",
+"Language: TOEFL iBT 80, IELTS 6.0 or TEPS 269, or official proof that your whole bachelor's was taught in English (or Korean). The international application is handled centrally by SNU, not the departments.",
+"SNU's pages don't confirm that every course in these master's is taught in English; ask the department before applying.",
+"Left out: Industrial Engineering, Mechanical and other engineering majors, and the Korean-only programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Graduate Application (guides)",
+"u": "https://en.snu.ac.kr/admission/graduate/application"
+},
+{
+"t": "Fall 2026 Guide Notice (last year's dates)",
+"u": "https://en.snu.ac.kr/admission/overview/notice?md=v&bbsidx=164707"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "Scholarships Before Application",
+"u": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+}
+]
+}
+]
+},
+{
+"id": "utokyo",
+"name": "The University of Tokyo",
+"short": "UTokyo",
+"city": "Tokyo",
+"country": "Japan",
+"rank": {
+"overall": "39",
+"dsai": "=23",
+"cs": "41"
+},
+"courses": [
+{
+"id": "ut-cs",
+"name": "Master's, Department of Computer Science (IST)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Department Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/cs/admission_e.shtml"
+},
+{
+"t": "AY2027 Exam Overview (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+}
+],
+"note": "Summer entrance exam only: mathematics, TOEFL score and computer-science papers."
+},
+{
+"id": "ut-mi",
+"name": "Master's, Department of Mathematical Informatics (IST)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Department Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/mi/admission_e.shtml"
+},
+{
+"t": "AY2027 Exam Overview (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+}
+],
+"note": "Optimisation, statistics/ML theory and algorithms. Summer exam; you choose Mathematical Informatics or Information Physics & Computing as the specialised subject."
+},
+{
+"id": "ut-ipc",
+"name": "Master's, Department of Information Physics & Computing (IST)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Winter exam applications closed (Oct 2027 entry)",
+"d": "2026-11-17"
+}
+],
+"links": [
+{
+"t": "Department Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ipc/admissions_e.shtml"
+},
+{
+"t": "AY2027 Exam Overview (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+}
+],
+"note": "Computational science, signal processing and systems. Holds both summer and winter exams."
+},
+{
+"id": "ut-ice",
+"name": "Master's, Department of Information & Communication Engineering (IST)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Department Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ice/admission_e.shtml"
+},
+{
+"t": "AY2027 Exam Overview (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+}
+],
+"note": "Networks, distributed systems, media and communication. Master's entry is by the summer exam only (no winter exam)."
+},
+{
+"id": "ut-ci",
+"name": "Master's, Department of Creative Informatics (IST)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Winter exam applications closed (Oct 2027 entry)",
+"d": "2026-11-17"
+}
+],
+"links": [
+{
+"t": "Department Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ci/admission_e.shtml"
+},
+{
+"t": "AY2027 Exam Overview (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+}
+],
+"note": "Systems, HCI, graphics and creative computing. Summer and winter exams; summer applicants can take the CS, Mathematical Informatics or IPC subject papers."
+}
+],
+"fees": {
+"cols": [
+"Expense (estimated for AY2027)",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"¥535,800 a year (¥267,900 per half-year)"
+],
+[
+"Admission fee (once)",
+"¥282,000"
+],
+[
+"Entrance examination fee",
+"¥30,000"
+]
+],
+"links": [
+{
+"t": "AY2027 Master's Admission Guide (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
+}
+],
+"foot": "Fees are the same for Japanese and international students."
+},
+"notes": [
+"Admission is by entrance examination. The AY2027 summer exam applications closed 4 Jun 2026; the winter exam (IPC and Creative Informatics only, for October 2027 entry) closed 17 Nov 2026.",
+"Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; entry is April 2028, or October 2027 in some departments.",
+"All applicants must send an official TOEFL score; most IST lectures have been taught in English since April 2026.",
+"Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "IST Master's & Doctoral Admissions",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
+},
+{
+"t": "Past Entrance Exams",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/examarchive_e.shtml"
+},
+{
+"t": "FAQ for Prospective Students",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/faq_e.shtml"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "UTokyo Guide for International Students",
+"u": "https://www.u-tokyo.ac.jp/en/about/intl_students_guide.html"
+}
+]
+}
+]
+},
+{
+"id": "manchester",
+"name": "The University of Manchester",
+"short": "Manchester",
+"city": "Manchester",
+"country": "UK",
+"rank": {
+"overall": "=40",
+"dsai": "51-100",
+"cs": "=58"
+},
+"courses": [
+{
+"id": "man-acs",
+"name": "MSc Advanced Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1 (passed)",
+"d": "2026-11-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-01-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-02-26"
+},
+{
+"l": "Stage 4",
+"d": "2027-05-21"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21573/msc-advanced-computer-science/#how-to-apply"
+}
+],
+"note": "Department of Computer Science. Pick modules across AI, systems, security and theory."
+},
+{
+"id": "man-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1 (passed)",
+"d": "2026-11-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-01-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-02-26"
+},
+{
+"l": "Stage 4",
+"d": "2027-05-21"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21574/msc-artificial-intelligence/#how-to-apply"
+}
+],
+"note": "Department of Computer Science."
+},
+{
+"id": "man-ml",
+"name": "MSc Machine Learning",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1 (passed)",
+"d": "2026-11-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-01-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-02-26"
+},
+{
+"l": "Stage 4",
+"d": "2027-05-21"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21576/msc-machine-learning/#how-to-apply"
+}
+],
+"note": "Department of Computer Science; also needs high grades in at least one relevant maths module."
+},
+{
+"id": "man-cyber",
+"name": "MSc Cyber Security",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1 (passed)",
+"d": "2026-11-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-01-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-02-26"
+},
+{
+"l": "Stage 4",
+"d": "2027-05-21"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21575/msc-cyber-security/#how-to-apply"
+}
+],
+"note": "Department of Computer Science."
+},
+{
+"id": "man-se",
+"name": "MSc Software Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1 (passed)",
+"d": "2026-11-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-01-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-02-26"
+},
+{
+"l": "Stage 4",
+"d": "2027-05-21"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21577/msc-software-engineering/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21577/msc-software-engineering/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21577/msc-software-engineering/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/21577/msc-software-engineering/#how-to-apply"
+}
+],
+"note": "Department of Computer Science."
+},
+{
+"id": "man-dsai-cs",
+"name": "MSc Data Science & AI (Computer Science Data Informatics)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1",
+"d": "2026-12-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22195/msc-data-science-and-artificial-intelligence-computer-science-data-informatics/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22195/msc-data-science-and-artificial-intelligence-computer-science-data-informatics/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22195/msc-data-science-and-artificial-intelligence-computer-science-data-informatics/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22195/msc-data-science-and-artificial-intelligence-computer-science-data-informatics/#how-to-apply"
+}
+],
+"note": "Part of Manchester's interdisciplinary Data Science & AI suite. Needs a First or strong 2:1 in CS with solid programming."
+},
+{
+"id": "man-dsai-maths",
+"name": "MSc Data Science & AI (Mathematics)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Stage 1",
+"d": "2026-12-06"
+},
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22197/msc-data-science-and-artificial-intelligence-mathematics/"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22197/msc-data-science-and-artificial-intelligence-mathematics/#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22197/msc-data-science-and-artificial-intelligence-mathematics/#fees"
+},
+{
+"t": "How to Apply & Stages",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22197/msc-data-science-and-artificial-intelligence-mathematics/#how-to-apply"
+}
+],
+"note": "Statistical and stochastic modelling, forecasting and computation. Needs a high 2:1."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"International fee, September 2027 (1 year)"
+],
+"rows": [
+[
+"Advanced CS, AI, Machine Learning, Cyber Security, Software Engineering",
+"£41,400"
+],
+[
+"Data Science & AI (both pathways)",
+"£37,000"
+],
+[
+"Application fee",
+"None"
+],
+[
+"Deposit for self-funded international students",
+"£2,500"
+]
+],
+"links": [
+{
+"t": "Fees & Funding for Taught Master's",
+"u": "https://www.manchester.ac.uk/study/masters/fees-and-funding/"
+}
+],
+"foot": "Each course page's Fees section has the official figure."
+},
+"notes": [
+"India (CS department courses): at least 65% or a First Class with Distinction (depending on the institution) in a BE/BTech/BSc Eng. Manchester prefers applicants from high-ranking institutions.",
+"CS department stages: 6 Nov 2026 (passed), 1 Jan, 26 Feb and 21 May 2027. Data Science & AI stages: 6 Dec 2026, 1 Mar, 4 May and 4 Jul 2027. Offers are made throughout, so apply early.",
+"Submit only one application to the Department of Computer Science; you can hold only one offer there. English: IELTS 7.0 with no skill below 6.5.",
+"Left out: Robotics (Electrical & Electronic Engineering), the business, social, urban, environmental and health Data Science pathways, Business Analytics & AI, Statistics and Computational Linguistics."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply (taught master's)",
+"u": "https://www.manchester.ac.uk/study/masters/admissions/how-to-apply/"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Requirements",
+"u": "https://www.manchester.ac.uk/study/international/admissions/language-requirements/"
+}
+]
+}
+]
+},
+{
+"id": "uq",
+"name": "The University of Queensland",
+"short": "UQ",
+"city": "Brisbane",
+"country": "Australia",
+"rank": {
+"overall": "=40",
+"dsai": "51-100",
+"cs": "=99"
+},
+"courses": [
+{
+"id": "uq-mcs",
+"name": "Master of Computer Science",
+"deg": "MCS",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-11-30"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.uq.edu.au/study-options/programs/master-computer-science-5522"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.uq.edu.au/study-options/programs/master-computer-science-5522#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://study.uq.edu.au/study-options/programs/master-computer-science-5522#fees-scholarships"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.uq.edu.au/study-options/programs/master-computer-science-5522#how-to-apply"
+}
+],
+"note": "1.5 years with a CS or software engineering bachelor's (1 year with honours). Needs GPA 5.0/7 equivalent."
+},
+{
+"id": "uq-mds",
+"name": "Master of Data Science",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-11-30"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.uq.edu.au/study-options/programs/master-data-science-5660"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.uq.edu.au/study-options/programs/master-data-science-5660#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://study.uq.edu.au/study-options/programs/master-data-science-5660#fees-scholarships"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.uq.edu.au/study-options/programs/master-data-science-5660#how-to-apply"
+}
+],
+"note": "1.5 years with a relevant degree (CS, IT, IS, maths, engineering...) that included 3 maths, 2 statistics and 4 CS courses; otherwise 2 years. Needs GPA 5.0/7."
+},
+{
+"id": "uq-cyber",
+"name": "Master of Cyber Security",
+"deg": "MCyber",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-11-30"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5793"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5793#entry-requirements"
+},
+{
+"t": "Fees",
+"u": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5793#fees-scholarships"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.uq.edu.au/study-options/programs/master-cyber-security-5793#how-to-apply"
+}
+],
+"note": "1.5 years with a relevant degree, otherwise 2 years. Fields include Cyber Defence."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"2027 international fee (yearly, full-time)",
+"Length"
+],
+"rows": [
+[
+"Master of Computer Science",
+"A$60,952",
+"1-1.5 years"
+],
+[
+"Master of Data Science",
+"A$60,952",
+"1.5-2 years"
+],
+[
+"Master of Cyber Security",
+"A$60,952",
+"1.5-2 years"
+]
+],
+"links": [
+{
+"t": "Postgraduate Coursework Fees & Financial Support",
+"u": "https://study.uq.edu.au/admissions/postgraduate-coursework/review-fees-and-financial-support"
+}
+],
+"foot": "UQ says fees vary with study load and are reviewed each year."
+},
+"notes": [
+"International closing dates: Semester 1 2027 closed 30 Nov 2026; Semester 2 (starts 26 Jul 2027) closes 31 May 2027.",
+"English: IELTS 6.5 with 6.0 in each band (UQ lists other accepted tests). Apply directly to UQ or through an approved agent.",
+"Left out: Master of Information Technology (only for non-IT graduates), Master of Computer Science (Management), Business Analytics and Quantum Technology."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply (postgraduate coursework)",
+"u": "https://study.uq.edu.au/admissions/postgraduate-coursework"
+},
+{
+"t": "Application Portal",
+"u": "https://apply.uq.edu.au/"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Student Visas",
+"u": "https://study.uq.edu.au/university-life/getting-prepared-to-come-to-australia/student-visas"
 }
 ]
 }
