@@ -1,45 +1,65 @@
 # Weekly page check
 
-Checked 256 official pages. 4 changed, 0 broken, 25 could not be checked (site blocks automated requests).
+Checked 256 official pages. 9 changed, 0 broken, 25 could not be checked (site blocks automated requests).
 
 ## Changed (deadline, fee or requirement wording differs from last week)
 
 - **NUS · MSc Artificial Intelligence & Innovation · Course Details, Requirements & Fees**  
   https://scale.nus.edu.sg/programmes/graduate/msc-(artificial-intelligence-innovation)
-  - before: ``
-  - now: `(Aug Intake)`
-  - now: `03 December 2026`
-  - now: `1 Nov 2026–31 Jan 2027`
-  - now: `2027`
-  - now: `; specific programmes may implement stricter or additional requirements.`
-  - now: `ADMISSION REQUIREMENTS`
+  - before: `(Aug Intake)`
+  - before: `03 December 2026`
+  - before: `1 Nov 2026–31 Jan 2027`
+  - before: `2027`
+  - before: `; specific programmes may implement stricter or additional requirements.`
+  - before: `ADMISSION REQUIREMENTS`
+  - now: ``
+- **NUS · Master of Computing in Artificial Intelligence · Application & Deadlines**  
+  https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/application/
+  - before: `1 October 2026`
+  - before: `31 January 2027`
+- **NUS · MComp General Track (for non-computing graduates) · Application & Deadlines**  
+  https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/
+  - before: `1 October 2026`
+  - before: `31 January 2027`
+- **NUS · MComp, Computer Science specialisation · Application & Deadlines**  
+  https://www.comp.nus.edu.sg/programmes/pg/mcs/application/
+  - before: `1 October 2026`
+  - before: `31 January 2027`
+- **NUS · MComp, Information Systems specialisation · Application & Deadlines**  
+  https://www.comp.nus.edu.sg/programmes/pg/mis/application/
+  - before: `1 October 2026`
+  - before: `31 January 2027`
+- **NUS · MComp, Infocomm Security specialisation · Application & Deadlines**  
+  https://www.comp.nus.edu.sg/programmes/pg/misc/application/
+  - before: `1 October 2026`
+  - before: `31 January 2027`
 - **NUS · MSc Data Science & Machine Learning · Course Details, Requirements & Fees**  
   https://www.math.nus.edu.sg/cdsml/ms-dsml/dsml-prospective-students/
-  - before: ``
-  - now: `, which is non-refundable. Applications that are submitted without the application fee payment will not be processed.`
-  - now: `. The statement may be in:`
-  - now: `1 October 2024 to 31 January 2025 (Regular Admission Cycle)`
-  - now: `1 October 2026 to 31 January 2027 (Regular Admission Cycle)`
-  - now: `16 May 2024 to 15 July 2024 (Early Admission Cycle)`
-  - now: `16 May 2026 to 15 July 2026 (Early Admission Cycle)`
+  - before: `, which is non-refundable. Applications that are submitted without the application fee payment will not be processed.`
+  - before: `. The statement may be in:`
+  - before: `1 October 2024 to 31 January 2025 (Regular Admission Cycle)`
+  - before: `1 October 2026 to 31 January 2027 (Regular Admission Cycle)`
+  - before: `16 May 2024 to 15 July 2024 (Early Admission Cycle)`
+  - before: `16 May 2026 to 15 July 2026 (Early Admission Cycle)`
+  - now: ``
 - **NUS · Fees · Miscellaneous Student Fees**  
   https://www.nus.edu.sg/registrar/administrative-policies-procedures/graduate/graduate-fees
-  - before: ``
-  - now: `. The substantial tuition subsidy from the Government of Singapore is administered by the Ministry of Education (MOE) and is offered to all eligible students. Students need not apply for the MOE Subsi`
-  - now: `Academic Assessment and Feedback`
-  - now: `All students, whether registered on a full-time or part-time basis, are charged the miscellaneous student fees. These are due at the same time as the tuition fees. The miscellaneous student fees payab`
-  - now: `Continuation and Graduation Requirements`
-  - now: `Degree Requirements`
-  - now: `Fee Payment Procedures`
+  - before: `. The substantial tuition subsidy from the Government of Singapore is administered by the Ministry of Education (MOE) and is offered to all eligible students. Students need not apply for the MOE Subsi`
+  - before: `Academic Assessment and Feedback`
+  - before: `All students, whether registered on a full-time or part-time basis, are charged the miscellaneous student fees. These are due at the same time as the tuition fees. The miscellaneous student fees payab`
+  - before: `Continuation and Graduation Requirements`
+  - before: `Degree Requirements`
+  - before: `Fee Payment Procedures`
+  - now: ``
 - **NUS · MSc Data Science for Sustainability · Course Details, Requirements & Fees**  
   https://www.stat.nus.edu.sg/education/graduate/msc-in-data-science-for-sustainability/prospective-students/
-  - before: ``
-  - now: `$10,028`
-  - now: `$10,464`
-  - now: `$10,900`
-  - now: `$13,080`
-  - now: `$15,260`
-  - now: `$15,696`
+  - before: `$10,028`
+  - before: `$10,464`
+  - before: `$10,900`
+  - before: `$13,080`
+  - before: `$15,260`
+  - before: `$15,696`
+  - now: ``
 
 ## Could not check (site blocks automated requests)
 
