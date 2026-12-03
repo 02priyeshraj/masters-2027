@@ -11489,6 +11489,28 @@
 }
 ],
 "note": "1-year advanced master's (60 ECTS) with tracks (e.g. engineering & CS, big data analytics). Needs a 4-year degree with computing experience; GRE required for non-EEA degrees."
+},
+{
+"id": "kul-sds",
+"name": "Master of Statistics and Data Science (on campus, Leuven)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline (Indian nationals)",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898/diploma_omschrijving"
+},
+{
+"t": "Admission Requirements (GRE/GMAT, English)",
+"u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898/toelatingsvoorwaarden"
+}
+],
+"note": "2 years (120 ECTS), run by the Leuven Statistics Research Centre. Tracks: Theoretical Statistics & Data Science, Biometrics, Social/Behavioural/Educational Sciences, Business, Industry, and the European Master of Official Statistics. Needs a bachelor's with at least two introductory statistics courses, English course descriptions of your maths/stats courses, and a GRE (Quant 164+, Verbal 152+, AWA 3.5) or GMAT; a short online interview is possible."
 }
 ],
 "fees": {
@@ -11504,6 +11526,10 @@
 [
 "Tuition, Master of Artificial Intelligence",
 "€11,889.40"
+],
+[
+"Tuition, Master of Statistics and Data Science",
+"€11,889.40 a year"
 ]
 ],
 "links": [
@@ -11515,9 +11541,9 @@
 "foot": "From KU Leuven's official calculator (60-credit year); recalculated from mid-March on your actual credits."
 },
 "notes": [
-"Deadline for Indian nationals: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
-"Both programmes require a GRE score from applicants whose degree is from outside the EEA/UK/Switzerland.",
-"Left out: AI in Business and Industry (Bruges), Statistics & Data Science, Information Management and the Dutch-taught programmes."
+"Deadline for Indian nationals for all three: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
+"All three require a GRE score (Statistics & Data Science also accepts GMAT) from applicants whose degree is from outside the EEA/UK/Switzerland. For Statistics & Data Science, English needs TOEFL 94 or IELTS 7.0 (6.5 reading); an English-taught Indian degree does not exempt you.",
+"Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management and the Dutch-taught programmes."
 ],
 "pages": [
 {
