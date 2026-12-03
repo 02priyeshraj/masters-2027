@@ -1,29 +1,6 @@
 # Weekly page check
 
-Checked 256 official pages. 5 changed, 0 broken, 34 could not be checked (site blocks automated requests).
-
-## Changed (deadline, fee or requirement wording differs from last week)
-
-- **NUS · Master of Computing in Artificial Intelligence · Application & Deadlines**  
-  https://www.comp.nus.edu.sg/programmes/pg/mcomp-ai/application/
-  - now: `1 October 2026`
-  - now: `31 January 2027`
-- **NUS · MComp General Track (for non-computing graduates) · Application & Deadlines**  
-  https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/
-  - now: `1 October 2026`
-  - now: `31 January 2027`
-- **NUS · MComp, Computer Science specialisation · Application & Deadlines**  
-  https://www.comp.nus.edu.sg/programmes/pg/mcs/application/
-  - now: `1 October 2026`
-  - now: `31 January 2027`
-- **NUS · MComp, Information Systems specialisation · Application & Deadlines**  
-  https://www.comp.nus.edu.sg/programmes/pg/mis/application/
-  - now: `1 October 2026`
-  - now: `31 January 2027`
-- **NUS · MComp, Infocomm Security specialisation · Application & Deadlines**  
-  https://www.comp.nus.edu.sg/programmes/pg/misc/application/
-  - now: `1 October 2026`
-  - now: `31 January 2027`
+Checked 256 official pages. 0 changed, 0 broken, 34 could not be checked (site blocks automated requests).
 
 ## Could not check (site blocks automated requests)
 
