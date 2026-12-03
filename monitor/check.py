@@ -20,8 +20,10 @@ KEY = re.compile(r"(?i)deadline|closes?|closing|open(s|ing)? on|round|intake|fee
                  r"ielts|toefl|gre\b|gmat|gate\b|english|requirement|minimum|first.class|2:1|cgpa|gpa|"
                  r"[£$€]\s?\d|chf\s?\d|s\$\s?\d|\b20(2[6-9])\b|january|february|march|april|may|june|july|"
                  r"august|september|october|november|december")
-# a line that is only a date (pages that print "today's date" would otherwise change every week)
-BAREDATE = re.compile(r"(?i)^\W*\d{1,2}\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+20\d\d\W*$")
+# a line that is only today's date (some pages print it), which would otherwise change every week
+import datetime as _dt
+_t = _dt.date.today()
+BAREDATE = re.compile(r"(?i)^\W*0?%d\s+%s[a-z]*\s+%d\W*$" % (_t.day, _t.strftime("%b"), _t.year))
 NOISE = re.compile(r"(?i)cookie|©|copyright|last (updated|modified)|skip to|javascript")
 
 
@@ -60,6 +62,8 @@ def check(url):
     text, err = relevant_text(r.text, anchor)
     if err:
         return url, {"status": "broken", "why": err}
+    if not text.strip():
+        return url, {"status": "blocked", "why": "page came back empty (likely bot protection)"}
     return url, {"status": "ok", "hash": hashlib.sha256(text.encode()).hexdigest()[:16], "lines": text.split("\n")[:60],
                  "moved": r.url if r.url.split("#")[0] != page else None}
 
