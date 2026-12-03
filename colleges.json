@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-03",
-"batch": "QS 2027 ranks 1-20",
+"batch": "QS 2027 ranks 1-30",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -4494,6 +4494,1791 @@
 {
 "t": "Berkeley International Office",
 "u": "https://internationaloffice.berkeley.edu/"
+}
+]
+}
+]
+},
+{
+"id": "epfl",
+"name": "EPFL (École polytechnique fédérale de Lausanne)",
+"short": "EPFL",
+"city": "Lausanne",
+"country": "Switzerland",
+"rank": {
+"overall": "=22",
+"dsai": "=15",
+"cs": "15"
+},
+"courses": [
+{
+"id": "epfl-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "December window closes",
+"d": "2026-12-15"
+},
+{
+"l": "March window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/computer-science/"
+},
+{
+"t": "Programme Details",
+"u": "https://www.epfl.ch/schools/ic/education/master/computer-science/"
+},
+{
+"t": "Study Plan (PDF)",
+"u": "https://www.epfl.ch/education/master/wp-content/uploads/2018/09/IC_INFO_MA-1.pdf"
+}
+],
+"note": "2 years (120 ECTS). Specialisations include AI & Data Science, Computer Systems, Foundations of Computing and Cyber Security."
+},
+{
+"id": "epfl-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "December window closes",
+"d": "2026-12-15"
+},
+{
+"l": "March window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/data-science/"
+},
+{
+"t": "Programme Details",
+"u": "https://www.epfl.ch/schools/ic/education/master/data-science/"
+},
+{
+"t": "Study Plan (PDF)",
+"u": "https://www.epfl.ch/education/master/wp-content/uploads/2018/08/IC_DS_MA-1.pdf"
+}
+],
+"note": "2 years (120 ECTS). Expects calculus, discrete maths, linear algebra, probability, algorithms, data structures and databases."
+},
+{
+"id": "epfl-cyber",
+"name": "MSc Cyber Security (joint with ETH Zürich)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "December window closes",
+"d": "2026-12-15"
+},
+{
+"l": "March window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/cyber-security/"
+},
+{
+"t": "Programme Details",
+"u": "https://www.epfl.ch/schools/ic/education/master/cyber-security/"
+},
+{
+"t": "Study Plan (PDF)",
+"u": "https://www.epfl.ch/education/master/wp-content/uploads/2019/09/IC_CS_MA.pdf"
+}
+],
+"note": "Joint EPFL-ETH degree; also listed under ETH Zürich. EPFL lets you apply to only one master's per year."
+},
+{
+"id": "epfl-cse",
+"name": "MSc Computational Science & Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "December window closes",
+"d": "2026-12-15"
+},
+{
+"l": "March window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/computational-science-and-engineering/"
+},
+{
+"t": "Programme Details",
+"u": "https://www.epfl.ch/schools/sb/sma/study-plan-de-cse/"
+},
+{
+"t": "Study Plan (PDF)",
+"u": "https://www.epfl.ch/education/master/wp-content/uploads/2022/02/SB_CSE_MA-1.pdf"
+}
+],
+"note": "High-performance computing, numerical methods and modelling; asks for excellent maths and programming."
+}
+],
+"fees": {
+"cols": [
+"Expense (from autumn 2025)",
+"Amount"
+],
+"rows": [
+[
+"Tuition per semester (foreign students moving to Switzerland to study)",
+"CHF 2,190"
+],
+[
+"Total semester invoice (tuition + compulsory fees)",
+"CHF 2,240"
+],
+[
+"Application fee (foreign bachelor's)",
+"CHF 150"
+],
+[
+"EPFL's living-cost estimate",
+"About CHF 29,000 a year"
+]
+],
+"links": [
+{
+"t": "Tuition & Other Fees",
+"u": "https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/"
+},
+{
+"t": "Financing Your Studies",
+"u": "https://www.epfl.ch/education/studies/en/financing-study/"
+}
+],
+"foot": "Master's degrees are 4 semesters (120 ECTS). The tripled rate applies to foreigners who come to Switzerland to study."
+},
+"notes": [
+"You can apply to only one EPFL master's per year. The December window (closes 15 Dec 2026) is advised if you need a visa; decisions come in late March. The second window runs 16 Dec 2026-31 Mar 2027.",
+"TOEFL/GRE scores are welcome but not compulsory; you need three referees, who upload their letters within a week of the deadline.",
+"The EPFL Master Excellence Fellowship (CHF 10,000 per semester) is only open to applications submitted by 15 Dec 2026.",
+"Left out: Financial Engineering, Digital Humanities, Statistics, Robotics (microengineering) and Communication Systems (no longer listed)."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Online Application (IS-Academia)",
+"u": "https://isa.epfl.ch/imoniteur_ISAP/!farforms.htm?x=master"
+},
+{
+"t": "Application Procedure & Documents",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
+},
+{
+"t": "Admission Criteria & Deadlines",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/"
+},
+{
+"t": "Admission FAQ",
+"u": "https://www.epfl.ch/education/admission/admission-2/frequently-asked-questions/"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "Master Excellence Fellowships",
+"u": "https://www.epfl.ch/education/master/master-excellence-fellowships/"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Immigration Formalities",
+"u": "https://www.epfl.ch/education/studies/en/epfl-studies/immigration-en/"
+},
+{
+"t": "Housing",
+"u": "https://www.epfl.ch/campus/services/housing/"
+}
+]
+}
+]
+},
+{
+"id": "melbourne",
+"name": "The University of Melbourne",
+"short": "Melbourne",
+"city": "Melbourne",
+"country": "Australia",
+"rank": {
+"overall": "=22",
+"dsai": "31",
+"cs": "31"
+},
+"courses": [
+{
+"id": "mel-mcs",
+"name": "Master of Computer Science",
+"deg": "MCS",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-02"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/entry-requirements/"
+},
+{
+"t": "Fees",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/fees/"
+},
+{
+"t": "How to Apply & Key Dates",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/how-to-apply/"
+}
+],
+"note": "2 years. Needs a computer science bachelor's with a 75% weighted average and at least 25 points of university maths or statistics."
+},
+{
+"id": "mel-mds",
+"name": "Master of Data Science",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "March 2027 intake closes (late applications)",
+"d": "2027-01-02"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/entry-requirements/"
+},
+{
+"t": "Fees",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/fees/"
+},
+{
+"t": "How to Apply & Key Dates",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/how-to-apply/"
+}
+],
+"note": "2 years, March intake only, no deferral. Needs a 65% average, a programming subject, Calculus 2 and Linear Algebra (or equivalents)."
+},
+{
+"id": "mel-mit",
+"name": "Master of Information Technology",
+"deg": "MIT",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-02"
+},
+{
+"l": "July 2027 intake closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/entry-requirements/"
+},
+{
+"t": "Fees",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/fees/"
+},
+{
+"t": "How to Apply & Key Dates",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/how-to-apply/"
+}
+],
+"note": "2 years, or 1-1.5 years with relevant prior study (check entry points). Specialisations include AI, Computing, Cyber Security, Distributed Computing and HCI."
+},
+{
+"id": "mel-mswe",
+"name": "Master of Software Engineering",
+"deg": "MSWE",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-02"
+},
+{
+"l": "July 2027 intake closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/entry-requirements/"
+},
+{
+"t": "Fees",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/fees/"
+},
+{
+"t": "How to Apply & Key Dates",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/how-to-apply/"
+}
+],
+"note": "3 years, or 2 years with relevant prior study. Needs 25 points each of university maths and programming."
+},
+{
+"id": "mel-mis",
+"name": "Master of Information Systems",
+"deg": "MIS",
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-02"
+},
+{
+"l": "July 2027 intake closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/entry-requirements/"
+},
+{
+"t": "Fees",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/fees/"
+},
+{
+"t": "How to Apply & Key Dates",
+"u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/how-to-apply/"
+}
+],
+"note": "2 years, or 1-1.5 years with relevant prior study. Open to any bachelor's with a 65% average."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"2026 indicative first-year fee (international)",
+"Length"
+],
+"rows": [
+[
+"Master of Computer Science",
+"A$62,976",
+"2 years"
+],
+[
+"Master of Data Science",
+"A$57,984",
+"2 years"
+],
+[
+"Master of Information Technology",
+"A$64,000",
+"1-2 years"
+],
+[
+"Master of Software Engineering",
+"A$62,976",
+"2-3 years"
+],
+[
+"Master of Information Systems",
+"A$64,000",
+"1-2 years"
+]
+],
+"links": [
+{
+"t": "International Fees & Payments",
+"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/fees-and-payments"
+}
+],
+"foot": "Melbourne shows 2026 indicative fees; 2027 fees will be higher. Each course page's Fees tab has the full figures."
+},
+"notes": [
+"Melbourne requires anyone who completed university studies in India to apply through an authorised education agent (for document checks).",
+"All five courses close on 2 Jan 2027 for the March intake. IT, Software Engineering and Information Systems also take a July intake (closes 31 May 2027).",
+"English: IELTS 6.5 with no band below 6.0, or previous study taught and assessed entirely in English (see the English requirements page).",
+"Left out: the online-only Master of AI and Master of Cyber Security, Business Analytics, Bioinformatics and Digital Infrastructure Engineering."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "International Graduate Applications",
+"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/applications"
+},
+{
+"t": "Authorised Education Agents (required for Indian degrees)",
+"u": "https://study.unimelb.edu.au/how-to-apply/authorised-education-agent"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Requirements",
+"u": "https://study.unimelb.edu.au/how-to-apply/english-language-requirements/graduate-english-language-requirements"
+},
+{
+"t": "International Entry Requirements",
+"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/entry-requirements"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Offers & Enrolment",
+"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/offers-and-enrolments"
+}
+]
+}
+]
+},
+{
+"id": "uchicago",
+"name": "University of Chicago",
+"short": "UChicago",
+"city": "Chicago, IL",
+"country": "USA",
+"rank": {
+"overall": "24",
+"dsai": "49",
+"cs": "64"
+},
+"courses": [
+{
+"id": "uc-mpcs9",
+"name": "MS Computer Science, 9-course (Masters Program in Computer Science)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-02"
+},
+{
+"l": "Round 2 deadline",
+"d": "2027-02-01"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-05-03"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://masters.cs.uchicago.edu/accelerated-cs-masters/"
+},
+{
+"t": "How to Apply (UChicago master's application)",
+"u": "https://advancedscholars.uchicago.edu/how-to-apply/"
+}
+],
+"note": "As little as 9 months full-time; no internship and not eligible for CPT. Courses in programming and discrete maths are offered for students without a CS background."
+},
+{
+"id": "uc-mpcs12",
+"name": "MS Computer Science, 12-course with specialisation (MPCS)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-02"
+},
+{
+"l": "Round 2 deadline",
+"d": "2027-02-01"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-05-03"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://masters.cs.uchicago.edu/cs-masters-specializations-2/"
+},
+{
+"t": "How to Apply (UChicago master's application)",
+"u": "https://advancedscholars.uchicago.edu/how-to-apply/"
+}
+],
+"note": "Specialisations: AI-Applications, AI-Foundations, High Performance Computing, Software Engineering. Includes an internship that can be done on CPT."
+},
+{
+"id": "uc-msds",
+"name": "MS Data Science (research, Committee on Data Science)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-02"
+},
+{
+"l": "Round 2 deadline",
+"d": "2027-02-01"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-05-03"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://codas.uchicago.edu/academics/ms-data-science/"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://codas.uchicago.edu/how-to-apply/"
+},
+{
+"t": "FAQ (incl. English requirements)",
+"u": "https://codas.uchicago.edu/frequently-asked-questions/"
+}
+],
+"note": "Research-focused, autumn entry only. Expects introductory data science, multivariable calculus and linear algebra. GRE optional; TOEFL 90 / IELTS 7."
+},
+{
+"id": "uc-msads",
+"name": "MS Applied Data Science (full-time, in person)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "1st priority deadline (passed)",
+"d": "2026-11-09"
+},
+{
+"l": "2nd priority deadline",
+"d": "2026-12-07"
+},
+{
+"l": "International deadline (visa sponsorship)",
+"d": "2027-01-26"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://datascience.uchicago.edu/education/masters-programs/in-person-program/"
+},
+{
+"t": "How to Apply",
+"u": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/how-to-apply/"
+},
+{
+"t": "Deadlines",
+"u": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/events-deadlines/"
+},
+{
+"t": "International Students",
+"u": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/international-students/"
+}
+],
+"note": "12 or 18 courses; only the full-time in-person programme can sponsor a visa. Includes a programming supplement. TOEFL 102 / IELTS 7."
+},
+{
+"id": "uc-msaai",
+"name": "MS Applied Artificial Intelligence",
+"deg": "MS",
+"deadlines": [
+{
+"l": "1st priority deadline (passed)",
+"d": "2026-11-09"
+},
+{
+"l": "2nd priority deadline",
+"d": "2026-12-07"
+},
+{
+"l": "Final deadline",
+"d": "2027-01-26"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-ai/"
+},
+{
+"t": "Application Process",
+"u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/application-process/"
+},
+{
+"t": "Deadlines",
+"u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/key-deadlines-events/"
+},
+{
+"t": "FAQs",
+"u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/aai-faqs/"
+}
+],
+"note": "Nine months, full-time, in person, autumn entry; designed for technically experienced applicants. TOEFL 102 / IELTS 7."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"Tuition",
+"Basis"
+],
+"rows": [
+[
+"MPCS 9-course MS",
+"About $61,700",
+"Whole programme, current rates"
+],
+[
+"MPCS 12-course MS",
+"About $85,500",
+"Whole programme, current rates"
+],
+[
+"MS Applied Data Science",
+"$81,960 (12 courses) / $122,940 (18 courses)",
+"$6,830 per course, 2026-27"
+],
+[
+"MS Applied AI",
+"$67,500",
+"$7,500 per course, projected 2027-28"
+],
+[
+"MS Data Science (research)",
+"$22,254 per quarter (300 units)",
+"PSD Master of Science rate, 2026-27"
+],
+[
+"Application fee (DSI & CODAS)",
+"$90",
+"-"
+]
+],
+"links": [
+{
+"t": "DSI Tuition, Fees & Aid",
+"u": "https://datascience.uchicago.edu/education/tuition-fees-aid/"
+},
+{
+"t": "MS Applied AI Tuition",
+"u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/tuition-financial-aid/"
+},
+{
+"t": "PSD Tuition 2026-27",
+"u": "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27/tuition-and-fees-2026-27-physical-sciences-division"
+}
+],
+"foot": "DSI expects tuition to rise 3-7% a year; Applied Data Science and Applied AI take a $1,500 deposit that counts toward tuition."
+},
+"notes": [
+"MPCS and the research MS Data Science use UChicago's shared master's application: Round 1 closed 2 Nov 2026; Round 2 closes 1 Feb 2027; Round 3 closes 3 May 2027, but some programmes may not take part in Round 3.",
+"Applied Data Science and Applied AI have their own deadlines; apply by 26 Jan 2027 if you need a visa.",
+"Left out: Computational Analysis & Public Policy, Financial Mathematics, Biomedical Informatics and the online Applied Data Science programme."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Master's Application Portal",
+"u": "https://advscholars.uchicago.edu/apply/"
+},
+{
+"t": "Shared Application FAQ",
+"u": "https://advancedscholars.uchicago.edu/frequently-asked-questions/"
+},
+{
+"t": "Participating Programmes",
+"u": "https://advancedscholars.uchicago.edu/participating-programs/"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Office of International Affairs",
+"u": "https://internationalaffairs.uchicago.edu/"
+}
+]
+}
+]
+},
+{
+"id": "tum",
+"name": "Technical University of Munich",
+"short": "TUM",
+"city": "Munich (Garching) & Heilbronn",
+"country": "Germany",
+"rank": {
+"overall": "25",
+"dsai": "=26",
+"cs": "26"
+},
+"courses": [
+{
+"id": "tum-inf",
+"name": "MSc Informatics",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/"
+}
+],
+"note": "Only for applicants with a bachelor's in Informatics/Computer Science equivalent to TUM's. Two-stage aptitude assessment (documents, then a test)."
+},
+{
+"id": "tum-dea",
+"name": "MSc Data Engineering & Analytics",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/data-engineering-and-analytics-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-data-engineering-and-analytics/"
+}
+]
+},
+{
+"id": "tum-rci",
+"name": "MSc Robotics, Cognition, Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/robotics-cognition-intelligence-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studium/studiengaenge/master-robotics-cognition-intelligence/"
+}
+],
+"note": "Run by TUM's School of Computation, Information and Technology; taught in English and German."
+},
+{
+"id": "tum-games",
+"name": "MSc Informatics: Games Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/informatics-games-engineering-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics-games-engineering/"
+}
+],
+"note": "Taught in German, English or both, depending on the focus area you choose."
+},
+{
+"id": "tum-is",
+"name": "MSc Information Systems (Wirtschaftsinformatik)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/information-systems-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-information-systems/"
+}
+],
+"note": "TUM says only bachelor's degrees in Information Systems (Wirtschaftsinformatik) equivalent to its own qualify, so a CS/IT degree may not."
+},
+{
+"id": "tum-mds",
+"name": "MSc Mathematics in Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-mathematics-data-science/"
+}
+],
+"note": "A mathematics degree focused on data science and AI. Indian applicants need GRE (Quant 157+) or GATE Mathematics."
+},
+{
+"id": "tum-cse",
+"name": "MSc Computational Science & Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/computational-science-and-engineering-cse-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-computational-science-engineering/"
+}
+],
+"note": "Winter-semester (October) start only."
+},
+{
+"id": "tum-ie",
+"name": "MSc Information Engineering (TUM Campus Heilbronn)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027 window closed",
+"d": "2026-11-30"
+},
+{
+"l": "Winter 2027/28 window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Dates & Fees",
+"u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc"
+},
+{
+"t": "Department Page (requirements, GRE/GATE, APS)",
+"u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-information-engineering/"
+}
+],
+"note": "Based in Heilbronn; covers data, software and machine learning across the information life cycle. GRE or GATE required for Indian degrees."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU students)",
+"Amount"
+],
+"rows": [
+[
+"Tuition per semester (most courses above)",
+"€6,000"
+],
+[
+"Tuition per semester if you start in winter 2027/28",
+"€6,800"
+],
+[
+"MSc Information Engineering (Heilbronn)",
+"Not stated on the course page"
+],
+[
+"Semester fee (student union)",
+"Extra; varies by campus"
+]
+],
+"links": [
+{
+"t": "Tuition Fees for Non-EU Students",
+"u": "https://www.tum.de/en/studies/fees/tuition"
+}
+],
+"foot": "TUM raises non-EU master's tuition from €6,000 to €6,800 per semester from winter semester 2027/28. Courses are 4 semesters."
+},
+"notes": [
+"Indian applicants need three extra things: an APS certificate (APS New Delhi), a uni-assist preliminary documentation (VPD), and a GRE or GATE score (GATE CS for the computing courses). Start APS early.",
+"Winter 2027/28 applications run 1 Feb-31 May 2027. The summer 2027 window (1 Oct-30 Nov 2026) has closed.",
+"Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Applying for a Master's",
+"u": "https://www.tum.de/en/studies/application/master/application-master"
+},
+{
+"t": "Dates, Periods & Deadlines",
+"u": "https://www.tum.de/en/studies/application/application-info-portal/dates-periods-and-deadlines"
+},
+{
+"t": "TUMonline Portal",
+"u": "https://campus.tum.de/tumonline/"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "APS Certificate (India)",
+"u": "https://www.tum.de/en/studies/application/application-info-portal/aps"
+},
+{
+"t": "uni-assist Preliminary Documentation",
+"u": "https://www.tum.de/en/studies/application/application-info-portal/uni-assist"
+},
+{
+"t": "Language Certificates",
+"u": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "Tuition Scholarships & Waivers",
+"u": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
+}
+]
+}
+]
+},
+{
+"id": "fudan",
+"name": "Fudan University",
+"short": "Fudan",
+"city": "Shanghai",
+"country": "China",
+"rank": {
+"overall": "26",
+"dsai": "37",
+"cs": "49"
+},
+"courses": [
+{
+"id": "fudan-ct",
+"name": "Master of Electronic Information - Computer Technology (English-taught)",
+"deg": "MEI",
+"deadlines": [
+{
+"l": "Round 1 closes",
+"d": "2026-12-10"
+},
+{
+"l": "Round 2 closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details (PDF page)",
+"u": "https://iso.fudan.edu.cn/isoenglish/38/84/c52434a800900/page.htm"
+},
+{
+"t": "2027 Admission Information",
+"u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm"
+}
+],
+"note": "3-year professional degree at the College of Computer Science and AI. Prefers a CS or AI bachelor's with GPA 3.0+; admission is decided by interview with a supervisor you contact."
+},
+{
+"id": "fudan-ai",
+"name": "Master of Electronic Information - Artificial Intelligence (English-taught)",
+"deg": "MEI",
+"deadlines": [
+{
+"l": "Round 1 closes",
+"d": "2026-12-10"
+},
+{
+"l": "Round 2 closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details (PDF page)",
+"u": "https://iso.fudan.edu.cn/isoenglish/38/83/c52434a800899/page.htm"
+},
+{
+"t": "2027 Admission Information",
+"u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm"
+}
+],
+"note": "3-year professional degree; electives include computer vision, NLP, embodied intelligence and ML systems. Same interview-based admission."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 entry)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, whole course (for reference)",
+"RMB 80,000 for 3 years"
+],
+[
+"Application fee",
+"RMB 800"
+]
+],
+"links": [
+{
+"t": "Admission Information (fees section)",
+"u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm"
+}
+],
+"foot": "Fudan says final tuition is subject to enrolment pricing."
+},
+"notes": [
+"Round 1 closes 10 Dec 2026 and is the only round for the Chinese Government and Shanghai Government scholarships. Round 2 runs 1-31 Mar 2027.",
+"Both courses ask for IELTS 6.5 (each band 6.0+); Fudan waives English tests if your degree was taught and assessed entirely in English.",
+"Your Indian degree must be authenticated by CSCSE (China's Ministry of Education); this is checked at registration.",
+"Fudan's other English-taught master's are in non-computing fields."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Online Application System",
+"u": "https://istudent.fudan.edu.cn/apply/"
+},
+{
+"t": "2027 English-taught Master's List",
+"u": "https://iso.fudan.edu.cn/isoenglish/33/67/c52434a799591/page.htm"
+},
+{
+"t": "Department Contacts 2027",
+"u": "https://iso.fudan.edu.cn/isoenglish/2f/26/c51328a798502/page.htm"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Visa Guidelines for New Students",
+"u": "https://iso.fudan.edu.cn/isoenglish/16211/list.htm"
+}
+]
+}
+]
+},
+{
+"id": "princeton",
+"name": "Princeton University",
+"short": "Princeton",
+"city": "Princeton, NJ",
+"country": "USA",
+"rank": {
+"overall": "27",
+"dsai": "17",
+"cs": "14"
+},
+"courses": [
+{
+"id": "prin-cs-mse",
+"name": "MSE Computer Science",
+"deg": "MSE",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
+}
+],
+"note": "Not accepting MSE applications for Fall 2027. The PhD (closes 15 Dec 2026) is still open.",
+"tag": "Admission paused"
+},
+{
+"id": "prin-ece-meng",
+"name": "MEng Electrical & Computer Engineering",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2026-12-21"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering"
+}
+],
+"note": "1 year. GRE optional. The department's research covers AI, security, data and information science."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"University rate"
+],
+"rows": [
+[
+"Tuition, regular rate (per year)",
+"$65,210"
+],
+[
+"Student health plan fee",
+"$4,220"
+],
+[
+"Application fee",
+"$90"
+]
+],
+"links": [
+{
+"t": "University Rates & Costs",
+"u": "https://gradschool.princeton.edu/financial-support/financial-support-model/funding-calendar-university-rates-costs"
+}
+],
+"foot": "Rates as listed by the Graduate School for the current year."
+},
+"notes": [
+"Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, so the ECE MEng (deadline 21 Dec 2026) is the only computing master's open.",
+"Left out: the ORFE master's (operations research & financial engineering)."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Apply",
+"u": "https://gradschool.princeton.edu/admission-onboarding/apply"
+},
+{
+"t": "Application Deadlines",
+"u": "https://gradschool.princeton.edu/admission-onboarding/prepare/application-deadlines"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Proficiency",
+"u": "https://gradschool.princeton.edu/admission-onboarding/prepare/english-proficiency"
+},
+{
+"t": "GRE Policy",
+"u": "https://gradschool.princeton.edu/admission-onboarding/prepare/gre"
+},
+{
+"t": "Statement of Financial Resources",
+"u": "https://gradschool.princeton.edu/admission-onboarding/prepare/statement-financial-resources"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Davis International Center",
+"u": "https://davisic.princeton.edu/"
+}
+]
+}
+]
+},
+{
+"id": "sydney",
+"name": "The University of Sydney",
+"short": "Sydney",
+"city": "Sydney",
+"country": "Australia",
+"rank": {
+"overall": "28",
+"dsai": "38",
+"cs": "38"
+},
+"courses": [
+{
+"id": "syd-mcs",
+"name": "Master of Computer Science (advanced entry)",
+"deg": "MCS",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-12-01"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-29"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science-advanced-entry.html"
+}
+],
+"note": "2 years; for graduates with a computing qualification and a 65% (credit) average."
+},
+{
+"id": "syd-mds",
+"name": "Master of Data Science",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-12-01"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-29"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.sydney.edu.au/courses/courses/pc/master-of-data-science0.html"
+}
+],
+"note": "1.5 years; needs a bachelor's showing a background in programming or statistics, with a 65% average."
+},
+{
+"id": "syd-cyber",
+"name": "Master of Cybersecurity",
+"deg": "MCyber",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-12-01"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-29"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html"
+}
+],
+"note": "1.5 years; needs a cognate bachelor's with a 65% average and a major or minor in IT."
+},
+{
+"id": "syd-mese",
+"name": "Master of Engineering (Software Engineering)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-12-01"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-29"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering-software-engineering.html"
+}
+],
+"note": "1.5 years; needs an engineering bachelor's in the relevant discipline with a 65% average."
+}
+],
+"fees": {
+"cols": [
+"Course (2027 entry, international)",
+"Estimated annual fee",
+"Length"
+],
+"rows": [
+[
+"Master of Computer Science (advanced entry)",
+"A$60,800",
+"2 years"
+],
+[
+"Master of Data Science",
+"A$60,800",
+"1.5 years"
+],
+[
+"Master of Cybersecurity",
+"A$60,800",
+"1.5 years"
+],
+[
+"Master of Engineering (Software)",
+"A$60,800",
+"1.5 years"
+]
+],
+"links": [
+{
+"t": "How to Apply (International)",
+"u": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+}
+],
+"foot": "Sydney labels these 'estimate only'; each course page links to the full fee details."
+},
+"notes": [
+"Semester 1 2027 closed on 1 Dec 2026. Semester 2 (August 2027) closes 29 May 2027, and courses can close earlier if they fill.",
+"Left out: the standard Master of Computer Science (for people with no computing background), Digital Health & Data Science, and the Technology & Digital Strategy MBA."
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Requirements",
+"u": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students/english-language-requirements.html"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Apply for a Visa",
+"u": "https://www.sydney.edu.au/study/applying/apply-for-a-visa.html"
+}
+]
+}
+]
+},
+{
+"id": "anu",
+"name": "Australian National University",
+"short": "ANU",
+"city": "Canberra",
+"country": "Australia",
+"rank": {
+"overall": "29",
+"dsai": "44",
+"cs": "48"
+},
+"courses": [
+{
+"id": "anu-mcomp-adv",
+"name": "Master of Computing (Advanced)",
+"deg": "MComp",
+"deadlines": [
+{
+"l": "Semester 1 2027 closes",
+"d": "2026-12-15"
+},
+{
+"l": "Semester 2 2027 closes (ANU-wide date)",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP"
+},
+{
+"t": "Admission Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#admission-requirements"
+},
+{
+"t": "Indicative Fees",
+"u": "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#indicative-fees"
+},
+{
+"t": "Programme Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#program-requirements"
+}
+],
+"note": "2 years with a research project. Needs a cognate bachelor's with GPA 6/7 (or honours with 5/7); you must keep a 6/7 GPA or move to the standard Master of Computing."
+},
+{
+"id": "anu-mmlcv",
+"name": "Master of Machine Learning & Computer Vision",
+"deg": "MMLCV",
+"deadlines": [
+{
+"l": "Semester 1 2027 closes",
+"d": "2026-12-15"
+},
+{
+"l": "Semester 2 2027 closes (ANU-wide date)",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MMLCV"
+},
+{
+"t": "Admission Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MMLCV#admission-requirements"
+},
+{
+"t": "Indicative Fees",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MMLCV#indicative-fees"
+},
+{
+"t": "Programme Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MMLCV#program-requirements"
+}
+],
+"note": "2 years; needs a cognate bachelor's with GPA 5/7. Ends with a team or research project."
+},
+{
+"id": "anu-madan",
+"name": "Master of Applied Data Analytics",
+"deg": "MADA",
+"deadlines": [
+{
+"l": "Semester 1 2027 closes",
+"d": "2026-12-15"
+},
+{
+"l": "Semester 2 2027 closes (ANU-wide date)",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MADAN"
+},
+{
+"t": "Admission Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MADAN#admission-requirements"
+},
+{
+"t": "Indicative Fees",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MADAN#indicative-fees"
+},
+{
+"t": "Programme Requirements",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MADAN#program-requirements"
+}
+],
+"note": "1.5 years; statistics, computing and applied research methods. Any bachelor's with GPA 5/7."
+}
+],
+"fees": {
+"cols": [
+"Course (2027)",
+"Annual indicative fee (international)",
+"Length"
+],
+"rows": [
+[
+"Master of Computing (Advanced)",
+"A$57,640",
+"2 years"
+],
+[
+"Master of Machine Learning & Computer Vision",
+"A$57,640",
+"2 years"
+],
+[
+"Master of Applied Data Analytics",
+"A$57,640",
+"1.5 years"
+]
+],
+"links": [
+{
+"t": "Fees & Payments",
+"u": "https://www.anu.edu.au/students/program-administration/fees-payments"
+}
+],
+"foot": "Based on a full-time load of 48 units a year; fees rise each year."
+},
+"notes": [
+"ANU closes Semester 1 2027 applications on 15 Dec 2026 and Semester 2 2027 on 15 May 2027. These dates are university-wide; the course pages do not say which courses take a July start, so check before planning on Semester 2.",
+"ANU converts every grade to its 7-point GPA scale and ranks applicants, so meeting the minimum does not guarantee a place.",
+"Left out: the standard Master of Computing (for non-computing graduates), Business Information Systems, Applied Cybernetics and Statistical Data Analysis."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "International Applications & Key Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Requirements",
+"u": "https://study.anu.edu.au/apply/english-language-requirements"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "Student Visa Requirements",
+"u": "https://study.anu.edu.au/apply/international-student-visa-requirements"
+}
+]
+}
+]
+},
+{
+"id": "mcgill",
+"name": "McGill University",
+"short": "McGill",
+"city": "Montreal",
+"country": "Canada",
+"rank": {
+"overall": "30",
+"dsai": "41",
+"cs": "43"
+},
+"courses": [
+{
+"id": "mcg-msc-thesis",
+"name": "MSc Computer Science (Thesis)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Fall 2027 international deadline",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.mcgill.ca/gradapplicants/program/computer-science-msc"
+},
+{
+"t": "Department Programme Page",
+"u": "https://www.cs.mcgill.ca/graduate/masters/mscthesis/"
+}
+],
+"note": "Research degree; expects at least the equivalent of a CS minor and a 3.2/4.0 CGPA. Funding opportunities are available."
+},
+{
+"id": "mcg-msc-nt",
+"name": "MSc Computer Science (Non-Thesis)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Fall 2027 international deadline",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.mcgill.ca/gradapplicants/program/computer-science-msc-non-thesis"
+},
+{
+"t": "Department Programme Page",
+"u": "https://www.cs.mcgill.ca/graduate/masters/mscnonthesis/"
+}
+],
+"note": "Course-based; McGill says it is not recommended if you plan a PhD. Needs a 3.2/4.0 CGPA."
+},
+{
+"id": "mcg-meng-ai",
+"name": "MEng Electrical Engineering, Applied Artificial Intelligence (Non-Thesis)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Fall 2027 international deadline",
+"d": "2026-12-15"
+},
+{
+"l": "Winter 2028 international deadline",
+"d": "2027-08-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadlines",
+"u": "https://www.mcgill.ca/gradapplicants/program/electrical-engineering-meng-applied-artificial-intelligence"
+},
+{
+"t": "Department Programme Page",
+"u": "https://www.mcgill.ca/ece/graduate/programinfo/master-engineering-non-thesis-applied-artificial-intelligence-45-credits-launching-fall-2025"
+}
+],
+"note": "45-credit professional degree started in Fall 2025; ML, deep learning, computer vision and AI deployment. Needs a 3.0/4.0 GPA."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, international)",
+"Thesis master's",
+"Non-thesis master's"
+],
+"rows": [
+[
+"Tuition (Fall + Winter)",
+"C$21,348.60",
+"C$32,832.60"
+],
+[
+"Total with compulsory fees & health insurance",
+"C$24,666.31",
+"C$36,150.31"
+],
+[
+"Extra for MEng (non-thesis computing lab)",
+"-",
+"C$256.58"
+]
+],
+"links": [
+{
+"t": "Graduate Fee Calculator",
+"u": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/graduate-fees"
+}
+],
+"foot": "Based on 30 credits over Fall and Winter. Non-thesis figures are for international students starting in Fall 2026; 2027-28 rates not published yet."
+},
+"notes": [
+"All three courses close on 15 Dec 2026 for Fall 2027 international applicants.",
+"Left out: MSc CS Bioinformatics, the general Electrical Engineering master's, and the Management in Analytics degree."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Applying & Admissions",
+"u": "https://www.mcgill.ca/gradapplicants/how-apply"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Language Proficiency",
+"u": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/proficiency"
+},
+{
+"t": "Credentials & Grade Equivalencies",
+"u": "https://www.mcgill.ca/gradapplicants/how-apply/you-apply-mcgill/equivalency"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "International Student Services",
+"u": "https://www.mcgill.ca/internationalstudents/"
 }
 ]
 }
