@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-03",
-"batch": "QS 2027 ranks 1-40",
+"batch": "QS 2027 ranks 1-50",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -8633,6 +8633,1356 @@
 {
 "t": "Student Visas",
 "u": "https://study.uq.edu.au/university-life/getting-prepared-to-come-to-australia/student-visas"
+}
+]
+}
+]
+},
+{
+"id": "yonsei",
+"name": "Yonsei University",
+"short": "Yonsei",
+"city": "Seoul",
+"country": "South Korea",
+"rank": {
+"overall": "42",
+"dsai": "51-100",
+"cs": "=80"
+},
+"courses": [
+{
+"id": "yon-cs",
+"name": "MS Computer Science (Graduate School)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 applications close",
+"d": "2027-04-13"
+}
+],
+"links": [
+{
+"t": "Department of Computer Science",
+"u": "https://cs.yonsei.ac.kr/"
+}
+],
+"note": "College of Computing. Interview is face to face; date set by the department."
+},
+{
+"id": "yon-ai",
+"name": "MS Artificial Intelligence (Graduate School)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 applications close",
+"d": "2027-04-13"
+}
+],
+"links": [
+{
+"t": "Department of Artificial Intelligence",
+"u": "https://ai.yonsei.ac.kr/"
+}
+],
+"note": "College of Computing. The Fall 2026 guide set the interview for mid-May, face to face."
+},
+{
+"id": "yon-sds",
+"name": "MS Statistics and Data Science (Graduate School)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 applications close",
+"d": "2027-04-13"
+}
+],
+"links": [
+{
+"t": "Department of Statistics and Data Science",
+"u": "https://stat.yonsei.ac.kr/"
+}
+],
+"note": "Master's tracks in Statistics or Data Science. Lower tuition than the computing departments."
+}
+],
+"fees": {
+"cols": [
+"Department",
+"Tuition per semester (Spring 2026 rate)",
+"Entrance fee (first semester only)"
+],
+"rows": [
+[
+"Computer Science, Artificial Intelligence",
+"KRW 7,711,000",
+"KRW 1,028,000"
+],
+[
+"Statistics and Data Science",
+"KRW 5,508,000",
+"KRW 1,028,000"
+],
+[
+"Application fee",
+"KRW 130,000",
+"-"
+]
+],
+"links": [
+{
+"t": "Fall 2026 Admissions Guideline for International Students (PDF; section 6)",
+"u": "https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf"
+}
+],
+"foot": "Yonsei says the fees are for Spring 2026 and subject to change. A master's is normally four semesters."
+},
+"notes": [
+"The Fall 2027 window is 6-13 Apr (Yonsei's page prints the year as 2026, but the weekdays match 2027); interviews mid-May, results 4 Jun 2027. The detailed Fall 2027 guideline comes out in March 2027.",
+"Language for these departments: TOEFL iBT 71, IELTS 5.5, TOEIC 750 or TEPS 285, or Korean TOPIK level 3 (substitutions allowed per the guideline). The guide doesn't say courses are fully English-taught; check with the department.",
+"Applicants for the international track must show funds of at least KRW 22 million.",
+"Left out: Electrical and Electronic Engineering (EE-focused) and other departments."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Fall International Admission Schedule",
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do"
+},
+{
+"t": "Spring International Admission Schedule",
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do"
+}
+]
+}
+]
+},
+{
+"id": "columbia",
+"name": "Columbia University",
+"short": "Columbia",
+"city": "New York City, NY",
+"country": "USA",
+"rank": {
+"overall": "=43",
+"dsai": "=26",
+"cs": "=22"
+},
+"courses": [
+{
+"id": "col-cs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Tracks",
+"u": "https://www.cs.columbia.edu/education/ms/"
+},
+{
+"t": "CS Admissions & Deadlines",
+"u": "https://www.cs.columbia.edu/education/admissions8/"
+},
+{
+"t": "MS Application FAQ (GPA, TOEFL)",
+"u": "https://www.cs.columbia.edu/education/ms/appfaq/"
+}
+],
+"note": "Choose a track (pathway). Successful applicants typically have GPA 3.5+; TOEFL 101 / IELTS 7 recommended."
+},
+{
+"id": "col-ai",
+"name": "MS Artificial Intelligence",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.engineering.columbia.edu/academics/programs/masters-programs/master-science-programs/artificial-intelligence-ms"
+},
+{
+"t": "Curriculum & Concentrations",
+"u": "https://ms-ai.engineering.columbia.edu/masters-artificial-intelligence/curriculum"
+}
+],
+"note": "New full-time, in-person programme: core AI courses in CS and engineering plus a concentration (e.g. robotics, finance/operations, health, policy)."
+},
+{
+"id": "col-ds",
+"name": "MS Data Science (Data Science Institute)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://datascience.columbia.edu/education/ms-data-science"
+}
+],
+"note": "Joint with Statistics, CS and IEOR: 21 core credits, 9+ elective credits and a capstone. No spring 2027 intake."
+},
+{
+"id": "col-ce",
+"name": "MS Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://compeng.columbia.edu/compeng-graduate"
+}
+],
+"note": "Falls under SEAS's 'all other MS programmes' deadline."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, estimated)",
+"Amount"
+],
+"rows": [
+[
+"MS tuition",
+"$2,822 per credit"
+],
+[
+"Example: a 30-credit MS",
+"About $84,660 in tuition"
+]
+],
+"links": [
+{
+"t": "Graduate Tuition, Fees & Payments (SEAS Bulletin)",
+"u": "https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-tuition-fees-payments/"
+}
+],
+"foot": "Columbia says 2026-27 tuition and fees are estimated; there are extra per-term fees (services, activities, health)."
+},
+"notes": [
+"Columbia Engineering lets you apply to only ONE programme per term (CS, AI, Data Science and Computer Engineering all count). Choose carefully.",
+"Deadlines: 15 Jan 2027 priority and 15 Feb 2027 regular for CS, AI and Data Science; 15 Feb for Computer Engineering. Later applications are reviewed in later batches and are less likely to be accepted.",
+"GRE is not required for the 2027 cycle. Indian degrees need TOEFL, IELTS, PTE or Duolingo; materials must be submitted by you, not an agent.",
+"Left out: Business Analytics, Financial Engineering, Electrical Engineering, Operations Research, Management Science, the online/CVN degrees and the CS@CU Bridge programme."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Application Requirements & Deadlines (SEAS)",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+},
+{
+"t": "Apply Now (SEAS)",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/apply-now"
+},
+{
+"t": "Admissions FAQs",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/admissions-faqs"
+}
+]
+},
+{
+"cat": "Visa & Arrival",
+"items": [
+{
+"t": "International Students & Scholars Office",
+"u": "https://isso.columbia.edu/"
+}
+]
+}
+]
+},
+{
+"id": "ipparis",
+"name": "Institut Polytechnique de Paris",
+"short": "IP Paris",
+"city": "Palaiseau (Paris region)",
+"country": "France",
+"rank": {
+"overall": "=43",
+"dsai": "51-100",
+"cs": "=56"
+},
+"courses": [
+{
+"id": "ipp-dataai",
+"name": "Master's in Computer Science: Data, AI, Interaction & Graphics (Data & AI track)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Session 1 closes",
+"d": "2027-01-14"
+},
+{
+"l": "Session 2 closes",
+"d": "2027-03-31"
+},
+{
+"l": "Session 3 closes (some programmes)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details (Data & AI)",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-data-and-artificial-intelligence"
+},
+{
+"t": "Computer Science Programme",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program"
+}
+],
+"note": "2 years, taught in English: ML, logic, big-data systems and databases, then advanced ML, NLP, vision and robotics. Also leads to the Interaction, Graphics & Design track."
+},
+{
+"id": "ipp-cyber",
+"name": "Master's in Computer Science: Cybersecurity, Cyber-Physical Systems & Networks (Cybersecurity track)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Session 1 closes",
+"d": "2027-01-14"
+},
+{
+"l": "Session 2 closes",
+"d": "2027-03-31"
+},
+{
+"l": "Session 3 closes (some programmes)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details (Cybersecurity)",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-cybersecurity"
+}
+],
+"note": "2 years. The same Year 1 also leads to the Cyber-Physical Systems and Computer Science for Networks tracks."
+},
+{
+"id": "ipp-ds",
+"name": "Master's in Applied Mathematics & Statistics: Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Session 1 closes",
+"d": "2027-01-14"
+},
+{
+"l": "Session 2 closes",
+"d": "2027-03-31"
+},
+{
+"l": "Session 3 closes (some programmes)",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program/masters-data-science"
+}
+],
+"note": "Year 1 in Applied Mathematics & Statistics, Year 2 in Data Science. Maths-heavy."
+},
+{
+"id": "ipp-phd",
+"name": "PhD Track in Data & AI / Computer Science (master's + PhD)",
+"deg": "MS+PhD",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-14"
+}
+],
+"links": [
+{
+"t": "PhD Track: Data & Artificial Intelligence",
+"u": "https://www.ip-paris.fr/en/education/phd-track/data-artificial-intelligence"
+},
+{
+"t": "PhD Track: Computer Science",
+"u": "https://www.ip-paris.fr/en/education/phd-track/computer-science"
+}
+],
+"note": "5 years (2-year master's + 3-year PhD), taught in English, open to holders of a CS or maths bachelor's. Reduced fees (€255 a year) and excellence scholarships for the best candidates."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU, 2026-27)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, international-track master's (incl. the CS tracks above)",
+"€7,166 a year"
+],
+[
+"Tuition, national-track master's",
+"€4,327 a year"
+],
+[
+"PhD Track (master's years)",
+"€255 a year"
+]
+],
+"links": [
+{
+"t": "Master's & PhD Track Tuition Fees 2026-27 (PDF)",
+"u": "https://www.ip-paris.fr/sites/default/files/pages/documents/Masters/master-phd-track-registration-fees-EN-26-27%20(3).pdf"
+}
+],
+"foot": "IP Paris indexes fees to inflation each year; 2027-28 amounts will be slightly higher."
+},
+"notes": [
+"Three application sessions for 2027 entry: 28 Oct 2026-14 Jan 2027, 15 Jan-31 Mar 2027 and 1 Apr-31 May 2027 (some programmes skip session 3). The PhD Track closes 14 Jan 2027.",
+"English at B2 level or above (IELTS/TOEFL/TOEIC/Cambridge) is required; exempt if your previous programme was taught in English. Use the IP Paris portal unless the platform finder sends you to MonMaster.",
+"Left out: Foundations of CS (MPRI), Operational Research, Parallel & Distributed Systems and Quantum tracks (national-track, research-oriented), and Digital Skills for Health."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Admissions (sessions, platforms, English)",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+},
+{
+"t": "PhD Track Overview",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/phd-track"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Master's Academic Regulations 2026-27 (PDF)",
+"u": "https://www.ip-paris.fr/sites/default/files/Academic%20Regulations%20IP%20Paris%20Master%20Programs%202026_2027%20En_final%202.pdf"
+}
+]
+}
+]
+},
+{
+"id": "northwestern",
+"name": "Northwestern University",
+"short": "Northwestern",
+"city": "Evanston, IL",
+"country": "USA",
+"rank": {
+"overall": "=45",
+"dsai": "51-100",
+"cs": "=118"
+},
+"courses": [
+{
+"id": "nu-cs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-30"
+},
+{
+"l": "Round 2",
+"d": "2026-12-31"
+},
+{
+"l": "Round 3",
+"d": "2027-02-28"
+},
+{
+"l": "Final round",
+"d": "2027-06-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/masters/"
+},
+{
+"t": "Admissions & Round Dates",
+"u": "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/admissions/index.html"
+},
+{
+"t": "Admissions FAQ",
+"u": "https://www.mccormick.northwestern.edu/computer-science/academics/graduate/admissions/faq.html"
+}
+],
+"note": "3-4 quarters; coursework, thesis or project. Fall entry only; space is limited and the portal may close early. Average GPA of offers 3.82; GRE not considered."
+},
+{
+"id": "nu-msai",
+"name": "MS Artificial Intelligence (MSAI)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Recommended deadline",
+"d": "2026-12-15"
+},
+{
+"l": "Final deadline",
+"d": "2027-04-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.mccormick.northwestern.edu/artificial-intelligence/"
+},
+{
+"t": "Admissions & Requirements",
+"u": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions/"
+}
+],
+"note": "15 months full-time incl. an industry internship quarter; cohort capped at 45. TOEFL 100 or IELTS required (or an English-taught degree, with approval); GRE optional; video essay."
+},
+{
+"id": "nu-ce",
+"name": "MS Computer Engineering",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/computer-engineering/index.html"
+},
+{
+"t": "ECE Admissions (TOEFL, tips)",
+"u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/"
+}
+],
+"note": "Fall entry only; no fixed MS deadline, and the portal may close when the cohort is full. GRE not required for Fall 2027; TOEFL 90 minimum. ECE prioritises 'First Class with Distinction' Indian applicants."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27)",
+"Amount"
+],
+"rows": [
+[
+"Master's tuition (The Graduate School; MS CS & Computer Engineering)",
+"$23,662 per full-time quarter"
+],
+[
+"MS Artificial Intelligence",
+"$23,662 per quarter x 4 quarters (internship quarter free)"
+],
+[
+"MSAI total cost estimate (incl. living)",
+"About $125,000"
+]
+],
+"links": [
+{
+"t": "Graduate School Tuition 2026-27",
+"u": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
+},
+{
+"t": "MSAI Tuition & Financial Aid",
+"u": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions/tuition-financial-aid.html"
+}
+],
+"foot": "A 3-4 quarter MS CS therefore costs roughly $71,000-$95,000 in tuition."
+},
+"notes": [
+"MS CS decisions follow the round you apply in (e.g. by 31 Dec -> decision by 10 Feb). With 1,700+ applications for ~250 offers, apply in an early round.",
+"Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
+"Left out: MS Electrical Engineering, MS in Analytics, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "McCormick Graduate Admissions",
+"u": "https://www.mccormick.northwestern.edu/academics/graduate/admissions/"
+}
+]
+}
+]
+},
+{
+"id": "ubc",
+"name": "University of British Columbia",
+"short": "UBC",
+"city": "Vancouver",
+"country": "Canada",
+"rank": {
+"overall": "=45",
+"dsai": "=34",
+"cs": "=27"
+},
+"courses": [
+{
+"id": "ubc-mscs",
+"name": "MSc Computer Science (research)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Programme Details, Deadlines & Funding",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science"
+}
+],
+"note": "2-year thesis (or 20-month essay) master's with a funding package (thesis master's about C$32,171/year). GRE not required; IELTS 7.0 (6.5 reading/writing)."
+},
+{
+"id": "ubc-mds",
+"name": "Master of Data Science (Vancouver)",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "International deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Programme Details & Tuition",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-data-science"
+},
+{
+"t": "MDS Programme Website",
+"u": "https://masterdatascience.ubc.ca/"
+}
+],
+"note": "10-month professional degree run by Computer Science and Statistics, in person in Vancouver."
+},
+{
+"id": "ubc-mdscl",
+"name": "Master of Data Science in Computational Linguistics",
+"deg": "MDS",
+"deadlines": [
+{
+"l": "International deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Programme Details & Tuition",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-data-science-computational-linguistics"
+}
+],
+"note": "10 months; data science and NLP for language data."
+},
+{
+"id": "ubc-meng",
+"name": "MEng Electrical & Computer Engineering",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "International deadline",
+"d": "2026-12-12"
+}
+],
+"links": [
+{
+"t": "Programme Details & Tuition",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering"
+},
+{
+"t": "ECE MEng Website",
+"u": "https://ece.ubc.ca/graduate/programs/master-engineering/"
+}
+],
+"note": "Course-based with an optional supervised project; UBC suggests course groupings by area of interest."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"International tuition, first year"
+],
+"rows": [
+[
+"MSc Computer Science",
+"C$10,081.65 (covered by the funding package)"
+],
+[
+"Master of Data Science (both)",
+"C$59,767.92 (whole 10-month programme)"
+],
+[
+"MEng Electrical & Computer Engineering",
+"C$27,419.34"
+]
+],
+"links": [
+{
+"t": "UBC Graduate Tuition & Fees",
+"u": "https://www.grad.ubc.ca/prospective-students/tuition-fees-cost-living"
+}
+],
+"foot": "Figures are UBC's first-year tuition for international students; UBC reviews fees each year."
+},
+"notes": [
+"Deadlines: MEng ECE 12 Dec 2026, MSc CS 15 Dec 2026 (transcripts 16 Dec, references 15 Jan), Master of Data Science 31 Jan 2027.",
+"UBC's minimum is usually a B+ average (76% at UBC); check the international credentials list for India.",
+"Left out: MASc ECE (research), Master of Engineering Leadership and the Statistics MSc."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "UBC Graduate Admissions",
+"u": "https://www.grad.ubc.ca/prospective-students"
+}
+]
+}
+]
+},
+{
+"id": "zju",
+"name": "Zhejiang University",
+"short": "ZJU",
+"city": "Hangzhou",
+"country": "China",
+"rank": {
+"overall": "47",
+"dsai": "39",
+"cs": "=34"
+},
+"courses": [
+{
+"id": "zju-cst",
+"name": "Master's in Computer Science & Technology (English-taught)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship (Chinese University Program)",
+"d": "2026-12-31"
+},
+{
+"l": "Application deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "2027 English-taught Master's Catalogue (PDF)",
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+},
+{
+"t": "College of Computer Science & Technology",
+"u": "http://www.cs.zju.edu.cn/"
+}
+],
+"note": "3 years. Priority to applicants who already hold a ZJU supervisor's provisional acceptance form, so contact supervisors early."
+},
+{
+"id": "zju-se",
+"name": "Master's in Software Engineering (English-taught)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship (Chinese University Program)",
+"d": "2026-12-31"
+},
+{
+"l": "Application deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "2027 English-taught Master's Catalogue (PDF)",
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+}
+],
+"note": "3 years, College of Computer Science & Technology."
+},
+{
+"id": "zju-cyber",
+"name": "Master's in Cyberspace Security (English-taught)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship (Chinese University Program)",
+"d": "2026-12-31"
+},
+{
+"l": "Application deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "2027 English-taught Master's Catalogue (PDF)",
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+}
+],
+"note": "3 years, College of Computer Science & Technology."
+},
+{
+"id": "zju-ai",
+"name": "Master's in Artificial Intelligence (Professional, ZJU International Campus)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Chinese Government Scholarship (Chinese University Program)",
+"d": "2026-12-31"
+},
+{
+"l": "Application deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "2027 English-taught Master's Catalogue (PDF)",
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+},
+{
+"t": "International Campus Supervisors",
+"u": "https://zjui.intl.zju.edu.cn/node/3103"
+}
+],
+"note": "3 years at the Haining International Campus; research area large-language-model agents. A supervisor's provisional acceptance form is required."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 entry)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, CS & Technology / Software Engineering / Cyberspace Security",
+"RMB 36,800 a year"
+],
+[
+"Tuition, AI (International Campus)",
+"RMB 150,000 for the whole programme"
+],
+[
+"Application fee",
+"RMB 800 (non-refundable)"
+]
+],
+"links": [
+{
+"t": "Application Guide for Graduate Programmes 2027",
+"u": "https://iczu.zju.edu.cn/admissionsen/MasterAdmissions/list.htm"
+}
+],
+"foot": "Tuition is from ZJU's 2027 English-taught master's catalogue."
+},
+"notes": [
+"Applications close 28 Feb 2027; for the Chinese Government Scholarship (Chinese University Program) apply by 31 Dec 2026. Entry is early September 2027.",
+"Master's applicants must be under 35. Admission is competitive, with a video interview; contacting a supervisor first is strongly encouraged.",
+"Left out: Data Science (iMDS) at the business school, Electronic Information/Integrated Circuits, Control Science, and the Chinese-taught programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "English-taught Master's Programmes",
+"u": "https://iczu.zju.edu.cn/admissionsen/95570/list.htm"
+}
+]
+}
+]
+},
+{
+"id": "tudelft",
+"name": "Delft University of Technology",
+"short": "TU Delft",
+"city": "Delft",
+"country": "Netherlands",
+"rank": {
+"overall": "48",
+"dsai": "51-100",
+"cs": "50"
+},
+"courses": [
+{
+"id": "tud-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science"
+},
+{
+"t": "Non-EU Admission Requirements (GRE)",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree"
+}
+],
+"note": "2 years. Needs an engineering bachelor's in CS or a closely related field; admission is by ranked batches (grades in key subjects, CGPA, GRE, English, motivation)."
+},
+{
+"id": "tud-dsait",
+"name": "MSc Data Science & Artificial Intelligence Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/dsait/msc-data-science-and-artificial-intelligence-technology"
+},
+{
+"t": "Non-EU Admission Requirements (GRE)",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/dsait/msc-data-science-and-artificial-intelligence-technology/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree"
+}
+],
+"note": "2 years. Same CS-background requirement and ranked batch admission as the CS master's."
+},
+{
+"id": "tud-cese",
+"name": "MSc Computer & Embedded Systems Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/cese/msc-computer-embedded-systems-engineering"
+},
+{
+"t": "Non-EU Admission Requirements (GRE)",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/cese/msc-computer-embedded-systems-engineering/admission-and-application/non-eu-efta-applicants-with-an-international-bachelor-degree"
+}
+],
+"note": "2 years. Needs an EE/CS engineering bachelor's with calculus, linear algebra, numerical analysis, differential equations and C programming."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU/EFTA)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, MSc, 2027/2028",
+"€26,479 a year"
+],
+[
+"TU Delft estimate of total yearly cost (incl. living)",
+"About €50,000"
+]
+],
+"links": [
+{
+"t": "Tuition Fee & Finances",
+"u": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances"
+}
+],
+"foot": "Both master's years are charged at the institutional rate."
+},
+"notes": [
+"Deadline for non-EU applicants to these three programmes: 15 Jan 2027 (23:59 CET). Applications opened 15 Oct 2026.",
+"India: a 4-year bachelor's with CGPA of at least 75% (or First Class / First Class with Distinction if your university only uses classes). No rounding.",
+"All three ask international applicants for the GRE General Test. English: IELTS 7.0 (6.5 each) or TOEFL iBT 100 (22 each); a degree taught in English in India does not exempt you.",
+"Left out: Robotics (Mechanical Engineering), Electrical Engineering and Applied Mathematics."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Dates & Deadlines (international MSc)",
+"u": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Admission Requirements (CGPA, English)",
+"u": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements"
+},
+{
+"t": "Country-specific Requirements (India)",
+"u": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree"
+}
+]
+}
+]
+},
+{
+"id": "ucla",
+"name": "University of California, Los Angeles",
+"short": "UCLA",
+"city": "Los Angeles, CA",
+"country": "USA",
+"rank": {
+"overall": "49",
+"dsai": "14",
+"cs": "19"
+},
+"courses": [
+{
+"id": "ucla-cs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Programme & Admission Requirements",
+"u": "https://grad.ucla.edu/programs/school-of-engineering-and-applied-science/computer-science/"
+}
+],
+"note": "Fall entry only. GRE not required; 3 letters of recommendation and a statement of purpose."
+},
+{
+"id": "ucla-ece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Programme & Admission Requirements",
+"u": "https://grad.ucla.edu/programs/school-of-engineering-and-applied-science/electrical-computer-engineering/"
+}
+],
+"note": "Fall entry only. GRE optional; needs the ECE section of the application, a statement of purpose and 3 letters."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27 estimate, international)",
+"Amount"
+],
+"rows": [
+[
+"Graduate (MS/PhD) tuition & fees",
+"$36,891 a year"
+],
+[
+"Living expenses estimate",
+"$22,500 a year"
+]
+],
+"links": [
+{
+"t": "Estimated Fees 2026-27 (UCLA International Center, PDF)",
+"u": "https://internationalcenter.ucla.edu/Estimated_Program_Fees"
+}
+],
+"foot": "UCLA's estimate; final fees are set by the Registrar each year."
+},
+"notes": [
+"Both MS programmes close on 15 Dec 2026, so this is one of the most urgent deadlines in this batch.",
+"Apply through UCLA's graduate application; see the international applicants page for degree and English requirements.",
+"Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Steps to Apply",
+"u": "https://grad.ucla.edu/admissions/steps-to-apply/"
+},
+{
+"t": "International Applicants",
+"u": "https://grad.ucla.edu/admissions/international-applicants/"
+}
+]
+}
+]
+},
+{
+"id": "polyu",
+"name": "The Hong Kong Polytechnic University",
+"short": "PolyU",
+"city": "Hong Kong",
+"country": "Hong Kong",
+"rank": {
+"overall": "50",
+"dsai": "51-100",
+"cs": "70"
+},
+"courses": [
+{
+"id": "poly-it",
+"name": "MSc Information Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit"
+}
+],
+"note": "Department of Computing; 1.5 years full-time. Needs a computing, maths, IS, engineering or science bachelor's."
+},
+{
+"id": "poly-aibd",
+"name": "MSc Artificial Intelligence and Big Data Computing",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai"
+}
+],
+"note": "Department of Data Science & AI; 1 year full-time."
+},
+{
+"id": "poly-genai",
+"name": "MSc Generative Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/62002-gfm-gpm"
+}
+],
+"note": "Department of Data Science & AI; 1 year full-time (LLMs and generative models)."
+},
+{
+"id": "poly-agentic",
+"name": "MSc Agentic AI Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/61040-fas-pas"
+}
+],
+"note": "Department of Computing with Data Science & AI; 1 year full-time."
+},
+{
+"id": "poly-dsa",
+"name": "MSc Data Science and Analytics",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm"
+}
+],
+"note": "Department of Data Science & AI; 1.5 years full-time. Non-local students must study full-time."
+},
+{
+"id": "poly-cyber",
+"name": "MSc Cybersecurity",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/61039-fcy-pcy"
+}
+],
+"note": "Department of Computing with Electrical & Electronic Engineering; 1 year full-time."
+},
+{
+"id": "poly-block",
+"name": "MSc Blockchain Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Early Round (passed)",
+"d": "2026-10-20"
+},
+{
+"l": "Main Round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/61036-fbt-pbt"
+}
+],
+"note": "Department of Computing; 1 year full-time."
+}
+],
+"fees": {
+"cols": [
+"Course",
+"Tuition per credit",
+"Whole programme (30 fee-paying credits)"
+],
+"rows": [
+[
+"MSc Information Technology",
+"HK$9,500",
+"HK$285,000"
+],
+[
+"MSc AI and Big Data Computing",
+"HK$13,500",
+"HK$405,000"
+],
+[
+"MSc Data Science and Analytics",
+"HK$13,500",
+"HK$405,000"
+],
+[
+"MSc Generative AI",
+"HK$14,200",
+"HK$426,000"
+],
+[
+"MSc Agentic AI Systems",
+"HK$14,900",
+"HK$447,000"
+],
+[
+"MSc Cybersecurity",
+"HK$14,900",
+"HK$447,000"
+],
+[
+"MSc Blockchain Technology",
+"HK$14,500",
+"HK$435,000"
+]
+],
+"links": [
+{
+"t": "Taught Postgraduate Programmes (Sept 2027 entry)",
+"u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate"
+}
+],
+"foot": "Each programme needs 31 credits; the 1-credit Academic Integrity and Ethics subject is free."
+},
+"notes": [
+"All seven: Early Round closed 20 Oct 2026; the Main Round closes 25 Feb 2027 (Generative AI has a single 25 Feb deadline). Quotas are limited, so apply early.",
+"If your bachelor's wasn't taught in English you must meet PolyU's minimum English requirement (see each programme's Admission Requirements).",
+"Left out: MSc Metaverse Technology, AI for Architectural & Habitat Design, Intelligent Construction, and the business/finance analytics programmes."
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Taught Postgraduate FAQs",
+"u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
 }
 ]
 }
