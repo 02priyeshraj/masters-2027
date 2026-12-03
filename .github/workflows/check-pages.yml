@@ -45,4 +45,6 @@ jobs:
         if: steps.run.outputs.attention == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Official pages changed - $(date -u +%d %b %Y)" --body-file monitor/report.md --label "page-check" || gh issue create --title "Official pages changed - $(date -u +%d %b %Y)" --body-file monitor/report.md
+        run: |
+          TITLE="Official pages changed - $(date -u '+%d %b %Y')"
+          gh issue create --title "$TITLE" --body-file monitor/report.md --label "page-check" || gh issue create --title "$TITLE" --body-file monitor/report.md

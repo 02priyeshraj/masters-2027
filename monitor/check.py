@@ -20,6 +20,8 @@ KEY = re.compile(r"(?i)deadline|closes?|closing|open(s|ing)? on|round|intake|fee
                  r"ielts|toefl|gre\b|gmat|gate\b|english|requirement|minimum|first.class|2:1|cgpa|gpa|"
                  r"[£$€]\s?\d|chf\s?\d|s\$\s?\d|\b20(2[6-9])\b|january|february|march|april|may|june|july|"
                  r"august|september|october|november|december")
+# a line that is only a date (pages that print "today's date" would otherwise change every week)
+BAREDATE = re.compile(r"(?i)^\W*\d{1,2}\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+20\d\d\W*$")
 NOISE = re.compile(r"(?i)cookie|©|copyright|last (updated|modified)|skip to|javascript")
 
 
@@ -34,7 +36,7 @@ def relevant_text(html, anchor):
             return None, "section #%s not found" % anchor
         node = el.parent if el.name in ("a", "span") and el.parent else el
     lines = [re.sub(r"\s+", " ", l).strip() for l in node.get_text("\n").split("\n")]
-    keep = [l for l in lines if l and len(l) < 400 and KEY.search(l) and not NOISE.search(l)]
+    keep = [l for l in lines if l and len(l) < 400 and KEY.search(l) and not NOISE.search(l) and not BAREDATE.match(l)]
     return "\n".join(dict.fromkeys(keep)), None
 
 
@@ -91,7 +93,7 @@ def main():
         if res["status"] == "ok":
             final = res.get("moved") or ""
             new_state[url] = {"hash": res["hash"], "lines": res.get("lines", []), "final": final}
-            if prev.get("hash") and prev["hash"] != res["hash"]:
+            if prev.get("hash") and prev.get("lines") and prev["hash"] != res["hash"]:
                 before, after = set(prev.get("lines", [])), set(res.get("lines", []))
                 changed.append((url, sorted(before - after)[:6], sorted(after - before)[:6]))
             if prev.get("hash") and prev.get("final", "") != final:
