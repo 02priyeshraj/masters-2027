@@ -1,0 +1,48 @@
+name: Weekly page check
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # every Monday 03:30 UTC (09:00 IST)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: page-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install requests==2.32.3 beautifulsoup4==4.12.3
+
+      - name: Check official pages
+        id: run
+        run: |
+          python monitor/check.py | tee monitor/out.txt
+          grep -q "ATTENTION=true" monitor/out.txt && echo "attention=true" >> "$GITHUB_OUTPUT" || echo "attention=false" >> "$GITHUB_OUTPUT"
+          rm monitor/out.txt
+
+      - name: Save fingerprints
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add monitor/state.json monitor/report.md
+          git diff --cached --quiet || git commit -m "Weekly page check $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Open an issue when something changed
+        if: steps.run.outputs.attention == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Official pages changed - $(date -u +%d %b %Y)" --body-file monitor/report.md --label "page-check" || gh issue create --title "Official pages changed - $(date -u +%d %b %Y)" --body-file monitor/report.md
