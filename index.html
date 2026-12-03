@@ -323,8 +323,8 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
 const ST=["Application pending","Applied","Do not have to apply"];
 const STKEY={"Application pending":"pending","Applied":"applied","Do not have to apply":"skip"};
 const STICON={"Application pending":"i-hour","Applied":"i-check","Do not have to apply":"i-skip"};
-const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research",PhD:"Doctorate (PhD)"};
-const degCls=d=>d==="PhD"?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
+const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD",PhD:"Doctorate (PhD)"};
+const degCls=d=>/PhD/.test(d)?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
 const I=(id,cls)=>`<svg class="ic${cls?" "+cls:""}" aria-hidden="true"><use href="#${id}"/></svg>`;
@@ -336,7 +336,7 @@ const parse=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)}
 const fmt=(s,o)=>parse(s).toLocaleDateString("en-GB",o||{day:"numeric",month:"short",year:"numeric"});
 const daysTo=s=>Math.round((parse(s)-today)/DAY);
 const urg=d=>d<=7?"hot":d<=30?"warm":"up";
-const degBadge=d=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${I(d==="PhD"?"i-book":"i-cap")}${esc(d)}</span>`;
+const degBadge=d=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${I(/PhD/.test(d)?"i-book":"i-cap")}${esc(d)}</span>`;
 
 /* ---------- storage ---------- */
 const KEY="ms27-v2";
@@ -423,13 +423,13 @@ function cardHtml(col){
   if(live.length){const {c,n}=live[0],d=daysTo(n.d),same=live.filter(x=>x.n.d===n.d).length;
     hero=`<div class="hero h-${urg(d)}"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">${esc(fmt(n.d))}</div><div class="cn">${same>1?same+" courses":esc(c.name)}</div></div><div class="days d-${urg(d)}"><b>${d}</b><small>${d===1?"day left":"days left"}</small></div></div>`}
   else{const app=cs.filter(c=>statusOf(c)==="Applied").length;
-    hero=`<div class="hero"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">—</div><div class="cn">${app?"Applied to "+app+" course"+(app>1?"s":""):mk==="Do not have to apply"?"Marked: not applying":"No open deadline"}</div></div><div class="days d-past"><b>—</b></div></div>`}
+    hero=`<div class="hero"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">—</div><div class="cn">${!cs.length?"No master's to apply to":app?"Applied to "+app+" course"+(app>1?"s":""):mk==="Do not have to apply"?"Marked: not applying":"No open deadline"}</div></div><div class="days d-past"><b>—</b></div></div>`}
   const degs={};cs.forEach(c=>degs[c.deg]=(degs[c.deg]||0)+1);
   return `<a class="ccard" href="#college-${esc(col.id)}">
     <div class="hd"><div><h3>${esc(col.name)}</h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}</div></div>${mk?`<span class="mark m-${STKEY[mk]}">${I(STICON[mk],"sm")}${esc(mk==="Do not have to apply"?"Not applying":mk==="Application pending"?"Pending":mk)}</span>`:""}</div>
     ${ranksHtml(col.rank)}
     ${hero}
-    <div class="ft"><div class="degs">${Object.entries(degs).map(([d,n])=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${esc(d)}${n>1?" ×"+n:""}</span>`).join("")}</div><span class="cnt">${cs.length} course${cs.length>1?"s":""}</span></div></a>`;
+    <div class="ft"><div class="degs">${Object.entries(degs).map(([d,n])=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${esc(d)}${n>1?" ×"+n:""}</span>`).join("")}</div><span class="cnt">${cs.length?cs.length+" course"+(cs.length>1?"s":""):"No courses"}</span></div></a>`;
 }
 
 /* ---------- College page ---------- */
@@ -448,7 +448,7 @@ function renderDetail(){
     ${col.fees.links.length?`<div class="linkrow" style="margin-top:12px">${col.fees.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}
     ${col.fees.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(col.fees.foot)}</span></div>`:""}</div></section>
 
-  <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${cs.length} course${cs.length>1?"s":""}</span></div><div class="courses">${cs.map(courseHtml).join("")}</div></section>
+  <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${cs.length} course${cs.length===1?"":"s"}</span></div>${cs.length?`<div class="courses">${cs.map(courseHtml).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in Data Science &amp; AI or CS &amp; Information Systems is open to you here. See the notes below.</span></li></ul></div>`}</section>
 
   ${col.pages&&col.pages.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-list")}</span><h3>Other Pages to Visit</h3></div><div class="panel"><div class="pages">${col.pages.map(g=>`<div class="pgroup"><h4>${I(GICON[g.cat]||"i-list")}${esc(g.cat)}</h4><ul>${g.items.map(l=>`<li>${EXT(l.t,l.u,"",esc(l.t)+I("i-ext","sm"))}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`:""}
 

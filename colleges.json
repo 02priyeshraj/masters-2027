@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-27",
+"updated": "2026-12-03",
 "batch": "QS 2027 ranks 1-10",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
@@ -9,7 +9,7 @@
 "short": "MIT",
 "city": "Cambridge, MA",
 "country": "USA",
-"route": "PhD only",
+"route": "SM + PhD only",
 "rank": {
 "overall": "1",
 "dsai": "1",
@@ -18,8 +18,8 @@
 "courses": [
 {
 "id": "mit-eecs",
-"name": "EECS PhD (SM earned on the way)",
-"deg": "PhD",
+"name": "EECS SM + PhD (integrated)",
+"deg": "SM+PhD",
 "deadlines": [
 {
 "l": "Application deadline",
@@ -73,7 +73,7 @@
 "foot": "2027-28 rates not published yet."
 },
 "notes": [
-"MIT has no master's in CS, Data Science or AI open to outside applicants for 2027. EECS admits to the PhD only and awards the SM along the way.",
+"MIT has no standalone master's in CS, Data Science or AI open to outside applicants for 2027. EECS admits to the doctoral programme, and every student earns the SM along the way.",
 "The EECS admissions page labels its 1 Dec 2026 deadline as for 'September 2026' entry; MIT's graduate office lists the deadline as 1 December, so treat it as the Fall 2027 deadline."
 ],
 "pages": [
@@ -462,35 +462,13 @@
 "short": "Caltech",
 "city": "Pasadena, CA",
 "country": "USA",
-"route": "PhD only",
+"route": "No master's offered",
 "rank": {
 "overall": "7",
 "dsai": "Not ranked",
 "cs": "40"
 },
-"courses": [
-{
-"id": "cal-cs",
-"name": "PhD Computer Science / CMS",
-"deg": "PhD",
-"deadlines": [
-{
-"l": "Application deadline",
-"d": "2026-12-15"
-}
-],
-"links": [
-{
-"t": "Programme Details & FAQs",
-"u": "https://www.cms.caltech.edu/academics/grad"
-},
-{
-"t": "Apply Online",
-"u": "https://gradoffice.caltech.edu/admissions/applyonline"
-}
-]
-}
-],
+"courses": [],
 "fees": {
 "cols": [
 "Expense",
@@ -516,11 +494,11 @@
 "u": "https://gradoffice.caltech.edu/financialsupport/budget"
 }
 ],
-"foot": "2027-28 rates not published yet."
+"foot": "Shown for reference only; there is no master's to apply to."
 },
 "notes": [
-"Caltech CS has no terminal master's; you would apply to the PhD.",
-"Caltech says more than 98% of admitted graduate students receive full tuition plus a stipend."
+"Caltech CS, CMS and Applied & Computational Mathematics admit to the PhD only; there is no terminal master's and no integrated master's + PhD, so no course is listed.",
+"Kept on the site so it isn't re-added by mistake when later batches are researched."
 ],
 "pages": [
 {
@@ -597,43 +575,6 @@
 {
 "t": "Fees & Funding",
 "u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-computing/#course-tuition-fees-id"
-}
-]
-},
-{
-"id": "imp-computing",
-"name": "Computing (for non-CS graduates)",
-"deg": "MSc",
-"deadlines": [
-{
-"l": "Round 2 closes",
-"d": "2027-01-06"
-},
-{
-"l": "Round 3 closes",
-"d": "2027-03-10"
-},
-{
-"l": "Round 4 closes",
-"d": "2027-04-28"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/computing/"
-},
-{
-"t": "Entry Requirements",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/computing/#course-entry-requirements-id"
-},
-{
-"t": "How to Apply",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/computing/#course-how-to-apply-id"
-},
-{
-"t": "Fees & Funding",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/computing/#course-tuition-fees-id"
 }
 ]
 },
@@ -782,43 +723,6 @@
 {
 "t": "Fees & Funding",
 "u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/computing-visual-computing-robotics-msc/#course-tuition-fees-id"
-}
-]
-},
-{
-"id": "imp-artificial-intelligence",
-"name": "Artificial Intelligence (for maths-heavy non-CS graduates)",
-"deg": "MSc",
-"deadlines": [
-{
-"l": "Round 2 closes",
-"d": "2027-01-06"
-},
-{
-"l": "Round 3 closes",
-"d": "2027-03-10"
-},
-{
-"l": "Round 4 closes",
-"d": "2027-04-28"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence/"
-},
-{
-"t": "Entry Requirements",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence/#course-entry-requirements-id"
-},
-{
-"t": "How to Apply",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence/#course-how-to-apply-id"
-},
-{
-"t": "Fees & Funding",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence/#course-tuition-fees-id"
 }
 ]
 },
@@ -1177,8 +1081,8 @@
 ]
 },
 {
-"id": "ox-sds",
-"name": "MSc Social Data Science",
+"id": "ox-mmsc",
+"name": "MSc Mathematical Modelling & Scientific Computing",
 "deg": "MSc",
 "deadlines": [
 {
@@ -1186,29 +1090,33 @@
 "d": "2026-11-13"
 },
 {
+"l": "Scholarship deadline (12:00 UK)",
+"d": "2027-01-27"
+},
+{
 "l": "Final deadline (12:00 UK)",
-"d": "2027-01-07"
+"d": "2027-03-02"
 }
 ],
 "links": [
 {
 "t": "Course Details",
-"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science"
+"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-modelling-and-scientific-computing"
 },
 {
 "t": "Entry Requirements",
-"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science#entry-requirements"
+"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-modelling-and-scientific-computing#entry-requirements"
 },
 {
 "t": "Application Documents",
-"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science#completing-your-application"
+"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-modelling-and-scientific-computing#completing-your-application"
 },
 {
 "t": "Fees & Funding",
-"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science#funding-and-costs"
+"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-modelling-and-scientific-computing#funding-and-costs"
 }
 ],
-"note": "The early deadline only meant an earlier decision; the 7 Jan deadline is still open."
+"note": "Apply by 27 Jan 2027 to be considered for Oxford scholarships; the 2 Mar deadline is for admission only."
 }
 ],
 "fees": {
@@ -1216,14 +1124,14 @@
 "Expense (2027-28)",
 "Advanced CS",
 "Maths & Foundations of CS",
-"Social Data Science"
+"Math. Modelling & Sci. Computing"
 ],
 "rows": [
 [
 "Tuition (overseas)",
 "£46,350",
 "£46,350",
-"£40,730"
+"£46,350"
 ],
 [
 "Application fee",
@@ -1722,35 +1630,6 @@
 "note": "Asks for one reference only; the other UCL courses here ask for two."
 },
 {
-"id": "ucl-computer-science-msc",
-"name": "Computer Science (for non-CS graduates)",
-"deg": "MSc",
-"deadlines": [
-{
-"l": "Closes for visa applicants",
-"d": "2027-03-22"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc"
-},
-{
-"t": "Entry Requirements (incl. India)",
-"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc#entry-requirements"
-},
-{
-"t": "How to Apply",
-"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc#apply"
-},
-{
-"t": "Fees & Funding",
-"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc#fees-funding"
-}
-]
-},
-{
 "id": "ucl-software-systems-engineering-msc",
 "name": "Software Systems Engineering",
 "deg": "MSc",
@@ -1895,27 +1774,180 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/scientific-and-data-intensive-computing-msc#fees-funding"
 }
 ]
+},
+{
+"id": "ucl-integrated-machine-learning-systems-msc",
+"name": "Integrated Machine Learning Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-03-22"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/integrated-machine-learning-systems-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/integrated-machine-learning-systems-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/integrated-machine-learning-systems-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/integrated-machine-learning-systems-msc#fees-funding"
+}
+],
+"note": "Run by Electronic & Electrical Engineering, not Computer Science."
+},
+{
+"id": "ucl-knowledge-information-and-data-science-msc",
+"name": "Knowledge, Information & Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-07-30"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/knowledge-information-and-data-science-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/knowledge-information-and-data-science-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/knowledge-information-and-data-science-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/knowledge-information-and-data-science-msc#fees-funding"
+}
+],
+"note": "Run by Information Studies; asks for one reference and stays open for visa applicants until 30 Jul 2027."
+},
+{
+"id": "ucl-human-computer-interaction-msc",
+"name": "Human-Computer Interaction",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-02-12"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/human-computer-interaction-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/human-computer-interaction-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/human-computer-interaction-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/human-computer-interaction-msc#fees-funding"
+}
+],
+"note": "Its 12 Feb 2027 deadline applies to every applicant, visa or not, and it asks for one reference."
+},
+{
+"id": "ucl-internet-engineering-msc",
+"name": "Internet Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-03-22"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/internet-engineering-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/internet-engineering-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/internet-engineering-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/internet-engineering-msc#fees-funding"
+}
+],
+"note": "Run by Electronic & Electrical Engineering."
+},
+{
+"id": "ucl-systems-engineering-internet-things-msc",
+"name": "Systems Engineering for the Internet of Things",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-03-22"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc#fees-funding"
+}
+]
 }
 ],
 "fees": {
 "cols": [
 "Expense (2027-28)",
 "Data Science",
+"Knowledge, Info & DS",
 "All other MSc listed"
 ],
 "rows": [
 [
 "Tuition (international)",
 "£48,600",
+"£36,800",
 "£44,400"
 ],
 [
 "Deposit on accepting offer",
 "10% of fee",
+"10% of fee",
 "10% of fee"
 ],
 [
 "Application fee",
+"£90",
 "£90",
 "£90"
 ]
@@ -2315,35 +2347,6 @@
 ]
 },
 {
-"id": "nus-mcgen",
-"name": "MComp General Track (for non-computing graduates)",
-"deg": "MComp",
-"deadlines": [
-{
-"l": "Application closes",
-"d": "2027-01-31"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/"
-},
-{
-"t": "Admission Requirements",
-"u": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/admissions/"
-},
-{
-"t": "Application & Deadlines",
-"u": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/application/"
-},
-{
-"t": "Fees",
-"u": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/"
-}
-]
-},
-{
 "id": "nus-dsml",
 "name": "MSc Data Science & Machine Learning",
 "deg": "MSc",
@@ -2380,73 +2383,141 @@
 "note": "Run by NUS SCALE; offers are made on a rolling basis."
 },
 {
-"id": "nus-dss",
-"name": "MSc Data Science for Sustainability",
-"deg": "MSc",
+"id": "nus-mtech-ais",
+"name": "MTech in Artificial Intelligence Systems (NUS-ISS)",
+"deg": "MTech",
 "deadlines": [
 {
-"l": "Regular round closes",
-"d": "2027-01-31"
+"l": "Full-time Aug 2027 applications close",
+"d": "2027-04-01"
 }
 ],
 "links": [
 {
-"t": "Course Details, Requirements & Fees",
-"u": "https://www.stat.nus.edu.sg/education/graduate/msc-in-data-science-for-sustainability/prospective-students/"
+"t": "Course Details",
+"u": "https://www.iss.nus.edu.sg/graduate-programmes/programme/detail/master-of-technology-in-artificial-intelligence-systems"
+},
+{
+"t": "Admission & Application",
+"u": "https://www.iss.nus.edu.sg/graduate-programmes/programme/detail/master-of-technology-in-artificial-intelligence-systems#tabsParent_6"
+},
+{
+"t": "Fees",
+"u": "https://services-iss.nus.edu.sg/Runtime/Runtime/Form/MTechCourseFee/?MTechTitle=Master%20of%20Technology%20in%20Artificial%20Intelligence%20Systems"
 }
 ],
-"note": "The early round (16 May-15 Jul 2026) has closed."
+"note": "NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters."
+},
+{
+"id": "nus-mtech-se",
+"name": "MTech in Software Engineering (NUS-ISS)",
+"deg": "MTech",
+"deadlines": [
+{
+"l": "Full-time Aug 2027 applications close",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.iss.nus.edu.sg/graduate-programmes/programme/detail/master-of-technology-in-software-engineering"
+},
+{
+"t": "Admission & Application",
+"u": "https://www.iss.nus.edu.sg/graduate-programmes/programme/detail/master-of-technology-in-software-engineering#tabsParent_6"
+},
+{
+"t": "Fees",
+"u": "https://services-iss.nus.edu.sg/Runtime/Runtime/Form/MTechCourseFee/?MTechTitle=Master%20of%20Technology%20in%20Software%20Engineering"
+}
+],
+"note": "NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters."
+},
+{
+"id": "nus-msc-ce",
+"name": "MSc Computer Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Aug 2027 intake closes",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/overview/"
+},
+{
+"t": "Admission Requirements",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/admission-requirements/"
+},
+{
+"t": "Admission Procedure",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/msc-application/"
+},
+{
+"t": "Fees",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/tuition-fees/"
+},
+{
+"t": "FAQs",
+"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/faqs/"
+}
+],
+"note": "This course also has a January intake: applications for January 2028 open around July 2027 (dates to be announced)."
 }
 ],
 "fees": {
 "cols": [
 "Expense (Aug 2027)",
 "MComp AI & specialisations",
-"MComp General",
 "DSML",
 "AI & Innovation",
-"DSS"
+"MTech AI Systems",
+"MTech Software Eng.",
+"MSc Computer Eng."
 ],
 "rows": [
 [
 "Tuition, whole course (with GST)",
 "S$69,215",
-"S$76,409",
 "See course page",
 "S$58,860",
-"S$52,320"
+"S$59,241.50 - 60,713",
+"S$59,350.50 - 61,585",
+"S$59,600"
 ],
 [
 "Acceptance fee",
 "S$6,921.50",
-"S$7,640.90",
 "See course page",
 "S$6,540",
-"S$10,900"
+"S$5,450",
+"S$5,450",
+"-"
 ],
 [
 "Application fee",
 "S$109",
-"S$109",
 "S$100",
 "S$163.50",
-"S$100"
+"-",
+"-",
+"S$109"
 ]
 ],
 "links": [
 {
 "t": "MComp Fees",
 "u": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
-},
-{
-"t": "MComp General Fees",
-"u": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/fees/"
 }
 ],
-"foot": "The MComp acceptance fee counts toward tuition. DSML's fee sheet would not open; its course page links to it."
+"foot": "Acceptance fees count toward tuition. MTech fees are a range because they depend on the graduate certificates chosen. DSML's fee sheet would not open; its course page links to it."
 },
 "notes": [
-"NUS has one intake a year (August 2027); the regular round for every course listed closes 31 Jan 2027.",
+"NUS's main intake is August 2027. MComp, DSML and AI & Innovation close 31 Jan 2027; MSc Computer Engineering 28 Feb 2027; the NUS-ISS MTechs 1 Apr 2027.",
 "MComp tracks accept GATE scores in place of the GRE for Indian graduates.",
 "The old MComp AI Specialisation stopped admitting in January 2025; the Master of Computing in AI replaces it."
 ],
