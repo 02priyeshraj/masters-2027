@@ -3103,11 +3103,7 @@
 ],
 "rows": [
 [
-"Tuition (2027 entry)",
-"Not announced yet"
-],
-[
-"Tuition for 2026 entry (for reference)",
+"Tuition (2027 CS guide, English-taught master's)",
 "RMB 50,000 per year (RMB 150,000 for 3 years)"
 ],
 [
@@ -3121,11 +3117,11 @@
 "u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf"
 },
 {
-"t": "2026 CS Guide (2026 fee)",
+"t": "2026 CS Guide (same fee in 2026)",
 "u": "https://isd.pku.edu.cn/en/detail.php?id=739"
 }
 ],
-"foot": "PKU's 2027 tuition list says science master's fees will be announced after approval."
+"foot": "The 2027 CS application guide states this fee; PKU's general 2027 tuition list still says science master's fees will be announced after approval."
 },
 "notes": [
 "PKU has one English-taught master's in our fields; its data science and big-data master's are taught in Chinese.",
@@ -5486,7 +5482,7 @@
 ],
 [
 "MSc Information Engineering (Heilbronn)",
-"Not stated on the course page"
+"Not on its TUM page; TUM master's tuition is €4,000 or €6,000 a semester (€4,600 or €6,800 from winter 2027/28)"
 ],
 [
 "Semester fee (student union)",
@@ -6987,7 +6983,7 @@
 "notes": [
 "Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
 "The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
-"Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page still shows last year's national-platform window (17 Feb-16 Mar 2026).",
+"Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks."
 ],
 "pages": [
@@ -8886,6 +8882,10 @@
 [
 "Example: a 30-credit MS",
 "About $84,660 in tuition"
+],
+[
+"Application fee",
+"$85 (non-refundable)"
 ]
 ],
 "links": [
@@ -10395,7 +10395,8 @@
 "Korea University's single international round for both Spring 2027 and Fall 2027 entry ran 1-10 Sep 2026, so it has closed; if the pattern holds, the next round will be around September 2027 (for 2028 entry).",
 "Evaluation is 100% documents for international applicants, with an interview at the department's discretion.",
 "Language: TOPIK 3, or TOEFL iBT 71 / IELTS 5.5 / New TEPS 326. India is on Korea University's list of countries exempt from the English test, but KU Scholarship applicants must still send a score.",
-"SK Global Scholarship (Indian citizens eligible, AI/IT track incl. CSE and AI): entrance fee, full tuition for 4 semesters, KRW 1.5M a month living allowance, airfare and insurance; up to 10 AI/IT places per cohort. No application fee; dates are in its application guide.",
+"SK Global Scholarship (Indian citizens eligible, AI/IT track incl. CSE and AI): entrance fee, full tuition for 4 semesters, KRW 1.5M a month living allowance, airfare and insurance; up to 10 AI/IT places per cohort. No application fee.",
+"SK has its own spring round for Fall entry: the Fall 2026 guide set online applications for 3-31 Mar 2026, recommendation letters by 15 Apr (emailed by the recommender) and results on 4 Jun. Expect about March 2027 for Fall 2027; the 2027 guide isn't posted yet (download the current guide from the SK page). SK applicants need TOEFL 71, IELTS 5.5, CEFR B2, TEPS 326 or TOPIK 3 unless their bachelor's was taught in English.",
 "Left out: AI Cyber Security and other professional graduate schools."
 ],
 "pages": [
@@ -10517,6 +10518,10 @@
 [
 "Graduate tuition per semester, EECS",
 "TWD 60,720 (about US$2,024)"
+],
+[
+"Application fee (per department)",
+"TWD 2,000 or US$80; TWD 1,500 or US$60 from the third application"
 ]
 ],
 "links": [
@@ -10943,6 +10948,10 @@
 [
 "SCS application fee",
 "$100 per programme ($80 before the early deadline)"
+],
+[
+"ECE and INI application fee",
+"$75 each (INI waives it if you attend one of its info sessions)"
 ]
 ],
 "links": [
@@ -10953,6 +10962,10 @@
 {
 "t": "Engineering Graduate Tuition 2026-27",
 "u": "https://www.cmu.edu/sfs/tuition/graduate/cit.html"
+},
+{
+"t": "ECE Graduate FAQ (fee)",
+"u": "https://www.ece.cmu.edu/admissions/graduate-faq.html"
 }
 ],
 "foot": "CMU says actual rates can vary by programme; master's programmes generally offer no financial aid."
@@ -11455,7 +11468,7 @@
 "fees": {
 "cols": [
 "Expense",
-"Where to find it"
+"Amount"
 ],
 "rows": [
 [
@@ -11469,6 +11482,10 @@
 [
 "GSAS master's length",
 "32-44 points depending on programme"
+],
+[
+"Application fee",
+"GSAS (Courant) $115; Data Science $130; Tandon $90"
 ]
 ],
 "links": [
@@ -11479,9 +11496,21 @@
 {
 "t": "GSAS Tuition & Fees",
 "u": "https://gsas.nyu.edu/admissions/financial-aid/tuition-fees.html"
+},
+{
+"t": "2026-27 Tuition & Fees, all schools (PDF)",
+"u": "https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf"
+},
+{
+"t": "GSAS Application Fees",
+"u": "https://gsas.nyu.edu/admissions/arc.html"
+},
+{
+"t": "Tandon Admissions Requirements (fee)",
+"u": "https://engineering.nyu.edu/admissions/graduate/apply/admissions-requirements"
 }
 ],
-"foot": "From NYU's official tuition look-up tool. The Center for Data Science isn't listed separately there; check its rate in the tool once admitted."
+"foot": "From NYU's official tuition look-up tool. The Center for Data Science isn't listed separately there. NYU's 2026-27 Tuition & Fees PDF (every school's rates, linked above) couldn't be downloaded automatically; open it from the link to check the CDS rate."
 },
 "notes": [
 "Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
