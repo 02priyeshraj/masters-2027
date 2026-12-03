@@ -2483,7 +2483,7 @@
 [
 "Tuition, whole course (with GST)",
 "S$69,215",
-"See course page",
+"S$58,860",
 "S$58,860",
 "S$59,241.50 - 60,713",
 "S$59,350.50 - 61,585",
@@ -2492,19 +2492,19 @@
 [
 "Acceptance fee",
 "S$6,921.50",
-"See course page",
+"S$10,900 (regular round)",
 "S$6,540",
 "S$5,450",
 "S$5,450",
-"-"
+"S$5,450"
 ],
 [
 "Application fee",
 "S$109",
 "S$100",
 "S$163.50",
-"-",
-"-",
+"S$50 + GST",
+"S$50 + GST",
 "S$109"
 ]
 ],
@@ -2512,9 +2512,13 @@
 {
 "t": "MComp Fees",
 "u": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+},
+{
+"t": "DSML Fees AY2027, International (PDF)",
+"u": "https://www.math.nus.edu.sg/wp-content/uploads/sites/4/2026/05/MDSML-AY2027-International-Students.pdf"
 }
 ],
-"foot": "Acceptance fees count toward tuition. MTech fees are a range because they depend on the graduate certificates chosen. DSML's fee sheet would not open; its course page links to it."
+"foot": "Acceptance fees count toward tuition. MTech fees are a range because they depend on the graduate certificates chosen. DSML's early-round admits paid the acceptance fee in two S$5,450 parts."
 },
 "notes": [
 "NUS's main intake is August 2027. MComp, DSML and AI & Innovation close 31 Jan 2027; MSc Computer Engineering 28 Feb 2027; the NUS-ISS MTechs 1 Apr 2027.",
@@ -6983,6 +6987,7 @@
 "notes": [
 "Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
 "The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
+"Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page still shows last year's national-platform window (17 Feb-16 Mar 2026).",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks."
 ],
 "pages": [
@@ -7772,6 +7777,7 @@
 },
 "notes": [
 "First deadline 9 Mar 2027; after that King's keeps accepting applications until places fill, with a final international deadline of 25 Jul 2027. Apply by March to be safe.",
+"India (for these high-2:1 courses): 67% or 8.3/10 from a university King's considers prestigious, otherwise 70% or 8.5/10.",
 "English: Band B, i.e. IELTS 7.0 with 6.5 in each skill (or TOEFL 100 with 25 writing, 23 others).",
 "Left out: Robotics (Department of Engineering), AI for Science, AI for Health, Health Data Science, Urban Informatics, Computational Finance, Financial Mathematics with Data Science, Statistics and Complex Systems & Data Modelling."
 ],
@@ -9738,10 +9744,19 @@
 },
 "notes": [
 "Both MS programmes close on 15 Dec 2026, so this is one of the most urgent deadlines in this batch.",
-"Apply through UCLA's graduate application; see the international applicants page for degree and English requirements.",
+"English: TOEFL iBT 87 (4.5 on the scale used from 21 Jan 2026) or IELTS Academic 7.0; exempt only if your degree is from a country where English is the sole language of instruction. Admits below TOEFL 100 (5.0) / IELTS 7.5 must take UCLA's ESL placement exam on arrival.",
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine."
 ],
 "pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "English Requirements",
+"u": "https://grad.ucla.edu/admissions/english-requirements/"
+}
+]
+},
 {
 "cat": "Apply",
 "items": [
@@ -10016,7 +10031,7 @@
 "u": "https://cse.engin.umich.edu/academics/graduate/admissions/apply/"
 }
 ],
-"note": "Fall entry only; apply through Rackham Graduate School. Offers go out from January through April."
+"note": "Fall entry only; apply through Rackham Graduate School. GRE is not considered. Needs 3 recommendation letters, a statement of purpose (max 3 pages) and a personal statement (max 500 words). Offers go out from January through April."
 },
 {
 "id": "um-ece",
@@ -10034,7 +10049,7 @@
 "u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/"
 }
 ],
-"note": "Includes computer engineering areas; same 15 Jan College of Engineering deadline."
+"note": "Includes computer engineering areas. Statement of purpose 1-3 pages plus a 1-page personal statement. (A Winter 2027 MS round closed 15 Sep 2026.)"
 },
 {
 "id": "um-ds",
@@ -10079,25 +10094,37 @@
 ],
 "fees": {
 "cols": [
-"Expense",
-"Where to find it"
+"Programme (non-resident, 2026-27)",
+"Tuition per full-time term (9+ credits)"
 ],
 "rows": [
 [
-"Tuition (non-resident, per term)",
-"Set by school and credit load; use the Registrar's tuition search for 2026-27"
+"CSE MS, ECE MS (College of Engineering, Rackham rate)",
+"$33,467"
+],
+[
+"Master of Science in Information (School of Information)",
+"$32,139"
+],
+[
+"MS Data Science (LSA, Rackham rate)",
+"$31,555"
+],
+[
+"Mandatory fees (every term)",
+"$246.89"
 ]
 ],
 "links": [
 {
-"t": "Tuition & Fees Search (Registrar)",
-"u": "https://ro.umich.edu/tuition-residency/tuition-fees"
+"t": "Tuition & Fees Search, Engineering Graduate 2026-27 (Registrar)",
+"u": "https://ro.umich.edu/tuition-residency/tuition-fees?year=147&school=93&term_type=75&level=84"
 }
 ],
-"foot": "Michigan publishes rates by school, residency and credit hours rather than per programme."
+"foot": "From the Registrar's official tuition search; a master's is usually 3-4 terms."
 },
 "notes": [
-"All four close on 15 Jan 2027 for Fall 2027. Michigan's CSE and ECE pages show a bot-verification screen to automated tools; the deadline here comes from Michigan Engineering's official deadlines page.",
+"All four close on 15 Jan 2027 for Fall 2027 (confirmed on the CSE and ECE pages and Michigan Engineering's deadlines page).",
 "Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science."
 ],
@@ -10316,7 +10343,7 @@
 "u": "https://graduate2.korea.ac.kr/department/major.html"
 }
 ],
-"note": "College of Informatics. Document review counts 100%; the department may add an oral interview."
+"note": "College of Informatics; majors include Artificial Intelligence Applications, Software and Computer Security. Document review counts 100%; the department may add an oral interview."
 },
 {
 "id": "ku-ai",
@@ -10367,6 +10394,8 @@
 "notes": [
 "Korea University's single international round for both Spring 2027 and Fall 2027 entry ran 1-10 Sep 2026, so it has closed; if the pattern holds, the next round will be around September 2027 (for 2028 entry).",
 "Evaluation is 100% documents for international applicants, with an interview at the department's discretion.",
+"Language: TOPIK 3, or TOEFL iBT 71 / IELTS 5.5 / New TEPS 326. India is on Korea University's list of countries exempt from the English test, but KU Scholarship applicants must still send a score.",
+"SK Global Scholarship (Indian citizens eligible, AI/IT track incl. CSE and AI): entrance fee, full tuition for 4 semesters, KRW 1.5M a month living allowance, airfare and insurance; up to 10 AI/IT places per cohort. No application fee; dates are in its application guide.",
 "Left out: AI Cyber Security and other professional graduate schools."
 ],
 "pages": [
@@ -10376,6 +10405,24 @@
 {
 "t": "Admission Schedule (Graduate School)",
 "u": "https://graduate2.korea.ac.kr/admission/schedule.html"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Eligibility & Language (incl. exempt countries)",
+"u": "https://graduate2.korea.ac.kr/admission/eligibility.html"
+}
+]
+},
+{
+"cat": "Fees",
+"items": [
+{
+"t": "SK Global Scholarship",
+"u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
 }
 ]
 }
@@ -10413,7 +10460,7 @@
 "u": "https://www.csie.ntu.edu.tw/"
 }
 ],
-"note": "About 150 master's students admitted a year (all routes). NTU's pages don't confirm the master's is English-taught; check the department's requirements in the application system."
+"note": "NTU's 2027 brochure marks the master's route for international students as English-taught. About 150 master's students are admitted a year across all routes."
 },
 {
 "id": "ntutw-ginm",
@@ -10435,7 +10482,7 @@
 "u": "https://www.inm.ntu.edu.tw/main.php?lang=en"
 }
 ],
-"note": "Graduate Institute of Networking & Multimedia (College of EECS). Its website opens in Chinese, and I could not confirm the language of instruction on an official page; check in NTU's application system."
+"note": "Graduate Institute of Networking & Multimedia (College of EECS). NTU's 2027 brochure marks the master's route for international students as English-taught; the institute's website opens in Chinese."
 },
 {
 "id": "ntutw-ds",
@@ -10457,7 +10504,8 @@
 "u": "https://ds.ntu.edu.tw/"
 }
 ],
-"note": "College of EECS. Check the language of instruction with the programme."
+"note": "College of EECS. NTU's 2027 brochure marks this master's as Chinese-taught (Chinese-taught programmes ask for at least CEFR A2 Chinese).",
+"tag": "Chinese-taught"
 }
 ],
 "fees": {
@@ -10485,6 +10533,15 @@
 "Left out: TIGP AI of Things (PhD only) and electrical engineering institutes."
 ],
 "pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Study at NTU 2027 (programme languages, PDF)",
+"u": "https://admissions.ntu.edu.tw/wp-content/uploads/Study-at-NTU_2027-Entry_0820.pdf"
+}
+]
+},
 {
 "cat": "Apply",
 "items": [
@@ -10532,7 +10589,7 @@
 "u": "https://www.csd.cmu.edu/education/master/index.html"
 }
 ],
-"note": "School of Computer Science (SCS). The Applied Study option includes a required internship."
+"note": "School of Computer Science (SCS). 3-4 semesters; the Applied Study option includes a required internship. 2025: 154 admitted of 1,289 applicants (12%); GRE Quant 25-75th 168-170; median salary $145,000."
 },
 {
 "id": "cmu-msml",
@@ -10554,7 +10611,7 @@
 "u": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters"
 }
 ],
-"note": "Machine Learning Department; an Applied Study option with a required internship exists."
+"note": "Machine Learning Department; 3 semesters, Applied Study option with a required internship. 2025: 185 of 1,122 admitted (16%); GRE Quant 168-170; median salary $165,000."
 },
 {
 "id": "cmu-mcds",
@@ -10576,7 +10633,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/mcds.html"
 }
 ],
-"note": "Language Technologies Institute; required internship."
+"note": "Language Technologies Institute; 3-4 semesters with a required internship. 2025: 145 of 481 admitted (30%); GRE Quant 168-170; median salary $149,250."
 },
 {
 "id": "cmu-msaii",
@@ -10598,7 +10655,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/msaii.html"
 }
 ],
-"note": "LTI; required internship."
+"note": "LTI; 4 semesters with a required internship. 2025: 58 of 526 admitted (11%); GRE Quant 165-170; median salary $149,000."
 },
 {
 "id": "cmu-miis",
@@ -10620,7 +10677,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/miis.html"
 }
 ],
-"note": "LTI; required internship."
+"note": "LTI; 3-4 semesters with a required internship. 2025: 61 of 264 admitted (23%); GRE Quant 168-170; median salary $154,000."
 },
 {
 "id": "cmu-mlt",
@@ -10642,7 +10699,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/mlt.html"
 }
 ],
-"note": "LTI's research master's in NLP and language technologies."
+"note": "LTI's research master's in NLP and language technologies; 4 semesters. CMU's table lists 183 applicants for 2025 with very few admitted."
 },
 {
 "id": "cmu-mscv",
@@ -10664,7 +10721,7 @@
 "u": "http://www.ri.cmu.edu/MSCV"
 }
 ],
-"note": "Robotics Institute (part of SCS); required internship."
+"note": "Robotics Institute (part of SCS); 3 semesters with a required internship. 2025: 103 of 199 admitted (52%); GRE Quant 167-170; median salary $153,500."
 },
 {
 "id": "cmu-msr",
@@ -10686,7 +10743,7 @@
 "u": "https://www.ri.cmu.edu/ri_static_content.html?menu_id=322"
 }
 ],
-"note": "Robotics Institute (part of SCS); research master's."
+"note": "Robotics Institute (part of SCS); research master's, 4 semesters. 2025: 155 of 396 admitted (39%); GRE Quant 167-170; median salary $133,500."
 },
 {
 "id": "cmu-mrsd",
@@ -10708,7 +10765,7 @@
 "u": "https://mrsd.ri.cmu.edu/"
 }
 ],
-"note": "Robotics Institute professional master's; required internship."
+"note": "Robotics Institute professional master's; 4 semesters with a required internship. 2025: 101 of 182 admitted (55%); GRE Quant 166-170; median salary $150,000."
 },
 {
 "id": "cmu-mse",
@@ -10730,7 +10787,7 @@
 "u": "https://mse.isri.cmu.edu/applicants/mse-as/index.html"
 }
 ],
-"note": "Software and Societal Systems Department. No early (discounted-fee) deadline for MSE; Applied Study has a required internship."
+"note": "Software and Societal Systems Department; 4 semesters. No early (discounted-fee) deadline for MSE. 2025: 56 of 93 admitted (60%); GRE Quant 167-170; median salary $140,000."
 },
 {
 "id": "cmu-privacy",
@@ -10752,7 +10809,7 @@
 "u": "https://privacy.cs.cmu.edu/masters/index.html"
 }
 ],
-"note": "SCS; Applied Study option has a required internship."
+"note": "S3D; 3 semesters, Applied Study option has a required internship. 2025: 18 of 29 admitted (62%); GRE Quant 169-170."
 },
 {
 "id": "cmu-mhci",
@@ -10770,7 +10827,7 @@
 "u": "https://www.hcii.cmu.edu/academics/mhci"
 }
 ],
-"note": "HCI Institute; its own application and a single 15 Jan deadline."
+"note": "HCI Institute; its own application and a single 15 Jan deadline. 3 semesters. 2025: 112 of 501 admitted (22%); GRE Quant 167-170; median salary $125,000."
 },
 {
 "id": "cmu-msece",
@@ -10907,6 +10964,15 @@
 "Left out: Product Management (business school), Learning Engineering, Automated Science, Computational Biology, the online MSE, MS Mobile & IoT (bicoastal) and Heinz College IS-management degrees."
 ],
 "pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "SCS Master's Comparison Data (admits, GRE, salaries)",
+"u": "https://www.cs.cmu.edu/education/masters/programs-comparison"
+}
+]
+},
 {
 "cat": "Apply",
 "items": [
@@ -11393,8 +11459,12 @@
 ],
 "rows": [
 [
-"Tuition (charged per credit/point)",
-"NYU Bursar's 2026-27 tuition schedule"
+"Courant / GSAS tuition (Fall 2026)",
+"$2,426 per credit; 12 credits = $29,112 + $1,475 fees a semester"
+],
+[
+"Tandon tuition (Fall 2026)",
+"$2,626 per credit; 12 credits = $31,512 a semester"
 ],
 [
 "GSAS master's length",
@@ -11403,7 +11473,7 @@
 ],
 "links": [
 {
-"t": "Tuition & Fees (NYU Bursar)",
+"t": "Tuition Look-up (NYU Bursar)",
 "u": "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html"
 },
 {
@@ -11411,7 +11481,7 @@
 "u": "https://gsas.nyu.edu/admissions/financial-aid/tuition-fees.html"
 }
 ],
-"foot": "NYU charges per credit and differs by school (Courant/GSAS vs Tandon)."
+"foot": "From NYU's official tuition look-up tool. The Center for Data Science isn't listed separately there; check its rate in the tool once admitted."
 },
 "notes": [
 "Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
@@ -11704,6 +11774,28 @@
 }
 ],
 "note": "2 years (120 EC)."
+},
+{
+"id": "uva-cs",
+"name": "MSc Computer Science (joint degree VU/UvA)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Non-EU deadline (apply via VU)",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Admissions (VU Amsterdam)",
+"u": "https://vu.nl/en/education/master/computer-science-joint-degree-vu-uva/admissions"
+},
+{
+"t": "Programme (UvA)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/computer-science"
+}
+],
+"note": "Joint degree; you apply through VU Amsterdam (Studielink), with a EUR 100 application fee. UvA lists specialisations such as Big Data Engineering, Computer Systems & Infrastructure and Foundations of Computing & Concurrency."
 }
 ],
 "fees": {
@@ -11723,6 +11815,10 @@
 [
 "Computational Science (joint)",
 "€26,000"
+],
+[
+"Computer Science (joint VU/UvA)",
+"€24,970"
 ]
 ],
 "links": [
@@ -11734,9 +11830,9 @@
 "foot": "Open the 'Faculty of Science' section on the fee page for these rates."
 },
 "notes": [
-"Non-EU/EEA deadline for all six: 31 Jan 2027 (23:59 CET). Applying for a UvA scholarship means an earlier deadline.",
+"Non-EU/EEA deadline for the six UvA-run programmes: 31 Jan 2027 (23:59 CET); the joint Computer Science master's follows VU's 1 Apr 2027 deadline (VU advised 1 Dec 2026 to be considered for its scholarships). Applying for a UvA scholarship means an earlier deadline.",
 "UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
-"Left out: MSc Computer Science (joint degree; you apply through VU Amsterdam), Logic, Business IT, Behavioural/Cultural data programmes and the business-school data science master's."
+"Left out: Logic, Business IT, Behavioural/Cultural data programmes and the business-school data science master's."
 ],
 "pages": [
 {
