@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-04",
-"batch": "QS 2027 ranks 1-80",
+"batch": "QS 2027 ranks 1-90",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -15099,6 +15099,1315 @@
 {
 "t": "Glasgow for Students from India",
 "u": "https://www.gla.ac.uk/international/country/india/"
+}
+]
+}
+]
+},
+{
+"id": "ucsd",
+"name": "University of California, San Diego (UCSD)",
+"short": "UCSD",
+"city": "San Diego, CA",
+"country": "USA",
+"rank": {
+"overall": "81",
+"dsai": "33",
+"cs": "42"
+},
+"courses": [
+{
+"id": "ucsd-cse",
+"name": "MS Computer Science / MS Computer Engineering (CSE)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2026-12-16"
+}
+],
+"links": [
+{
+"t": "CSE Graduate Admissions",
+"u": "https://cse.ucsd.edu/graduate/admissions"
+}
+],
+"note": "Fall 2027 application closes 16 Dec 2026, 11:59 pm PST. GRE not required. You may apply to the MS or the PhD, not both."
+},
+{
+"id": "ucsd-ece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "MS application deadline",
+"d": "2027-01-06"
+}
+],
+"links": [
+{
+"t": "ECE Graduate Admissions",
+"u": "https://www.ece.ucsd.edu/graduate/graduate-admissions"
+}
+],
+"note": "Closes 6 Jan 2027, 11:59 pm California time; GRE not required. Pick from 13 disciplines (computer engineering among them)."
+},
+{
+"id": "ucsd-hdsi",
+"name": "MS Data Science (Halıcıoğlu Data Science Institute, in person)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application closes (tentative)",
+"d": "2026-12-02"
+}
+],
+"links": [
+{
+"t": "MS & PhD Admissions (HDSI)",
+"u": "https://datascience.ucsd.edu/graduate/graduate-admissions/"
+}
+],
+"note": "HDSI listed a tentative 2 Dec 2026 close for Fall 2027, which has passed. Statement of purpose, CV and three letters; no GRE. Choose 'Master of Science, Data Science' (not the online MDS)."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, nonresident graduate)",
+"Per year"
+],
+"rows": [
+[
+"Tuition + Student Services Fee",
+"$15,066"
+],
+[
+"Nonresident Supplemental Tuition",
+"$15,102"
+],
+[
+"Mandatory health insurance + mental-health fee",
+"$6,776"
+],
+[
+"Total",
+"$38,087"
+]
+],
+"links": [
+{
+"t": "Graduate Registration Fees 2026-27",
+"u": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+}
+],
+"foot": "Charged per quarter (about $12,660-12,770). 2027-28 rates not published yet."
+},
+"notes": [
+"Left out: the online Master of Data Science (MDS) and the part-time MAS in Data Science & Engineering."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in summer",
+"u": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "HDSI Online Master of Data Science (not the MS)",
+"u": "https://mds.ucsd.edu/admissions/index.html"
+}
+]
+}
+]
+},
+{
+"id": "kth",
+"name": "KTH Royal Institute of Technology",
+"short": "KTH",
+"city": "Stockholm",
+"country": "Sweden",
+"rank": {
+"overall": "=82",
+"dsai": "51-100",
+"cs": "61"
+},
+"courses": [
+{
+"id": "kth-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/computer-science"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/computer-science/entry-requirements-computer-science-1.419975"
+}
+],
+"note": "Needs maths in four subjects (28.5 ECTS: calculus, linear algebra, probability & statistics, discrete maths) plus computer science courses."
+},
+{
+"id": "kth-ml",
+"name": "MSc Machine Learning",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/machine-learning"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/machine-learning/entry-requirements-machine-learning-1.48539"
+}
+],
+"note": "Maths and CS equal to KTH's algebra & geometry, single- and multi-variable calculus, probability & statistics, programming, and algorithms & data structures."
+},
+{
+"id": "kth-cyber",
+"name": "MSc Cybersecurity",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/cybersecurity"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/cybersecurity/entry-requirements-cybersecurity-1.1076016"
+}
+],
+"note": "Bachelor's in CS, networking, software engineering or applied maths, with calculus, linear algebra, statistics and discrete structures."
+},
+{
+"id": "kth-scs",
+"name": "MSc Scalable Computing Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/scalable-computing-systems"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/scalable-computing-systems/entry-requirements-for-scalable-computing-systems-1.1476288"
+}
+],
+"note": "At least 30 credits of computer engineering/CS/IT/EE or applied maths, basic maths and programming."
+},
+{
+"id": "kth-emb",
+"name": "MSc Embedded Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/embedded-systems"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/embedded-systems/entry-requirements-embedded-systems-1.70529"
+}
+],
+"note": "Bachelor's in EE, computer engineering, CS or ICT with 30 ECTS of maths."
+},
+{
+"id": "kth-ict",
+"name": "MSc ICT Innovation",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/ict-innovation"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/ict-innovation/entry-requirements-ict-innovation-kth-1.609479"
+}
+],
+"note": "Needs at least 60 ECTS of CS plus basic electronics, control theory and computer systems/architecture."
+},
+{
+"id": "kth-imt",
+"name": "MSc Interactive Media Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Documents & fee due",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/interactive-media-technology"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/interactive-media-technology/entry-requirements-interactive-media-technology-1.593764"
+}
+],
+"note": "HCI and media technology; needs basic programming among other courses."
+},
+{
+"id": "kth-csse",
+"name": "MSc Computer Simulations for Science and Engineering (joint)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.kth.se/en/studies/master/computer-simulations-for-science-and-engineering"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kth.se/en/studies/master/computer-simulations-for-science-and-engineering/entry-requirements-computer-simulations-science-engineering-1.61438"
+}
+],
+"note": "Joint programme (KTH says some joint programmes have a later deadline; check). About 45 ECTS of maths and programming incl. PDEs, numerical methods and statistics."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU/EEA)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, whole 2-year programme (all eight)",
+"SEK 385,000"
+],
+[
+"Application fee",
+"SEK 900"
+],
+[
+"KTH Scholarship / KTH India Scholarship",
+"Full tuition for 1-2 years"
+]
+],
+"links": [
+{
+"t": "Fees & Scholarships (Computer Science example)",
+"u": "https://www.kth.se/en/studies/master/computer-science/fees-communication-systems-1.909945"
+},
+{
+"t": "KTH India Scholarship",
+"u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-india-scholarship-1.422144"
+}
+],
+"foot": "Each programme's fees page lists the same SEK 385,000 total."
+},
+"notes": [
+"Apply on universityadmissions.se between 16 Oct 2026 and 15 Jan 2027; documents and the SEK 900 fee by 1 Feb 2027.",
+"KTH India Scholarship (Indian citizens with an Indian bachelor's) and the general KTH Scholarship: full tuition; apply 1 Dec 2026-15 Jan 2027, results 1 Apr 2027. The KTH programme must be your first priority and the application fee paid.",
+"Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply for Master's Studies",
+"u": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487"
+},
+{
+"t": "KTH Scholarship",
+"u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+}
+]
+}
+]
+},
+{
+"id": "sheffield",
+"name": "The University of Sheffield",
+"short": "Sheffield",
+"city": "Sheffield",
+"country": "UK",
+"rank": {
+"overall": "=82",
+"dsai": "101-200",
+"cs": "=169"
+},
+"courses": [
+{
+"id": "shef-acs",
+"name": "MSc Advanced Computer Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page (2027)",
+"u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-computer-science-msc"
+}
+],
+"note": "2:1 in a relevant subject (CS, AI, computer engineering, data science, cyber, IS, EE and similar)."
+},
+{
+"id": "shef-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page (2027)",
+"u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc"
+}
+],
+"note": "2:1 in any subject with at least one maths and one programming module."
+},
+{
+"id": "shef-cyai",
+"name": "MSc Cybersecurity and Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page (2027)",
+"u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/cybersecurity-and-artificial-intelligence-msc"
+}
+],
+"note": "2:1 in computer applications, CS, cybersecurity or software engineering."
+},
+{
+"id": "shef-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page (2027)",
+"u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+}
+],
+"note": "2:1 in any subject."
+}
+],
+"fees": {
+"cols": [
+"Course (overseas, 2027-28)",
+"Tuition"
+],
+"rows": [
+[
+"MSc Advanced Computer Science",
+"£34,550"
+],
+[
+"MSc AI / Cybersecurity & AI / Data Science",
+"£36,055 each"
+],
+[
+"International Postgraduate Scholarship (India eligible)",
+"£7,000 off, automatic"
+],
+[
+"Application fee",
+"None"
+]
+],
+"links": [
+{
+"t": "International Postgraduate Scholarship 2027",
+"u": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+},
+{
+"t": "Applying for Taught Postgraduate (no fee)",
+"u": "https://sheffield.ac.uk/international/applying/postgraduate-taught"
+}
+],
+"foot": "Fees are on each course page; Sheffield fixes the fee for the length of the course."
+},
+"notes": [
+"The £7,000 scholarship is automatic for offer holders from India starting in September 2027, if you accept your offer before 4 pm UK time on 6 Jul 2027.",
+"English: IELTS 6.5 with 6.0 in each component. All four are one-year full-time courses.",
+"Left out: MSc Computer Science (conversion course for non-computing graduates)."
+],
+"recheck": [
+{
+"w": "International application deadline for September 2027",
+"x": "Not shown on the course pages",
+"u": "https://sheffield.ac.uk/international/applying/postgraduate-taught"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "CS Postgraduate Taught Courses",
+"u": "https://sheffield.ac.uk/cs/postgraduate/taught/courses"
+}
+]
+}
+]
+},
+{
+"id": "uba",
+"name": "Universidad de Buenos Aires (UBA)",
+"short": "UBA",
+"city": "Buenos Aires",
+"country": "Argentina",
+"rank": {
+"overall": "84",
+"dsai": "Not ranked",
+"cs": "201-250"
+},
+"courses": [
+{
+"id": "uba-dm",
+"name": "Maestría en Data Mining (Specialisation + Master's, Exact Sciences)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Programme Site",
+"u": "https://datamininguba.com.ar/datamining/academico/"
+}
+],
+"note": "Taught in Spanish. Entry is through levelling courses (algorithms, statistics, databases). Registration for the 2027 cycle closed in August 2026; documents include your passport, a degree legalised by UBA and transcripts.",
+"tag": "Spanish-taught"
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 intake, first-time applicants)",
+"Amount"
+],
+"rows": [
+[
+"Enrolment (matrícula)",
+"ARS 91,250"
+],
+[
+"Three levelling courses",
+"ARS 127,750 each"
+],
+[
+"Total for the entry stage",
+"ARS 474,500 (one payment or two)"
+]
+],
+"links": [
+{
+"t": "Aranceles (Fees)",
+"u": "https://datamininguba.com.ar/datamining/aranceles/"
+}
+],
+"foot": "These cover enrolment and levelling courses; programme fees after admission are separate."
+},
+"notes": [
+"UBA's computing master's are taught in Spanish and aimed mainly at local graduates. The programme site redirects from datamining.dc.uba.ar.",
+"Left out: the AI master's (MIA) and AI specialisation (CEIA), which are taught fully online, plus business-school data programmes."
+],
+"recheck": [
+{
+"w": "Next intake (2028 cycle) registration dates",
+"x": "2027 cycle closed in August 2026",
+"u": "https://datamininguba.com.ar/datamining/academico/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Maestría en Data Mining (home)",
+"u": "https://datamininguba.com.ar/datamining/"
+}
+]
+}
+]
+},
+{
+"id": "durham",
+"name": "Durham University",
+"short": "Durham",
+"city": "Durham",
+"country": "UK",
+"rank": {
+"overall": "85",
+"dsai": "Not ranked",
+"cs": "201-250"
+},
+"courses": [
+{
+"id": "dur-acs",
+"name": "MSc Advanced Computer Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.durham.ac.uk/study/courses/advanced-computer-science-g5t609/"
+}
+],
+"note": "2:1 in CS, joint honours with CS, or a related degree with a strong CS component."
+},
+{
+"id": "dur-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.durham.ac.uk/study/courses/artificial-intelligence-g6t109/"
+}
+],
+"note": "Same 2:1 CS requirement."
+},
+{
+"id": "dur-aircv",
+"name": "MSc Artificial Intelligence for Robotics and Computer Vision",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.durham.ac.uk/study/courses/artificial-intelligence-for-robotics-and-computer-vision-g6t409/"
+}
+],
+"note": "2:1 in a quantitative/computational field (ideally CS or EE) with strong programming."
+},
+{
+"id": "dur-aiip",
+"name": "MSc Artificial Intelligence Infrastructure Platforms",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.durham.ac.uk/study/courses/artificial-intelligence-infrastructure-platforms-g6t709/"
+}
+],
+"note": "2:1 with a substantial computer science component."
+}
+],
+"fees": {
+"cols": [
+"Expense (Sep 2027 entry)",
+"Amount"
+],
+"rows": [
+[
+"Tuition, all four MSc (international)",
+"£35,000"
+],
+[
+"Inspiring Excellence Scholarship",
+"£5,000 or £10,000 off"
+],
+[
+"GREAT Scholarship (India, 1 award)",
+"£15,000 off"
+]
+],
+"links": [
+{
+"t": "Inspiring Excellence PG Scholarship",
+"u": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+},
+{
+"t": "GREAT Scholarships 2027",
+"u": "https://www.durham.ac.uk/study/scholarships/international/great-scholarships/"
+}
+],
+"foot": "Fees are on each course page and rise with inflation each year."
+},
+"notes": [
+"Inspiring Excellence Scholarship (self-funded internationals, 1-year MSc): rounds close 7 Dec 2026, 15 Mar 2027 and 1 May 2027 (23:59 GMT); results 18 Dec, 29 Mar and 15 May.",
+"GREAT Scholarship for India: apply for an eligible course with all documents by midnight GMT on 7 Mar 2027 and hold an unconditional offer by 18 Apr 2027.",
+"The course pages don't give a closing date; Durham's admissions policy asks international applicants to apply at least 8 weeks before the start.",
+"Left out: Applied AI & Data Science (for any degree subject), the domain data-science MScs, Computational FinTech, Computational Astrophysics, Business Analytics and AI for Engineering."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Applied AI & Data Science (for any degree)",
+"u": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
+}
+]
+}
+]
+},
+{
+"id": "heidelberg",
+"name": "Heidelberg University",
+"short": "Heidelberg",
+"city": "Heidelberg",
+"country": "Germany",
+"rank": {
+"overall": "86",
+"dsai": "Not ranked",
+"cs": "201-250"
+},
+"courses": [
+{
+"id": "hd-dcs",
+"name": "MSc Data and Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Winter 2027/28 application closes",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master"
+}
+],
+"note": "Taught in English, 4 semesters, builds on a CS bachelor's; specialisations such as data analysis, distributed systems and information systems. Admission-restricted; winter window 1 Feb-15 Mar (summer: 1 Aug-15 Sep of the previous year)."
+},
+{
+"id": "hd-sc",
+"name": "MSc Scientific Computing (International Master)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Recommended for non-EU applicants",
+"d": "2027-06-15"
+},
+{
+"l": "Internal deadline (winter term)",
+"d": "2027-07-31"
+}
+],
+"links": [
+{
+"t": "How to Apply",
+"u": "https://mastersc.iwr.uni-heidelberg.de/application-admission/how-to-apply"
+}
+],
+"note": "Taught in English. Applications open 1 Apr; send lists of your maths and CS modules; English B2 or TOEFL iBT 90."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU)",
+"Amount"
+],
+"rows": [
+[
+"Tuition fee for international students",
+"€1,500 per semester"
+],
+[
+"Semester contribution (all students)",
+"€189.80 per semester"
+]
+],
+"links": [
+{
+"t": "Tuition Fees for International Students",
+"u": "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students"
+}
+],
+"foot": "The semester contribution is on the programme page."
+},
+"notes": [
+"Deadlines are on Heidelberg's master's deadlines table; the Data and Computer Science page itself only shows them inside the study-programme finder.",
+"Left out: Mathematics of Machine Learning and Data Science (a maths master's)."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Master's Application Deadlines (1st semester)",
+"u": "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-the-masters-degree-programmes"
+}
+]
+}
+]
+},
+{
+"id": "polimi",
+"name": "Politecnico di Milano",
+"short": "PoliMi",
+"city": "Milan",
+"country": "Italy",
+"rank": {
+"overall": "=87",
+"dsai": "32",
+"cs": "=58"
+},
+"courses": [
+{
+"id": "polimi-cse",
+"name": "MSc Computer Science and Engineering",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "2nd call closes (Sep 2027 intake)",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering"
+}
+],
+"note": "2 years in English at Milano Leonardo; areas include AI, big data, HCI, cybersecurity and advanced hardware. Needs a minimum grade average and an English certificate; extra courses may be assigned to fill gaps."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026/27, non-EU with a foreign degree)",
+"Amount"
+],
+"rows": [
+[
+"Full all-inclusive contribution",
+"€3,883.04 a year (€880.04 + €3,003)"
+],
+[
+"Regional tax + stamp duty",
+"€130-190 + €16"
+],
+[
+"Application fee",
+"€50 early bird (to 1 Dec) / €150 after"
+]
+],
+"links": [
+{
+"t": "Tuition Fees",
+"u": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees"
+}
+],
+"foot": "Non-EU students with a study permit and a foreign bachelor's pay the full contribution unless they win a scholarship."
+},
+"notes": [
+"Engineering master's for September 2027: the 1st call (1 Oct-1 Dec 2026) has passed; the 2nd call runs 12 Jan-25 Feb 2027 (11:59 pm CET), results by the end of May 2027. You can apply to at most two programmes, once per semester.",
+"Left out: EIT Digital double degree, Telecommunications Engineering, Mathematical Engineering and Music & Acoustic Engineering."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Deadlines (foreign qualification)",
+"u": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
+}
+]
+}
+]
+},
+{
+"id": "uts",
+"name": "University of Technology Sydney (UTS)",
+"short": "UTS",
+"city": "Sydney",
+"country": "Australia",
+"rank": {
+"overall": "=87",
+"dsai": "=45",
+"cs": "55"
+},
+"courses": [
+{
+"id": "uts-mai",
+"name": "Master of Artificial Intelligence",
+"deg": "MAI",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.uts.edu.au/courses/master-of-artificial-intelligence"
+}
+],
+"note": "4 sessions (2 years), February or July start. Bachelor's in IT, electrical/electronic engineering or maths with 75% of subjects passed."
+},
+{
+"id": "uts-cyber",
+"name": "Master of Cybersecurity",
+"deg": "MCyber",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.uts.edu.au/courses/master-of-cybersecurity"
+}
+],
+"note": "3 sessions; bachelor's in IT or electrical/electronic engineering with 75% of subjects passed."
+},
+{
+"id": "uts-mdsi",
+"name": "Master of Data Science and Innovation",
+"deg": "MDSI",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.uts.edu.au/courses/master-of-data-science-and-innovation"
+}
+],
+"note": "4 sessions; any bachelor's with GPA 4/7 (or a relevant discipline)."
+},
+{
+"id": "uts-ixd",
+"name": "Master of Interaction Design",
+"deg": "MIxD",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.uts.edu.au/courses/master-of-interaction-design"
+}
+],
+"note": "3 sessions; bachelor's with 75% of subjects passed."
+}
+],
+"fees": {
+"cols": [
+"Course (international, 2027)",
+"Per session (half-year)",
+"Sessions"
+],
+"rows": [
+[
+"Master of AI",
+"A$28,935",
+"4"
+],
+[
+"Master of Cybersecurity",
+"A$29,815",
+"3"
+],
+[
+"Master of Data Science and Innovation",
+"A$26,370",
+"4"
+],
+[
+"Master of Interaction Design",
+"A$28,935",
+"3"
+]
+],
+"links": [
+{
+"t": "2027 International Postgraduate Course Table (PDF)",
+"u": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
+},
+{
+"t": "International Student Fees",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/fees-costs/international-fees"
+}
+],
+"foot": "Fees are for 24 credit points per session and correct for 2027 only."
+},
+"notes": [
+"Intakes in February and July.",
+"Left out: Master of IT (open to any degree, conversion-style), Master of Engineering, Business Analytics and the Executive Data Science master's."
+],
+"recheck": [
+{
+"w": "Application closing dates for February and July 2027",
+"x": "Not shown in the course table",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/fees-costs/international-fees"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Study Artificial Intelligence at UTS",
+"u": "https://www.uts.edu.au/for-students/information-technology/artificial-intelligence"
+}
+]
+}
+]
+},
+{
+"id": "uppsala",
+"name": "Uppsala University",
+"short": "Uppsala",
+"city": "Uppsala",
+"country": "Sweden",
+"rank": {
+"overall": "=87",
+"dsai": "101-200",
+"cs": "201-250"
+},
+"courses": [
+{
+"id": "uu-cs",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uu.se/en/study/programme/masters-programme-computer-science"
+}
+],
+"note": "90 credits of CS (programming, algorithms, data structures, architecture, OS) and 30 credits of maths. Application code UU-M1160."
+},
+{
+"id": "uu-ds",
+"name": "MSc Data Science - Machine Learning and Statistics",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uu.se/en/study/programme/masters-programme-data-science-machine-learning-and-statistics"
+}
+],
+"note": "80 credits of CS + maths, incl. 10 credits of programming and maths with linear algebra, multivariable calculus and statistics."
+},
+{
+"id": "uu-emb",
+"name": "MSc Embedded Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uu.se/en/study/programme/masters-programme-embedded-systems"
+}
+],
+"note": "Main field engineering, maths or CS; 20 credits maths + 30 credits CS incl. programming and computer architecture."
+},
+{
+"id": "uu-hci",
+"name": "MSc Human-Computer Interaction",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uu.se/en/study/programme/masters-programme-human-computer-interaction"
+}
+],
+"note": "30 credits in IT-related subjects (or design, psychology or sociology)."
+}
+],
+"fees": {
+"cols": [
+"Programme (non-EU, autumn 2027)",
+"Total tuition"
+],
+"rows": [
+[
+"Computer Science / Data Science / Embedded Systems",
+"SEK 300,000 (first instalment SEK 75,000)"
+],
+[
+"Human-Computer Interaction",
+"SEK 276,000"
+],
+[
+"Application fee",
+"SEK 900"
+]
+],
+"links": [
+{
+"t": "Fees (Computer Science page)",
+"u": "https://www.uu.se/en/study/programme/masters-programme-computer-science"
+}
+],
+"foot": "Fees are on each programme page; the application fee is paid at University Admissions."
+},
+"notes": [
+"Apply on universityadmissions.se by 15 Jan 2027; English at Swedish 'English 6' level.",
+"Left out: the 5-year Computer & Information Engineering programme, Information Systems, Management/Communication/IT and Bioinformatics."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "University Admissions (apply)",
+"u": "https://www.universityadmissions.se/en/"
+}
+]
+}
+]
+},
+{
+"id": "nanjing",
+"name": "Nanjing University",
+"short": "Nanjing",
+"city": "Nanjing",
+"country": "China",
+"rank": {
+"overall": "=90",
+"dsai": "Not ranked",
+"cs": "=80"
+},
+"courses": [
+{
+"id": "nju-mct",
+"name": "Master of Computer Technology (English-taught, professional)",
+"deg": "MCT",
+"deadlines": [
+{
+"l": "Self-funded application window closes",
+"d": "2027-05-20"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20250126/i308471.html"
+}
+],
+"note": "2 years, main courses in English (at least 32 credits). TOEFL 85 (4.5 new scale), IELTS 6.0 or Duolingo 100; HSK 3 needed before graduation. Self-funded window is 1 Mar-20 May (the page gives no year); written test/interview in April-May."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"RMB 38,000 a year"
+],
+[
+"Insurance",
+"RMB 400 a semester"
+],
+[
+"Online application fee",
+"RMB 600"
+],
+[
+"Chinese Government Scholarship (Type B)",
+"Tuition waived, free dorm, RMB 3,000 a month"
+]
+],
+"links": [
+{
+"t": "2027 Chinese Government Scholarship (Type B)",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html"
+}
+],
+"foot": "Tuition and fees are on the programme page; full and partial scholarships are also available."
+},
+"notes": [
+"Chinese Government Scholarship (Type B) for 2027: apply 1 Nov 2026-20 Jan 2027 on NJU's international student system (choose 'CSC Scholarship Type B'); master's applicants must be 35 or younger.",
+"Left out: NJU's Chinese-taught master's."
+],
+"recheck": [
+{
+"w": "Confirm the 2027 self-funded window (page gives 1 Mar-20 May with no year)",
+"x": "Expected March-May 2027",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20250126/i308471.html"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "NJU Master's Programs (international)",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/MastersPrograms/index.html"
+}
+]
+}
+]
+},
+{
+"id": "copenhagen",
+"name": "University of Copenhagen",
+"short": "Copenhagen",
+"city": "Copenhagen",
+"country": "Denmark",
+"rank": {
+"overall": "=90",
+"dsai": "101-200",
+"cs": "=147"
+},
+"courses": [
+{
+"id": "ku-cs-dk",
+"name": "MSc Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Deadline for fee-paying applicants",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.ku.dk/studies/masters/computer-science"
+}
+],
+"note": "September start; eight study tracks (e.g. algorithms, ML) or your own combination. Portal opens 15 Nov."
+},
+{
+"id": "ku-itc",
+"name": "MSc IT and Cognition",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Deadline for fee-paying applicants",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.ku.dk/studies/masters/it-and-cognition"
+}
+],
+"note": "Language technology, cognition and AI; fee-paying deadline 15 Jan (portal opens 15 Nov)."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU)",
+"Amount"
+],
+"rows": [
+[
+"MSc Computer Science",
+"DKK 130,000 a year"
+],
+[
+"MSc IT and Cognition",
+"DKK 100,000 a year"
+],
+[
+"Application fee",
+"DKK 1,120 (about EUR 150)"
+]
+],
+"links": [
+{
+"t": "Application and Tuition Fees",
+"u": "https://www.ku.dk/studies/admission/application-and-tuition-fees"
+}
+],
+"foot": "Copenhagen estimates living costs at EUR 1,280-1,800 a month."
+},
+"notes": [
+"The Computer Science page warns that access to the application portal is currently restricted after a cyber-attack on the university; check before the 15 Jan deadline.",
+"Left out: Statistics, Social Data Science, Data Stewardship, Bioinformatics and the part-time CS master's."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Important Dates and Deadlines (MSc)",
+"u": "https://www.ku.dk/studies/masters/important-dates-and-deadlines-master-of-science-programmes"
 }
 ]
 }
