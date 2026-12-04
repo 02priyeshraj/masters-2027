@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-04",
-"batch": "QS 2027 ranks 1-90",
+"updated": "2026-12-05",
+"batch": "QS 2027 ranks 1-100",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -16408,6 +16408,1250 @@
 {
 "t": "Important Dates and Deadlines (MSc)",
 "u": "https://www.ku.dk/studies/masters/important-dates-and-deadlines-master-of-science-programmes"
+}
+]
+}
+]
+},
+{
+"id": "pennstate",
+"name": "Pennsylvania State University",
+"short": "Penn State",
+"city": "University Park, PA",
+"country": "USA",
+"rank": {
+"overall": "=92",
+"dsai": "101-200",
+"cs": "=95"
+},
+"courses": [
+{
+"id": "psu-cse",
+"name": "MS Computer Science & Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline (international)",
+"d": "2026-12-20"
+}
+],
+"links": [
+{
+"t": "EECS Graduate Deadlines",
+"u": "https://www.eecs.psu.edu/students/graduate/EECS-graduate-deadlines.aspx"
+},
+{
+"t": "How to Apply to CSE",
+"u": "https://www.eecs.psu.edu/students/graduate/eecs-how-to-apply-cse.aspx"
+}
+],
+"note": "Application and all documents by 20 Dec 2026. CV, statement of purpose, three letters; GRE optional for MS. TOEFL iBT 80 (speaking 19) or IELTS."
+},
+{
+"id": "psu-meng",
+"name": "MEng Computer Science & Engineering (one year)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Application deadline (deadlines page)",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "EECS Graduate Deadlines",
+"u": "https://www.eecs.psu.edu/students/graduate/EECS-graduate-deadlines.aspx"
+}
+],
+"note": "One-year professional master's. The deadlines page says 15 Feb, while the CSE how-to-apply page says 15 Mar; aim for 15 Feb. GRE optional."
+},
+{
+"id": "psu-inf",
+"name": "MS Informatics (College of IST)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "MS final deadline",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://ist.psu.edu/degree-programs/graduate/m-s-informatics"
+},
+{
+"t": "IST Admissions",
+"u": "https://ist.psu.edu/admissions"
+}
+],
+"note": "Applications open 15 Jun; 1 Mar is the final deadline for M.S. applicants (all materials incl. letters)."
+},
+{
+"id": "psu-cyber",
+"name": "MS Cybersecurity Analytics and Operations (College of IST, residential)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "MS final deadline",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://ist.psu.edu/degree-programs/graduate/m-s-cybersecurity-analytics-and-operations"
+}
+],
+"note": "Residential version."
+}
+],
+"fees": {
+"cols": [
+"Expense (Fall 2027, non-Pennsylvania resident)",
+"Amount"
+],
+"rows": [
+[
+"Graduate tuition, Business/Science/IST/EMS/Engineering",
+"$52,632 a year ($26,316 per semester)"
+],
+[
+"Per credit (part-time)",
+"$2,193"
+]
+],
+"links": [
+{
+"t": "Tuition Rates Effective Fall 2027 (University Park)",
+"u": "https://tuition.psu.edu/rates-effective-2027-fall-semester"
+}
+],
+"foot": "Penn State has already published its Fall 2027 rates."
+},
+"notes": [
+"Left out: World Campus online degrees, the Harrisburg campus CS master's and Electrical Engineering."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "IST Master of Science Application",
+"u": "https://ist.psu.edu/admissions/master-of-science"
+}
+]
+}
+]
+},
+{
+"id": "uw",
+"name": "University of Washington",
+"short": "UW",
+"city": "Seattle, WA",
+"country": "USA",
+"rank": {
+"overall": "=92",
+"dsai": "19",
+"cs": "=22"
+},
+"courses": [
+{
+"id": "uw-msds",
+"name": "MS Data Science",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Admissions Overview",
+"u": "https://www.washington.edu/datasciencemasters/admission-requirements/"
+},
+{
+"t": "Admissions FAQ",
+"u": "https://www.washington.edu/datasciencemasters/frequently-asked-questions/"
+}
+],
+"note": "Autumn entry only, hard deadlines. F-1 applicants must apply by 'Deadline A'. GPA 3.0 in the last two years, credit-bearing CS and maths prerequisites, two letters, no GRE, $90 fee. 45 credits, about 5 quarters full-time."
+},
+{
+"id": "uw-msim",
+"name": "MS Information Management (iSchool, residential)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Round 2 deadline (Autumn 2027)",
+"d": "2027-02-03"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-03-24"
+},
+{
+"l": "Final round (5)",
+"d": "2027-07-28"
+}
+],
+"links": [
+{
+"t": "MSIM Application Timeline",
+"u": "https://ischool.uw.edu/programs/msim/admissions/apply"
+}
+],
+"note": "Residential Early-Career track (F-1 visas only for residential students). Round 1 (18 Nov 2026) has passed; cohorts fill in later rounds."
+}
+],
+"fees": {
+"cols": [
+"Programme",
+"Cost"
+],
+"rows": [
+[
+"MS Data Science",
+"$1,244 per credit; 45 credits ≈ $55,980 + quarterly fees"
+],
+[
+"MSIM Early-Career (65 credits, 2026-27 rate)",
+"$1,177 per credit ≈ $79,564 total incl. fees"
+],
+[
+"MSIM Early-Career Accelerated (40 credits)",
+"≈ $48,912 total"
+]
+],
+"links": [
+{
+"t": "MSDS Tuition & Financial Aid",
+"u": "https://www.washington.edu/datasciencemasters/tuitionfinancialaid/"
+},
+{
+"t": "MSIM Tuition, Aid & Scholarships",
+"u": "https://ischool.uw.edu/programs/msim/tuition-financial-aid"
+}
+],
+"foot": "Both are fee-based programmes; everyone pays the same per-credit rate. MSIM needs a $500 deposit on accepting."
+},
+"notes": [
+"UW's Allen School has no stand-alone full-time CS master's for outside applicants; its Professional Master's Program is part-time and evening, for people already working in computing, so it's left out.",
+"Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), HCDE and Statistics."
+],
+"recheck": [
+{
+"w": "MS Data Science Autumn 2027 deadline ('Deadline A' for F-1 applicants)",
+"x": "Usually posted in autumn for the following year",
+"u": "https://www.washington.edu/datasciencemasters/admission-requirements/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "UW Graduate School: Find a Program",
+"u": "https://apply.grad.uw.edu/portal/prog_detail_find_a_program?progid=0-C-DATA-00-26"
+}
+]
+}
+]
+},
+{
+"id": "bu",
+"name": "Boston University",
+"short": "BU",
+"city": "Boston, MA",
+"country": "USA",
+"rank": {
+"overall": "94",
+"dsai": "51-100",
+"cs": "=95"
+},
+"courses": [
+{
+"id": "bu-cs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.bu.edu/cs/masters/program/cs/"
+}
+],
+"note": "GRE not required."
+},
+{
+"id": "bu-ai",
+"name": "MS Artificial Intelligence",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.bu.edu/cs/masters/program/ai/"
+}
+],
+"note": "GRE not required."
+},
+{
+"id": "bu-cyber",
+"name": "MS Computer Science - Cyber Security",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.bu.edu/cs/masters/program/cs/cyber-security/"
+}
+]
+},
+{
+"id": "bu-dcc",
+"name": "MS Computer Science - Data-Centric Computing",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.bu.edu/cs/masters/program/cs/data-centric/"
+}
+]
+},
+{
+"id": "bu-msds",
+"name": "MS Data Science (Faculty of Computing & Data Sciences)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Admissions Requirements",
+"u": "https://www.bu.edu/cds-faculty/programs-admissions/graduate-admissions-requirements/"
+}
+],
+"note": "Fall start only; international applicants are encouraged to meet the priority deadline. Prerequisites: linear algebra, statistics & probability, calculus and algorithms. $95 fee; automatic merit-scholarship consideration."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, full-time)",
+"Amount"
+],
+"rows": [
+[
+"Tuition (12-18 credits)",
+"$36,512 per semester"
+],
+[
+"Student services + health & wellness fees",
+"$524 per semester"
+],
+[
+"MS Data Science total (tuition & fees)",
+"$74,072 before scholarship"
+]
+],
+"links": [
+{
+"t": "Master's Tuition & Mandatory Fees (GRS)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/"
+},
+{
+"t": "MSDS Tuition & Scholarships",
+"u": "https://www.bu.edu/cds-faculty/programs-admissions/ms-data-science/msds-tuition-scholarship-and-financial-aid/"
+}
+],
+"foot": "Medical insurance (about $4,054 a year) is extra unless waived. 2027-28 rates not published yet."
+},
+"notes": [
+"CS and AI deadlines are on BU's MA/MS deadlines page; the CS master's FAQ covers prerequisites.",
+"Left out: the online CS & AI and Data Science & AI master's, Economics & Data Science, Statistics, Biostatistics and Bioinformatics."
+],
+"recheck": [
+{
+"w": "Graduate tuition",
+"x": "2027-28 tuition rates (2026-27 shown)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "MA & MS Requirements and Deadlines (GRS)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
+},
+{
+"t": "CS Master's Admissions FAQ",
+"u": "https://www.bu.edu/cs/masters/program/faq/"
+}
+]
+}
+]
+},
+{
+"id": "osaka",
+"name": "The University of Osaka",
+"short": "Osaka",
+"city": "Suita, Osaka",
+"country": "Japan",
+"rank": {
+"overall": "95",
+"dsai": "101-200",
+"cs": "=183"
+},
+"courses": [
+{
+"id": "osaka-itsce",
+"name": "Master's, Information Science and Technology - IT Special Course in English",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Application Guide, April 2027 (PDF)",
+"u": "https://www.ist.osaka-u.ac.jp/files/examinees/admission/2027/16_a_EN2027.pdf"
+}
+],
+"note": "English-taught 2-year master's linked to a 3-year PhD. You contact a prospective supervisor first, then pass a pre-screening. For April 2027 entry the pre-screening (28 Sep-2 Oct 2026) and application (26-30 Oct 2026) have closed. Selection: interview, research plan, transcript and TOEIC/TOEFL/IELTS."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Examination fee",
+"¥30,000"
+],
+[
+"Admission fee (once)",
+"¥282,000"
+],
+[
+"Annual tuition",
+"¥535,800 (two ¥267,900 instalments)"
+]
+],
+"links": [
+{
+"t": "Application Guide, April 2027 (PDF)",
+"u": "https://www.ist.osaka-u.ac.jp/files/examinees/admission/2027/16_a_EN2027.pdf"
+}
+],
+"foot": "Fees as listed in the April 2027 guide."
+},
+"notes": [
+"From April 2027 the school merges its six departments (incl. Computer Science, Information Networking and Multimedia Engineering) into one Department of Information Science and Technology.",
+"IST has announced changes to the international selection for April 2028 entry; the new guidelines aren't out yet.",
+"Left out: the general Japanese-language selections and Pure & Applied Mathematics."
+],
+"recheck": [
+{
+"w": "ITSCE application guide for April 2028 entry (selection changes announced)",
+"x": "Guide not out yet; check from spring 2027",
+"u": "https://www.ist.osaka-u.ac.jp/english/examinees/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "IST Prospective Students (notices)",
+"u": "https://www.ist.osaka-u.ac.jp/english/examinees/"
+}
+]
+}
+]
+},
+{
+"id": "alberta",
+"name": "University of Alberta",
+"short": "Alberta",
+"city": "Edmonton",
+"country": "Canada",
+"rank": {
+"overall": "96",
+"dsai": "101-200",
+"cs": "103"
+},
+"courses": [
+{
+"id": "ua-msc",
+"name": "MSc Computing Science (thesis)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application closes",
+"d": "2026-12-15"
+},
+{
+"l": "Documents due",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Applications & Admissions",
+"u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+},
+{
+"t": "MSc Programme Requirements",
+"u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/msc-program/index.html"
+}
+],
+"note": "Fall intake only. Choose a research area and name up to three potential supervisors. GPA 3.0 (last two years); TOEFL iBT 100 (21 per section) or IELTS 7."
+},
+{
+"id": "ua-mm",
+"name": "MSc (course-based) Computing Science - Multimedia",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application closes",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Multimedia Programme",
+"u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/multimedia.html"
+}
+],
+"note": "Course-based with two terms at a partner organisation or R&D group (partners in the EU and US). Window 1 Oct 2026-31 Jan 2027."
+}
+],
+"fees": {
+"cols": [
+"Expense (international, admitted Fall 2026-Summer 2027)",
+"Amount (CAD)"
+],
+"rows": [
+[
+"Thesis-based programme, full-time",
+"CA$10,518.72 a year"
+],
+[
+"Course-based programme",
+"CA$826.36 per credit (CA$2,479.08 per 3-credit course)"
+],
+[
+"Application fee",
+"CA$135"
+]
+],
+"links": [
+{
+"t": "Instructional Fees for International Students",
+"u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/tuition-fees/instructional-fees-international.html"
+},
+{
+"t": "Computing Science Admissions FAQ",
+"u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/frequently-asked-questions.html"
+}
+],
+"foot": "Fall 2027 rates aren't on the fee page yet."
+},
+"notes": [
+"The general course-based MSc is discontinued and the Internetworking (MINT) MSc isn't offered this year.",
+"Statistical Machine Learning has no direct admission; students can transfer after joining the MSc if a supervisor agrees."
+],
+"recheck": [
+{
+"w": "Fall 2027 international tuition",
+"x": "Fee page shows rates for Fall 2026-Summer 2027 admits",
+"u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/tuition-fees/instructional-fees-international.html"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Graduate Tuition + Fees",
+"u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/tuition-fees/index.html"
+}
+]
+}
+]
+},
+{
+"id": "sciencetokyo",
+"name": "Institute of Science Tokyo",
+"short": "Science Tokyo",
+"city": "Tokyo",
+"country": "Japan",
+"rank": {
+"overall": "=97",
+"dsai": "Not ranked",
+"cs": "18"
+},
+"courses": [
+{
+"id": "st-cs",
+"name": "Master's, Computer Science (School of Computing, IGP-C)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "International Graduate Program (C)",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+}
+],
+"note": "Taught in English with no Japanese requirement. You need a consent letter from a Science Tokyo faculty member before the deadline. The Fall 2027 call opens in January 2027 (window usually mid-January to early April)."
+},
+{
+"id": "st-mcs",
+"name": "Master's, Mathematical and Computing Science (School of Computing, IGP-C)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "International Graduate Program (C)",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+}
+],
+"note": "Same IGP(C) route and timing as Computer Science."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Application fee",
+"¥30,000"
+],
+[
+"Enrollment fee",
+"¥282,000"
+],
+[
+"Annual tuition",
+"¥635,400"
+]
+],
+"links": [
+{
+"t": "International Graduate Programs (fees)",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering"
+}
+],
+"foot": "Science Tokyo says these fees are subject to change."
+},
+"notes": [
+"Science Tokyo is the 2024 merger of Tokyo Tech and Tokyo Medical and Dental University.",
+"IGP(A) for Fall 2027 closed on 22 Nov 2026; the spring 2027 IGP(C) call closed on 11 Oct 2026.",
+"Left out: engineering departments outside the School of Computing and the Japanese-language general admissions."
+],
+"recheck": [
+{
+"w": "IGP(C) Fall 2027 application dates",
+"x": "Next call starts January 2027",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "IGP Admissions Results & FAQ",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-faq"
+}
+]
+}
+]
+},
+{
+"id": "nottingham",
+"name": "University of Nottingham",
+"short": "Nottingham",
+"city": "Nottingham",
+"country": "UK",
+"rank": {
+"overall": "=97",
+"dsai": "101-200",
+"cs": "=185"
+},
+"courses": [
+{
+"id": "nott-acs",
+"name": "MSc Advanced Computer Science / Advanced Computer Science (Artificial Intelligence)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html"
+}
+],
+"note": "2:1; open with or without a CS first degree. For the AI title you take the AI project and an extra 40 credits of core AI modules. Jubilee Campus, 12 months."
+},
+{
+"id": "nott-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html"
+}
+],
+"note": "School of Computer Science; 2:1 with an affinity for programming and/or advanced statistics."
+},
+{
+"id": "nott-daai",
+"name": "MSc Data Analytics and AI",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html"
+}
+],
+"note": "School of Mathematical Sciences; choose the statistical machine learning & AI pathway (others are business analytics and health/pharmacology)."
+}
+],
+"fees": {
+"cols": [
+"Course (international, 2027/28)",
+"Tuition"
+],
+"rows": [
+[
+"Advanced Computer Science (incl. AI)",
+"£34,800"
+],
+[
+"Data Science",
+"£34,800"
+],
+[
+"Data Analytics and AI",
+"£28,700"
+]
+],
+"links": [
+{
+"t": "Advanced CS Course Page (fees)",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html"
+}
+],
+"foot": "Fees are listed on each course page."
+},
+"notes": [
+"All three are 12-month full-time courses starting September 2027.",
+"Left out: Computational Neuroscience, Cognition & AI and business-school programmes."
+],
+"recheck": [
+{
+"w": "Application deadline for international applicants (Sep 2027)",
+"x": "Not on the course pages",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Data Analytics and AI (pathways)",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html#qualification-modules-tabs"
+}
+]
+}
+]
+},
+{
+"id": "fuberlin",
+"name": "Freie Universität Berlin",
+"short": "FU Berlin",
+"city": "Berlin",
+"country": "Germany",
+"rank": {
+"overall": "=98",
+"dsai": "Not ranked",
+"cs": "201-250"
+},
+"courses": [
+{
+"id": "fu-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html"
+},
+{
+"t": "Prospective Students (Department)",
+"u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
+}
+],
+"note": "Taught in English, 4 semesters, winter start; only the 20 top-ranked applicants get a place. English C1; non-German bachelor's needs a uni-assist VPD. Winter 2027/28 applications open in 'late spring'."
+},
+{
+"id": "fu-cs",
+"name": "MSc Computer Science (Informatik)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Winter 2027/28 deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Master's Programme",
+"u": "https://www.mi.fu-berlin.de/en/inf/stud/master/index.html"
+}
+],
+"note": "Lectures are usually in German (English is the exception). Deadlines: 31 May for winter, 15 Jan for summer.",
+"tag": "German-taught"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"None"
+],
+[
+"Semester fees (incl. €226.80 public-transport ticket)",
+"€376.80 per semester"
+]
+],
+"links": [
+{
+"t": "Fees and Dues",
+"u": "https://www.fu-berlin.de/en/studium/studieren/studienorganisation/gebuehren/index.html"
+}
+],
+"foot": "FU Berlin charges no tuition fees, only the semester fee."
+},
+"notes": [
+"Left out: Bioinformatics and other non-computing master's."
+],
+"recheck": [
+{
+"w": "MSc Data Science winter 2027/28 application window",
+"x": "Opens 'late spring' 2027",
+"u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Application Deadlines for Master's Programs",
+"u": "https://www.fu-berlin.de/en/studium/bewerbung/frist-master/"
+}
+]
+}
+]
+},
+{
+"id": "uzh",
+"name": "University of Zurich",
+"short": "UZH",
+"city": "Zurich",
+"country": "Switzerland",
+"rank": {
+"overall": "=98",
+"dsai": "Not ranked",
+"cs": "=118"
+},
+"courses": [
+{
+"id": "uzh-ai",
+"name": "MSc Informatics - Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants: fall 2027 deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html"
+}
+],
+"note": "90-ECTS major plus a 30-ECTS minor; usually 4 semesters."
+},
+{
+"id": "uzh-ds",
+"name": "MSc Informatics - Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants: fall 2027 deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html"
+}
+]
+},
+{
+"id": "uzh-sosy",
+"name": "MSc Informatics - Software Systems",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants: fall 2027 deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html"
+}
+]
+},
+{
+"id": "uzh-hcc",
+"name": "MSc Informatics - Human-Centered Computing",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants: fall 2027 deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html"
+}
+]
+}
+],
+"fees": {
+"cols": [
+"Expense (per semester unless noted)",
+"CHF"
+],
+"rows": [
+[
+"Tuition",
+"720"
+],
+[
+"Surcharge for foreign master's students",
+"100"
+],
+[
+"Mandatory semester contributions",
+"59"
+],
+[
+"Application fee (foreign qualifications, once)",
+"150"
+]
+],
+"links": [
+{
+"t": "Fees and Contributions",
+"u": "https://www.uzh.ch/en/studies/application/fees.html"
+}
+],
+"foot": "Roughly CHF 879 per semester in total."
+},
+"notes": [
+"Applicants who need a visa (as Indian citizens do) must apply 1 Jan-28 Feb 2027 for fall 2027; others have until 30 Apr.",
+"The GRE is mandatory for the Informatics master's if your bachelor's is from outside the EU/EFTA/UK; GRE at home is not accepted.",
+"Most master's courses are in English, some in German.",
+"Left out: Information Systems (business informatics)."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Application Deadlines",
+"u": "https://www.uzh.ch/en/studies/application/deadlines.html"
+},
+{
+"t": "Master's Admission FAQ (GRE)",
+"u": "https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Master's Studies in Informatics (overview)",
+"u": "https://www.ifi.uzh.ch/en/studies/msc.html"
+}
+]
+}
+]
+},
+{
+"id": "purdue",
+"name": "Purdue University",
+"short": "Purdue",
+"city": "West Lafayette, IN",
+"country": "USA",
+"rank": {
+"overall": "=100",
+"dsai": "51-100",
+"cs": "66"
+},
+"courses": [
+{
+"id": "pur-cs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2026-12-01"
+}
+],
+"links": [
+{
+"t": "Application Steps & Deadlines",
+"u": "https://www.cs.purdue.edu/graduate/admission/steps.html"
+}
+],
+"note": "The Fall 2027 deadline (1 Dec 2026) has passed; spring entry closed 1 Oct. Needs a CS supplementary form, academic and personal statements, letters and CV."
+},
+{
+"id": "pur-ece",
+"name": "MS Electrical & Computer Engineering (residential)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority (funding) deadline",
+"d": "2026-12-01"
+},
+{
+"l": "Final deadline",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "ECE Admissions Guide",
+"u": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+}
+],
+"note": "Most master's students join the professional (coursework) track. GRE optional; international applicants are typically in the top 5% of their class. Decisions for April applicants by 15 Jul."
+},
+{
+"id": "pur-swe",
+"name": "MS Software Engineering (residential, Indianapolis)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Final deadline",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "ECE Admissions Guide",
+"u": "https://engineering.purdue.edu/ECE/Academics/Graduates/Admissions"
+}
+],
+"note": "Run by ECE; residential MSSWE is offered at the Indianapolis location."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, international, CS & Engineering rate)",
+"Amount"
+],
+"rows": [
+[
+"Tuition and fees per semester (8+ credits)",
+"$15,159"
+],
+[
+"Per academic year",
+"$30,318"
+]
+],
+"links": [
+{
+"t": "Graduate Tuition and Fees 2026-27",
+"u": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+}
+],
+"foot": "Includes nonresident tuition $9,401, general service $4,859, international fee $200 and differential fee $562 per semester. 2027-28 rates not published yet."
+},
+"notes": [
+"Left out: the online MS Data Science and online MSECE, the Polytechnic MS in Computer & Information Technology, and Statistics."
+],
+"recheck": [
+{
+"w": "Graduate tuition and fees",
+"x": "2027-28 tuition rates (2026-27 shown)",
+"u": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Purdue Graduate School: How to Apply",
+"u": "https://www.purdue.edu/academics/ogsps/admissions/how-to-apply/"
+}
+]
+}
+]
+},
+{
+"id": "ucd",
+"name": "University College Dublin",
+"short": "UCD",
+"city": "Dublin",
+"country": "Ireland",
+"rank": {
+"overall": "=100",
+"dsai": "101-200",
+"cs": "=172"
+},
+"courses": [
+{
+"id": "ucd-cs",
+"name": "MSc Computer Science (Negotiated Learning)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.ucd.ie/courses/msc-computer-science-negotiated-learning"
+}
+],
+"note": "1 year full-time from September 2027. 2:1 in CS or a related area (or three years' relevant industry experience)."
+},
+{
+"id": "ucd-aai",
+"name": "MSc Advanced Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.ucd.ie/courses/advancedai"
+}
+],
+"note": "2:1 in CS, computer/electronic engineering, informatics, AI, maths or physics, plus a module in ML/AI/data science, a programming module and maths (calculus, linear algebra, discrete maths, probability). A 2:2 with 2 years of AI industry experience also qualifies. IELTS 6.5 (6.0 per band). The 11 Jun 2027 date on the page is for EU fee waivers, not the course."
+}
+],
+"fees": {
+"cols": [
+"Course (2027/28, full-time)",
+"Non-EU",
+"EU"
+],
+"rows": [
+[
+"MSc Computer Science (Negotiated Learning)",
+"€33,055",
+"€9,920"
+],
+[
+"MSc Advanced Artificial Intelligence",
+"€33,055",
+"€9,920"
+]
+],
+"links": [
+{
+"t": "Advanced AI Course Page (fees)",
+"u": "https://www.ucd.ie/courses/advancedai"
+}
+],
+"foot": "Fees are listed on each course page."
+},
+"notes": [
+"Left out: MSc Data Science (online, part-time), Data & Computational Science (applied maths), the Computer Science conversion MSc, Digital Innovation & AI and Information Systems."
+],
+"recheck": [
+{
+"w": "MSc Computer Science (Negotiated Learning) non-EU deadline",
+"x": "Not on the course page",
+"u": "https://www.ucd.ie/courses/msc-computer-science-negotiated-learning"
+},
+{
+"w": "MSc Advanced AI application deadline (non-EU)",
+"x": "Not on the course page",
+"u": "https://www.ucd.ie/courses/advancedai"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "UCD Graduate Admissions",
+"u": "https://www.ucd.ie/graduatestudies/"
 }
 ]
 }
