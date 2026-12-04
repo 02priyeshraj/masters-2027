@@ -1,6 +1,6 @@
 {
 "updated": "2026-12-04",
-"batch": "QS 2027 ranks 1-60",
+"batch": "QS 2027 ranks 1-70",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
 {
@@ -12091,6 +12091,1696 @@
 {
 "t": "UvA Master's Programmes",
 "u": "https://www.uva.nl/en/masters/masters-programmes"
+}
+]
+}
+]
+},
+{
+"id": "lmu",
+"name": "Ludwig-Maximilians-Universität München (LMU Munich)",
+"short": "LMU",
+"city": "Munich",
+"country": "Germany",
+"rank": {
+"overall": "61",
+"dsai": "51-100",
+"cs": "=91"
+},
+"courses": [
+{
+"id": "lmu-inf",
+"name": "MSc Informatik (Computer Science)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Summer 2027: aptitude assessment closes",
+"d": "2027-01-15"
+},
+{
+"l": "Winter 2027/28: application closes",
+"d": "2027-07-15"
+}
+],
+"links": [
+{
+"t": "Application & Aptitude Assessment (German)",
+"u": "https://www.ifi.lmu.de/studium/studiengaenge/master/master_informatik/bewerbung/index.html"
+},
+{
+"t": "Institute Application Deadlines (German)",
+"u": "https://www.ifi.lmu.de/studium/bewerbung/index.html"
+}
+],
+"note": "Lectures are mainly in German, so you need German at C1 (TestDaF, DSH or similar) to enrol. For summer 2027 you apply in the aptitude portal (1 Dec 2026-15 Jan 2027) and in campusLMU (from 9 Dec); shortlisted applicants get an in-person interview in Munich, usually 8-19 Feb 2027. Prerequisites: programming, algorithms & data structures, theory, analysis and linear algebra.",
+"tag": "German-taught (C1)"
+},
+{
+"id": "lmu-sds",
+"name": "MSc Statistics and Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Department deadline (winter 2027/28)",
+"d": "2027-05-15"
+},
+{
+"l": "LMU International Office deadline",
+"d": "2027-07-15"
+}
+],
+"links": [
+{
+"t": "Programme, Requirements & Timeline",
+"u": "https://www.stat.lmu.de/en/studies/interested-master/"
+}
+],
+"note": "English-taught (English B2). From 2027/28 it starts in winter only; the portal opens 1 Apr. It needs a bachelor's with Statistics or Data Science as a major, minor or focus, so a pure CS degree may not qualify. Points for grades, statistical learning, maths and programming: 18-20 = direct admission, 10-17 = written test plus a 15-minute interview (July)."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition (also for non-EU students)",
+"None for regular degree programmes"
+],
+[
+"Semester fee (Student Services)",
+"€97 per semester"
+],
+[
+"Living costs in Munich (LMU estimate)",
+"About €1,500 a month"
+]
+],
+"links": [
+{
+"t": "Studying in Munich: Costs (LMU)",
+"u": "https://www.med.lmu.de/en/faculty/global-engagement-alumni-career-development/pulse/standort-muenchen/"
+},
+{
+"t": "Living Costs (LMU)",
+"u": "https://www.lmu.de/en/workspace-for-students/international-student-guide/living-costs/"
+}
+],
+"foot": "Unlike TUM, LMU charges no tuition to non-EU students."
+},
+"notes": [
+"International applicants apply twice: to the programme and through LMU's application portal (non-EU deadline 15 Jan for summer, 15 Jul for winter). Indian degrees need the original APS certificate.",
+"LMU's English-taught master's list has no computer-science degree; the CS master's is German-taught.",
+"Left out: Media Informatics and Human-Computer Interaction master's (also German C1), Bioinformatics, Computational Linguistics (needs a linguistics background), the Elite Software Engineering master's run from Augsburg, and Computational Social Science."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Guide to Applying for a Master's (International)",
+"u": "https://www.lmu.de/en/study/degree-students/applications-for-admission/guidelines-and-faqs/guide-to-applying-for-a-masters-degree/"
+}
+]
+}
+]
+},
+{
+"id": "lse",
+"name": "The London School of Economics and Political Science (LSE)",
+"short": "LSE",
+"city": "London",
+"country": "UK",
+"rank": {
+"overall": "62",
+"dsai": "51-100",
+"cs": "Not ranked"
+},
+"courses": [
+{
+"id": "lse-ds",
+"name": "MSc Data Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Funding deadline (LSE needs-based awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-data-science"
+}
+],
+"note": "Statistics department, 12 months full-time, starts 27 Sep 2027. No fixed application deadline (rolling until full). Needs a 2:1 in a relevant subject with a substantial amount of maths; statement of academic purpose, two academic references, CV and transcripts; no GRE listed."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"MSc Data Science tuition (2027/28, all students)",
+"£41,900"
+],
+[
+"Tuition deposit after an offer",
+"Normally 10% of the fee"
+],
+[
+"Application assessment fee",
+"£95 (non-refundable)"
+]
+],
+"links": [
+{
+"t": "Supporting Documents & Application Fee",
+"u": "https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-students/Supporting-documents"
+}
+],
+"foot": "The fee is on the programme page; LSE charges Home and Overseas students the same for this MSc."
+},
+"notes": [
+"Indian degrees: a 2:1 equivalent is a CGPA of 7.6/10 (8.0 for a high 2:1, 8.5 for a First), from a bachelor's of at least three years.",
+"English 'Standard' level: IELTS 7.0 with at least 6.5 in each part; tests must be under two years old on 1 Oct 2027.",
+"Needs-based awards (Graduate Support Scheme, LSE Excellence Scholarship) need an offer plus a Graduate Financial Support application by 22 Apr 2027.",
+"Left out: Health, Geographic and Applied Social Data Science, the MPA in Data Science for Public Policy, Statistics, and management/IS programmes."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "LSE for Indian Students (grade equivalents)",
+"u": "https://www.lse.ac.uk/study-at-lse/international-students/india"
+},
+{
+"t": "English Language Requirements",
+"u": "https://www.lse.ac.uk/study-at-lse/Graduate/Prospective-students/Entry-requirements/English-language-requirements"
+}
+]
+},
+{
+"cat": "Apply",
+"items": [
+{
+"t": "How to Apply",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/prospective-students/how-to-apply"
+}
+]
+}
+]
+},
+{
+"id": "kfupm",
+"name": "King Fahd University of Petroleum & Minerals (KFUPM)",
+"short": "KFUPM",
+"city": "Dhahran",
+"country": "Saudi Arabia",
+"route": "Funded thesis MS or paid project MS",
+"rank": {
+"overall": "63",
+"dsai": "101-200",
+"cs": "=106"
+},
+"courses": [
+{
+"id": "kfupm-cs",
+"name": "MS Computer Science (thesis-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "MS (thesis) & PhD applications close",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Programme Page (ICS)",
+"u": "https://ics.kfupm.edu.sa/academics/graduate-programs/thesis-based/m.s.-in-computer-science"
+}
+],
+"note": "Funded route: applicants with a GPA of 3.0/4 or more can be admitted with a full KFUPM scholarship (stipend, free housing, air tickets, medical care, no tuition)."
+},
+{
+"id": "kfupm-ce",
+"name": "MS Computer Engineering (thesis-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "MS (thesis) & PhD applications close",
+"d": "2026-12-15"
+}
+],
+"links": [
+{
+"t": "Programme (KFUPM Bulletin)",
+"u": "https://bulletin.kfupm.edu.sa/program?program_id=136&title=master-of-science-in-computer-engineering"
+}
+],
+"note": "Depth areas: Computer Networks & Cybersecurity, Digital Systems & High-Performance Computing, or Computing Systems & Applications. GPA 3.0/4."
+},
+{
+"id": "kfupm-ai",
+"name": "MS Artificial Intelligence (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-artificial-intelligence"
+}
+],
+"note": "Information & Computer Science dept; 2 years (or 1 year accelerated). Needs strong programming and data structures plus calculus, linear algebra, discrete maths and probability.",
+"tag": "Self-funded"
+},
+{
+"id": "kfupm-dsa",
+"name": "MS Data Science & Analytics (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-data-science-&-analytics"
+}
+],
+"note": "Mathematics dept. B grades in most maths and statistics courses, plus calculus, linear algebra and programming.",
+"tag": "Self-funded"
+},
+{
+"id": "kfupm-cyber",
+"name": "MS Cybersecurity (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-cybersecurity"
+}
+],
+"note": "Information & Computer Science dept. For CS, SE, CE, IT or IS graduates.",
+"tag": "Self-funded"
+},
+{
+"id": "kfupm-net",
+"name": "MS Computer Networks (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-computer-networks"
+}
+],
+"note": "Computer Engineering dept; hybrid (HIVE) option. Needs a B or better in an undergraduate computer networks course.",
+"tag": "Self-funded"
+},
+{
+"id": "kfupm-hpc",
+"name": "MS High Performance and Cloud Computing (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-high-performance-and-cloud-computing"
+}
+],
+"note": "Computer Engineering dept; hybrid (HIVE) option.",
+"tag": "Self-funded"
+},
+{
+"id": "kfupm-iot",
+"name": "MS Internet of Things and Embedded Systems (project-based)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Project-based cycle 1 closes",
+"d": "2027-02-07"
+}
+],
+"links": [
+{
+"t": "Programme Details",
+"u": "https://ms.kfupm.edu.sa/#master-of-science-in-internet-of-things-and-embedded-systems"
+}
+],
+"note": "Computer Engineering dept; hybrid (HIVE) option.",
+"tag": "Self-funded"
+}
+],
+"fees": {
+"cols": [
+"Route (international applicant)",
+"Fee"
+],
+"rows": [
+[
+"Thesis MS with KFUPM scholarship",
+"No tuition; stipend, free housing, air tickets, medical care"
+],
+[
+"Thesis MS, self-sponsored (non-Saudi)",
+"SAR 7,500 registration per semester (SAR 3,750 from the 2nd thesis semester) + SAR 500 per credit hour"
+],
+[
+"Project MS: AI or Cybersecurity (whole programme, cycle 1)",
+"US$10,500"
+],
+[
+"Project MS: Data Science & Analytics, Networks, HPC & Cloud, IoT (cycle 1)",
+"US$7,500"
+],
+[
+"Project MS processing fee",
+"SAR 100 + VAT"
+]
+],
+"links": [
+{
+"t": "KFUPM Scholarship & Self-Sponsored Fees",
+"u": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
+},
+{
+"t": "Project-based Tuition Calculator",
+"u": "https://ms.kfupm.edu.sa/fee-calculator?program_category=MX_Popular&program_name=Master%20of%20Science%20in%20Artificial%20Intelligence&year=2%20Years%20(Standard)%20or%201%20Year%20(Accelerated)"
+}
+],
+"foot": "Project-based figures are from KFUPM's calculator for an international, non-KFUPM applicant in cycle 1, after its 25% international and 25% early-bird discounts."
+},
+"notes": [
+"Two routes: the thesis MS (apply 1 Nov-15 Dec 2026; scholarship needs GPA 3.0/4) or a paid project-based MS (cycle 1, 3 Jan-7 Feb 2027 per the fee calculator; the CGIS apply page says 10 Feb, so aim for 7 Feb).",
+"English: TOEFL iBT 70, IELTS 6.0 or Duolingo 105 for both routes; two recommendation letters. Project-based applications also need a 2-minute video and a one-page statement of purpose.",
+"KFUPM also offers a direct PhD from a bachelor's (GPA 3.0, TOEFL 80 / IELTS 6.5) with a full scholarship for the first four of five years.",
+"The ICS department also lists thesis MS programmes in Software Engineering and Security & Information Assurance, but KFUPM's graduate bulletin lists only CS and Computer Engineering; check before applying.",
+"Left out: Business Analytics, Quantum Computing, Robotics & Autonomous Intelligent Systems, Applied Statistics and the business-school MIS."
+],
+"recheck": [
+{
+"w": "Project-based MS cycles 2 and 3 dates",
+"x": "Shown as TBD on KFUPM's calculator",
+"u": "https://ms.kfupm.edu.sa/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Application Windows (CGIS)",
+"u": "https://cgis.kfupm.edu.sa/apply"
+},
+{
+"t": "Project-based MS Programmes",
+"u": "https://ms.kfupm.edu.sa/"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Admission Requirements",
+"u": "https://cgis.kfupm.edu.sa/admission/admissionrequirement"
+},
+{
+"t": "Graduate Programmes (Bulletin)",
+"u": "https://bulletin.kfupm.edu.sa/programs/graduate-programs/"
+}
+]
+}
+]
+},
+{
+"id": "kyoto",
+"name": "Kyoto University",
+"short": "Kyoto",
+"city": "Kyoto",
+"country": "Japan",
+"rank": {
+"overall": "64",
+"dsai": "51-100",
+"cs": "=95"
+},
+"courses": [
+{
+"id": "kyoto-ist",
+"name": "Master's, Intelligence Science and Technology (International Program)",
+"deg": "MInf",
+"deadlines": [
+{
+"l": "Online application closes (Oct 2027 entry)",
+"d": "2026-12-22"
+},
+{
+"l": "Oral exams in Kyoto",
+"d": "2027-02-08"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.i.kyoto-u.ac.jp/en/course/ist/"
+},
+{
+"t": "Application Groups (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_IST.pdf"
+}
+],
+"note": "Taught fully in English. Selection: document screening (100), oral exam (200: a 5-minute presentation on A4 paper sheets, then Q&A in English) and English score (100). Statement of up to two A4 pages, written without generative AI."
+},
+{
+"id": "kyoto-soc",
+"name": "Master's, Social Informatics (incl. International Program)",
+"deg": "MInf",
+"deadlines": [
+{
+"l": "Online application closes (Oct 2027 entry)",
+"d": "2026-12-22"
+},
+{
+"l": "Written exams in Kyoto",
+"d": "2027-02-08"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.i.kyoto-u.ac.jp/en/course/soc/"
+}
+],
+"note": "Written exams on fundamentals of informatics and a specialised subject (the computer-science option covers AI, databases, networks, algorithms and more), then an oral exam on 9 Feb."
+},
+{
+"id": "kyoto-cce",
+"name": "Master's, Communications and Computer Engineering (incl. International Program)",
+"deg": "MInf",
+"deadlines": [
+{
+"l": "Online application closes (Oct 2027 entry)",
+"d": "2026-12-22"
+},
+{
+"l": "Written exam in Kyoto",
+"d": "2027-02-08"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.i.kyoto-u.ac.jp/en/course/cce/"
+}
+],
+"note": "Written exam on calculus, linear algebra, logic circuits and information theory (questions in Japanese and English) plus an oral exam in Japanese or English; may screen documents first (results by 25 Jan)."
+},
+{
+"id": "kyoto-ds",
+"name": "Master's, Data Science Course",
+"deg": "MInf",
+"deadlines": [
+{
+"l": "Online application closes (Oct 2027 entry)",
+"d": "2026-12-22"
+},
+{
+"l": "Maths exam in Kyoto",
+"d": "2027-02-08"
+}
+],
+"links": [
+{
+"t": "Application Groups (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_DS.pdf"
+}
+],
+"note": "Maths questions are in Japanese only (answers may be in English), and the oral exam also checks Japanese communication skills.",
+"tag": "Japanese ability expected"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Admission fee (once, tentative)",
+"¥282,000"
+],
+[
+"Annual tuition (tentative)",
+"¥535,800"
+],
+[
+"Entrance examination fee",
+"¥30,000"
+]
+],
+"links": [
+{
+"t": "October 2027 Master's Guidelines (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-10-en.pdf"
+}
+],
+"foot": "MEXT (Japanese Government) scholars don't pay the admission fee or tuition."
+},
+"notes": [
+"The February 2027 round (October 2027 entry, plus a supplementary round for April 2027) takes online applications 9-22 Dec 2026 until 5 pm JST; documents go by trackable mail in the same window. Results: 17 Feb 2027.",
+"Overseas graduates must first complete Kyoto University's AAO educational-background check; register well before 22 Dec 2026.",
+"Exams are in person in Kyoto on 8-10 Feb 2027. English is scored only from TOEFL iBT or TOEIC L&R (no IELTS), taken within two years and uploaded by the deadline.",
+"Left out: Advanced Mathematical Sciences, Applied Mathematics and Physics, and Systems Science."
+],
+"recheck": [
+{
+"w": "August 2027 entrance exam guidelines (April 2028 entry)",
+"x": "Usually posted in May; IST and Systems Science selection is changing from the 2027 summer exam",
+"u": "https://www.i.kyoto-u.ac.jp/en/admission/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Guidelines for Admission (all rounds)",
+"u": "https://www.i.kyoto-u.ac.jp/en/admission/application/"
+},
+{
+"t": "April 2027 Supplementary Round Guidelines (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-04-02-en.pdf"
+},
+{
+"t": "AAO Check for Overseas Graduates",
+"u": "https://www.kyoto-u.ac.jp/en/education-campus/education-and-admissions/graduate-degree-programs/how-to-apply/for-graduates-of-overseas-universities"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "International Program (English-taught)",
+"u": "https://www.i.kyoto-u.ac.jp/en/education/intl_program/"
+},
+{
+"t": "Admission Notices & Upcoming Changes",
+"u": "https://www.i.kyoto-u.ac.jp/en/admission/"
+}
+]
+}
+]
+},
+{
+"id": "kaist",
+"name": "KAIST (Korea Advanced Institute of Science and Technology)",
+"short": "KAIST",
+"city": "Daejeon",
+"country": "South Korea",
+"rank": {
+"overall": "65",
+"dsai": "Not ranked",
+"cs": "Not ranked"
+},
+"courses": [
+{
+"id": "kaist-cs",
+"name": "MS, School of Computing",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "School of Computing",
+"u": "http://cs.kaist.ac.kr"
+}
+],
+"note": "KAIST strongly recommends finding a prospective advisor before applying; name them on the form if you already have one."
+},
+{
+"id": "kaist-gsai",
+"name": "MS, Kim Jaechul Graduate School of AI",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "Graduate School of AI",
+"u": "http://gsai.kaist.ac.kr/"
+}
+],
+"note": "Areas include machine learning and AI applied to healthcare, driving, manufacturing and security."
+},
+{
+"id": "kaist-gsds",
+"name": "MS, Graduate School of Data Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "Graduate School of Data Science",
+"u": "https://gsds.kaist.ac.kr/"
+}
+],
+"note": "Data science, big data, knowledge engineering, data mining and HCI."
+},
+{
+"id": "kaist-gsis",
+"name": "MS, Graduate School of Information Security",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "Graduate School of Information Security",
+"u": "http://gsis.kaist.ac.kr"
+}
+],
+"note": "Cryptography, software, network and systems security."
+},
+{
+"id": "kaist-aic",
+"name": "MS, AI Computing (KAIST AI College)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "AI Computing",
+"u": "https://aicollege.kaist.ac.kr/aic"
+}
+],
+"note": "New AI College department: ML theory, generative and agentic AI, vision, NLP, AI systems/MLOps, software engineering and security for AI."
+},
+{
+"id": "kaist-ais",
+"name": "MS, AI Systems (KAIST AI College)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Fall 2027 international application closes",
+"d": "2027-02-05"
+}
+],
+"links": [
+{
+"t": "AI Systems",
+"u": "https://aicollege.kaist.ac.kr/ais"
+}
+],
+"note": "AI hardware and systems: AI computing architecture, system software, on-device AI and hardware-software co-design."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"KAIST Scholarship (94% of international students get it)",
+"Full tuition, health insurance and a stipend"
+],
+[
+"KAIST Global Presidential Scholarship (top master's applicants)",
+"Full tuition + KRW 1,000,000 a month for 4 semesters"
+],
+[
+"Tuition if self-funded (KAIST's 2023 cost table)",
+"KRW 19,118,000 a year"
+],
+[
+"Application fee",
+"US$80"
+]
+],
+"links": [
+{
+"t": "KAIST Scholarship",
+"u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+},
+{
+"t": "Cost of Studying at KAIST",
+"u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/CostofAttendance"
+}
+],
+"foot": "Pick the KAIST Scholarship as your funding source in the application; you're considered automatically."
+},
+"notes": [
+"Fall 2027 international round: 7 Jan (10 am) to 5 Feb 2027 (5 pm KST); decisions on 28 May 2027. Spring 2027 entry already closed.",
+"You need a degree equal to a 4-year Korean bachelor's. English: TOEFL iBT 83 (or 4.5 on the new scale from 21 Jan 2026), IELTS 6.5, TOEIC 720 or TEPS 326. From Fall 2027, Indian applicants whose bachelor's was taught in English can skip the test by sending an English-medium certificate.",
+"One application only; up to two recommenders (optional but strongly recommended); departments may interview. For the visa you need a bank balance of US$16,000.",
+"KAIST isn't listed in QS's 2026 Data Science & AI or CS & IS subject tables.",
+"Left out: AX (AI for science), the KAIST-KIST AI Robotics programme, Electrical Engineering, Industrial Design and Quantum."
+],
+"recheck": [
+{
+"w": "Current tuition for self-funded students",
+"x": "KAIST's cost page still shows the 2023 table",
+"u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/CostofAttendance"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Admission Timeline",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
+},
+{
+"t": "Application Guide Notices",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/Notice"
+},
+{
+"t": "Fall 2027 Application Guide (PDF)",
+"u": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
+}
+]
+},
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "Eligibility & English Waivers",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility"
+}
+]
+}
+]
+},
+{
+"id": "brown",
+"name": "Brown University",
+"short": "Brown",
+"city": "Providence, RI",
+"country": "USA",
+"rank": {
+"overall": "66",
+"dsai": "101-200",
+"cs": "=111"
+},
+"courses": [
+{
+"id": "brown-cs",
+"name": "ScM Computer Science",
+"deg": "ScM",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm"
+},
+{
+"t": "CS Master's FAQ (English rules)",
+"u": "https://cs.brown.edu/degrees/masters/faq/"
+}
+],
+"note": "Up to 2 years, 8 courses; research or coursework options plus a professional (industry) track. GRE not required. Expects an undergraduate CS degree or equivalent. TOEFL iBT 105 / IELTS 8.0 minimum, unless your degree was taught entirely in English."
+},
+{
+"id": "brown-aiml",
+"name": "ScM Computer Science - AI/ML Track",
+"deg": "ScM",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm-ai-ml-track"
+}
+],
+"note": "16-24 months, 8 courses, on campus or online."
+},
+{
+"id": "brown-ds",
+"name": "ScM Data Science (Data Science Institute)",
+"deg": "ScM",
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://graduateprograms.brown.edu/graduate-program/data-science-scm"
+},
+{
+"t": "How to Apply (DSI)",
+"u": "https://dsi.brown.edu/academics/masters-programs/masters-data-science/apply"
+}
+],
+"note": "12-24 months, 9 courses with a capstone. Prerequisites: calculus, linear algebra, calculus-based probability & statistics, programming. Three letters; IELTS 7.5 or TOEFL 5.5 (new scale); GRE not required."
+},
+{
+"id": "brown-cyber",
+"name": "ScM Cybersecurity",
+"deg": "ScM",
+"deadlines": [
+{
+"l": "Fall priority deadline",
+"d": "2027-02-01"
+},
+{
+"l": "International deadline",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://graduateprograms.brown.edu/graduate-program/cybersecurity-scm"
+}
+],
+"note": "2 years, on campus or online; computer-science and policy tracks."
+},
+{
+"id": "brown-deces",
+"name": "ScM Data-Enabled Computational Engineering and Science",
+"deg": "ScM",
+"deadlines": [
+{
+"l": "Fall priority deadline",
+"d": "2027-02-01"
+},
+{
+"l": "Final deadline",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://graduateprograms.brown.edu/graduate-program/data-enabled-computational-engineering-and-science-scm"
+}
+],
+"note": "School of Engineering; 1-2 years. Simulation, scientific machine learning and high-performance computing."
+}
+],
+"fees": {
+"cols": [
+"Programme (2026-27)",
+"Per course",
+"Typical total"
+],
+"rows": [
+[
+"Computer Science (8 courses)",
+"$10,977",
+"$87,816"
+],
+[
+"Data Science (9 courses)",
+"$10,196",
+"$91,764"
+],
+[
+"Cybersecurity (8 courses)",
+"$9,168",
+"$73,344"
+],
+[
+"DECES (8 courses)",
+"$9,877",
+"$79,016"
+]
+],
+"links": [
+{
+"t": "Master's Tuition & Fees (Brown SFS)",
+"u": "https://sfs.brown.edu/tuition-and-fees/graduate"
+}
+],
+"foot": "Tuition only; fees and living costs are extra, and DSI says the per-course rate usually rises 4-5% a year. 2027-28 rates not published yet."
+},
+"notes": [
+"Brown's master's FAQ offers a need-based application-fee waiver form in the application, and sometimes waivers for info-session attendees. The fee amount itself isn't published on these pages.",
+"Left out: Health Informatics & AI, Electrical & Computer Engineering, and the online Data Science (Policy) and Business Analytics master's."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Usually posted in spring",
+"u": "https://sfs.brown.edu/tuition-and-fees/graduate"
+},
+{
+"w": "Application fee for on-campus master's",
+"x": "Not shown on the programme pages",
+"u": "https://masters.brown.edu/admissions/masters-programs-faq"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Master's Programs FAQ (fee waivers, English)",
+"u": "https://masters.brown.edu/admissions/masters-programs-faq"
+}
+]
+}
+]
+},
+{
+"id": "auckland",
+"name": "The University of Auckland",
+"short": "Auckland",
+"city": "Auckland",
+"country": "New Zealand",
+"rank": {
+"overall": "67",
+"dsai": "51-100",
+"cs": "=93"
+},
+"courses": [
+{
+"id": "auck-mai",
+"name": "Master of Artificial Intelligence (MAI)",
+"deg": "MAI",
+"deadlines": [
+{
+"l": "Semester One 2027 closes",
+"d": "2026-12-08"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-artificial-intelligence--mai-.html"
+}
+],
+"note": "Starts 1 Mar 2027 (Semester One only). 120 points (1 year) with a BE/BE(Hons) or honours degree, or 180 points with a BSc; GPA 4.0 on Auckland's 9-point scale. Intake limit of 150 across the AI programmes."
+},
+{
+"id": "auck-mds",
+"name": "Master of Data Science (MDataSc)",
+"deg": "MDataSc",
+"deadlines": [
+{
+"l": "Semester One 2027 closes",
+"d": "2026-12-08"
+},
+{
+"l": "Semester Two 2027 closes",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-data-science-mdats.html"
+}
+],
+"note": "180 points for a BSc in Data Science or CS + Statistics; otherwise 240 points (GPA 4.0, with programming, maths and statistics courses equivalent to COMPSCI 130, MATHS 108 and STATS 101)."
+},
+{
+"id": "auck-mit",
+"name": "Master of Information Technology (MInfoTech)",
+"deg": "MInfoTech",
+"deadlines": [
+{
+"l": "Semester One 2027 closes",
+"d": "2026-12-08"
+},
+{
+"l": "Semester Two 2027 closes",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-information-technology-minfotech.html"
+}
+],
+"note": "For IT-related graduates (CS, IS, software engineering), GPA 4.5. Industry-focused with a 10-week internship; run with the University of Waikato's ICT Graduate School."
+},
+{
+"id": "auck-msc",
+"name": "Master of Science in Computer Science (MSc)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Semester One 2027 closes",
+"d": "2026-12-08"
+},
+{
+"l": "Semester Two 2027 closes",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Programme Page (MSc, choose Computer Science)",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-science-msc.html"
+}
+],
+"note": "Taught or research; 120 points after an honours degree or 240 points after a BSc; GPA 5.0."
+},
+{
+"id": "auck-mprof",
+"name": "Master of Professional Studies (Data Science or Digital Security)",
+"deg": "MProfStuds",
+"deadlines": [
+{
+"l": "Semester One 2027 closes",
+"d": "2026-12-08"
+},
+{
+"l": "Semester Two 2027 closes",
+"d": "2027-07-04"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-professional-studies-mprofstuds.html"
+}
+],
+"note": "1 year (120 points), taught or research; GPA 3.0 with a four-year bachelor's (or a bachelor's plus a professional qualification or three years' relevant experience)."
+}
+],
+"fees": {
+"cols": [
+"Programme (international, 2027)",
+"Tuition"
+],
+"rows": [
+[
+"Master of Artificial Intelligence",
+"NZ$57,292-57,293"
+],
+[
+"Master of Data Science",
+"NZ$58,258"
+],
+[
+"Master of Information Technology",
+"NZ$57,974"
+],
+[
+"Master of Science",
+"NZ$58,258"
+],
+[
+"Master of Professional Studies",
+"NZ$45,857-58,258"
+],
+[
+"Student Services Fee",
+"NZ$9.65 per point (about NZ$1,158 for 120 points)"
+]
+],
+"links": [
+{
+"t": "Fees on Each Programme Page (e.g. MAI)",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-artificial-intelligence--mai-.html"
+}
+],
+"foot": "Figures are from each programme page; they include 15% GST but not insurance or living costs."
+},
+"notes": [
+"English for all five: IELTS Academic 6.5 with no band below 6.0.",
+"Auckland says it considers late applications while places remain, but apply early to leave time for the visa.",
+"Left out: Logic and Computation, Master of Engineering (Software), Operations Research and the AI postgraduate certificate/diploma."
+],
+"recheck": [],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "International Programme List 2027 (PDF)",
+"u": "https://www.auckland.ac.nz/assets/study/international-students/brochures-and-flyers/Programme%20List%202027_web_oct26.pdf"
+}
+]
+}
+]
+},
+{
+"id": "warwick",
+"name": "University of Warwick",
+"short": "Warwick",
+"city": "Coventry",
+"country": "UK",
+"rank": {
+"overall": "=68",
+"dsai": "51-100",
+"cs": "84"
+},
+"courses": [
+{
+"id": "war-cs",
+"name": "MSc Computer Science (pathways: AI & ML, Cyber Security, Data Analytics)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "On-time deadline (Sep 2027 start)",
+"d": "2027-08-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science/"
+},
+{
+"t": "Department Overview & Pathways",
+"u": "https://warwick.ac.uk/fac/sci/dcs/admissions/postgraduatetaughtdegrees/"
+}
+],
+"note": "One year, starts 27 Sep 2027. Needs a First or high 2:1 in CS, maths, statistics, physics or another quantitative subject. You can pick a specialist pathway by Term 2."
+},
+{
+"id": "war-aai",
+"name": "MSc Applied Artificial Intelligence (WMG)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "On-time deadline (Sep 2027 start)",
+"d": "2027-08-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-applied-artificial-intelligence/"
+}
+],
+"note": "2:1 in a STEM subject (IT, maths, engineering, statistics, data science and others)."
+},
+{
+"id": "war-cse",
+"name": "MSc Cyber Security Engineering (WMG)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "On-time deadline (Sep 2027 start)",
+"d": "2027-08-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-cyber-security-engineering/"
+}
+],
+"note": "2:1 in IT, computer science or a related subject (a 2:2 may be accepted with relevant experience)."
+},
+{
+"id": "war-csr",
+"name": "MSc by Research, Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Deadline for visa applicants",
+"d": "2027-08-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science-by-research/"
+}
+],
+"note": "Research master's; starts 4 Oct 2027. 2:1 in a related subject; choose a supervisor and research theme."
+}
+],
+"fees": {
+"cols": [
+"Course (Overseas, 2027-28)",
+"Tuition"
+],
+"rows": [
+[
+"MSc Computer Science (incl. Data Analytics)",
+"£39,330"
+],
+[
+"MSc Applied Artificial Intelligence",
+"£39,330"
+],
+[
+"MSc Cyber Security Engineering",
+"£39,330"
+],
+[
+"Application assessment fee (2027 entry)",
+"£75"
+]
+],
+"links": [
+{
+"t": "Postgraduate Taught Fees Table",
+"u": "https://warwick.ac.uk/services/finance/studentfinance/fees/postgraduatefees/"
+},
+{
+"t": "How to Apply (application fee)",
+"u": "https://warwick.ac.uk/study/postgraduate/apply/"
+}
+],
+"foot": "The MSc by Research isn't on the taught-fees table."
+},
+"notes": [
+"English for all four: IELTS 6.5 overall with no component below 6.0 (Band A).",
+"Indian degrees: Warwick sets the bar by institution. For IITs, IIMs, IISc and IISERs a 2:1 is 60% (6.0/10) and a First is 65% (6.5/10); other universities need more. Search your college on the India page. Percentages take precedence over CGPA.",
+"Late applications are accepted after 2 Aug 2027 but may not be processed in time.",
+"Left out: Cyber Security Management, Business Analytics & AI, Business with AI, Digital & AI Leadership, and data programmes tied to economics, behaviour, health or visualisation."
+],
+"recheck": [
+{
+"w": "MSc by Research (Computer Science) fee",
+"x": "Not on the taught-fees table",
+"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science-by-research/"
+}
+],
+"pages": [
+{
+"cat": "Requirements",
+"items": [
+{
+"t": "India Entry Requirements",
+"u": "https://warwick.ac.uk/study/international/countryinformation/southasia/india/india-entry-requirements/"
+}
+]
+}
+]
+},
+{
+"id": "birmingham",
+"name": "University of Birmingham",
+"short": "Birmingham",
+"city": "Birmingham",
+"country": "UK",
+"rank": {
+"overall": "=68",
+"dsai": "101-200",
+"cs": "=127"
+},
+"courses": [
+{
+"id": "bham-acs",
+"name": "MSc Advanced Computer Science",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants (Sep 2027 start)",
+"d": "2027-07-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc"
+}
+],
+"note": "2:1 in computing or a closely related subject, with solid programming and algorithms. Also starts in January, but the January 2027 round is closed for visa applicants."
+},
+{
+"id": "bham-ai",
+"name": "MSc Artificial Intelligence",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants (Sep 2027 start)",
+"d": "2027-07-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/artificial-intelligence-msc"
+}
+],
+"note": "2:1 in a numerate subject (CS, maths, physics, engineering, economics); at least one programming language recommended."
+},
+{
+"id": "bham-cyber",
+"name": "MSc Cyber Security",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Visa applicants (Sep 2027 start)",
+"d": "2027-07-02"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/cyber-security-msc"
+}
+],
+"note": "2:1 in computer science or a closely related subject, with a solid programming foundation."
+},
+{
+"id": "bham-jdsai",
+"name": "Joint MSc Data Science and AI (with IIT Madras)",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/joint-masters-data-science-ai"
+},
+{
+"t": "IIT Madras Programme Site",
+"u": "https://ge.iitm.ac.in/uob/datascience/"
+}
+],
+"note": "18 months full-time from July, split between IIT Madras and Birmingham with an industrial placement and research project. Indian applicants need 60% or more in a science or engineering bachelor's; IELTS 6.5 (or 80% in Class XII English for CBSE/ISC). You apply through IIT Madras, which runs an entrance exam."
+}
+],
+"fees": {
+"cols": [
+"Course (international)",
+"Tuition"
+],
+"rows": [
+[
+"MSc Advanced Computer Science",
+"£34,740 (Jan 2027) / £36,000 (Sep 2027)"
+],
+[
+"MSc Artificial Intelligence",
+"£36,000"
+],
+[
+"MSc Cyber Security",
+"£36,000"
+],
+[
+"Joint MSc DS & AI, option 1",
+"INR 300,000 (IIT Madras) + £10,142 (Birmingham)"
+],
+[
+"Joint MSc DS & AI, option 2",
+"INR 600,000 (IIT Madras) + £7,245 (Birmingham)"
+]
+],
+"links": [
+{
+"t": "Postgraduate Taught Fees",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/fees-funding/taught-fees"
+}
+],
+"foot": "Course pages show international fees once you choose India as your location; the joint-MSc fees are the 2026 figures on its page."
+},
+"notes": [
+"Indian degrees: a 3- or 4-year bachelor's is accepted; a 2:1 usually means 55-60% or more depending on the institution (50-55% for a 2:2).",
+"International students pay a tuition deposit before Birmingham issues the CAS. Courses close early when full.",
+"The 2026 scholarships on the course pages (Postgraduate High Fliers £5,000; Chancellor's Scholarship for India £10,000) show as closed; 2027 rounds aren't listed yet.",
+"Left out (conversion courses for non-computing graduates): MSc Computer Science, MSc AI and Computer Science, MSc Data Science. Also left out: Engineering and AI (EEE), AI and Government, Health Data Science and AI, and the Dubai campus."
+],
+"recheck": [
+{
+"w": "Joint MSc DS & AI (IIT Madras): 2027 application dates and entrance exam",
+"x": "IIT Madras site still shows the July 2025 intake",
+"u": "https://ge.iitm.ac.in/uob/datascience/"
+},
+{
+"w": "2027 scholarships (High Fliers, Chancellor's Scholarship for India)",
+"x": "2026 rounds shown as closed",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Apply to the Joint MSc (IIT Madras portal)",
+"u": "https://admissions.ge.iitm.ac.in/iitm-birmingham-dsai"
+},
+{
+"t": "Tuition Fee Deposits",
+"u": "https://www.birmingham.ac.uk/study/international/fees/international-deposits"
+}
+]
+}
+]
+},
+{
+"id": "duke",
+"name": "Duke University",
+"short": "Duke",
+"city": "Durham, NC",
+"country": "USA",
+"rank": {
+"overall": "70",
+"dsai": "Not ranked",
+"cs": "=91"
+},
+"courses": [
+{
+"id": "duke-mscs",
+"name": "MS Computer Science",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Programme Page (Graduate School)",
+"u": "https://gradschool.duke.edu/academics/programs-degrees/computer-science-ms/"
+}
+],
+"note": "Fall entry only. GRE General is required for the MS; TOEFL, IELTS or Duolingo needed. No financial aid for MS students."
+},
+{
+"id": "duke-mids",
+"name": "Master in Interdisciplinary Data Science (MIDS)",
+"deg": "MIDS",
+"deadlines": [
+{
+"l": "Application deadline (regular decision only)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Admissions FAQ",
+"u": "https://datascience.duke.edu/admissions/faq/"
+}
+],
+"note": "GRE optional for 2027; no minimum GPA or test score. Three-year degrees can apply (ask grad-admissions@duke.edu). Scholarships are considered automatically."
+},
+{
+"id": "duke-aipi",
+"name": "MEng AI for Product Innovation",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Round 2 deadline",
+"d": "2027-01-19"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-03-17"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://masters.pratt.duke.edu/ai/"
+}
+],
+"note": "Campus programme: two semesters and a summer (online version also offered). Round 1 (3 Nov 2026) has passed."
+},
+{
+"id": "duke-cyber",
+"name": "MEng Cybersecurity",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Round 2 deadline",
+"d": "2027-01-19"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-03-17"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://masters.pratt.duke.edu/cybersecurity/"
+}
+],
+"note": "Campus or online. Round 1 (3 Nov 2026) has passed."
+},
+{
+"id": "duke-msece",
+"name": "MS Electrical & Computer Engineering",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline (guaranteed review)",
+"d": "2027-01-16"
+},
+{
+"l": "Final deadline (space available)",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "ECE Master's Admissions",
+"u": "https://ece.duke.edu/admissions/masters/"
+}
+],
+"note": "Keep for the computer-engineering and software/ML areas of ECE."
+},
+{
+"id": "duke-mengece",
+"name": "MEng Electrical & Computer Engineering",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Round 2 deadline",
+"d": "2027-01-19"
+},
+{
+"l": "Round 3 deadline",
+"d": "2027-03-17"
+}
+],
+"links": [
+{
+"t": "ECE Master's Admissions",
+"u": "https://ece.duke.edu/admissions/masters/"
+}
+],
+"note": "Professional (coursework + internship) version of ECE; same campus MEng rounds."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27)",
+"Amount"
+],
+"rows": [
+[
+"Graduate School master's tuition (MS CS, MIDS)",
+"$34,940 per semester"
+],
+[
+"Pratt MEng campus tuition",
+"$35,680 per semester (about $107,040 for 3 semesters)"
+],
+[
+"MEng AI for Product Innovation (campus)",
+"About $82,064 in total"
+],
+[
+"Application fee",
+"$105 (Graduate School); $75 (Pratt)"
+]
+],
+"links": [
+{
+"t": "Graduate School Tuition Schedule",
+"u": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipend-schedule/"
+},
+{
+"t": "Pratt Tuition & Financial Aid",
+"u": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+}
+],
+"foot": "Duke confirms tuition each year; 2027-28 rates not published yet."
+},
+"notes": [
+"Pratt (MEng, MS ECE): GRE optional for 2027, no minimum GPA or test score, and Duolingo is the preferred English test (enrolling students without a waiver must send a Duolingo score even if they applied with TOEFL/IELTS).",
+"Graduate School application fee is $105; Pratt's is $75.",
+"Left out: Game Development, Design & Innovation, Robotics & Autonomy (mechanical), FinTech, Systems Engineering, Statistical Science and the online-only programmes."
+],
+"recheck": [
+{
+"w": "2027-28 tuition rates (2026-27 shown)",
+"x": "Duke confirms tuition each May",
+"u": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipend-schedule/"
+}
+],
+"pages": [
+{
+"cat": "Apply",
+"items": [
+{
+"t": "Pratt Application Dates & Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
+},
+{
+"t": "Pratt Application Instructions (fee, English)",
+"u": "https://masters.pratt.duke.edu/apply/instructions/"
+},
+{
+"t": "Graduate School Application Instructions (fee)",
+"u": "https://gradschool.duke.edu/admissions/application-instructions/"
 }
 ]
 }

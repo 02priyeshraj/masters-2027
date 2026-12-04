@@ -120,6 +120,7 @@ input.date{font:600 .86rem var(--f-mono);padding:7px 9px;border:1px solid var(--
 .filters .reset{font:600 .84rem var(--f-body);color:var(--link);background:none;border:0;cursor:pointer;padding:9px 6px}
 .count{color:var(--ink-3);font-size:.84rem;margin:14px 2px 0}
 /* ---------- not published / recheck ---------- */
+.ctag{display:inline-block;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--warm);background:var(--warm-soft);border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap}
 .np{background:var(--warm-soft);border:1px solid color-mix(in srgb,var(--warm) 35%,transparent);border-radius:var(--r);padding:14px 16px}
 .np ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
 .np li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start}
@@ -342,7 +343,7 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
 const ST=["Application pending","Applied","Do not have to apply"];
 const STKEY={"Application pending":"pending","Applied":"applied","Do not have to apply":"skip"};
 const STICON={"Application pending":"i-hour","Applied":"i-check","Do not have to apply":"i-skip"};
-const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",PhD:"Doctorate (PhD)"};
+const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",PhD:"Doctorate (PhD)"};
 const degCls=d=>/PhD/.test(d)?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
@@ -421,7 +422,7 @@ function crowHtml(c){
   const first=c.links[0];
   const dls=c.deadlines.length?c.deadlines.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
   return `<div class="crow${st==="Do not have to apply"?" dim":""}">
-    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}</div></div>
+    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}</div></div>
     <div class="dlist">${dls}<div>${pill(c)}</div></div>
     <div class="act">${statusSel(c)}${st==="Applied"?`<span class="applied">${I("i-check","sm")}${ap?"Applied "+esc(fmt(ap)):"Applied"}</span>`:""}</div></div>`;
 }
@@ -433,7 +434,7 @@ function renderCards(){
 }
 function ranksHtml(r){
   const top=v=>/^=?\d+$/.test(v)&&parseInt(v.replace("=",""),10)<=10;
-  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall)}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs)}</b><span>CS &amp; IS</span></div></div>`;
+  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall)}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div></div>`;
 }
 function cardHtml(col){
   const cs=COURSES.filter(c=>c.college===col),mk=collegeMark(col);
@@ -497,7 +498,7 @@ function courseHtml(c){
   else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published yet")}</div></div>`;
   return `<article class="course">
     <div class="main">
-      <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4></div>
+      <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4>${c.tag&&c.deadlines.length?`<span class="ctag">${esc(c.tag)}</span>`:""}</div>
       <div><div class="lbl">${I("i-list","sm")}Details</div><ol class="details">${c.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol></div>
       ${c.note?`<div class="cnote">${I("i-info","sm")}<span>${esc(c.note)}</span></div>`:""}
     </div>
