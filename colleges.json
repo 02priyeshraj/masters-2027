@@ -513,6 +513,10 @@
 {
 "t": "Estimated Budget",
 "u": "https://gradoffice.caltech.edu/financialsupport/budget"
+},
+{
+"t": "Apply Online (application fee)",
+"u": "https://gradoffice.caltech.edu/admissions/applyonline"
 }
 ],
 "foot": "Shown for reference only; there is no master's to apply to."
@@ -1948,6 +1952,36 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/systems-engineering-internet-things-msc#fees-funding"
 }
 ]
+},
+{
+"id": "ucl-emerging-digital-technologies-msc",
+"name": "Emerging Digital Technologies",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Closes for visa applicants",
+"d": "2027-03-22"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/emerging-digital-technologies-msc"
+},
+{
+"t": "Entry Requirements (incl. India)",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/emerging-digital-technologies-msc#entry-requirements"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/emerging-digital-technologies-msc#apply"
+},
+{
+"t": "Fees & Funding",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/emerging-digital-technologies-msc#fees-funding"
+}
+],
+"note": "AI & machine learning, distributed ledgers and cloud computing, applied to business and finance. Needs a 2:1 in computer science, maths, statistics, physics, engineering or another quantitative subject."
 }
 ],
 "fees": {
@@ -1955,6 +1989,7 @@
 "Expense (2027-28)",
 "Data Science",
 "Knowledge, Info & DS",
+"Emerging Digital Tech.",
 "All other MSc listed"
 ],
 "rows": [
@@ -1962,16 +1997,19 @@
 "Tuition (international)",
 "£48,600",
 "£36,800",
+"£40,800",
 "£44,400"
 ],
 [
 "Deposit on accepting offer",
 "10% of fee",
 "10% of fee",
+"10% of fee",
 "10% of fee"
 ],
 [
 "Application fee",
+"£90",
 "£90",
 "£90",
 "£90"
@@ -1987,7 +2025,8 @@
 },
 "notes": [
 "You can apply to at most two UCL graduate courses per cycle.",
-"Computer Science department courses take no late applications; UCL advises visa and scholarship applicants to apply early."
+"Computer Science department courses take no late applications; UCL advises visa and scholarship applicants to apply early.",
+"Left out: MSc Computer Science (a conversion course for non-CS graduates), Business Analytics, Statistics, and data science or AI courses tied to one field (health, medicine, finance, crime, public policy, sociology, ecology, buildings, urban/spatial, sustainable development)."
 ],
 "recheck": [],
 "pages": [
@@ -2485,6 +2524,10 @@
 "u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/msc-application/"
 },
 {
+"t": "CDE Application Periods (dates)",
+"u": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/application-period/"
+},
+{
 "t": "Fees",
 "u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/tuition-fees/"
 },
@@ -2550,7 +2593,8 @@
 "notes": [
 "NUS's main intake is August 2027. MComp, DSML and AI & Innovation close 31 Jan 2027; MSc Computer Engineering 28 Feb 2027; the NUS-ISS MTechs 1 Apr 2027.",
 "MComp tracks accept GATE scores in place of the GRE for Indian graduates.",
-"The old MComp AI Specialisation stopped admitting in January 2025; the Master of Computing in AI replaces it."
+"The old MComp AI Specialisation stopped admitting in January 2025; the Master of Computing in AI replaces it.",
+"Left out: MSc Robotics (engineering), Business Analytics, Digital FinTech, Statistics, Data Science for Sustainability, and SCALE's stackable MSc Applied Data Science (offered through industry partners only)."
 ],
 "recheck": [
 {
@@ -2802,7 +2846,8 @@
 "notes": [
 "Every HKU course has a main round and a clearing round. Main-round applicants get priority, so apply in the main round where it is still open.",
 "HKU asks for TOEFL/IELTS only if your degree was not taught and examined in English (see the admission requirements page).",
-"Left out: MSc(Eng) Robotics & Intelligent Systems, a mechanical robotics engineering degree."
+"Left out: MSc(Eng) Robotics & Intelligent Systems, a mechanical robotics engineering degree, and Master of Statistics.",
+"HKU's new MSc in Innovation and Technology (I-School, first cohort September 2027) is left out for now: it is an innovation programme rather than a CS or data science degree."
 ],
 "recheck": [],
 "pages": [
@@ -3026,6 +3071,42 @@
 }
 ],
 "note": "Electrical & Electronic Engineering school; machine learning is a core part of the course."
+},
+{
+"id": "ntu-msis",
+"name": "MSc Information Systems (Wee Kim Wee School)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Aug 2027 intake closes",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-in-science-in-information-systems"
+}
+],
+"note": "For CS, IS or IT graduates (or IT-heavy engineering/science degrees); at least a second-class lower, and NTU recommends a year of work experience. IELTS 6.5 (no band below 6.0) or TOEFL iBT 100. Self-financed; 30 AUs."
+},
+{
+"id": "ntu-crypto",
+"name": "MSc Cybersecurity (Applied Cryptography)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Aug 2027 intake closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/msc-in-cybersecurity-applied-cryptography"
+}
+],
+"note": "Run by the School of Physical and Mathematical Sciences. Needs a good bachelor's in a quantitative field (maths, physics, engineering, CS); IELTS 6.0 if your degree wasn't taught in English. Starts 2 Aug 2027."
 }
 ],
 "fees": {
@@ -3053,6 +3134,14 @@
 [
 "MSc Signal Processing & ML (AY2027, 30 AUs)",
 "From S$58,403.07"
+],
+[
+"MSc Cybersecurity (Applied Cryptography) (AY2027-28)",
+"S$63,220"
+],
+[
+"MSc Information Systems",
+"On NTU's tuition fee page (not on the course page)"
 ],
 [
 "Deposit on acceptance (CCDS)",
@@ -4074,7 +4163,7 @@
 "notes": [
 "Most CUHK rounds before December have closed. Still open: MSc AI (31 Dec 2026, 28 Feb 2027), ASDS (31 Dec 2026, 28 Feb 2027), MSc CS (31 Jan 2027) and Information Engineering (31 Mar 2027).",
 "CUHK admits on a rolling basis, so earlier rounds have more places left.",
-"Left out: MSc Financial Technology, Data Science & Business Statistics, Business Analytics and the other domain-specific data courses."
+"Left out: MSc Financial Technology, Data Science & Business Statistics, Business Analytics and the other domain-specific data courses, MSc Robotics, MSc AI for Science (science applications) and the business school's MSc Information Science & Technology Management."
 ],
 "recheck": [],
 "pages": [
@@ -4825,7 +4914,7 @@
 "deg": "MCS",
 "deadlines": [
 {
-"l": "March 2027 intake closes",
+"l": "Feb 2027 intake closes",
 "d": "2027-01-02"
 }
 ],
@@ -4885,7 +4974,7 @@
 "deg": "MIT",
 "deadlines": [
 {
-"l": "March 2027 intake closes",
+"l": "Feb 2027 intake closes",
 "d": "2027-01-02"
 },
 {
@@ -4919,7 +5008,7 @@
 "deg": "MSWE",
 "deadlines": [
 {
-"l": "March 2027 intake closes",
+"l": "Feb 2027 intake closes",
 "d": "2027-01-02"
 },
 {
@@ -4953,7 +5042,7 @@
 "deg": "MIS",
 "deadlines": [
 {
-"l": "March 2027 intake closes",
+"l": "Feb 2027 intake closes",
 "d": "2027-01-02"
 },
 {
@@ -4985,33 +5074,33 @@
 "fees": {
 "cols": [
 "Course",
-"2026 indicative first-year fee (international)",
+"2027 indicative first-year fee (international)",
 "Length"
 ],
 "rows": [
 [
 "Master of Computer Science",
-"A$62,976",
+"A$68,480",
 "2 years"
 ],
 [
 "Master of Data Science",
-"A$57,984",
+"A$61,440",
 "2 years"
 ],
 [
 "Master of Information Technology",
-"A$64,000",
+"A$68,480",
 "1-2 years"
 ],
 [
 "Master of Software Engineering",
-"A$62,976",
+"A$66,752",
 "2-3 years"
 ],
 [
 "Master of Information Systems",
-"A$64,000",
+"A$68,480",
 "1-2 years"
 ]
 ],
@@ -5021,7 +5110,7 @@
 "u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/fees-and-payments"
 }
 ],
-"foot": "Melbourne shows 2026 indicative fees; 2027 fees will be higher. Each course page's Fees tab has the full figures."
+"foot": "From each course's Fees tab (choose 'International students'); the indicative total course fee is shown there too."
 },
 "notes": [
 "Melbourne requires anyone who completed university studies in India to apply through an authorised education agent (for document checks).",
@@ -5029,13 +5118,7 @@
 "English: IELTS 6.5 with no band below 6.0, or previous study taught and assessed entirely in English (see the English requirements page).",
 "Left out: the online-only Master of AI and Master of Cyber Security, Business Analytics, Bioinformatics and Digital Infrastructure Engineering."
 ],
-"recheck": [
-{
-"w": "2027 fees (2026 indicative fees shown)",
-"x": "Check before applying",
-"u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/fees-and-payments"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -5596,7 +5679,7 @@
 "notes": [
 "Indian applicants need three extra things: an APS certificate (APS New Delhi), a uni-assist preliminary documentation (VPD), and a GRE or GATE score (GATE CS for the computing courses). Start APS early.",
 "Winter 2027/28 applications run 1 Feb-31 May 2027. The summer 2027 window (1 Oct-30 Nov 2026) has closed.",
-"Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg."
+"Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg, AI in Society (AI with social science) and the elite AI in Biomedicine programme."
 ],
 "recheck": [
 {
@@ -6599,6 +6682,32 @@
 },
 "courses": [
 {
+"id": "uoft-mscs",
+"name": "MSc Computer Science (research, thesis)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Fall 2027 deadline (passed)",
+"d": "2026-12-01"
+}
+],
+"links": [
+{
+"t": "Programme Details & Funding",
+"u": "https://web.cs.toronto.edu/graduate/msc"
+},
+{
+"t": "How to Apply (deadline)",
+"u": "https://web.cs.toronto.edu/graduate/how-to-apply"
+},
+{
+"t": "Programme Facts (School of Graduate Studies)",
+"u": "https://www.sgs.utoronto.ca/programs/computer-science/"
+}
+],
+"note": "Research master's: 4 sessions (about 16 months) with a guaranteed funding package that covers tuition and living costs. Needs a B+ in the final year of the bachelor's. The 1 Dec 2026 deadline was firm, so this is for the Fall 2028 cycle now."
+},
+{
 "id": "uoft-mscac",
 "name": "MSc in Applied Computing (MScAC)",
 "deg": "MScAC",
@@ -6809,6 +6918,10 @@
 {
 "t": "Course Details & Admission",
 "u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai"
+},
+{
+"t": "School of Engineering Page (deadlines)",
+"u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai"
 }
 ],
 "note": "1 year full-time. Needs a bachelor's in computer engineering, computer science or a related discipline."
@@ -6831,6 +6944,10 @@
 {
 "t": "Course Details & Admission",
 "u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-bdt"
+},
+{
+"t": "School of Engineering Page (deadlines)",
+"u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-bdt"
 }
 ],
 "note": "1 year full-time. Needs a bachelor's in computer engineering, computer science, mathematics or a related area."
@@ -6853,6 +6970,10 @@
 {
 "t": "Course Details & Admission",
 "u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-it"
+},
+{
+"t": "School of Engineering Page (deadlines)",
+"u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it"
 }
 ],
 "note": "1 year full-time. Needs a bachelor's in computer engineering, computer science or a related area."
@@ -6875,6 +6996,10 @@
 {
 "t": "Course Details & Admission",
 "u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/meng-aie"
+},
+{
+"t": "School of Engineering Page (deadlines)",
+"u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/meng-aie"
 }
 ],
 "note": "2 years full-time; the second year is a year-long internship (or startup) in Shanghai. Needs a CS/computer engineering bachelor's."
@@ -8986,6 +9111,10 @@
 {
 "t": "Curriculum & Concentrations",
 "u": "https://ms-ai.engineering.columbia.edu/masters-artificial-intelligence/curriculum"
+},
+{
+"t": "SEAS Application Requirements & Deadlines",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
 }
 ],
 "note": "New full-time, in-person programme: core AI courses in CS and engineering plus a concentration (e.g. robotics, finance/operations, health, policy)."
@@ -9026,9 +9155,13 @@
 {
 "t": "Course Details",
 "u": "https://compeng.columbia.edu/compeng-graduate"
+},
+{
+"t": "SEAS Application Requirements & Deadlines",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
 }
 ],
-"note": "Falls under SEAS's 'all other MS programmes' deadline."
+"note": "Falls under SEAS's 'all other MS programmes' deadline; no spring 2027 intake."
 }
 ],
 "fees": {
@@ -9069,10 +9202,6 @@
 {
 "cat": "Apply",
 "items": [
-{
-"t": "Application Requirements & Deadlines (SEAS)",
-"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
-},
 {
 "t": "Apply Now (SEAS)",
 "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/apply-now"
@@ -9367,6 +9496,36 @@
 }
 ],
 "note": "Fall entry only; no fixed MS deadline, and the portal may close when the cohort is full. GRE not required for Fall 2027; TOEFL 90 minimum. ECE prioritises 'First Class with Distinction' Indian applicants."
+},
+{
+"id": "nu-mlds",
+"name": "MS Machine Learning & Data Science (MLDS)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Scholarship priority deadline (passed)",
+"d": "2026-12-01"
+},
+{
+"l": "Regular deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Overview",
+"u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/overview/"
+},
+{
+"t": "Admissions & Deadlines",
+"u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/"
+},
+{
+"t": "Admissions FAQ",
+"u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/faq.html"
+}
+],
+"note": "Formerly the MS in Analytics; 15 months full-time in Industrial Engineering & Management Sciences. GPA 3.0; two letters (three recommended); TOEFL/IELTS unless your degree was taught in English. No set prerequisites, but strong maths and programming are expected. Decisions March-May 2027; no rolling admission."
 }
 ],
 "fees": {
@@ -9386,6 +9545,10 @@
 [
 "MSAI total cost estimate (incl. living)",
 "About $125,000"
+],
+[
+"MS Machine Learning & Data Science",
+"$23,662 per quarter + $287 health and $125 activity fees (4 billed quarters)"
 ]
 ],
 "links": [
@@ -9396,6 +9559,10 @@
 {
 "t": "MSAI Tuition & Financial Aid",
 "u": "https://www.mccormick.northwestern.edu/artificial-intelligence/admissions/tuition-financial-aid.html"
+},
+{
+"t": "MLDS Tuition & Financial Aid",
+"u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/tuition-financial-aid.html"
 }
 ],
 "foot": "A 3-4 quarter MS CS therefore costs roughly $71,000-$95,000 in tuition."
@@ -9403,7 +9570,7 @@
 "notes": [
 "MS CS decisions follow the round you apply in (e.g. by 31 Dec -> decision by 10 Feb). With 1,700+ applications for ~250 offers, apply in an early round.",
 "Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
-"Left out: MS Electrical Engineering, MS in Analytics, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes."
+"Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes."
 ],
 "recheck": [
 {
@@ -9525,18 +9692,34 @@
 "rows": [
 [
 "MSc Computer Science",
-"C$10,081.65 (covered by the funding package)"
+"C$10,283.28 a year (covered by the funding package)"
 ],
 [
 "Master of Data Science (both)",
-"C$59,767.92 (whole 10-month programme)"
+"C$62,158.62 (whole 10-month programme)"
 ],
 [
 "MEng Electrical & Computer Engineering",
-"C$27,419.34"
+"C$28,516.11 a year"
+],
+[
+"Application fee (international)",
+"C$168.25"
 ]
 ],
 "links": [
+{
+"t": "MSc CS Tuition (programme page)",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science"
+},
+{
+"t": "MDS Tuition (programme page)",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-data-science"
+},
+{
+"t": "MEng ECE Tuition (programme page)",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering"
+},
 {
 "t": "UBC Graduate Tuition & Fees",
 "u": "https://www.grad.ubc.ca/prospective-students/tuition-fees-cost-living"
@@ -9806,8 +9989,8 @@
 "€26,479 a year"
 ],
 [
-"TU Delft estimate of total yearly cost (incl. living)",
-"About €50,000"
+"First payment for non-EU MSc students (2026/27 example: tuition €25,633 + €14,200 IND living-cost amount + permit €254 + housing fee €285)",
+"€39,833"
 ]
 ],
 "links": [
@@ -14536,7 +14719,7 @@
 "€254 a year"
 ],
 [
-"Differentiated fee for non-EU students (2026-27)",
+"Differentiated fee for non-EU students (2027-28)",
 "€3,950 a year"
 ],
 [
