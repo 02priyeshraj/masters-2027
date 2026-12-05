@@ -7026,6 +7026,14 @@
 {
 "t": "Course Details & Admission",
 "u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ddm"
+},
+{
+"t": "Admission Procedure & Deadlines",
+"u": "https://msdm.hkust.edu.hk/admission-procedure"
+},
+{
+"t": "Programme Fee & Scholarships",
+"u": "https://msdm.hkust.edu.hk/program-fee-entrance-scholarships"
 }
 ],
 "note": "1 year full-time, run by the Physics and Mathematics departments. Needs a science or engineering bachelor's."
@@ -7082,7 +7090,13 @@
 "English: TOEFL iBT 80 (old scale) or IELTS 6.5 with all bands 5.5+; not needed if your bachelor's was taught in English.",
 "Left out: MPhil Computer Science & Engineering (research), the business-school MSc Information Systems Management and Information & Cybersecurity Management, Telecommunications, and the HKUST(Guangzhou) campus programmes."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Application fee (HK$600) and English requirement for the engineering MScs",
+"x": "Stated only on HKUST's course catalogue, which was unreachable on 5 Dec 2026",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -15739,7 +15753,7 @@
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
 }
 ],
-"note": "2:1 in any subject."
+"note": "2:1 in any subject. Run by the Information School, which describes it as a flexible conversion course open to STEM and non-STEM graduates, so it starts from the basics."
 }
 ],
 "fees": {
@@ -16687,6 +16701,36 @@
 }
 ],
 "note": "Residential version."
+},
+{
+"id": "psu-gv-ai",
+"name": "MS Artificial Intelligence (Penn State Great Valley, Malvern PA)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/master-science-artificial-intelligence"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "International Applicant Guidelines",
+"u": "https://greatvalley.psu.edu/international-students/applicant-guidelines"
+},
+{
+"t": "Graduate Bulletin (AI programmes)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/artificial-intelligence/"
+}
+],
+"note": "30 credits with a two-semester thesis. Hybrid seven-week courses (in person and online) that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Great Valley is Penn State's graduate campus near Philadelphia, separate from University Park."
 }
 ],
 "fees": {
@@ -16715,7 +16759,13 @@
 "notes": [
 "Left out: World Campus online degrees, the Harrisburg campus CS master's and Electrical Engineering."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Penn State Great Valley tuition for Fall 2027",
+"x": "Not on the 2027 University Park rate page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/master-science-artificial-intelligence"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -16782,6 +16832,50 @@
 }
 ],
 "note": "Residential Early-Career track (F-1 visas only for residential students). Round 1 (18 Nov 2026) has passed; cohorts fill in later rounds."
+},
+{
+"id": "uw-mhcid",
+"name": "Master of Human-Computer Interaction + Design (MHCI+D)",
+"deg": "MHCI+D",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-18"
+}
+],
+"links": [
+{
+"t": "Admissions, Requirements & Cost",
+"u": "https://mhcid.washington.edu/apply/"
+},
+{
+"t": "Programme Overview",
+"u": "https://mhcid.washington.edu/"
+}
+],
+"note": "Intensive one-year, cohort-based studio programme. GPA 3.0; a portfolio of design, code (e.g. GitHub) or research work. English: TOEFL iBT 5.0 new scale (speaking 5.0), IELTS 7.5 (speaking 8.0) or Duolingo 135, unless your degree was taught entirely in English. STEM-designated (OPT extension)."
+},
+{
+"id": "uw-clms",
+"name": "MS Computational Linguistics (CLMS, Seattle)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Admissions & Deadlines",
+"u": "https://www.compling.uw.edu/admissions"
+},
+{
+"t": "Programme Home",
+"u": "https://www.compling.uw.edu/"
+}
+],
+"note": "Autumn start; applications open 1 Dec 2026. GPA 3.0 (last 60 semester credits); needs a college-level intro linguistics course. Python, data structures & algorithms and probability must be done before you start. Also offered online."
 }
 ],
 "fees": {
@@ -16801,6 +16895,10 @@
 [
 "MSIM Early-Career Accelerated (40 credits)",
 "≈ $48,912 total"
+],
+[
+"MHCI+D",
+"$1,383 per credit; 46 credits ≈ $63,618 + quarterly fees"
 ]
 ],
 "links": [
@@ -16811,19 +16909,28 @@
 {
 "t": "MSIM Tuition, Aid & Scholarships",
 "u": "https://ischool.uw.edu/programs/msim/tuition-financial-aid"
+},
+{
+"t": "MHCI+D Cost (apply page)",
+"u": "https://mhcid.washington.edu/apply/"
 }
 ],
 "foot": "Both are fee-based programmes; everyone pays the same per-credit rate. MSIM needs a $500 deposit on accepting."
 },
 "notes": [
 "UW's Allen School has no stand-alone full-time CS master's for outside applicants; its Professional Master's Program is part-time and evening, for people already working in computing, so it's left out.",
-"Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), HCDE and Statistics."
+"Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), the HCDE MS and Statistics."
 ],
 "recheck": [
 {
 "w": "MS Data Science Autumn 2027 deadline ('Deadline A' for F-1 applicants)",
 "x": "Usually posted in autumn for the following year",
 "u": "https://www.washington.edu/datasciencemasters/admission-requirements/"
+},
+{
+"w": "MS Computational Linguistics tuition",
+"x": "Not on the admissions pages",
+"u": "https://www.compling.uw.edu/"
 }
 ],
 "pages": [
@@ -16953,6 +17060,32 @@
 }
 ],
 "note": "Fall start only; international applicants are encouraged to meet the priority deadline. Prerequisites: linear algebra, statistics & probability, calculus and algorithms. $95 fee; automatic merit-scholarship consideration."
+},
+{
+"id": "bu-ece",
+"name": "MS Electrical & Computer Engineering (College of Engineering)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Priority deadline (merit scholarships)",
+"d": "2027-01-15"
+},
+{
+"l": "Final deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.bu.edu/eng/academics/explore-degree-programs/master-of-science-in-electrical-computer-engineering/"
+},
+{
+"t": "Engineering Deadlines & Requirements",
+"u": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/application-deadlines-requirements/"
+}
+],
+"note": "32 units, in person; can add a specialisation in AI & Machine Learning, Cybersecurity or Robotics. BU's stand-alone MS in Computer Engineering no longer admits students. GRE not required (except LEAP)."
 }
 ],
 "fees": {
@@ -17341,6 +17474,58 @@
 }
 ],
 "note": "School of Mathematical Sciences; choose the statistical machine learning & AI pathway (others are business analytics and health/pharmacology)."
+},
+{
+"id": "nott-hci",
+"name": "MSc Human Computer Interaction",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/human-computer-interaction-msc.html"
+}
+],
+"note": "Taught by the School of Computer Science and the Department of Engineering; no programming experience needed. 2:1 in CS, engineering, natural or social sciences, or art & design; IELTS 6.5."
+},
+{
+"id": "nott-cyber",
+"name": "MSc Cyber Security",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cybersecurity.html"
+}
+],
+"note": "School of Computer Science, Jubilee Campus; technical, organisational and industry-focused security training. 2:1."
+},
+{
+"id": "nott-cps",
+"name": "MSc Cyber Physical Systems",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cyberphysical-systems-msc.html"
+}
+],
+"note": "School of Computer Science: AI, robotics, cyber security, modelling & simulation and interactive systems. 2:1 with programming skills shown by study or experience."
+},
+{
+"id": "nott-mlsci",
+"name": "MSc Machine Learning in Science",
+"deg": "MSc",
+"deadlines": [],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/machine-learning-in-science-msc.html"
+}
+],
+"note": "Run by Physics & Astronomy with Computer Science and Mathematical Sciences; machine learning applied to scientific problems. 2:1 in physics, maths, CS, chemistry or engineering (a high 2:2 may be considered)."
 }
 ],
 "fees": {
@@ -17360,6 +17545,14 @@
 [
 "Data Analytics and AI",
 "£28,700"
+],
+[
+"Human Computer Interaction, Cyber Security, Cyber Physical Systems",
+"£34,800 each"
+],
+[
+"Machine Learning in Science",
+"£34,000"
 ]
 ],
 "links": [
@@ -17371,7 +17564,7 @@
 "foot": "Fees are listed on each course page."
 },
 "notes": [
-"All three are 12-month full-time courses starting September 2027.",
+"All are 12-month full-time courses starting September 2027. Two-year (21-month) versions of Advanced Computer Science and Cyber Physical Systems are also listed (£23,200 a year).",
 "Left out: Computational Neuroscience, Cognition & AI and business-school programmes."
 ],
 "recheck": [
