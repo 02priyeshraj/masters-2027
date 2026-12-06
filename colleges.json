@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "batch": "QS 2027 ranks 1-100",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "colleges": [
@@ -1176,7 +1176,8 @@
 "foot": "Charged per year; all three are 12-month full-time courses."
 },
 "notes": [
-"October 2027 start only. Oxford's part-time Software Engineering and Software & Systems Security MScs are left out because they don't lead to a student visa."
+"October 2027 start only. Oxford's part-time Software Engineering and Software & Systems Security MScs are left out because they don't lead to a student visa.",
+"Also left out: MSc Social Data Science (social science), MSc AI for Engineering Biology (biology) and the part-time MSc AI for Business."
 ],
 "recheck": [],
 "pages": [
@@ -1443,7 +1444,8 @@
 "foot": "From each course's fee calculator, overseas status."
 },
 "notes": [
-"Applying by the course funding deadline (8 Dec 2026; 6 Jan 2027 for Scientific Computing) is what puts you in the Cambridge scholarship competitions, including Gates Cambridge."
+"Applying by the course funding deadline (8 Dec 2026; 6 Jan 2027 for Scientific Computing) is what puts you in the Cambridge scholarship competitions, including Gates Cambridge.",
+"Left out: MPhil Ethics of AI, Data and Algorithms (philosophy) and other subject-specific MPhils."
 ],
 "recheck": [],
 "pages": [
@@ -3337,13 +3339,86 @@
 }
 ],
 "note": "2 years in Shenzhen. Mainly taught in Chinese, but a full English-taught curriculum exists and the thesis can be done in English."
+},
+{
+"id": "thu-sigs-dsit",
+"name": "Master's in Data Science and Information Technology (Shenzhen, English-taught)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Programme Page (2027)",
+"u": "https://www.sigs.tsinghua.edu.cn/en/2026/1009/c7587a293698/page.htm"
+}
+],
+"note": "Institute of Data and Information, Tsinghua Shenzhen International Graduate School. Taught in English; 2 years."
+},
+{
+"id": "thu-sigs-bdte",
+"name": "Master's in Big Data Technology and Engineering (Shenzhen)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Programme Page (2027)",
+"u": "https://www.sigs.tsinghua.edu.cn/en/2026/1009/c7587a293704/page.htm"
+}
+],
+"note": "Taught in Chinese or English (you can complete it entirely in English). 2 years, minimum 29 credits incl. a big-data practicum and internship."
+},
+{
+"id": "thu-sigs-llm",
+"name": "Master's in Large Model Science and Engineering (Shenzhen)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.sigs.tsinghua.edu.cn/en/2025/1113/c7587a286844/page.htm"
+}
+],
+"note": "Large language/multimodal models: training, reasoning, RAG, interpretability. Taught in Chinese or English. The page doesn't list the tuition."
+},
+{
+"id": "thu-sigs-ct",
+"name": "Master of Computer Technology (Shenzhen)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-05-15"
+}
+],
+"links": [
+{
+"t": "Programme Page (2027)",
+"u": "https://www.sigs.tsinghua.edu.cn/en/2026/1009/c7587a293700/page.htm"
+}
+],
+"note": "Professional degree, mainly taught in Chinese; English-taught electives can be taken and the thesis may be written in English.",
+"tag": "Mainly Chinese-taught"
 }
 ],
 "fees": {
 "cols": [
 "Expense (2027 entry)",
 "Advanced Computing",
-"AI (Shenzhen)"
+"Shenzhen master's (AI, DSIT, Big Data, Computer Technology)"
 ],
 "rows": [
 [
@@ -3372,7 +3447,7 @@
 "notes": [
 "If you want a Chinese Government Scholarship, apply in Round 1 (by 15 Dec 2026); Shenzhen recommends finishing scholarship applications by December 2026.",
 "Overseas degrees must be authenticated by CSCSE before Tsinghua's 2027 registration date, or the admission is cancelled.",
-"Left out: the English-taught master's in Electronic Information (electrical engineering)."
+"Left out: the English-taught master's in Electronic Information (electrical engineering), and Shenzhen's AI for Science, AI for Material Engineering, Interactive Media, Low-Altitude Information Technology and Smart Logistics programmes."
 ],
 "recheck": [],
 "pages": [
@@ -4468,13 +4543,19 @@
 },
 "notes": [
 "All three courses take Fall and Spring starts; the Spring 2027 deadlines have passed.",
-"No GRE is required for any of the three courses."
+"No GRE is required for any of the three courses.",
+"JHU Engineering for Professionals also runs a full-time, in-person AI master's in Washington DC, its only programme that sponsors F-1 visas (see its admission requirements). No programme page with 2027 dates or fees was found, so it isn't listed as a course yet."
 ],
 "recheck": [
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
 "u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+},
+{
+"w": "Engineering for Professionals in-person AI master's (Washington DC): programme page, dates and fees",
+"x": "Only the F-1 note in EP's admission requirements was found",
+"u": "https://e-catalogue.jhu.edu/engineering/engineering-professionals/admission-requirements/"
 }
 ],
 "pages": [
@@ -4601,6 +4682,32 @@
 }
 ],
 "note": "2 years at the School of Information. You also submit a programming proficiency form; interviews are by invitation."
+},
+{
+"id": "ucb-maiml",
+"name": "Master of Artificial Intelligence and Machine Learning (MAIML, new)",
+"deg": "MAIML",
+"deadlines": [
+{
+"l": "Application deadline (8:59 pm PST)",
+"d": "2027-01-11"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning"
+},
+{
+"t": "Admission Requirements",
+"u": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning/admissions"
+},
+{
+"t": "FAQ (cost, STEM)",
+"u": "https://cdss.berkeley.edu/academics/graduate-education/master-artificial-intelligence-and-machine-learning/faq"
+}
+],
+"note": "New professional degree from the College of Computing, Data Science, and Society, taught by EECS and Statistics; first cohort Fall 2027. Two semesters, full-time, in person only. Needs a bachelor's in CS, data science, statistics or applied maths, GPA 3.0, three letters, a statement of purpose and personal history statement; GRE optional. Estimated tuition and fees $84,004. STEM-designated."
 }
 ],
 "fees": {
@@ -7087,16 +7194,10 @@
 },
 "notes": [
 "The computing courses take applications in two rounds: Round 1 closed 1 Dec 2026, Round 2 closes 1 Mar 2027. Admission is rolling, so apply early in Round 2.",
-"English: TOEFL iBT 80 (old scale) or IELTS 6.5 with all bands 5.5+; not needed if your bachelor's was taught in English.",
+"English: TOEFL iBT 80 (4.5 on the scale used from 21 Jan 2026) or IELTS 6.5 with every band 5.5+, from one sitting; at-home tests are not accepted. Not needed if your bachelor's was taught in English.",
 "Left out: MPhil Computer Science & Engineering (research), the business-school MSc Information Systems Management and Information & Cybersecurity Management, Telecommunications, and the HKUST(Guangzhou) campus programmes."
 ],
-"recheck": [
-{
-"w": "Application fee (HK$600) and English requirement for the engineering MScs",
-"x": "Stated only on HKUST's course catalogue, which was unreachable on 5 Dec 2026",
-"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ai"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -9791,6 +9892,10 @@
 "u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
 },
 {
+"t": "Chinese Government Scholarship (Type B) - deadline",
+"u": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
+},
+{
 "t": "College of Computer Science & Technology",
 "u": "http://www.cs.zju.edu.cn/"
 }
@@ -9815,6 +9920,10 @@
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
 "u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+},
+{
+"t": "Chinese Government Scholarship (Type B) - deadline",
+"u": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
 }
 ],
 "note": "3 years, College of Computer Science & Technology."
@@ -9837,6 +9946,10 @@
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
 "u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+},
+{
+"t": "Chinese Government Scholarship (Type B) - deadline",
+"u": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
 }
 ],
 "note": "3 years, College of Computer Science & Technology."
@@ -9859,6 +9972,10 @@
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
 "u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+},
+{
+"t": "Chinese Government Scholarship (Type B) - deadline",
+"u": "https://iczu.zju.edu.cn/admissionsen/2026/1110/c95571a3225398/page.htm"
 },
 {
 "t": "International Campus Supervisors",
@@ -10122,7 +10239,8 @@
 "notes": [
 "Both MS programmes close on 15 Dec 2026, so this is one of the most urgent deadlines in this batch.",
 "English: TOEFL iBT 87 (4.5 on the scale used from 21 Jan 2026) or IELTS Academic 7.0; exempt only if your degree is from a country where English is the sole language of instruction. Admits below TOEFL 100 (5.0) / IELTS 7.5 must take UCLA's ESL placement exam on arrival.",
-"Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine."
+"Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine.",
+"UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course."
 ],
 "recheck": [],
 "pages": [
@@ -10469,6 +10587,19 @@
 }
 ],
 "note": "School of Information; paths include HCI/UX and Data Science, Analytics & Visualisation. No GRE. TOEFL 102+ (25+ each) recommended; exempt if your whole degree was taught in English."
+},
+{
+"id": "um-aieng",
+"name": "MEng Artificial Intelligence Engineering - Electrical & Computer Engineering (new)",
+"deg": "MEng",
+"deadlines": [],
+"links": [
+{
+"t": "Announcement (Michigan Engineering)",
+"u": "https://news.engin.umich.edu/2026/07/new-ai-engineering-masters-programs-and-certificate-launches-on-campus-and-online/"
+}
+],
+"note": "New 30-credit professional MEng; on-campus programmes launch Fall 2027 (the ECE concentration is on-campus only). Covers AI and ML fundamentals, AI applied in the discipline and electives. Applications go through the College of Engineering; no deadline is listed yet."
 }
 ],
 "fees": {
@@ -10507,7 +10638,13 @@
 "Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "MEng AI Engineering (ECE): application deadline and tuition",
+"x": "Programme launches Fall 2027; not yet on the deadlines page",
+"u": "https://www.engin.umich.edu/admissions/graduate-professional/deadlines/"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -11648,6 +11785,24 @@
 }
 ],
 "note": "School of Computer Science. Needs a 2:1 in CS, EE, security or software engineering. English profile D."
+},
+{
+"id": "bris-iot",
+"name": "MSc Internet of Things with AI",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Overseas deadline (may close earlier)",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-internet-of-things-with-ai/"
+}
+],
+"note": "School of Electrical, Electronic and Mechanical Engineering: IoT, networks, security and machine learning. Needs a 2:1 in AI, communications engineering, computer networks, computer science or a similar subject."
 }
 ],
 "fees": {
@@ -11667,6 +11822,10 @@
 [
 "MSc Cyber Security (both)",
 "£38,000"
+],
+[
+"MSc Internet of Things with AI",
+"£38,300"
 ]
 ],
 "links": [
@@ -13517,14 +13676,22 @@
 "deg": "MSc",
 "deadlines": [
 {
-"l": "On-time deadline (Sep 2027 start)",
+"l": "University on-time deadline",
 "d": "2027-08-02"
+},
+{
+"l": "WMG official deadline (may close early)",
+"d": "2027-08-31"
 }
 ],
 "links": [
 {
 "t": "Course Page",
 "u": "https://warwick.ac.uk/study/postgraduate/courses/msc-applied-artificial-intelligence/"
+},
+{
+"t": "WMG Programme Page (deadline)",
+"u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/applied-artificial-intelligence/"
 }
 ],
 "note": "2:1 in a STEM subject (IT, maths, engineering, statistics, data science and others)."
@@ -13535,14 +13702,22 @@
 "deg": "MSc",
 "deadlines": [
 {
-"l": "On-time deadline (Sep 2027 start)",
+"l": "University on-time deadline",
 "d": "2027-08-02"
+},
+{
+"l": "WMG official deadline (may close early)",
+"d": "2027-08-31"
 }
 ],
 "links": [
 {
 "t": "Course Page",
 "u": "https://warwick.ac.uk/study/postgraduate/courses/msc-cyber-security-engineering/"
+},
+{
+"t": "WMG Programme Page (deadline)",
+"u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/cyber-security-engineering/"
 }
 ],
 "note": "2:1 in IT, computer science or a related subject (a 2:2 may be accepted with relevant experience)."
@@ -14961,6 +15136,24 @@
 "note": "2:1 in computer science."
 },
 {
+"id": "leeds-acs-da",
+"name": "MSc Advanced Computer Science (Data Analytics)",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "International deadline",
+"d": "2027-07-30"
+}
+],
+"links": [
+{
+"t": "Course Page",
+"u": "https://courses.leeds.ac.uk/g314/advanced-computer-science-data-analytics-msc"
+}
+],
+"note": "2:1 in computer science with a breadth of relevant modules."
+},
+{
 "id": "leeds-dsa",
 "name": "MSc Data Science and Analytics",
 "deg": "MSc",
@@ -15004,7 +15197,7 @@
 ],
 "rows": [
 [
-"All five MSc above",
+"All six MSc above",
 "£34,600"
 ]
 ],
@@ -15014,7 +15207,7 @@
 "u": "https://www.leeds.ac.uk/masters-fees/doc/tuition-fee-deposits-masters-applicants"
 }
 ],
-"foot": "Fees are on each course page; all five are 12-month full-time courses starting September 2027."
+"foot": "Fees are on each course page; all six are 12-month full-time courses starting September 2027."
 },
 "notes": [
 "Indian degrees: a 3-4 year UGC-recognised bachelor's; Leeds treats 60% or CGPA 6/10 as a 2:1 (65% / 6.5 for a First). English: IELTS 6.5 (no part below 6.0), or Class XII English at 70-75% depending on the board.",
@@ -15117,7 +15310,7 @@
 "Adelaide University is the new university formed from the University of Adelaide and the University of South Australia.",
 "Automatic tuition scholarships for international coursework students: 15% (credit average) or 25% (distinction average); a competitive 50% Academic Excellence award needs a high-distinction average.",
 "English: IELTS 6.5 overall with 6.0 in each band.",
-"Left out: Master of IT (Applied AI) (open to any bachelor's, conversion-style) and the Master of Mathematical Sciences (AI)."
+"Left out: Master of IT (Applied AI) and Master of IT (Computing and Innovation) (open to any bachelor's, conversion-style), Master of Information Management and the Master of Mathematical Sciences (AI)."
 ],
 "recheck": [
 {
@@ -16386,6 +16579,24 @@
 }
 ],
 "note": "30 credits in IT-related subjects (or design, psychology or sociology)."
+},
+{
+"id": "uu-lt",
+"name": "MSc Language Technology",
+"deg": "MSc",
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://www.uu.se/en/study/programme/masters-programme-language-technology"
+}
+],
+"note": "NLP, machine translation and AI for language. Needs 60 credits in language technology, computational linguistics, computer science, linguistics or a language subject (application code UU-M5750)."
 }
 ],
 "fees": {
@@ -16399,7 +16610,7 @@
 "SEK 300,000 (first instalment SEK 75,000)"
 ],
 [
-"Human-Computer Interaction",
+"Human-Computer Interaction / Language Technology",
 "SEK 276,000"
 ],
 [
@@ -16461,6 +16672,19 @@
 }
 ],
 "note": "2 years, main courses in English (at least 32 credits). TOEFL 85 (4.5 new scale), IELTS 6.0 or Duolingo 100; HSK 3 needed before graduation. Self-funded window is 1 Mar-20 May (the page gives no year); written test/interview in April-May."
+},
+{
+"id": "nju-ai",
+"name": "Master's in Artificial Intelligence (English-taught, professional)",
+"deg": "MS",
+"deadlines": [],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20241113/i301655.html"
+}
+],
+"note": "School of Artificial Intelligence; main courses in English, 2 years with a thesis. Needs a bachelor's in AI or a related discipline; TOEFL 85 (4.5 new scale), IELTS 6.0 or Duolingo 100; HSK 3 before graduation. RMB 38,000 a year. The page gives no application window."
 }
 ],
 "fees": {
@@ -16503,6 +16727,11 @@
 "w": "Confirm the 2027 self-funded window (page gives 1 Mar-20 May with no year)",
 "x": "Expected March-May 2027",
 "u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20250126/i308471.html"
+},
+{
+"w": "Master's in AI: 2027 application window",
+"x": "Not on the programme page",
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20241113/i301655.html"
 }
 ],
 "pages": [
@@ -18007,7 +18236,7 @@
 "foot": "Fees are listed on each course page."
 },
 "notes": [
-"Left out: MSc Data Science (online, part-time), Data & Computational Science (applied maths), the Computer Science conversion MSc, Digital Innovation & AI and Information Systems."
+"Left out: MSc Data Science (online, part-time), Data & Computational Science (applied maths), the Computer Science conversion MSc, Digital Innovation & AI, Information Systems, and Forensic Computing & Cybercrime Investigation (for law enforcement only)."
 ],
 "recheck": [
 {
