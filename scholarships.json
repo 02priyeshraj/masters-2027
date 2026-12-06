@@ -10,7 +10,8 @@
   "Sweden",
   "Denmark",
   "Ireland",
-  "Italy"
+  "Italy",
+  "USA"
  ],
  "scholarships": [
   {
@@ -2825,6 +2826,692 @@
      "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call"
     }
    ]
+  },
+  {
+   "id": "us-aauw",
+   "region": "USA",
+   "name": "AAUW International Fellowship (Master's)",
+   "provider": "American Association of University Women",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "$20,000 for a first master's in a STEM programme",
+   "cover": [
+    {
+     "for": "MIT",
+     "college": "mit",
+     "fee": "$66,720 a year (2 terms)",
+     "amount": "$20,000",
+     "pct": 30
+    },
+    {
+     "for": "Stanford",
+     "college": "stanford",
+     "fee": "$69,717 a year (3 quarters, Engineering)",
+     "amount": "$20,000",
+     "pct": 29
+    },
+    {
+     "for": "Harvard",
+     "college": "harvard",
+     "fee": "$67,504 (year 1)",
+     "amount": "$20,000",
+     "pct": 30
+    },
+    {
+     "for": "UPenn",
+     "college": "upenn",
+     "fee": "$88,250 (10 course units)",
+     "amount": "$20,000",
+     "pct": 23
+    },
+    {
+     "for": "Cornell",
+     "college": "cornell",
+     "fee": "$73,946 a year",
+     "amount": "$20,000",
+     "pct": 27
+    },
+    {
+     "for": "Yale",
+     "college": "yale",
+     "fee": "$52,400 a year",
+     "amount": "$20,000",
+     "pct": 38
+    },
+    {
+     "for": "JHU",
+     "college": "jhu",
+     "fee": "$68,670 a year",
+     "amount": "$20,000",
+     "pct": 29
+    },
+    {
+     "for": "UC Berkeley",
+     "college": "berkeley",
+     "fee": "$74,005 a year (MEng)",
+     "amount": "$20,000",
+     "pct": 27
+    },
+    {
+     "for": "UChicago",
+     "college": "uchicago",
+     "fee": "about $61,700 (MPCS 9-course, whole programme)",
+     "amount": "$20,000",
+     "pct": 32
+    },
+    {
+     "for": "Princeton",
+     "college": "princeton",
+     "fee": "$65,210 a year",
+     "amount": "$20,000",
+     "pct": 31
+    },
+    {
+     "for": "Columbia",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "$20,000",
+     "pct": 24
+    },
+    {
+     "for": "Northwestern",
+     "college": "northwestern",
+     "fee": "$70,986 (3 quarters)",
+     "amount": "$20,000",
+     "pct": 28
+    },
+    {
+     "for": "UCLA",
+     "college": "ucla",
+     "fee": "$36,891 a year",
+     "amount": "$20,000",
+     "pct": 54
+    },
+    {
+     "for": "Michigan",
+     "college": "umich",
+     "fee": "$66,934 a year (CSE/ECE)",
+     "amount": "$20,000",
+     "pct": 30
+    },
+    {
+     "for": "CMU",
+     "college": "cmu",
+     "fee": "$62,200 a year (SCS)",
+     "amount": "$20,000",
+     "pct": 32
+    },
+    {
+     "for": "NYU",
+     "college": "nyu",
+     "fee": "$61,174 a year (Courant, 24 credits + fees)",
+     "amount": "$20,000",
+     "pct": 33
+    },
+    {
+     "for": "Brown",
+     "college": "brown",
+     "fee": "$87,816 (CS, 8 courses)",
+     "amount": "$20,000",
+     "pct": 23
+    },
+    {
+     "for": "Duke",
+     "college": "duke",
+     "fee": "$69,880 a year (Graduate School)",
+     "amount": "$20,000",
+     "pct": 29
+    },
+    {
+     "for": "UT Austin",
+     "college": "utaustin",
+     "fee": "$21,940 a year (MS CS)",
+     "amount": "$20,000",
+     "pct": 91
+    },
+    {
+     "for": "UCSD",
+     "college": "ucsd",
+     "fee": "$38,087 a year",
+     "amount": "$20,000",
+     "pct": 53
+    },
+    {
+     "for": "Penn State",
+     "college": "pennstate",
+     "fee": "$52,632 a year (Fall 2027 rate)",
+     "amount": "$20,000",
+     "pct": 38
+    },
+    {
+     "for": "UW",
+     "college": "uw",
+     "fee": "about $55,980 (MS Data Science, whole programme)",
+     "amount": "$20,000",
+     "pct": 36
+    },
+    {
+     "for": "BU",
+     "college": "bu",
+     "fee": "$73,024 a year",
+     "amount": "$20,000",
+     "pct": 27
+    },
+    {
+     "for": "Purdue",
+     "college": "purdue",
+     "fee": "$30,318 a year",
+     "amount": "$20,000",
+     "pct": 66
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (2027-28 cycle)",
+     "d": "2026-09-17"
+    }
+   ],
+   "elig": [
+    "Women who are not US citizens or permanent residents, for a first master's degree in a STEM programme in the US.",
+    "Programme must start by 15 Sep 2027 and end on or after 30 Apr 2028."
+   ],
+   "links": [
+    {
+     "t": "AAUW International Fellowships",
+     "u": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/"
+    }
+   ],
+   "note": "The 2027-28 window (17 Aug - 17 Sep 2026) has closed. UIUC isn't in the % table because it doesn't publish a fee.",
+   "tag": "Women only",
+   "recheck": []
+  },
+  {
+   "id": "us-knight-hennessy",
+   "region": "USA",
+   "name": "Knight-Hennessy Scholars",
+   "provider": "Stanford University",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "stanford"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full funding for a Stanford graduate degree (tuition, stipend, travel)",
+   "cover": [
+    {
+     "for": "All Stanford courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full cost",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (2027 cohort)",
+     "d": "2026-10-06"
+    }
+   ],
+   "elig": [
+    "Bachelor's earned in January 2020 or later; separate application to a Stanford graduate programme as well."
+   ],
+   "links": [
+    {
+     "t": "Application deadlines",
+     "u": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility"
+    }
+   ],
+   "note": "Closed for 2027; the next round usually opens in June and closes in early October.",
+   "recheck": []
+  },
+  {
+   "id": "mit-eecs-funding",
+   "region": "USA",
+   "name": "MIT EECS SM+PhD funding",
+   "provider": "MIT EECS",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mit-eecs"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full tuition, monthly stipend and medical insurance",
+   "cover": [
+    {
+     "for": "MIT: EECS SM + PhD",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Comes with admission to the integrated SM + PhD."
+   ],
+   "links": [
+    {
+     "t": "Course page",
+     "u": "https://oge.mit.edu/programs/electrical-engineering-and-computer-science/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "corn-mscs-ta",
+   "region": "USA",
+   "name": "Cornell MS CS teaching assistantship",
+   "provider": "Cornell University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-mscs"
+    ]
+   },
+   "apply": "auto",
+   "value": "Tuition and a stipend through a TA-ship",
+   "cover": [
+    {
+     "for": "Cornell: MS Computer Science (Ithaca, research)",
+     "fee": "Full tuition",
+     "amount": "Tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Comes with admission to the 2-year research MS (very small; strong preference for Cornell undergraduates)."
+   ],
+   "links": [
+    {
+     "t": "Course page",
+     "u": "https://www.cs.cornell.edu/master-science-computer-science"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "corn-knight",
+   "region": "USA",
+   "name": "Lester B. Knight, Jr. Scholarship",
+   "provider": "Cornell Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-meng",
+     "corn-tech-meng"
+    ]
+   },
+   "apply": "separate",
+   "value": "$15,000 a semester for 2 MEng semesters ($30,000), and the same again if you later do a Cornell MBA",
+   "cover": [
+    {
+     "for": "Cornell: MEng Computer Science (Ithaca); MEng Computer Science (Cornell Tech, NYC)",
+     "college": "cornell",
+     "fee": "$73,946 a year",
+     "amount": "$ 30,000",
+     "pct": 41
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply within the MEng application by (11:59 pm)",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "International students are eligible. For MEng students interested in both engineering and business.",
+    "500-word essay and a one-page resume, submitted in the MEng (Ithaca) or Cornell Tech application."
+   ],
+   "links": [
+    {
+     "t": "Lester B. Knight, Jr. Scholarship",
+     "u": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/lester-b-knight-scholarship/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "corn-tech-merit",
+   "region": "USA",
+   "name": "Cornell Tech Merit Scholarship",
+   "provider": "Cornell Tech",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-tech-meng",
+     "corn-tech-cm"
+    ]
+   },
+   "apply": "optin",
+   "value": "Merit scholarships for a limited number of full-time master's students",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "MEng priority deadline (passed)",
+     "d": "2026-12-01"
+    },
+    {
+     "l": "Connective Media priority deadline",
+     "d": "2027-01-05"
+    },
+    {
+     "l": "MEng Round 2",
+     "d": "2027-01-26"
+    }
+   ],
+   "elig": [
+    "All admitted full-time students who aren't fully sponsored are considered; tick it in the Funding section of the application.",
+    "Apply by the priority deadline for full consideration."
+   ],
+   "links": [
+    {
+     "t": "Cornell Tech admissions FAQ",
+     "u": "https://tech.cornell.edu/admissions/admissions-faqs/"
+    },
+    {
+     "t": "MEng application & deadlines",
+     "u": "https://tech.cornell.edu/admissions/meng-application/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "duke-mids-schol",
+   "region": "USA",
+   "name": "Duke MIDS Scholarship",
+   "provider": "Duke University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "duke-mids"
+    ]
+   },
+   "apply": "auto",
+   "value": "Partial tuition scholarships (merit and need)",
+   "coverNote": "Partial tuition; amount not published",
+   "deadlines": [],
+   "elig": [
+    "No separate application; considered with the MIDS application."
+   ],
+   "links": [
+    {
+     "t": "MIDS admissions FAQ",
+     "u": "https://datascience.duke.edu/admissions/faq/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "duke-mission",
+   "region": "USA",
+   "name": "Duke Mission Scholarship (Pratt MEng)",
+   "provider": "Duke Pratt School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "duke-aipi",
+     "duke-cyber",
+     "duke-mengece"
+    ]
+   },
+   "apply": "separate",
+   "value": "Amount varies by programme",
+   "coverNote": "Amount varies by programme (not published)",
+   "deadlines": [],
+   "elig": [
+    "Apply through the extra essays in the Pratt application; based on experiences, accomplishments and potential impact."
+   ],
+   "links": [
+    {
+     "t": "Pratt master's tuition & financial aid",
+     "u": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "nu-mlds-schol",
+   "region": "USA",
+   "name": "Northwestern MLDS Scholarship",
+   "provider": "Northwestern University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nu-mlds"
+    ]
+   },
+   "apply": "auto",
+   "value": "A limited number of full scholarships",
+   "cover": [
+    {
+     "for": "Northwestern: MS Machine Learning & Data Science",
+     "fee": "Full tuition",
+     "amount": "Full scholarship",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship priority deadline (passed)",
+     "d": "2026-12-01"
+    },
+    {
+     "l": "Regular deadline (if funds remain)",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "Considered with the MLDS application; apply by the priority deadline for full consideration."
+   ],
+   "links": [
+    {
+     "t": "MLDS tuition & financial aid",
+     "u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/tuition-financial-aid.html"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "uc-dsi-schol",
+   "region": "USA",
+   "name": "UChicago Data Science Institute Scholarship",
+   "provider": "University of Chicago",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uc-msads",
+     "uc-msaai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Partial tuition merit scholarships",
+   "coverNote": "Partial tuition; amount not published",
+   "deadlines": [
+    {
+     "l": "2nd priority deadline",
+     "d": "2026-12-07"
+    },
+    {
+     "l": "Final / international deadline",
+     "d": "2027-01-26"
+    }
+   ],
+   "elig": [
+    "No separate application; apply before the early deadlines for the best chance."
+   ],
+   "links": [
+    {
+     "t": "MS Applied Data Science tuition & aid",
+     "u": "https://datascience.uchicago.edu/education/tuition-fees-aid/"
+    },
+    {
+     "t": "MS Applied AI tuition & aid",
+     "u": "https://datascience.uchicago.edu/education/masters-programs/masters-in-applied-artificial-intelligence/tuition-financial-aid/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "bu-grs-merit",
+   "region": "USA",
+   "name": "BU Graduate School Merit Scholarship (MS CS / AI)",
+   "provider": "Boston University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-cs",
+     "bu-ai",
+     "bu-cyber",
+     "bu-dcc"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarships for competitive incoming master's students",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Priority deadline (first-round review)",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "No separate application; you're told at admission."
+   ],
+   "links": [
+    {
+     "t": "GRS scholarships & fellowships",
+     "u": "https://www.bu.edu/cas/admissions/ma-ms/financial-aid/scholarships-and-fellowships/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "bu-eng-merit",
+   "region": "USA",
+   "name": "BU Engineering Merit Scholarship",
+   "provider": "Boston University College of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-ece"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit-based scholarship; the largest amounts go to priority applicants",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Priority deadline (maximum scholarship)",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Final deadline",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "Considered automatically with the master's application."
+   ],
+   "links": [
+    {
+     "t": "ENG deadlines & requirements",
+     "u": "https://www.bu.edu/eng/admissions/graduate/graduate-admissions/application-deadlines-requirements/"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "bu-cds-merit",
+   "region": "USA",
+   "name": "BU Computing & Data Sciences Merit Scholarship",
+   "provider": "Boston University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-msds"
+    ]
+   },
+   "apply": "auto",
+   "value": "Typically around $10,000",
+   "cover": [
+    {
+     "for": "BU: MS Data Science (Faculty of Computing & Data Sciences)",
+     "college": "bu",
+     "fee": "$74,072 (whole programme)",
+     "amount": "$ 10,000",
+     "pct": 14
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Priority deadline",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "All admitted residential MSDS candidates, domestic and international, are considered; full funding isn't offered."
+   ],
+   "links": [
+    {
+     "t": "MSDS tuition, scholarship & aid",
+     "u": "https://www.bu.edu/cds-faculty/programs-admissions/ms-data-science/msds-tuition-scholarship-and-financial-aid/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "nyu-tandon-merit",
+   "region": "USA",
+   "name": "NYU Tandon Merit Scholarship",
+   "provider": "NYU Tandon School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nyu-tcs",
+     "nyu-tcyber",
+     "nyu-tce"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarships for full-time master's students (fall and spring)",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Priority consideration (passed)",
+     "d": "2026-12-01"
+    },
+    {
+     "l": "General consideration",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "A committee reviews every full-time master's applicant automatically; keep the GPA in your award letter to keep it."
+   ],
+   "links": [
+    {
+     "t": "Tandon tuition, financial aid & scholarships",
+     "u": "https://engineering.nyu.edu/admissions/graduate/tuition-and-financial-aid"
+    }
+   ],
+   "cover": [],
+   "recheck": []
   }
  ]
 }
