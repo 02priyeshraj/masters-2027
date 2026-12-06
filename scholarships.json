@@ -1,1 +1,1629 @@
-{"updated": null, "regions": [], "scholarships": []}
+{
+ "updated": "2026-12-07",
+ "regions": [
+  "United Kingdom"
+ ],
+ "scholarships": [
+  {
+   "id": "uk-chevening",
+   "name": "Chevening Scholarship (India)",
+   "provider": "UK Government (FCDO)",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "UK"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, monthly living stipend, return flights, visa cost and allowances",
+   "cover": [
+    {
+     "for": "Any one-year UK master's on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (India, 2027-28)",
+     "d": "2026-10-06"
+    }
+   ],
+   "elig": [
+    "Indian citizen who will return to India for at least 2 years after the award.",
+    "At least 2 years' work experience (2,800 hours) by the application deadline.",
+    "Apply to 3 eligible UK courses and hold an unconditional offer from one by the Chevening deadline."
+   ],
+   "links": [
+    {
+     "t": "Chevening India (2027-28 closed)",
+     "u": "https://www.chevening.org/scholarship/india/"
+    },
+    {
+     "t": "GOV.UK: 2027-28 application window",
+     "u": "https://www.gov.uk/government/news/applications-open-for-2027-to-2028-chevening-scholarships-to-study-in-the-uk"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://www.chevening.org/resource-hub/guidance/eligibility/"
+    },
+    {
+     "t": "What it covers",
+     "u": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/"
+    }
+   ],
+   "note": "The 2027-28 India window ran 4 Aug - 6 Oct 2026 and is closed. The next window (for 2028-29) usually opens in August.",
+   "tag": "Needs 2 yrs work experience",
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "uk-csc-masters",
+   "name": "Commonwealth Master's Scholarship",
+   "provider": "Commonwealth Scholarship Commission (UK Government)",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "UK"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, return airfare and a stipend of £1,712/month (£2,000 in London)",
+   "cover": [
+    {
+     "for": "Any UK master's approved by the CSC",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (2027-28)",
+     "d": "2026-10-20"
+    }
+   ],
+   "elig": [
+    "Citizen of an eligible Commonwealth country (India is eligible), nominated by the national nominating agency.",
+    "At least a 2:1 degree (or a 2:2 plus a relevant postgraduate qualification).",
+    "Unable to afford UK study without the scholarship; must return home afterwards."
+   ],
+   "links": [
+    {
+     "t": "Commonwealth Master's Scholarships",
+     "u": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
+    }
+   ],
+   "note": "Closed at 16:00 BST on 20 Oct 2026 for 2027-28. The related Commonwealth Shared Scholarships (closing 8 Dec 2026) don't cover any course on this site.",
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "uk-great-bristol",
+   "name": "GREAT Scholarship India - University of Bristol",
+   "provider": "British Council & University of Bristol",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "bristol"
+    ]
+   },
+   "apply": "separate",
+   "value": "£13,000 off tuition (one award for India)",
+   "deadlines": [
+    {
+     "l": "Apply (Think Big form, 1 pm UK)",
+     "d": "2027-03-19"
+    }
+   ],
+   "elig": [
+    "Indian passport holder and permanent resident of India.",
+    "Overseas fee status and an application for a one-year full-time master's starting Sep 2027.",
+    "Apply through Bristol's international scholarship form (the same form covers Think Big)."
+   ],
+   "links": [
+    {
+     "t": "Bristol GREAT Scholarships",
+     "u": "https://www.bristol.ac.uk/students/support/finances/scholarships/great-scholarships/"
+    },
+    {
+     "t": "GREAT Scholarships India 2027-28 (British Council)",
+     "u": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india"
+    },
+    {
+     "t": "GREAT terms and conditions (PDF)",
+     "u": "https://ucarecdn.com/6c052a5e-5361-4ef9-a445-a07d44641966/"
+    }
+   ],
+   "tag": "1 award",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Bristol: MSc Artificial Intelligence",
+     "college": "bristol",
+     "fee": "£36,700",
+     "amount": "£13,000",
+     "pct": 35
+    },
+    {
+     "for": "Bristol: MSc Data Science",
+     "college": "bristol",
+     "fee": "£37,900",
+     "amount": "£13,000",
+     "pct": 34
+    },
+    {
+     "for": "Bristol: MSc Cyber Security (Infrastructures Security); MSc Cyber Security (Software Security)",
+     "college": "bristol",
+     "fee": "£38,000",
+     "amount": "£13,000",
+     "pct": 34
+    },
+    {
+     "for": "Bristol: MSc Internet of Things with AI",
+     "college": "bristol",
+     "fee": "£38,300",
+     "amount": "£13,000",
+     "pct": 34
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "uk-great-durham",
+   "name": "GREAT Scholarship India - Durham University",
+   "provider": "British Council & Durham University",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "dur-ai",
+     "dur-aiip"
+    ]
+   },
+   "apply": "separate",
+   "value": "£15,000 off tuition (one award for India)",
+   "deadlines": [
+    {
+     "l": "Course application + documents (midnight GMT)",
+     "d": "2027-03-07"
+    },
+    {
+     "l": "Unconditional offer / meet conditions",
+     "d": "2027-04-18"
+    },
+    {
+     "l": "Scholarship form (invited applicants)",
+     "d": "2027-05-09"
+    }
+   ],
+   "elig": [
+    "Indian passport holder resident in India, overseas fee status, self-financing.",
+    "First-class (or equivalent) undergraduate degree.",
+    "In the course application choose 'Other' for funding and type 'GREAT scholarship'. Invitations go out the week of 26 Apr 2027."
+   ],
+   "links": [
+    {
+     "t": "Durham GREAT Scholarships",
+     "u": "https://www.durham.ac.uk/study/scholarships/international/great-scholarships/"
+    },
+    {
+     "t": "GREAT Scholarships India 2027-28 (British Council)",
+     "u": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india"
+    }
+   ],
+   "tag": "1 award",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Durham: MSc Artificial Intelligence; MSc Artificial Intelligence Infrastructure Platforms",
+     "college": "durham",
+     "fee": "£35,000",
+     "amount": "£15,000",
+     "pct": 43
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "uk-women-stem",
+   "name": "British Council Women in STEM Scholarship",
+   "provider": "British Council",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "edinburgh",
+     "glasgow",
+     "manchester"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full scholarship worth at least £40,000: tuition, stipend, travel, visa and health fees",
+   "cover": [
+    {
+     "for": "Partner universities (2026-27 list: Edinburgh, Glasgow, Manchester on this site)",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Women from South Asia (incl. India) from socio-economically disadvantaged backgrounds.",
+    "One-year STEM master's at a partner UK university; apply through that university."
+   ],
+   "links": [
+    {
+     "t": "Women in STEM (British Council India)",
+     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem/eligibility-criteria-applicants"
+    },
+    {
+     "t": "Edinburgh's Women in STEM page",
+     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-18"
+    }
+   ],
+   "note": "Applies-to list is the 2026-27 partner list; the 2027-28 partners may differ.",
+   "tag": "Women only",
+   "recheck": [
+    {
+     "w": "2027-28 partner universities and deadlines",
+     "x": "Pages still show 2026-27; Edinburgh says 2027/28 funding isn't confirmed yet.",
+     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
+    }
+   ],
+   "region": "United Kingdom"
+  },
+  {
+   "id": "imp-inspires",
+   "name": "Imperial Inspires Scholarship (Postgraduate taught)",
+   "provider": "Imperial College London",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "imp-advanced-computing",
+     "imp-computing-artificial-intelligence-msc",
+     "imp-computing-software-engineering-msc",
+     "imp-computing-security-reliability-msc",
+     "imp-computing-visual-computing-robotics-msc",
+     "imp-applications-innovation",
+     "imp-applied-machine-learning",
+     "imp-applied-computational-science",
+     "imp-statistics-data-science"
+    ]
+   },
+   "apply": "separate",
+   "value": "£15,000 a year (200 awards)",
+   "deadlines": [
+    {
+     "l": "Applied ML, Statistics (DS & ML): course application by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Applied Computational Science: rolling, Round 2 ends",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Computing courses, AI Apps & Innovation: course application by",
+     "d": "2027-04-28"
+    }
+   ],
+   "elig": [
+    "Overseas fee status; new full-time taught MSc student (MRes courses are not eligible).",
+    "Apply for the course first; if you meet the criteria Imperial invites you, and you then have 2 weeks to complete the scholarship form.",
+    "Outcome by the end of the admissions round you applied in."
+   ],
+   "links": [
+    {
+     "t": "Imperial Inspires (PGT) 2027-28",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-inspires-scholarships-postgraduate-taught-20272028.php"
+    },
+    {
+     "t": "How to apply and department deadlines",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/apply/"
+    },
+    {
+     "t": "Terms and conditions (2027 entry)",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/imperial-inspires-scholarships/terms-and-conditions/"
+    }
+   ],
+   "note": "The deadline is the course-application deadline for scholarship consideration in your department. Not for the MRes AI & ML.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Imperial: Advanced Computing; Computing (AI & Machine Learning); Computing (Software Engineering); Computing (Security & Reliability); Computing (Visual Computing & Robotics); AI Applications & Innovation; Applied Machine Learning; Applied Computational Science & Engineering",
+     "college": "imperial",
+     "fee": "£48,300",
+     "amount": "£15,000",
+     "pct": 31
+    },
+    {
+     "for": "Imperial: Statistics (Data Science & Machine Learning)",
+     "college": "imperial",
+     "fee": "£44,800",
+     "amount": "£15,000",
+     "pct": 33
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "ox-clarendon",
+   "name": "Clarendon Scholarship",
+   "provider": "University of Oxford",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "auto",
+   "value": "Course fees in full plus a living grant (200+ new awards a year)",
+   "cover": [
+    {
+     "for": "All Oxford courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + living grant",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MFoCS / MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Any nationality and subject; based on academic excellence and potential.",
+    "No separate application: apply for the course by its December/January deadline."
+   ],
+   "links": [
+    {
+     "t": "Clarendon Fund",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "ox-felix",
+   "name": "Felix Scholarship (Oxford)",
+   "provider": "Felix Trust",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "auto",
+   "value": "100% of course fees, about £19,000 for living costs and one return flight (up to 7 awards)",
+   "cover": [
+    {
+     "for": "All Oxford courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MFoCS / MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Indian national ordinarily resident in India, with a first-class degree from an Indian university and no degree from outside India.",
+    "Not already holding a master's; unable to take up the place without this funding; must return to India afterwards.",
+    "No separate application: apply for the course by its December/January deadline."
+   ],
+   "links": [
+    {
+     "t": "Felix Scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "2027-28 decision date",
+     "x": "The page still gives the 2026 cycle's date (end of May 2026).",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships"
+    }
+   ],
+   "region": "United Kingdom"
+  },
+  {
+   "id": "ox-rhodes-india",
+   "name": "Rhodes Scholarship for India",
+   "provider": "Rhodes Trust",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "separate",
+   "value": "Oxford course fees plus a stipend (£20,400 in 2025-26); 5 awards for India",
+   "cover": [
+    {
+     "for": "All Oxford courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (Oct 2027 entry, 23:59 IST)",
+     "d": "2026-07-23"
+    }
+   ],
+   "elig": [
+    "Indian citizen (not OCI/PIO), at least 4 of the last 10 years studying in India.",
+    "Aged 18-23 on 1 Oct 2026, or under 27 if the undergraduate degree finished on or after 1 Oct 2025."
+   ],
+   "links": [
+    {
+     "t": "Rhodes Scholarship for India",
+     "u": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/"
+    },
+    {
+     "t": "India eligibility",
+     "u": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/india/eligibilitycriteria/"
+    },
+    {
+     "t": "What the scholarship covers",
+     "u": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/"
+    }
+   ],
+   "note": "Closed for 2027 entry. The next India round usually opens in June and closes in late July.",
+   "tag": "Age limit",
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "cam-gates",
+   "name": "Gates Cambridge Scholarship",
+   "provider": "Gates Cambridge Trust",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "cambridge"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full cost: fees, maintenance (£23,152 in 2026-27), flights, visa and health surcharge",
+   "cover": [
+    {
+     "for": "All Cambridge courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + maintenance",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "ACS, MLMI, Human-Inspired AI, Data Intensive Sci.: funding deadline",
+     "d": "2026-12-08"
+    },
+    {
+     "l": "Scientific Computing: funding deadline",
+     "d": "2027-01-06"
+    }
+   ],
+   "elig": [
+    "Non-UK citizen applying for a full-time PhD, MLitt or one-year postgraduate course (MPhil).",
+    "Fill in the Gates Cambridge section of the Cambridge course application by the course's funding deadline.",
+    "Shortlist outcomes by 8 Mar 2027; interviews 22-23 Mar; offers early April."
+   ],
+   "links": [
+    {
+     "t": "Timeline",
+     "u": "https://www.gatescambridge.org/apply/timeline/"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://www.gatescambridge.org/apply/eligibility/"
+    },
+    {
+     "t": "What it covers",
+     "u": "https://www.gatescambridge.org/programme/the-scholarship/"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "cam-trust-masters",
+   "name": "Cambridge Trust Masters Studentship (International Fees)",
+   "provider": "Cambridge Trust",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "cambridge"
+    ]
+   },
+   "apply": "auto",
+   "value": "The international tuition fee",
+   "cover": [
+    {
+     "for": "Cambridge: MPhil Advanced Computer Science; MPhil Machine Learning & Machine Intelligence; MPhil Human-Inspired Artificial Intelligence",
+     "college": "cambridge",
+     "fee": "£51,084",
+     "amount": "£51,084",
+     "pct": 100
+    },
+    {
+     "for": "Cambridge: MPhil Data Intensive Science; MPhil Scientific Computing",
+     "college": "cambridge",
+     "fee": "£43,530",
+     "amount": "£43,530",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "ACS, MLMI, Human-Inspired AI, Data Intensive Sci.: funding deadline",
+     "d": "2026-12-08"
+    },
+    {
+     "l": "Scientific Computing: funding deadline",
+     "d": "2027-01-06"
+    }
+   ],
+   "elig": [
+    "International fee status; one-year postgraduate course.",
+    "Not if you already hold, or are finishing, a master's or PhD.",
+    "No separate application: apply for the course by its funding deadline."
+   ],
+   "links": [
+    {
+     "t": "Masters Studentship (International Fees)",
+     "u": "https://www.cambridgetrust.org/scholarship/cambridge-masters-studentship-international/"
+    },
+    {
+     "t": "Cambridge Trust finder (India, master's)",
+     "u": "https://www.cambridgetrust.org/find-a-scholarship/?jump-to=scholarship-listing&country=india&degree%5B%5D=masters#scholarship-listing"
+    }
+   ],
+   "note": "Covers tuition only, not living costs.",
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "cam-pemanda",
+   "name": "Pemanda Monappa Scholarship",
+   "provider": "Cambridge Trust",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "cambridge"
+    ]
+   },
+   "apply": "auto",
+   "value": "International tuition, maintenance and the Immigration Health Surcharge",
+   "cover": [
+    {
+     "for": "All Cambridge courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + maintenance",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "ACS, MLMI, Human-Inspired AI, Data Intensive Sci.: funding deadline",
+     "d": "2026-12-08"
+    },
+    {
+     "l": "Scientific Computing: funding deadline",
+     "d": "2027-01-06"
+    }
+   ],
+   "elig": [
+    "Indian master's applicant in Computer Science, Technology, Physical Sciences or a similar subject.",
+    "Close connection with Andhra Pradesh, Karnataka, Kerala or Tamil Nadu (first degree, birth or most schooling there).",
+    "No separate application: apply for the course by its funding deadline."
+   ],
+   "links": [
+    {
+     "t": "Pemanda Monappa Scholarship",
+     "u": "https://www.cambridgetrust.org/scholarship/pemanda-monappa-scholarship/"
+    }
+   ],
+   "tag": "South India link",
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "ucl-global-masters",
+   "name": "UCL Global Master's Scholarship",
+   "provider": "University College London",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "ucl"
+    ]
+   },
+   "apply": "separate",
+   "value": "£15,000 for one year (2026-27: up to 85 awards, 5 kept for India)",
+   "deadlines": [],
+   "elig": [
+    "Overseas fee status and a lower-income background (assessed on financial need).",
+    "A complete UCL admission application, including references, before applying.",
+    "Applied to tuition first; any remainder is paid towards living costs."
+   ],
+   "links": [
+    {
+     "t": "UCL Global Master's Scholarship",
+     "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship"
+    },
+    {
+     "t": "UCL Computer Science PGT scholarships",
+     "u": "https://www.ucl.ac.uk/engineering/computer-science/study/scholarships/postgraduate-taught-scholarships"
+    }
+   ],
+   "tag": "Need-based",
+   "recheck": [
+    {
+     "w": "2027-28 deadline and number of awards",
+     "x": "The page still shows the 2026-27 round (closed 7 May 2026).",
+     "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "UCL: Machine Learning; Computational Statistics & Machine Learning; Data Science & Machine Learning; AI & Data Engineering; Software Systems Engineering; Information Security; Robotics & AI; Computer Graphics, Vision & Imaging; Scientific & Data Intensive Computing; Integrated Machine Learning Systems; Human-Computer Interaction; Internet Engineering; Systems Engineering for the Internet of Things",
+     "college": "ucl",
+     "fee": "£44,400",
+     "amount": "£15,000",
+     "pct": 34
+    },
+    {
+     "for": "UCL: Data Science",
+     "college": "ucl",
+     "fee": "£48,600",
+     "amount": "£15,000",
+     "pct": 31
+    },
+    {
+     "for": "UCL: Knowledge, Information & Data Science",
+     "college": "ucl",
+     "fee": "£36,800",
+     "amount": "£15,000",
+     "pct": 41
+    },
+    {
+     "for": "UCL: Emerging Digital Technologies",
+     "college": "ucl",
+     "fee": "£40,800",
+     "amount": "£15,000",
+     "pct": 37
+    }
+   ]
+  },
+  {
+   "id": "ed-india-merit",
+   "name": "India Merit Scholarship (Edinburgh)",
+   "provider": "The University of Edinburgh",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "edinburgh"
+    ]
+   },
+   "apply": "auto",
+   "value": "£5,000 off first-year tuition",
+   "deadlines": [],
+   "elig": [
+    "Domiciled in India, international fee status, fully or partly self-funded.",
+    "Undergraduate degree studied and awarded in India: at least 9.0/10 CGPA or 80% (8.0 or 70% if your university is on Edinburgh's India universities list).",
+    "Firmly accept an unconditional offer for an on-campus taught master's starting 2027-28. No separate application; can't be deferred."
+   ],
+   "links": [
+    {
+     "t": "India Merit Scholarship",
+     "u": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/region/asia/india-merit-scholarship"
+    },
+    {
+     "t": "Terms and conditions",
+     "u": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/region/asia/india-merit-scholarship/india-merit-scholarship-terms-and-conditions"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Edinburgh: MSc Artificial Intelligence; MSc Computer Science; MSc Data Science; MSc Cyber Security, Privacy and Trust; MSc Design Informatics; MSc Speech and Language Processing",
+     "college": "edinburgh",
+     "fee": "£47,680",
+     "amount": "£5,000",
+     "pct": 10
+    },
+    {
+     "for": "Edinburgh: MSc High Performance Computing (EPCC); MSc High Performance Computing with Data Science (EPCC)",
+     "college": "edinburgh",
+     "fee": "£41,160",
+     "amount": "£5,000",
+     "pct": 12
+    },
+    {
+     "for": "Edinburgh: MSc Statistics with Data Science; MSc Statistics with Artificial Intelligence",
+     "college": "edinburgh",
+     "fee": "£34,860",
+     "amount": "£5,000",
+     "pct": 14
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "ed-john-fisher",
+   "name": "John Fisher HPC Masters Scholarship",
+   "provider": "The University of Edinburgh (EPCC)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ed-hpc",
+     "ed-hpcds"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to £16,000 off tuition (up to 2 awards)",
+   "deadlines": [],
+   "elig": [
+    "Applicants for the MSc High Performance Computing or HPC with Data Science.",
+    "First or 2:1 equivalent; awarded on merit and motivation."
+   ],
+   "links": [
+    {
+     "t": "John Fisher HPC Masters Scholarships",
+     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 funding and deadline",
+     "x": "Edinburgh says funding for 2027/28 is not confirmed yet.",
+     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Edinburgh: MSc High Performance Computing (EPCC); MSc High Performance Computing with Data Science (EPCC)",
+     "college": "edinburgh",
+     "fee": "£41,160",
+     "amount": "£16,000",
+     "pct": 39
+    }
+   ]
+  },
+  {
+   "id": "kcl-vc-india",
+   "name": "King's Vice-Chancellor's Award for India",
+   "provider": "King's College London",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "kcl"
+    ]
+   },
+   "apply": "separate",
+   "value": "£5,000 fee reduction (2026 entry: up to 40 awards)",
+   "deadlines": [],
+   "elig": [
+    "India-domiciled offer holder starting a first on-campus postgraduate degree at King's (Informatics is in an eligible faculty).",
+    "Details above are from the 2026 round; King's says 2027/28 is to be confirmed."
+   ],
+   "links": [
+    {
+     "t": "2026 round announcement",
+     "u": "https://www.kcl.ac.uk/news/new-round-of-vice-chancellors-awards-for-post-graduate-students-announced"
+    },
+    {
+     "t": "King's funding database",
+     "u": "https://www.kcl.ac.uk/study/funding"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 round",
+     "x": "Not in King's funding database yet; amount to be confirmed.",
+     "u": "https://www.kcl.ac.uk/study/funding"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "KCL: all 5 courses",
+     "college": "kcl",
+     "fee": "£42,900",
+     "amount": "£5,000",
+     "pct": 12
+    }
+   ]
+  },
+  {
+   "id": "man-global-futures",
+   "name": "Global Futures Scholarship (India, master's)",
+   "provider": "The University of Manchester",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "manchester"
+    ]
+   },
+   "apply": "separate",
+   "value": "£12,000 off overseas tuition",
+   "deadlines": [
+    {
+     "l": "Hold an offer and submit the form by",
+     "d": "2027-04-25"
+    }
+   ],
+   "elig": [
+    "Domiciled in India (lived there for most of the last 3 years), self-funded, not previously studied in the UK.",
+    "Conditional or unconditional offer for a full-time on-campus master's starting Sep 2027; the form is emailed to offer holders.",
+    "Merit plus the form; half the awards by 15 Mar 2027, the rest by 1 Jun 2027."
+   ],
+   "links": [
+    {
+     "t": "Manchester scholarships for India",
+     "u": "http://www.manchester.ac.uk/study/international/country-specific-information/india/scholarships/"
+    },
+    {
+     "t": "Global Futures Scholarships",
+     "u": "https://www.manchester.ac.uk/study/international/finance-and-scholarships/funding/global-futures-scholarship/"
+    }
+   ],
+   "note": "Apply early: half the awards are decided by 15 Mar 2027.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Manchester: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Machine Learning; MSc Cyber Security; MSc Software Engineering",
+     "college": "manchester",
+     "fee": "£41,400",
+     "amount": "£12,000",
+     "pct": 29
+    },
+    {
+     "for": "Manchester: MSc Data Science & AI (Computer Science Data Informatics); MSc Data Science & AI (Mathematics)",
+     "college": "manchester",
+     "fee": "£37,000",
+     "amount": "£12,000",
+     "pct": 32
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "bris-think-big",
+   "name": "Think Big Postgraduate Scholarship",
+   "provider": "University of Bristol",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "bristol"
+    ]
+   },
+   "apply": "separate",
+   "value": "£3,000, £6,500, £13,000 or £26,000 off first-year tuition",
+   "deadlines": [
+    {
+     "l": "Apply (1 pm UK)",
+     "d": "2027-03-19"
+    }
+   ],
+   "elig": [
+    "Overseas fee status and an application for a one-year in-person master's starting Sep 2027 (no offer needed yet).",
+    "One form also considers you for GREAT and the Science & Engineering awards (£3,000/£6,500).",
+    "Outcomes early May 2027; accept by end of May."
+   ],
+   "links": [
+    {
+     "t": "Think Big: apply",
+     "u": "https://www.bristol.ac.uk/students/support/finances/scholarships/think-big-scholarships/"
+    },
+    {
+     "t": "International scholarships and timeline",
+     "u": "https://www.bristol.ac.uk/international/fees-finance/scholarships/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Bristol: MSc Artificial Intelligence (smallest award)",
+     "college": "bristol",
+     "fee": "£36,700",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Artificial Intelligence (largest award)",
+     "college": "bristol",
+     "fee": "£36,700",
+     "amount": "£26,000",
+     "pct": 71
+    },
+    {
+     "for": "Bristol: MSc Data Science (smallest award)",
+     "college": "bristol",
+     "fee": "£37,900",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Data Science (largest award)",
+     "college": "bristol",
+     "fee": "£37,900",
+     "amount": "£26,000",
+     "pct": 69
+    },
+    {
+     "for": "Bristol: MSc Cyber Security (Infrastructures Security); MSc Cyber Security (Software Security) (smallest award)",
+     "college": "bristol",
+     "fee": "£38,000",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Cyber Security (Infrastructures Security); MSc Cyber Security (Software Security) (largest award)",
+     "college": "bristol",
+     "fee": "£38,000",
+     "amount": "£26,000",
+     "pct": 68
+    },
+    {
+     "for": "Bristol: MSc Internet of Things with AI (smallest award)",
+     "college": "bristol",
+     "fee": "£38,300",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Internet of Things with AI (largest award)",
+     "college": "bristol",
+     "fee": "£38,300",
+     "amount": "£26,000",
+     "pct": 68
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "bham-high-fliers",
+   "name": "Postgraduate High Fliers Scholarship",
+   "provider": "University of Birmingham",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bham-acs",
+     "bham-ai",
+     "bham-cyber"
+    ]
+   },
+   "apply": "auto",
+   "value": "£7,500 or £5,000 off tuition",
+   "deadlines": [
+    {
+     "l": "Pay deposit by (for £7,500)",
+     "d": "2027-03-31"
+    },
+    {
+     "l": "Pay deposit by (for £5,000)",
+     "d": "2027-05-31"
+    }
+   ],
+   "elig": [
+    "Domiciled in India, overseas fee payer, offer for a taught master's starting Sep 2027.",
+    "No separate application: the amount depends on when you pay the tuition deposit.",
+    "Not if an external organisation pays any of your tuition."
+   ],
+   "links": [
+    {
+     "t": "Postgraduate High Fliers Scholarship",
+     "u": "https://www.birmingham.ac.uk/study/scholarships-funding/postgraduate-high-fliers-scholarship"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Birmingham: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Cyber Security (smallest award)",
+     "college": "birmingham",
+     "fee": "£36,000",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Birmingham: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Cyber Security (largest award)",
+     "college": "birmingham",
+     "fee": "£36,000",
+     "amount": "£7,500",
+     "pct": 21
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "bham-future-skills",
+   "name": "Future Skills Scholarship (India)",
+   "provider": "University of Birmingham",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bham-ai"
+    ]
+   },
+   "apply": "auto",
+   "value": "£12,500 off tuition for MSc Artificial Intelligence",
+   "deadlines": [
+    {
+     "l": "Pay £3,000 deposit by",
+     "d": "2027-06-30"
+    }
+   ],
+   "elig": [
+    "Domiciled in India, overseas fee payer, offer for an eligible course starting Sep 2027 (MSc AI here).",
+    "No separate application: automatic once you pay the deposit by the deadline."
+   ],
+   "links": [
+    {
+     "t": "Future Skills Scholarship",
+     "u": "https://www.birmingham.ac.uk/study/scholarships-funding/india-future-skills-scholarship"
+    }
+   ],
+   "note": "Check Birmingham's general scholarship terms on combining this with High Fliers.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Birmingham: MSc Artificial Intelligence",
+     "college": "birmingham",
+     "fee": "£36,000",
+     "amount": "£12,500",
+     "pct": 35
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "bham-chancellors-india",
+   "name": "Postgraduate Chancellor's Scholarship for India",
+   "provider": "University of Birmingham",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bham-acs",
+     "bham-ai",
+     "bham-cyber"
+    ]
+   },
+   "apply": "separate",
+   "value": "£10,000 off first-year tuition (2026 round)",
+   "deadlines": [],
+   "elig": [
+    "2026 round: India-domiciled, firm offer and deposit paid, selected on merit and a statement of purpose."
+   ],
+   "links": [
+    {
+     "t": "Chancellor's Scholarship for India (2026 page)",
+     "u": "https://www.birmingham.ac.uk/study/scholarships-funding/india-postgraduate-chancellors-scholarship"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 entry round",
+     "x": "The page only covers Sep 2026 entry (closed).",
+     "u": "https://www.birmingham.ac.uk/study/scholarships-funding/india-postgraduate-chancellors-scholarship"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Birmingham: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Cyber Security",
+     "college": "birmingham",
+     "fee": "£36,000",
+     "amount": "£10,000",
+     "pct": 28
+    }
+   ]
+  },
+  {
+   "id": "leeds-regional",
+   "name": "Masters International Regional Scholarship",
+   "provider": "University of Leeds",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "leeds"
+    ]
+   },
+   "apply": "auto",
+   "value": "£6,000 off tuition",
+   "deadlines": [],
+   "elig": [
+    "Indian passport holder (domicile alone doesn't count), international fee status, self- or part-funded.",
+    "Offer for a master's starting Sep 2027. No application: awarded shortly after the course offer.",
+    "Can be combined with the Excellence Scholarship up to 100% of fees."
+   ],
+   "links": [
+    {
+     "t": "Masters International Regional Scholarships 2027",
+     "u": "https://www.leeds.ac.uk/scholarship/14/masters-international-regional-scholarships"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Leeds: all 6 courses",
+     "college": "leeds",
+     "fee": "£34,600",
+     "amount": "£6,000",
+     "pct": 17
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "leeds-excellence",
+   "name": "Masters International Excellence Scholarship",
+   "provider": "University of Leeds",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "leeds"
+    ]
+   },
+   "apply": "separate",
+   "value": "£3,000, £6,000 or £16,000 off first-year tuition",
+   "deadlines": [
+    {
+     "l": "Round 1 (results by 2 Apr)",
+     "d": "2027-02-28"
+    },
+    {
+     "l": "Round 2 (results by 11 Jun)",
+     "d": "2027-05-16"
+    }
+   ],
+   "elig": [
+    "International fee status, offer for a full-time taught master's starting Sep 2027, self- or part-funded.",
+    "2:1 or better (achieved or predicted) and strong professional/extracurricular skills.",
+    "Form needs your Leeds Student ID, Application ID and a 100-word statement; one form per course."
+   ],
+   "links": [
+    {
+     "t": "Masters International Excellence Scholarships 2027",
+     "u": "https://www.leeds.ac.uk/scholarship/12/masters-international-excellence-scholarships-2027"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Leeds: all 6 courses (smallest award)",
+     "college": "leeds",
+     "fee": "£34,600",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Leeds: all 6 courses (largest award)",
+     "college": "leeds",
+     "fee": "£34,600",
+     "amount": "£16,000",
+     "pct": 46
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "gla-india-excellence",
+   "name": "World Changers India Excellence Award",
+   "provider": "University of Glasgow",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "glasgow"
+    ]
+   },
+   "apply": "separate",
+   "value": "£12,500 tuition waiver (12 awards)",
+   "deadlines": [
+    {
+     "l": "Apply by (11:45 am UK; results by 14 Apr)",
+     "d": "2027-03-31"
+    }
+   ],
+   "elig": [
+    "Indian passport and domicile, international fee status.",
+    "First-class equivalent (typically 85%+) and an offer for a one-year master's starting Sep 2027."
+   ],
+   "links": [
+    {
+     "t": "World Changers India Excellence Award",
+     "u": "https://www.gla.ac.uk/scholarships/worldchangersindiaexcellenceaward/"
+    }
+   ],
+   "note": "The form isn't open yet ('will open shortly').",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Glasgow: all 4 courses",
+     "college": "glasgow",
+     "fee": "£34,815",
+     "amount": "£12,500",
+     "pct": 36
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "gla-world-changers",
+   "name": "World Changers Glasgow Scholarship",
+   "provider": "University of Glasgow",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "glasgow"
+    ]
+   },
+   "apply": "auto",
+   "value": "£5,000 off tuition",
+   "deadlines": [],
+   "elig": [
+    "Indian national with international fee status, enrolled for Sep 2027 (or Jan 2028).",
+    "Automatic; can't be combined with another Glasgow scholarship."
+   ],
+   "links": [
+    {
+     "t": "World Changers Glasgow Scholarship",
+     "u": "https://www.gla.ac.uk/scholarships/worldchangersglasgowscholarship/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Glasgow: all 4 courses",
+     "college": "glasgow",
+     "fee": "£34,815",
+     "amount": "£5,000",
+     "pct": 14
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "shef-intl-pg",
+   "name": "International Postgraduate Scholarship (India)",
+   "provider": "The University of Sheffield",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "sheffield"
+    ]
+   },
+   "apply": "auto",
+   "value": "£7,000 off tuition",
+   "deadlines": [
+    {
+     "l": "Accept your offer by (4 pm UK)",
+     "d": "2027-07-06"
+    }
+   ],
+   "elig": [
+    "National or resident of India (or lived there for the last 3 years), self-funded, overseas fee status.",
+    "Automatic for taught master's offer holders starting Sep 2027; not with other Sheffield scholarships or external sponsorship."
+   ],
+   "links": [
+    {
+     "t": "International Postgraduate Scholarship 2027",
+     "u": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate/2027"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Sheffield: MSc Advanced Computer Science",
+     "college": "sheffield",
+     "fee": "£34,550",
+     "amount": "£7,000",
+     "pct": 20
+    },
+    {
+     "for": "Sheffield: MSc Artificial Intelligence; MSc Cybersecurity and Artificial Intelligence; MSc Data Science",
+     "college": "sheffield",
+     "fee": "£36,055",
+     "amount": "£7,000",
+     "pct": 19
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "dur-inspiring",
+   "name": "Durham Inspiring Excellence Scholarship (PG)",
+   "provider": "Durham University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "durham"
+    ]
+   },
+   "apply": "separate",
+   "value": "£5,000 or £10,000 off tuition",
+   "deadlines": [
+    {
+     "l": "Round 1 (results 18 Dec)",
+     "d": "2026-12-07"
+    },
+    {
+     "l": "Round 2 (results 29 Mar)",
+     "d": "2027-03-15"
+    },
+    {
+     "l": "Round 3 (results 15 May)",
+     "d": "2027-05-01"
+    }
+   ],
+   "elig": [
+    "Overseas fee status, self-funded, no other scholarship.",
+    "Needs a Durham Student ID, so apply for the course first. Deadlines are 23:59 GMT."
+   ],
+   "links": [
+    {
+     "t": "Inspiring Excellence (postgraduate)",
+     "u": "https://www.durham.ac.uk/study/scholarships/international/durham-inspiring-excellence-scholarships/postgraduate/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Durham: all 4 courses (smallest award)",
+     "college": "durham",
+     "fee": "£35,000",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Durham: all 4 courses (largest award)",
+     "college": "durham",
+     "fee": "£35,000",
+     "amount": "£10,000",
+     "pct": 29
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "nott-intl-pg",
+   "name": "International Postgraduate Scholarship",
+   "provider": "University of Nottingham",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "nottingham"
+    ]
+   },
+   "apply": "auto",
+   "value": "£3,000 off tuition",
+   "deadlines": [],
+   "elig": [
+    "International fee payer starting a full-time taught master's in 2027, self-funded, with no other Nottingham award or sponsorship.",
+    "Automatic."
+   ],
+   "links": [
+    {
+     "t": "International Postgraduate Masters Scholarship",
+     "u": "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-postgraduate-scholarships.aspx"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Nottingham: MSc Advanced Computer Science / Advanced Computer Science (Artificial Intelligence); MSc Data Science; MSc Human Computer Interaction; MSc Cyber Security; MSc Cyber Physical Systems",
+     "college": "nottingham",
+     "fee": "£34,800",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Nottingham: MSc Data Analytics and AI",
+     "college": "nottingham",
+     "fee": "£28,700",
+     "amount": "£3,000",
+     "pct": 10
+    },
+    {
+     "for": "Nottingham: MSc Machine Learning in Science",
+     "college": "nottingham",
+     "fee": "£34,000",
+     "amount": "£3,000",
+     "pct": 9
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "nott-dev-solutions",
+   "name": "Developing Solutions Masters Scholarship",
+   "provider": "University of Nottingham",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "nottingham"
+    ]
+   },
+   "apply": "separate",
+   "value": "50% or 100% of tuition",
+   "cover": [
+    {
+     "for": "Nottingham: all 7 courses (50% award)",
+     "college": "nottingham",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "Nottingham: all 7 courses (100% award)",
+     "college": "nottingham",
+     "fee": "Tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply (results by end of May)",
+     "d": "2027-04-14"
+    }
+   ],
+   "elig": [
+    "Domiciled in India, overseas fee status, offer for a full-time master's starting Sep 2027 in Engineering, Science, Medicine & Health or Social Sciences.",
+    "Not if you studied for a degree outside your home country or are studying in the UK now.",
+    "Apply in NottinghamHub after getting the offer; propose how you'd contribute to India's development."
+   ],
+   "links": [
+    {
+     "t": "Developing Solutions Masters Scholarship",
+     "u": "https://www.nottingham.ac.uk/pgstudy/funding/developing-solutions-masters-scholarship"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": []
+  },
+  {
+   "id": "lse-excellence",
+   "name": "LSE Excellence Scholarship",
+   "provider": "London School of Economics",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "lse-ds"
+    ]
+   },
+   "apply": "auto",
+   "value": "£20,000",
+   "deadlines": [],
+   "elig": [
+    "Taught master's applicants in eligible departments, including Statistics (which runs the MSc Data Science).",
+    "No separate application; awarded on a rolling basis from the admission application until all are allocated."
+   ],
+   "links": [
+    {
+     "t": "LSE Excellence Scholarship",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/LSE-Excellence-Scholarship.aspx"
+    }
+   ],
+   "note": "Rolling: apply for the course early.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "LSE: MSc Data Science",
+     "college": "lse",
+     "fee": "£41,900",
+     "amount": "£20,000",
+     "pct": 48
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "lse-gss",
+   "name": "LSE Graduate Support Scheme",
+   "provider": "London School of Economics",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "lse-ds"
+    ]
+   },
+   "apply": "separate",
+   "value": "Need-assessed award towards fees (about £3 million shared each year)",
+   "coverNote": "Need-based: the amount comes from your financial support application",
+   "deadlines": [
+    {
+     "l": "Graduate Financial Support Application by",
+     "d": "2027-04-22"
+    }
+   ],
+   "elig": [
+    "Home or overseas taught master's applicant; based on financial need, not merit.",
+    "Meant to top up other funding, not to fully fund you.",
+    "Submit the course application first, then the GFSA in the applicant portal; section F also puts you in for other LSE awards."
+   ],
+   "links": [
+    {
+     "t": "Graduate Support Scheme",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/secure/graduate-support-scheme"
+    },
+    {
+     "t": "How to complete the GFSA",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/how-to-complete-the-application"
+    }
+   ],
+   "tag": "Need-based",
+   "region": "United Kingdom",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "war-wmg-excellence",
+   "name": "WMG Excellence Scholarship",
+   "provider": "University of Warwick (WMG)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "war-aai",
+     "war-cse"
+    ]
+   },
+   "apply": "auto",
+   "value": "£5,000, £8,000, £10,000 or £15,000 off tuition",
+   "deadlines": [],
+   "elig": [
+    "Offer for a full-time WMG MSc starting Sep 2027, international fee payer, self-funded (partial funding may still be considered).",
+    "No separate application: considered at the course application on academic record and work experience."
+   ],
+   "links": [
+    {
+     "t": "WMG Excellence Scholarships",
+     "u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/scholarships/wmg_excellence_scholarship/"
+    },
+    {
+     "t": "WMG scholarships and funding",
+     "u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/scholarships/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG) (smallest award)",
+     "college": "warwick",
+     "fee": "£39,330",
+     "amount": "£5,000",
+     "pct": 13
+    },
+    {
+     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG) (largest award)",
+     "college": "warwick",
+     "fee": "£39,330",
+     "amount": "£15,000",
+     "pct": 38
+    }
+   ],
+   "recheck": []
+  }
+ ]
+}
