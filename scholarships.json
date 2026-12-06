@@ -1,7 +1,16 @@
 {
  "updated": "2026-12-07",
  "regions": [
-  "United Kingdom"
+  "United Kingdom",
+  "Switzerland",
+  "Germany",
+  "France",
+  "Netherlands",
+  "Belgium",
+  "Sweden",
+  "Denmark",
+  "Ireland",
+  "Italy"
  ],
  "scholarships": [
   {
@@ -1624,6 +1633,1198 @@
     }
    ],
    "recheck": []
+  },
+  {
+   "id": "ch-eth-esop",
+   "region": "Switzerland",
+   "name": "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
+   "provider": "ETH Zürich",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "eth"
+    ]
+   },
+   "apply": "separate",
+   "value": "CHF 13,500 per semester for living costs plus a full tuition waiver (about 60 awards)",
+   "cover": [
+    {
+     "for": "All ETH courses on this site",
+     "fee": "Full tuition",
+     "amount": "Tuition waiver + CHF 13,500/semester",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (with the master's application)",
+     "d": "2026-11-30"
+    }
+   ],
+   "elig": [
+    "Roughly the top 10% of your bachelor's cohort; not already in or holding a master's.",
+    "Apply in the November window together with the master's application, with a master's-thesis pre-proposal and two professors as references.",
+    "Decisions at the end of March."
+   ],
+   "links": [
+    {
+     "t": "Excellence Scholarship & Opportunity Programme",
+     "u": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html"
+    }
+   ],
+   "note": "The window for autumn 2027 (1-30 Nov 2026) has closed; the next one should be November 2027.",
+   "recheck": []
+  },
+  {
+   "id": "ch-epfl-excellence",
+   "region": "Switzerland",
+   "name": "EPFL Master Excellence Fellowship",
+   "provider": "EPFL",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "epfl"
+    ]
+   },
+   "apply": "separate",
+   "value": "CHF 10,000 per semester for up to 4 semesters",
+   "cover": [
+    {
+     "for": "All EPFL courses on this site",
+     "fee": "Full tuition",
+     "amount": "CHF 10,000/semester (more than tuition)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Master's application paid and validated by",
+     "d": "2026-12-15"
+    },
+    {
+     "l": "Two professors' recommendation letters by",
+     "d": "2027-01-31"
+    }
+   ],
+   "elig": [
+    "Only master's applications submitted (paid and validated) in the first window, by 15 Dec 2026, are considered.",
+    "Renewed for year 2 with at least 50 ECTS and an average of 5.0/6."
+   ],
+   "links": [
+    {
+     "t": "Master Excellence Fellowships",
+     "u": "https://www.epfl.ch/education/master/master-excellence-fellowships/"
+    },
+    {
+     "t": "Application & deadlines",
+     "u": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/"
+    },
+    {
+     "t": "FAQ",
+     "u": "https://www.epfl.ch/education/master/master-excellence-fellowships/faq/"
+    }
+   ],
+   "note": "Tuition is about CHF 2,190 a semester, so the fellowship more than covers it.",
+   "recheck": []
+  },
+  {
+   "id": "de-deutschlandstipendium",
+   "region": "Germany",
+   "name": "Deutschlandstipendium",
+   "provider": "German Federal Government & private sponsors (run by each university)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "tum",
+     "lmu",
+     "fuberlin",
+     "heidelberg"
+    ]
+   },
+   "apply": "separate",
+   "value": "€300 a month (€7,200 over a 2-year master's)",
+   "cover": [
+    {
+     "for": "TUM: MSc Informatics; MSc Data Engineering & Analytics; MSc Robotics, Cognition, Intelligence; MSc Informatics: Games Engineering; MSc Information Systems (Wirtschaftsinformatik); MSc Mathematics in Data Science; MSc Computational Science & Engineering (tuition, 4 semesters)",
+     "college": "tum",
+     "fee": "€27,200",
+     "amount": "€7,200",
+     "pct": 26
+    },
+    {
+     "for": "LMU: all 2 courses",
+     "college": "lmu",
+     "fee": "€388 (semester fees only)",
+     "amount": "€7,200",
+     "pct": 100
+    },
+    {
+     "for": "FU Berlin: all 2 courses",
+     "college": "fuberlin",
+     "fee": "€1,507.20 (semester fees only)",
+     "amount": "€7,200",
+     "pct": 100
+    },
+    {
+     "for": "Heidelberg: all 2 courses",
+     "college": "heidelberg",
+     "fee": "€6,759.20 (tuition + semester fees)",
+     "amount": "€7,200",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Open to international students admitted to or enrolled at the university; selection on grades and personal contribution.",
+    "TUM: to accept, you need to live in Germany and have a German bank account."
+   ],
+   "links": [
+    {
+     "t": "TUM Deutschlandstipendium",
+     "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
+    },
+    {
+     "t": "DAAD database entry",
+     "u": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&detail=10000207"
+    }
+   ],
+   "note": "Each university runs its own call. TUM Heilbronn's Information Engineering isn't in the % table because its fee isn't published.",
+   "recheck": [
+    {
+     "w": "2027-28 application dates",
+     "x": "TUM says its next round is in summer 2027, with dates from spring 2027.",
+     "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
+    }
+   ]
+  },
+  {
+   "id": "de-relai",
+   "region": "Germany",
+   "name": "Konrad Zuse School relAI MSc Scholarship",
+   "provider": "relAI (DAAD-funded Zuse School, TUM & LMU)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "tum",
+     "lmu"
+    ]
+   },
+   "apply": "separate",
+   "value": "€934 a month for 2 years, plus allowances for partners and children",
+   "cover": [
+    {
+     "for": "TUM: MSc Informatics; MSc Data Engineering & Analytics; MSc Robotics, Cognition, Intelligence; MSc Informatics: Games Engineering; MSc Information Systems (Wirtschaftsinformatik); MSc Mathematics in Data Science; MSc Computational Science & Engineering (tuition, 4 semesters)",
+     "college": "tum",
+     "fee": "€27,200",
+     "amount": "€22,416",
+     "pct": 82
+    },
+    {
+     "for": "LMU: all 2 courses",
+     "college": "lmu",
+     "fee": "€388 (semester fees only)",
+     "amount": "€22,416",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Excellent bachelor's in CS, maths, engineering, natural sciences or an AI-related field, and interest in reliable AI.",
+    "Must be enrolled in a relevant MSc at TUM or LMU; apply to the master's in parallel. English C1 (or an English-taught degree)."
+   ],
+   "links": [
+    {
+     "t": "relAI application",
+     "u": "https://zuseschoolrelai.de/application/"
+    },
+    {
+     "t": "Scholarship & association",
+     "u": "https://zuseschoolrelai.de/scholarship-association/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 MSc call",
+     "x": "The 2026 call is closed; relAI opens MSc calls in spring/summer.",
+     "u": "https://zuseschoolrelai.de/application/"
+    }
+   ]
+  },
+  {
+   "id": "de-tum-waiver",
+   "region": "Germany",
+   "name": "TUM Waiver Scholarship for High-Achieving Master's Students",
+   "provider": "Technical University of Munich",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "tum-inf",
+     "tum-dea",
+     "tum-rci",
+     "tum-games",
+     "tum-is",
+     "tum-mds",
+     "tum-cse"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition waived for two semesters (limited number)",
+   "cover": [
+    {
+     "for": "TUM: MSc Informatics; MSc Data Engineering & Analytics; MSc Robotics, Cognition, Intelligence; MSc Informatics: Games Engineering; MSc Information Systems (Wirtschaftsinformatik); MSc Mathematics in Data Science; MSc Computational Science & Engineering (tuition, 4 semesters)",
+     "college": "tum",
+     "fee": "€27,200",
+     "amount": "€13,600",
+     "pct": 50
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply (window 1 Jan - 31 May for winter start)",
+     "d": "2027-05-31"
+    }
+   ],
+   "elig": [
+    "About to enrol in a TUM master's (or in the first semester); based on your rank in your previous degree.",
+    "Needs an official ranking certificate from your university (percentile or rank in cohort, verifiable), plus your TUM application number.",
+    "You can reapply later; nothing is paid out, the fee is simply waived."
+   ],
+   "links": [
+    {
+     "t": "Waiver scholarships, exemptions and waivers",
+     "u": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "de-hd-exemption",
+   "region": "Germany",
+   "name": "Heidelberg Tuition Fee Exemption (talented international students)",
+   "provider": "Heidelberg University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "heidelberg"
+    ]
+   },
+   "apply": "separate",
+   "value": "€1,500 a semester tuition waived (up to 5% of international students)",
+   "cover": [
+    {
+     "for": "Heidelberg: all 2 courses",
+     "college": "heidelberg",
+     "fee": "€6,759.20 (tuition + semester fees)",
+     "amount": "€6,000",
+     "pct": 89
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply for the winter semester by",
+     "d": "2027-07-15"
+    }
+   ],
+   "elig": [
+    "First-semester international students; show above-average results, distinctions, awards or scholarships.",
+    "If your master's application closes earlier, send the exemption form with it."
+   ],
+   "links": [
+    {
+     "t": "Tuition fees for international students",
+     "u": "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "fr-eiffel",
+   "region": "France",
+   "name": "France Excellence Eiffel Scholarship (Master's)",
+   "provider": "French Ministry for Europe and Foreign Affairs (Campus France)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "psl",
+     "ipparis",
+     "saclay",
+     "sorbonne"
+    ]
+   },
+   "apply": "separate",
+   "value": "€1,200 a month (up to 24 months from M1, 12 from M2) plus flights, insurance and housing help; tuition not covered",
+   "cover": [
+    {
+     "for": "All French courses on this site",
+     "fee": "Full tuition",
+     "amount": "€1,200/month (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Sorbonne internal deadline (passed)",
+     "d": "2026-11-23"
+    },
+    {
+     "l": "Universities submit to Campus France by",
+     "d": "2027-01-06"
+    }
+   ],
+   "elig": [
+    "Aged 29 or under; nominated by the French university, you can't apply directly.",
+    "Each university sets an earlier internal deadline (Sorbonne: 23 Nov 2026; Sorbonne also needs 15/20 average). Results from 12 Apr 2027.",
+    "Can't be combined with another French government scholarship."
+   ],
+   "links": [
+    {
+     "t": "Eiffel programme (2027 timeline)",
+     "u": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+     "t": "2027 call",
+     "u": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027"
+    },
+    {
+     "t": "Eiffel regulations 2027 (PDF)",
+     "u": "https://www.campusfrance.org/system/files/medias/documents/2026-10/reglementation_bourse_eiffel_2027_EN.pdf"
+    },
+    {
+     "t": "Sorbonne Eiffel 2027/2028",
+     "u": "https://www.sorbonne-universite.fr/en/news/france-excellence-eiffel-scholarship-programme-2027/2028"
+    }
+   ],
+   "note": "Most universities' internal deadlines were in November 2026, so ask your programme now if it still accepts nominations.",
+   "recheck": []
+  },
+  {
+   "id": "fr-charpak-master",
+   "region": "France",
+   "name": "France Excellence Charpak Master Scholarship",
+   "provider": "Embassy of France in India (Campus France India)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "psl",
+     "ipparis",
+     "saclay",
+     "sorbonne"
+    ]
+   },
+   "apply": "separate",
+   "value": "For Indian students admitted to a master's in France; renewable once",
+   "coverNote": "Amount for 2027 not published",
+   "deadlines": [],
+   "elig": [
+    "Indian students admitted to a master's programme in France (details for 2027 not published)."
+   ],
+   "links": [
+    {
+     "t": "Charpak scholarship programme",
+     "u": "https://www.inde.campusfrance.org/france-excellence-charpak-scholarship-program"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "2027 call, amount and deadline",
+     "x": "The Charpak Master page is currently closed to the public (access denied).",
+     "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "fr-psl-cs-grant",
+   "region": "France",
+   "name": "PSL Computer Science Graduate Programme Scholarship",
+   "provider": "Université PSL (Dauphine)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psl-cs",
+     "psl-iasd"
+    ]
+   },
+   "apply": "optin",
+   "value": "€1,200 a month for 10 months (€12,000)",
+   "cover": [
+    {
+     "for": "PSL: Master's in CS (M1 I2D); M2 IASD",
+     "fee": "Full tuition",
+     "amount": "€12,000 (more than a year's fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Any nationality; academic excellence. For M2 IASD (regular, not apprenticeship) and M1 I2D.",
+    "Tick the scholarship box on MyCandidature and add a short motivation letter (MonMaster applicants for M1 make a separate MyCandidature application).",
+    "Can't be combined with other funding (except French embassy programmes)."
+   ],
+   "links": [
+    {
+     "t": "Scholarship grants for PSL CS master's",
+     "u": "https://pginfo.ens.psl.eu/last/scholarship_grants_en.html"
+    },
+    {
+     "t": "IASD scholarships",
+     "u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/translate-to-anglais-bourses-dexcellence"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "fr-psl-phdtrack",
+   "region": "France",
+   "name": "PSL PhD Track funding",
+   "provider": "Université PSL",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psl-phdtrack"
+    ]
+   },
+   "apply": "auto",
+   "value": "€12,000 a year during the master's years, then a doctoral salary",
+   "cover": [
+    {
+     "for": "PSL: PhD Track in Computer Science",
+     "fee": "Full tuition",
+     "amount": "€12,000/year (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "PhD Track application",
+     "d": "2026-12-14"
+    }
+   ],
+   "elig": [
+    "Comes with admission to the PhD Track (2-year research master's + PhD)."
+   ],
+   "links": [
+    {
+     "t": "PSL scholarships and grants for graduate students",
+     "u": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "fr-saclay-ims",
+   "region": "France",
+   "name": "Paris-Saclay International Master's Scholarship",
+   "provider": "Université Paris-Saclay",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "saclay"
+    ]
+   },
+   "apply": "separate",
+   "value": "€10,000 a year plus up to €900 for travel and visa",
+   "cover": [
+    {
+     "for": "All Paris-Saclay courses on this site",
+     "fee": "Full tuition",
+     "amount": "€10,000/year (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Admitted to a Paris-Saclay master's before the scholarship deadline; under 30; aimed at students heading for a PhD.",
+    "A second year is possible when moving from M1 to M2 at Paris-Saclay. Can't be combined with other Paris-Saclay scholarships."
+   ],
+   "links": [
+    {
+     "t": "International Master's Scholarships",
+     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships"
+    },
+    {
+     "t": "Regulations (PDF)",
+     "u": "https://www.universite-paris-saclay.fr/sites/default/files/2026-01/regulations_of_the_international_masters_scholarship_program_universite_paris-saclay.pdf"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 call and deadlines",
+     "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
+     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships"
+    }
+   ]
+  },
+  {
+   "id": "nl-tud-excellence",
+   "region": "Netherlands",
+   "name": "Justus & Louise van Effen Excellence Scholarship",
+   "provider": "TU Delft",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "tudelft"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition for 2 years plus living costs (about €60,000 for non-EU students)",
+   "cover": [
+    {
+     "for": "All TU Delft courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Closed (MSc application + scholarship documents)",
+     "d": "2026-12-01"
+    }
+   ],
+   "elig": [
+    "Excellent international applicant (roughly top 10% of your class) to a 2-year regular TU Delft MSc.",
+    "Complete MSc application, scholarship form and reference letter by 1 Dec 23:59 CET; results by end of March."
+   ],
+   "links": [
+    {
+     "t": "TU Delft scholarships",
+     "u": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships"
+    }
+   ],
+   "note": "The 2027 deadline (1 Dec 2026) has passed.",
+   "recheck": []
+  },
+  {
+   "id": "nl-uva-ams",
+   "region": "Netherlands",
+   "name": "Amsterdam Merit Scholarship (Faculty of Science)",
+   "provider": "University of Amsterdam",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uva-ds",
+     "uva-se",
+     "uva-sne",
+     "uva-hci",
+     "uva-ai",
+     "uva-cls"
+    ]
+   },
+   "apply": "separate",
+   "value": "€26,125 grant paid monthly (one award); you still pay full tuition",
+   "cover": [
+    {
+     "for": "UvA: MSc Information Studies: Data Science; MSc Software Engineering; MSc Security and Network Engineering; MSc Information Studies: Human-Computer Interaction",
+     "college": "uva",
+     "fee": "€34,200",
+     "amount": "€26,125",
+     "pct": 76
+    },
+    {
+     "for": "UvA: MSc Artificial Intelligence; MSc Computational Science (joint with VU) (2-year fees)",
+     "college": "uva",
+     "fee": "€52,000",
+     "amount": "€26,125",
+     "pct": 50
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Programme + scholarship application by",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "Non-EU/EEA, top 10% of your class (e.g. first class / GPA 3.5), previous degree finished within 3 years.",
+    "Applied for as part of the master's application: motivation letter (max 500 words) and CV. Selection in March, results in April."
+   ],
+   "links": [
+    {
+     "t": "Faculty of Science scholarships",
+     "u": "https://www.uva.nl/en/masters/masters-programmes/computational-science/scholarships"
+    }
+   ],
+   "note": "UvA doesn't say whether €26,125 is per year; the 2-year % assumes it's the whole award.",
+   "recheck": []
+  },
+  {
+   "id": "nl-vufp",
+   "region": "Netherlands",
+   "name": "VU Fellowship Programme (with NL Scholarship)",
+   "provider": "Vrije Universiteit Amsterdam & Dutch Government",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uva-cs"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition waiver; a few winners also get the €5,000 NL Scholarship",
+   "cover": [
+    {
+     "for": "UvA: MSc Computer Science (joint VU/UvA)",
+     "fee": "Full tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "VUFP-NLS application form by (23:59 CET)",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Non-EU/EEA passport, GPA equivalent to a Dutch 8, admitted (conditionally) to a full-time English master's at VU.",
+    "VU advises applying for the programme by 1 Dec 2026; results mid-March 2027. One programme only."
+   ],
+   "links": [
+    {
+     "t": "VU scholarships for incoming master's students",
+     "u": "https://vu.nl/en/education/more-about/incoming-master-scholarships"
+    },
+    {
+     "t": "NL Scholarship (participating universities)",
+     "u": "https://www.studyinnl.org/finances/nl-scholarship"
+    }
+   ],
+   "note": "Only for the joint Computer Science master's, which VU administers. TU Delft and UvA aren't in the NL Scholarship for 2027-28.",
+   "recheck": []
+  },
+  {
+   "id": "be-master-mind",
+   "region": "Belgium",
+   "name": "Master Mind Scholarship",
+   "provider": "Flemish Ministry of Education and Training (via KU Leuven)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "kuleuven"
+    ]
+   },
+   "apply": "separate",
+   "value": "€10,750 for the whole programme, and you pay the EEA tuition rate (about €1,200 a year)",
+   "cover": [
+    {
+     "for": "All KU Leuven courses on this site",
+     "fee": "Full tuition",
+     "amount": "€10,750 + fee cut to ~€1,200/yr",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by (23:59 CET)",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "All nationalities; high GPA; previous degree from outside Flanders. 3 awards at KU Leuven.",
+    "English test taken before 15 Jan (results can follow). One application also covers Inspiring the Outstanding.",
+    "KU Leuven says the details are preliminary until January 2027."
+   ],
+   "links": [
+    {
+     "t": "Master Mind Scholarship 2027-2028",
+     "u": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "be-kul-inspiring",
+   "region": "Belgium",
+   "name": "Inspiring the Outstanding Scholarship",
+   "provider": "KU Leuven",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "kuleuven"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition waiver plus €13,200 a year (1 award)",
+   "cover": [
+    {
+     "for": "All KU Leuven courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full waiver + €13,200/year",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by (same form as Master Mind)",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "All nationalities; outstanding academic record. Same single application as the Master Mind Scholarship."
+   ],
+   "links": [
+    {
+     "t": "Inspiring the Outstanding Scholarship 2027-2028",
+     "u": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "se-kth",
+   "region": "Sweden",
+   "name": "KTH Scholarship",
+   "provider": "KTH Royal Institute of Technology",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kth-cs",
+     "kth-ml",
+     "kth-cyber",
+     "kth-scs",
+     "kth-emb",
+     "kth-imt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition for 1-2 years (65 of 718 eligible applicants in 2026)",
+   "cover": [
+    {
+     "for": "KTH: 6 courses (not ICT Innovation or CSSE)",
+     "fee": "Full tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship application closes",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Documents to University Admissions by",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Fee-paying applicant with the KTH programme as first priority and the application fee paid.",
+    "Selection on grades, your university's ranking, motivation and how you'll contribute to sustainable development. Results 1 Apr 2027."
+   ],
+   "links": [
+    {
+     "t": "KTH Scholarship",
+     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "se-kth-india",
+   "region": "Sweden",
+   "name": "KTH India Scholarship",
+   "provider": "KTH India Scholarship Foundation",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "kth-cs",
+     "kth-ml",
+     "kth-cyber",
+     "kth-scs",
+     "kth-emb",
+     "kth-imt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition for 2 years plus a monthly living allowance (1 award in 2027)",
+   "cover": [
+    {
+     "for": "KTH: 6 courses (not ICT Innovation or CSSE)",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living allowance",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship application closes",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Documents to University Admissions by",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Indian citizen with an Indian undergraduate degree; KTH programme as first priority, application fee paid.",
+    "Applicants from the Mumbai Metropolitan Area and Pune get priority. You can apply for this and the KTH Scholarship."
+   ],
+   "links": [
+    {
+     "t": "KTH India Scholarship",
+     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-india-scholarship-1.422144"
+    }
+   ],
+   "tag": "India only",
+   "recheck": []
+  },
+  {
+   "id": "se-28digital",
+   "region": "Sweden",
+   "name": "28DIGITAL (EIT Digital) Master School Scholarship",
+   "provider": "28DIGITAL Master School",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "kth-ict"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full or half tuition waiver for the whole 2-year programme",
+   "cover": [
+    {
+     "for": "KTH: MSc ICT Innovation (half waiver)",
+     "college": "kth",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "KTH: MSc ICT Innovation (full waiver)",
+     "college": "kth",
+     "fee": "Tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Period 1 application + fee by (23:59 CET)",
+     "d": "2027-01-31"
+    }
+   ],
+   "elig": [
+    "Merit-based; request it in tab 4 of the 28DIGITAL application portal. Results come with the study offer.",
+    "Period 1 is meant for non-EU applicants who need a residence permit. A waiver of 50%+ needs a €500 deposit."
+   ],
+   "links": [
+    {
+     "t": "Fees and scholarships",
+     "u": "https://masterschool.eitdigital.eu/admissions/fees"
+    },
+    {
+     "t": "Admissions and dates",
+     "u": "https://masterschool.eitdigital.eu/admissions"
+    }
+   ],
+   "note": "ICT Innovation is applied for through 28DIGITAL, not University Admissions, so the KTH Scholarship doesn't apply.",
+   "recheck": []
+  },
+  {
+   "id": "se-lund-global",
+   "region": "Sweden",
+   "name": "Lund University Global Scholarship",
+   "provider": "Lund University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "lund"
+    ]
+   },
+   "apply": "separate",
+   "value": "Part or all of the tuition fee (not living costs)",
+   "coverNote": "Part or all of tuition; the share depends on the faculty budget",
+   "deadlines": [],
+   "elig": [
+    "Non-EU/EEA citizen paying fees; the Lund programme must be your first choice at University Admissions.",
+    "Apply in the scholarship portal after the programme application and fee."
+   ],
+   "links": [
+    {
+     "t": "Lund University Global Scholarship",
+     "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application window",
+     "x": "Usually opens in early February; last deadline was 16 Feb 2026.",
+     "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "se-uu-global",
+   "region": "Sweden",
+   "name": "Uppsala University Global Scholarship",
+   "provider": "Uppsala University (funded by the Swedish Council for Higher Education)",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uppsala"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition (not living costs); about 2% of applicants win",
+   "cover": [
+    {
+     "for": "All Uppsala courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship application opens",
+     "d": "2027-01-16"
+    },
+    {
+     "l": "Scholarship application closes",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Non-EU/EEA citizen; the Uppsala programme must be your first priority, applied for by the University Admissions deadline with the fee paid.",
+    "Meet the programme's entry requirements; merit-based."
+   ],
+   "links": [
+    {
+     "t": "Uppsala University master's scholarships",
+     "u": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "dk-danish-gov",
+   "region": "Denmark",
+   "name": "Danish Government Scholarship (University of Copenhagen)",
+   "provider": "Danish Government via University of Copenhagen",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "copenhagen"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full tuition waiver plus living costs for 22 months (DKK 11,225 a month at 2026 rates)",
+   "cover": [
+    {
+     "for": "All Copenhagen courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Non-EU/EEA citizen admitted to a Copenhagen master's, on a Danish study residence permit.",
+    "Automatic for every non-EU applicant who gets an offer; purely on academic results (Science recipients in 2025 had GPAs of 98%+)."
+   ],
+   "links": [
+    {
+     "t": "UCPH scholarships",
+     "u": "https://www.ku.dk/studies/masters/application-and-admission/scholarships"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "ie-goi-ies",
+   "region": "Ireland",
+   "name": "Government of Ireland International Education Scholarship",
+   "provider": "Higher Education Authority (Ireland)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "tcd",
+     "ucd"
+    ]
+   },
+   "apply": "separate",
+   "value": "€10,000 stipend plus a full fee waiver for one year (about 60 awards)",
+   "cover": [
+    {
+     "for": "All Irish courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + €10,000",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Domiciled outside the EU (India qualifies), with an offer from an eligible Irish institution; must live in Ireland during the course.",
+    "Institutions shortlist; an independent panel decides. At most two applications."
+   ],
+   "links": [
+    {
+     "t": "GOI-IES (HEA)",
+     "u": "https://hea.ie/policy/internationalisation/goi-ies/"
+    },
+    {
+     "t": "Trinity's GOI-IES page",
+     "u": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 call and deadline",
+     "x": "Only the 2026 call is published.",
+     "u": "https://hea.ie/policy/internationalisation/goi-ies/"
+    }
+   ]
+  },
+  {
+   "id": "ie-ucd-ge",
+   "region": "Ireland",
+   "name": "UCD Global Excellence Scholarship",
+   "provider": "University College Dublin",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "ucd"
+    ]
+   },
+   "apply": "separate",
+   "value": "50% or 100% of tuition, renewed yearly",
+   "cover": [
+    {
+     "for": "UCD: all 2 courses (50% award)",
+     "college": "ucd",
+     "fee": "€33,055",
+     "amount": "€16,527.50",
+     "pct": 50
+    },
+    {
+     "for": "UCD: all 2 courses (100% award)",
+     "college": "ucd",
+     "fee": "€33,055",
+     "amount": "€33,055",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Course application (if no offer yet) by",
+     "d": "2027-02-05"
+    },
+    {
+     "l": "Scholarship application (South Asia, taught master's)",
+     "d": "2027-02-28"
+    }
+   ],
+   "elig": [
+    "Citizen of India (South Asia region), non-EU fee status, self-funded, starting a new UCD programme.",
+    "Results about 7 weeks after the deadline."
+   ],
+   "links": [
+    {
+     "t": "UCD Global Excellence Scholarships",
+     "u": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Eligible programmes list 2027/28",
+     "x": "UCD's 'Eligible Programmes 2027' PDF link gives a 404, so it isn't confirmed that both courses are eligible.",
+     "u": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/"
+    }
+   ]
+  },
+  {
+   "id": "it-polimi-merit",
+   "region": "Italy",
+   "name": "Politecnico di Milano Platinum / Gold Merit Scholarship",
+   "provider": "Politecnico di Milano",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "polimi"
+    ]
+   },
+   "apply": "separate",
+   "value": "Platinum €10,000 or Gold €8,000 a year, each with a tuition waiver (10 + 18 awards)",
+   "cover": [
+    {
+     "for": "Polimi: MSc Computer Science and Engineering",
+     "fee": "Full tuition",
+     "amount": "Tuition waiver + €8,000-€10,000",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Admission application fee paid by (passed)",
+     "d": "2026-12-01"
+    },
+    {
+     "l": "Scholarship form by (12:00 noon Italy)",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "International student applying to year 1 of an English-taught MSc at Milano Leonardo/Bovisa for 2027-28.",
+    "Only if you applied for admission and paid the fee between 1 Oct and 1 Dec 2026; apply via Online Services.",
+    "Renewed for year 2 on exam results."
+   ],
+   "links": [
+    {
+     "t": "Merit-based call 2027-2028 (PDF)",
+     "u": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf"
+    },
+    {
+     "t": "Polimi scholarships",
+     "u": "https://www.polimi.it/en/prospective-students/scholarships"
+    }
+   ],
+   "note": "Only open to those who applied in the 1st admission call (closed 1 Dec 2026).",
+   "recheck": []
+  },
+  {
+   "id": "it-iyt",
+   "region": "Italy",
+   "name": "Invest Your Talent in Italy",
+   "provider": "Italian Ministry of Foreign Affairs (MAECI)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "polimi"
+    ]
+   },
+   "apply": "separate",
+   "value": "€10,800 for 9 months plus tuition exemption (2026-27 terms)",
+   "cover": [
+    {
+     "for": "Polimi: MSc Computer Science and Engineering (if in the programme)",
+     "fee": "Full tuition",
+     "amount": "Tuition exemption + €10,800",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "2026-27: open to Indian citizens resident in India, for English-taught engineering master's at participating universities.",
+    "Pre-admission to a participating course first; a mandatory internship is part of the programme."
+   ],
+   "links": [
+    {
+     "t": "Invest Your Talent in Italy",
+     "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/invest-your-talent-in-italy"
+    },
+    {
+     "t": "Current call",
+     "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 call, participating courses and deadline",
+     "x": "The site says 2027-2028 applications aren't open yet.",
+     "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call"
+    }
+   ]
   }
  ]
 }
