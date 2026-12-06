@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* Layout: sticky app bar -> summary strip -> Deadlines (college > course > deadline) or Colleges (country > cards) -> college page. */
+/* Layout: app bar with 3 parent tabs (Shortlisted, Colleges & Courses, Scholarships) -> sub-tabs -> views. */
 :root{
   --bg:#f3f5f7; --surface:#ffffff; --raised:#ffffff; --sunk:#edf0f3; --line:#dde3e9; --line-2:#c9d2db;
   --ink:#121c26; --ink-2:#44525f; --ink-3:#6b7885;
@@ -266,6 +266,68 @@ textarea.mynotes{width:100%;min-height:130px;resize:vertical;font:inherit;font-s
 .savestate.ok{color:var(--ok)}
 footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:flex;gap:8px;align-items:flex-start}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---------- v3: parent tabs, sub-tabs, shortlist, scholarships ---------- */
+.subnav{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--line)}
+.subnav a{display:inline-flex;align-items:center;gap:7px;font:600 .88rem var(--f-body);color:var(--ink-2);text-decoration:none;padding:9px 12px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.subnav a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent)}
+.subnav a .nb{font:700 .7rem var(--f-mono);background:var(--sunk);color:var(--ink-2);border-radius:999px;padding:1px 7px}
+.subnav a .nb.w{background:var(--warm-soft);color:var(--warm)}
+.summary.s3{grid-template-columns:1.35fr repeat(3,minmax(0,1fr))}
+@media (max-width:820px){.summary.s3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:460px){nav.views .lgt{display:none}.subnav a{padding:8px 8px;font-size:.84rem}}
+.t-short .tic{background:var(--warm-soft);color:var(--warm)}
+.starbtn{display:inline-flex;align-items:center;gap:6px;font:600 .8rem var(--f-body);color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.starbtn:hover{border-color:var(--line-2);color:var(--ink)}
+.starbtn[aria-pressed="true"]{background:var(--warm-soft);color:var(--warm);border-color:transparent}
+.starbtn[aria-pressed="true"] .ic{fill:currentColor}
+.starbtn.auto{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.starbtn.big{padding:9px 15px;font-size:.88rem}
+.hint{font-size:.78rem;color:var(--ink-3)}
+.intro{margin-top:14px;color:var(--ink-2);font-size:.9rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;display:flex;gap:10px;align-items:flex-start}
+.intro .ic{color:var(--accent);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;font:600 .74rem/1 var(--f-body);padding:5px 9px;border-radius:999px;background:var(--sunk);color:var(--ink-2);white-space:nowrap;text-decoration:none}
+a.chip:hover{color:var(--link)}
+.k-gov{background:var(--up-soft);color:var(--up)} .k-uni{background:var(--deg-m-soft);color:var(--deg-m)} .k-ext{background:var(--deg-p-soft);color:var(--deg-p)}
+.a-auto{background:var(--ok-soft);color:var(--ok)} .a-optin{background:var(--warm-soft);color:var(--warm)} .a-sep{background:var(--hot-soft);color:var(--hot)}
+.cov{display:inline-flex;align-items:baseline;gap:6px;font:800 1.05rem var(--f-display);color:var(--accent)}
+.cov small{font:700 .64rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3)}
+.covbar{height:6px;border-radius:99px;background:var(--sunk);overflow:hidden;margin-top:6px}
+.covbar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.region{margin-top:26px}
+.region>h2{display:flex;align-items:center;gap:8px;font:700 .78rem var(--f-body);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin-bottom:6px}
+.region>h2 .n{font:600 .72rem var(--f-mono);background:var(--sunk);padding:2px 7px;border-radius:6px;letter-spacing:0}
+.kindh{font:700 .72rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);margin:14px 2px 8px;display:flex;align-items:center;gap:7px}
+.scards{display:grid;gap:12px}
+.scard{display:grid;grid-template-columns:minmax(0,1fr) 250px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
+.scard.on{border-color:color-mix(in srgb,var(--warm) 55%,var(--line))}
+.scard .main{padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.scard h4{font-size:1.06rem;font-weight:700}
+.scard h4 a{color:inherit;text-decoration:none}.scard h4 a:hover{text-decoration:underline;color:var(--link)}
+.scard .prov{font-size:.82rem;color:var(--ink-3);margin-top:2px}
+.scard .val{font-size:.9rem;color:var(--ink)}
+.scard .side{background:var(--sunk);padding:16px;display:flex;flex-direction:column;gap:12px;border-left:1px solid var(--line)}
+.scard .side .k{display:flex;align-items:center;gap:6px;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:4px}
+.scard details{border-top:1px dashed var(--line);padding-top:8px}
+.scard summary{cursor:pointer;font:600 .84rem var(--f-body);color:var(--link)}
+.scard ul.el{margin:8px 0 0;padding-left:18px;font-size:.86rem;color:var(--ink-2);display:grid;gap:4px}
+.covtab{margin-top:10px}
+.covtab td,.covtab th{font-size:.8rem;padding:7px 10px}
+.applies{font-size:.84rem;color:var(--ink-2)}
+.applies a{font-weight:600}
+@media (max-width:760px){.scard{grid-template-columns:1fr}.scard .side{border-left:0;border-top:1px solid var(--line)}}
+.srow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) 220px;gap:10px 18px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.srow:first-of-type{border-top:0}
+.srow .nm a{font-weight:600;color:var(--ink);text-decoration:none}.srow .nm a:hover{color:var(--link);text-decoration:underline}
+.srow .act{display:flex;flex-direction:column;gap:6px}
+@media (max-width:820px){.srow{grid-template-columns:1fr;gap:8px}.srow .act{flex-direction:row;flex-wrap:wrap;align-items:center}}
+.slist{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.colhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sel.s-app{background-color:var(--ok-soft);color:var(--ok);border-color:transparent}
+.sel.s-pend{background-color:var(--up-soft);color:var(--up);border-color:transparent}
+.autonote{font-size:.78rem;color:var(--accent);display:flex;gap:6px;align-items:flex-start}
+.mark.m-short{border-color:transparent;background:var(--warm-soft);color:var(--warm)}
 </style>
 </head>
 <body>
@@ -294,16 +356,18 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
   <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 3M16 6h3a3 3 0 0 1-3 3M12 13v4M8.5 21h7M10 17h4v4h-4z"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
   <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8S10.5 3.5 8 4.2 7.8 8 12 8zm0 0s1.5-4.5 4-3.8S16.2 8 12 8z"/></symbol>
 </svg>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#deadlines"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS, Data Science &amp; AI</small></span></a>
+    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS, Data Science &amp; AI</small></span></a>
     <div class="bar-right">
-      <nav class="views" aria-label="Views">
-        <a href="#deadlines" data-view="deadlines"><svg class="ic sm"><use href="#i-cal"/></svg>Deadlines</a>
-        <a href="#colleges" data-view="colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
-        <a href="#recheck" data-view="recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Recheck<span class="nb" id="nRecheck"></span></a>
+      <nav class="views" aria-label="Sections">
+        <a href="#short/colleges" data-view="short"><svg class="ic sm"><use href="#i-star"/></svg>Shortlisted</a>
+        <a href="#courses/deadlines" data-view="courses"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges<span class="lgt">&amp; Courses</span></a>
+        <a href="#schol/all" data-view="schol"><svg class="ic sm"><use href="#i-gift"/></svg>Scholarships</a>
       </nav>
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme"><svg class="ic lg"><use href="#i-moon"/></svg></button>
     </div>
@@ -311,28 +375,79 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
 </header>
 
 <main class="wrap">
-  <section class="summary" id="summary" aria-label="Summary">
-    <div class="tile next t-next"><span class="tic"><svg class="ic lg"><use href="#i-flame"/></svg></span><span><span class="k">Next deadline</span><span class="v" id="nextDl">Loading…</span><span class="sub" id="nextSub"></span></span></div>
-    <button class="tile t-pend" data-filter="Application pending" aria-pressed="false"><span class="tic"><svg class="ic lg"><use href="#i-hour"/></svg></span><span><span class="k">Application pending</span><span class="v mono" id="nPend">–</span><span class="sub" id="nPendSub">deadline still open</span></span></button>
-    <button class="tile t-app" data-filter="Applied" aria-pressed="false"><span class="tic"><svg class="ic lg"><use href="#i-check"/></svg></span><span><span class="k">Applied</span><span class="v mono" id="nApp">–</span><span class="sub">courses</span></span></button>
-    <button class="tile t-skip" data-filter="Do not have to apply" aria-pressed="false"><span class="tic"><svg class="ic lg"><use href="#i-skip"/></svg></span><span><span class="k">Do not have to apply</span><span class="v mono" id="nSkip">–</span><span class="sub">courses</span></span></button>
+  <nav class="subnav" id="sub-short" aria-label="Shortlisted" hidden>
+    <a href="#short/colleges" data-sub="short/colleges"><svg class="ic sm"><use href="#i-cap"/></svg>Colleges<span class="nb" id="nShortC"></span></a>
+    <a href="#short/scholarships" data-sub="short/scholarships"><svg class="ic sm"><use href="#i-gift"/></svg>Scholarships<span class="nb" id="nShortS"></span></a>
+  </nav>
+  <nav class="subnav" id="sub-courses" aria-label="Colleges and courses" hidden>
+    <a href="#courses/deadlines" data-sub="courses/deadlines"><svg class="ic sm"><use href="#i-cal"/></svg>All deadlines</a>
+    <a href="#courses/colleges" data-sub="courses/colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
+    <a href="#courses/recheck" data-sub="courses/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nRecheck"></span></a>
+  </nav>
+  <nav class="subnav" id="sub-schol" aria-label="Scholarships" hidden>
+    <a href="#schol/all" data-sub="schol/all"><svg class="ic sm"><use href="#i-gift"/></svg>All scholarships<span class="nb" id="nSchol"></span></a>
+    <a href="#schol/recheck" data-sub="schol/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nSRecheck"></span></a>
+  </nav>
+
+  <!-- Shortlisted > Colleges -->
+  <section id="v-short-colleges" hidden>
+    <div class="summary s3">
+      <div class="tile next t-next"><span class="tic"><svg class="ic lg"><use href="#i-flame"/></svg></span><span><span class="k">Next deadline</span><span class="v" id="cNext">–</span><span class="sub" id="cNextSub"></span></span></div>
+      <div class="tile t-short"><span class="tic"><svg class="ic lg"><use href="#i-star"/></svg></span><span><span class="k">Shortlisted</span><span class="v mono" id="cShort">–</span><span class="sub" id="cShortSub">courses</span></span></div>
+      <div class="tile t-pend"><span class="tic"><svg class="ic lg"><use href="#i-hour"/></svg></span><span><span class="k">To apply</span><span class="v mono" id="cPend">–</span><span class="sub" id="cPendSub">deadline still open</span></span></div>
+      <div class="tile t-app"><span class="tic"><svg class="ic lg"><use href="#i-check"/></svg></span><span><span class="k">Applied</span><span class="v mono" id="cApp">–</span><span class="sub">courses</span></span></div>
+    </div>
+    <div class="filters">
+      <label>Status<select class="sel" id="scStatus"><option value="">All shortlisted</option><option value="pend">To apply</option><option value="app">Applied</option></select></label>
+      <label>Sort by deadline<select class="sel" id="scSort"><option value="asc">Soonest first</option><option value="desc">Latest first</option></select></label>
+    </div>
+    <div class="count" id="scCount"></div>
+    <div id="shortColleges"></div>
   </section>
 
-  <section id="v-deadlines" aria-label="Deadlines">
+  <!-- Shortlisted > Scholarships -->
+  <section id="v-short-schol" hidden>
+    <div class="summary s3">
+      <div class="tile next t-next"><span class="tic"><svg class="ic lg"><use href="#i-flame"/></svg></span><span><span class="k">Next deadline</span><span class="v" id="sNext">–</span><span class="sub" id="sNextSub"></span></span></div>
+      <div class="tile t-short"><span class="tic"><svg class="ic lg"><use href="#i-star"/></svg></span><span><span class="k">Shortlisted</span><span class="v mono" id="sShort">–</span><span class="sub" id="sShortSub">scholarships</span></span></div>
+      <div class="tile t-pend"><span class="tic"><svg class="ic lg"><use href="#i-hour"/></svg></span><span><span class="k">To apply</span><span class="v mono" id="sPend">–</span><span class="sub">separate applications open</span></span></div>
+      <div class="tile t-app"><span class="tic"><svg class="ic lg"><use href="#i-check"/></svg></span><span><span class="k">Applied</span><span class="v mono" id="sApp">–</span><span class="sub">scholarships</span></span></div>
+    </div>
+    <div class="count" id="ssCount"></div>
+    <div id="shortSchol"></div>
+  </section>
+
+  <!-- Colleges & Courses -->
+  <section id="v-deadlines" hidden>
     <div class="filters">
       <label>College<select class="sel" id="fCollege"><option value="">All colleges</option></select></label>
       <label>Country<select class="sel" id="fCountry"><option value="">All countries</option></select></label>
-      <label>Status<select class="sel" id="fStatus"><option value="">All statuses</option><option>Application pending</option><option>Applied</option><option>Do not have to apply</option></select></label>
+      <label>Shortlist<select class="sel" id="fShort"><option value="">All courses</option><option value="y">Shortlisted</option><option value="n">Not shortlisted</option></select></label>
       <label>Sort by deadline<select class="sel" id="fSort"><option value="asc">Soonest first</option><option value="desc">Latest first</option></select></label>
       <button class="reset" type="button" id="fReset">Clear filters</button>
     </div>
     <div class="count" id="count"></div>
     <div id="board"></div>
   </section>
+  <section id="v-colleges" hidden><div id="cardsView"></div></section>
+  <section id="v-college" hidden><div id="detail"></div></section>
+  <section id="v-recheck" hidden><div id="recheckView"></div></section>
 
-  <section id="v-colleges" aria-label="Colleges" hidden><div id="cardsView"></div></section>
-  <section id="v-college" aria-label="College" hidden><div id="detail"></div></section>
-  <section id="v-recheck" aria-label="Not published yet" hidden><div id="recheckView"></div></section>
+  <!-- Scholarships -->
+  <section id="v-schol" hidden>
+    <div class="filters">
+      <label>Country / region<select class="sel" id="gRegion"><option value="">All</option></select></label>
+      <label>Type<select class="sel" id="gKind"><option value="">All types</option><option value="gov">Government</option><option value="uni">University / course</option><option value="ext">Other (trusts, foundations)</option></select></label>
+      <label>How you apply<select class="sel" id="gApply"><option value="">Any</option><option value="auto">Automatic with course application</option><option value="optin">Tick a box on course application</option><option value="separate">Separate application</option></select></label>
+      <label>College<select class="sel" id="gCollege"><option value="">All colleges</option></select></label>
+      <label>Shortlist<select class="sel" id="gShort"><option value="">All</option><option value="y">Shortlisted</option><option value="n">Not shortlisted</option></select></label>
+      <button class="reset" type="button" id="gReset">Clear filters</button>
+    </div>
+    <div class="count" id="gCount"></div>
+    <div id="scholView"></div>
+  </section>
+  <section id="v-scholone" hidden><div id="scholOne"></div></section>
+  <section id="v-srecheck" hidden><div id="srecheckView"></div></section>
 
   <footer class="page"><svg class="ic sm"><use href="#i-info"/></svg><span id="srcnote"></span></footer>
 </main>
@@ -340,13 +455,10 @@ footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:
 <script>
 (function(){
 "use strict";
-const ST=["Application pending","Applied","Do not have to apply"];
-const STKEY={"Application pending":"pending","Applied":"applied","Do not have to apply":"skip"};
-const STICON={"Application pending":"i-hour","Applied":"i-check","Do not have to apply":"i-skip"};
-const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",PhD:"Doctorate (PhD)"};
+const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",MAIML:"Master of Artificial Intelligence and Machine Learning","MHCI+D":"Master of Human-Computer Interaction + Design",PhD:"Doctorate (PhD)"};
 const degCls=d=>/PhD/.test(d)?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl=u=>/^https:\/\//.test(u)?u:"#";
+const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
 const I=(id,cls)=>`<svg class="ic${cls?" "+cls:""}" aria-hidden="true"><use href="#${id}"/></svg>`;
 const EXT=(t,u,cls,inner)=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer"${cls?` class="${cls}"`:""}>${inner||esc(t)}</a>`;
 const DAY=86400000;
@@ -357,234 +469,344 @@ const fmt=(s,o)=>parse(s).toLocaleDateString("en-GB",o||{day:"numeric",month:"sh
 const daysTo=s=>Math.round((parse(s)-today)/DAY);
 const urg=d=>d<=7?"hot":d<=30?"warm":"up";
 const degBadge=d=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${I(/PhD/.test(d)?"i-book":"i-cap")}${esc(d)}</span>`;
+const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
+const $=id=>document.getElementById(id);
 
-/* ---------- storage ---------- */
-const KEY="ms27-v2";
-let S={courses:{},colleges:{}};
+/* ---------- storage (v3: shortlist + applied) ---------- */
+const KEY="ms27-v3";
+let S={courses:{},colleges:{},schol:{}};
 function load(){
-  try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.courses){S=v;return}}catch(e){}
-  try{const old=JSON.parse(localStorage.getItem("ms27-tracker")||"{}");
-    for(const [id,r] of Object.entries(old||{})){const st=r.status;let n=null;
-      if(["Applied","Interview","Offer","Rejected"].includes(st))n="Applied";else if(st==="Not applying")n="Do not have to apply";
-      if(n||r.applied)S.courses[id]={status:n||undefined,applied:r.applied||""}}}catch(e){}
+  try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.courses){S=Object.assign({courses:{},colleges:{},schol:{}},v);return}}catch(e){}
+  try{const old=JSON.parse(localStorage.getItem("ms27-v2")||"null");if(old&&old.courses){
+    for(const [id,r] of Object.entries(old.courses)){const n={};if(r.status==="Applied"){n.short=true;n.status="Applied";n.applied=r.applied||""}else if(r.status==="Do not have to apply")n.short=false;if(Object.keys(n).length)S.courses[id]=n}
+    for(const [id,r] of Object.entries(old.colleges||{})){const n={};if(r.notes)n.notes=r.notes;if(r.mark==="Applied")n.short=true;if(Object.keys(n).length)S.colleges[id]=n}
+    save()}}catch(e){}
 }
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 load();
 
-let DATA=null,COURSES=[];
-const collegeMark=col=>(S.colleges[col.id]||{}).mark||"";
-const statusOf=c=>(S.courses[c.id]||{}).status||collegeMark(c.college)||"Application pending";
-const ownStatus=c=>(S.courses[c.id]||{}).status||"";
-const appliedOn=c=>(S.courses[c.id]||{}).applied||"";
+let DATA=null,COURSES=[],SCH={updated:null,regions:[],scholarships:[]},SCHOLS=[];
+const rec=(o,id)=>o[id]||{};
+/* course shortlist: own choice wins, else follows the college */
+const courseShort=c=>{const o=rec(S.courses,c.id).short;return o!==undefined?o:!!rec(S.colleges,c.college.id).short};
+const collegeShort=col=>!!rec(S.colleges,col.id).short||COURSES.some(c=>c.college===col&&courseShort(c));
+const applied=c=>rec(S.courses,c.id).status==="Applied";
+const appliedOn=c=>rec(S.courses,c.id).applied||"";
 const nextDl=c=>c.deadlines.filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
 const lastDl=c=>[...c.deadlines].sort((a,b)=>b.d.localeCompare(a.d))[0]||null;
 const keyDate=c=>{const n=nextDl(c)||lastDl(c);return n?n.d:"9999-12-31"};
-function pill(c){
-  const st=statusOf(c);
-  if(st==="Applied")return `<span class="pill p-ok">${I("i-check","sm")}Applied</span>`;
-  if(st==="Do not have to apply")return `<span class="pill p-skip">${I("i-skip","sm")}Not applying</span>`;
-  const n=nextDl(c);
-  if(!n)return `<span class="pill p-past">${I("i-clock","sm")}${c.deadlines.length?"Deadline passed":"Not open"}</span>`;
-  const d=daysTo(n.d);return `<span class="pill p-${urg(d)}">${I("i-clock","sm")}${d===0?"Closes today":d===1?"1 day left":d+" days left"}</span>`;
-}
-function statusSel(c,extra){
-  const st=statusOf(c),inh=!ownStatus(c)&&collegeMark(c.college);
-  return `<select class="sel s-${STKEY[st]}${extra?" "+extra:""}" data-course="${esc(c.id)}" aria-label="Status for ${esc(c.name)}" title="${inh?"Following the college mark":""}">${ST.map(s=>`<option${s===st?" selected":""}>${s}</option>`).join("")}</select>`;
-}
 
-/* ---------- Deadlines view ---------- */
-function renderBoard(){
-  const fc=document.getElementById("fCollege").value,fco=document.getElementById("fCountry").value,fs=document.getElementById("fStatus").value,dir=document.getElementById("fSort").value==="desc"?-1:1;
-  const groups=[];
-  for(const col of DATA.colleges){
-    if(fc&&col.id!==fc)continue;if(fco&&col.country!==fco)continue;
-    let cs=COURSES.filter(c=>c.college===col&&(!fs||statusOf(c)===fs));
-    if(!cs.length)continue;
-    const open=c=>nextDl(c)?0:1;
-    cs.sort((a,b)=>open(a)-open(b)||dir*keyDate(a).localeCompare(keyDate(b))||a.name.localeCompare(b.name));
-    const up=cs.filter(c=>nextDl(c)).map(c=>nextDl(c).d).sort();
-    groups.push({col,cs,key:up.length?(dir>0?up[0]:up[up.length-1]):null});
-  }
+/* scholarships */
+const KIND={gov:"Government",uni:"University / course",ext:"Other (trust, foundation)"};
+const KINDC={gov:"k-gov",uni:"k-uni",ext:"k-ext"};
+const APPLY={auto:"Automatic with course application",optin:"Tick a box on course application",separate:"Separate application"};
+const APPLYS={auto:"Automatic",optin:"Tick-box",separate:"Separate application"};
+const APPLYC={auto:"a-auto",optin:"a-optin",separate:"a-sep"};
+const scopeCourses=s=>{const sc=s.scope||{};
+  if(sc.courses&&sc.courses.length)return COURSES.filter(c=>sc.courses.includes(c.id));
+  if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id));
+  if(sc.countries&&sc.countries.length)return COURSES.filter(c=>sc.countries.includes(c.college.country));
+  return []};
+const scopeColleges=s=>{const sc=s.scope||{};
+  if(sc.colleges&&sc.colleges.length)return DATA.colleges.filter(c=>sc.colleges.includes(c.id));
+  if(sc.courses&&sc.courses.length)return DATA.colleges.filter(col=>col.courses.some(c=>sc.courses.includes(c.id)));
+  if(sc.countries&&sc.countries.length)return DATA.colleges.filter(c=>sc.countries.includes(c.country));
+  return []};
+const autoShort=s=>(s.apply==="auto"||s.apply==="optin")&&scopeCourses(s).some(courseShort);
+const scholShort=s=>{const o=rec(S.schol,s.id).short;return o!==undefined?o:autoShort(s)};
+const sApplied=s=>rec(S.schol,s.id).status==="Applied";
+const sAppliedOn=s=>rec(S.schol,s.id).applied||"";
+const sNext=s=>(s.deadlines||[]).filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
+const covRange=s=>{const p=(s.cover||[]).map(x=>x.pct).filter(x=>typeof x==="number");if(!p.length)return null;return [Math.min(...p),Math.max(...p)]};
+const covText=s=>{const r=covRange(s);if(!r)return "";return r[0]===r[1]?`${r[0]}%`:`${r[0]}–${r[1]}%`};
+const scholsFor=c=>SCHOLS.filter(s=>scopeCourses(s).includes(c));
+const scholsForCollege=col=>SCHOLS.filter(s=>scopeColleges(s).includes(col));
+
+/* ---------- shared bits ---------- */
+function dlPill(n,hasAny){
+  if(!n)return `<span class="pill p-past">${I("i-clock","sm")}${hasAny?"Deadline passed":"Not published yet"}</span>`;
+  const d=daysTo(n.d);return `<span class="pill p-${urg(d)}">${I("i-clock","sm")}${d===0?"Closes today":d===1?"1 day left":d+" days left"}</span>`}
+function coursePill(c){if(courseShort(c)&&applied(c))return `<span class="pill p-ok">${I("i-check","sm")}Applied</span>`;return dlPill(nextDl(c),c.deadlines.length)}
+function starBtn(kind,id,on,opts){opts=opts||{};
+  const lab=on?(opts.auto?"Auto-shortlisted":"Shortlisted"):"Shortlist";
+  return `<button type="button" class="starbtn${opts.big?" big":""}${on&&opts.auto?" auto":""}" data-star="${kind}" data-id="${esc(id)}" aria-pressed="${on}" title="${on?"Click to remove from your shortlist":"Add to your shortlist"}">${I("i-star","sm")}${lab}</button>`}
+function statusSel(kind,id,isApp){
+  return `<select class="sel ${isApp?"s-app":"s-pend"}" data-status="${kind}" data-id="${esc(id)}" aria-label="Application status"><option value=""${isApp?"":" selected"}>Not applied yet</option><option value="Applied"${isApp?" selected":""}>Applied</option></select>`}
+function dlRows(list){return list&&list.length?list.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):""}
+function tilesNext(idV,idS,items){ /* items: [{label,sub,d}] */
+  const up=items.filter(x=>x.d).sort((a,b)=>a.d.localeCompare(b.d));
+  if(up.length){const x=up[0],d=daysTo(x.d);$(idV).textContent=`${x.label} · ${fmt(x.d,{day:"numeric",month:"short"})}`;$(idS).textContent=`${d===0?"Today":d===1?"Tomorrow":"In "+d+" days"} · ${x.sub}`}
+  else{$(idV).textContent="Nothing pending";$(idS).textContent=""}}
+
+/* ---------- Shortlisted > Colleges ---------- */
+function renderShortColleges(){
+  const sc=COURSES.filter(courseShort);
+  const pend=sc.filter(c=>!applied(c)),open=pend.filter(nextDl),missed=pend.filter(c=>c.deadlines.length&&!nextDl(c)).length;
+  $("cShort").textContent=sc.length;$("cShortSub").textContent=`courses at ${plural(new Set(sc.map(c=>c.college)).size,"college")}`;
+  $("cPend").textContent=open.length;$("cPendSub").textContent=missed?`open · ${missed} missed`:"deadline still open";
+  $("cApp").textContent=sc.filter(applied).length;
+  tilesNext("cNext","cNextSub",open.map(c=>({label:c.college.short,sub:c.name,d:nextDl(c).d})));
+  $("nShortC").textContent=sc.length||"";
+  const fs=$("scStatus").value,dir=$("scSort").value==="desc"?-1:1;
+  const list=sc.filter(c=>!fs||(fs==="app"?applied(c):!applied(c)));
+  const el=$("shortColleges");
+  if(!sc.length){$("scCount").textContent="";el.innerHTML=`<div class="empty">${I("i-star")} Nothing shortlisted yet. Open <a href="#courses/colleges">Colleges &amp; Courses</a> and press <b>Shortlist</b> on a college or a course. Shortlisted courses and their deadlines appear here.</div>`;return}
+  const groups=groupByCollege(list,dir);
+  $("scCount").textContent=`${plural(list.length,"course")} at ${plural(groups.length,"college")}`;
+  el.innerHTML=groups.length?groups.map(g=>groupHtml(g,true)).join(""):`<div class="empty">No shortlisted courses with this status.</div>`;
+}
+function groupByCollege(cs,dir){
+  const by=new Map();cs.forEach(c=>{if(!by.has(c.college))by.set(c.college,[]);by.get(c.college).push(c)});
+  const groups=[...by].map(([col,list])=>{const open=c=>nextDl(c)?0:1;list.sort((a,b)=>open(a)-open(b)||dir*keyDate(a).localeCompare(keyDate(b))||a.name.localeCompare(b.name));
+    const up=list.filter(nextDl).map(c=>nextDl(c).d).sort();return {col,cs:list,key:up.length?(dir>0?up[0]:up[up.length-1]):null}});
   groups.sort((a,b)=>(a.key?0:1)-(b.key?0:1)||(a.key&&b.key?dir*a.key.localeCompare(b.key):0)||a.col.name.localeCompare(b.col.name));
-  const n=groups.reduce((s,g)=>s+g.cs.length,0);
-  document.getElementById("count").textContent=`${n} course${n===1?"":"s"} at ${groups.length} college${groups.length===1?"":"s"}`;
-  document.getElementById("board").innerHTML=groups.length?groups.map(groupHtml).join(""):`<div class="empty">No courses match these filters. <button class="reset" type="button" data-reset>Clear filters</button></div>`;
-}
-function groupHtml(g){
-  const col=g.col,mk=collegeMark(col);
-  const up=g.cs.map(nextDl).filter(Boolean).sort((a,b)=>a.d.localeCompare(b.d))[0];
+  return groups}
+function groupHtml(g,inShort){
+  const col=g.col,up=g.cs.map(nextDl).filter(Boolean).sort((a,b)=>a.d.localeCompare(b.d))[0];
   const nd=up?`<div class="nd"><div class="k">Next deadline</div><b class="d-${urg(daysTo(up.d))}">${esc(fmt(up.d))}</b></div>`:`<div class="nd"><div class="k">Next deadline</div><b class="d-past">None open</b></div>`;
-  return `<article class="dgroup"><div class="dghead"><div class="who"><h3><a href="#college-${esc(col.id)}">${esc(col.name)}</a></h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${mk?` · <span class="mark m-${STKEY[mk]}">${I(STICON[mk],"sm")}${esc(mk)}</span>`:""}</div></div>${nd}</div>
-    ${g.cs.map(crowHtml).join("")}</article>`;
-}
-function crowHtml(c){
-  const st=statusOf(c),ap=appliedOn(c);
-  const first=c.links[0];
-  const dls=c.deadlines.length?c.deadlines.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
-  return `<div class="crow${st==="Do not have to apply"?" dim":""}">
-    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}</div></div>
-    <div class="dlist">${dls}<div>${pill(c)}</div></div>
-    <div class="act">${statusSel(c)}${st==="Applied"?`<span class="applied">${I("i-check","sm")}${ap?"Applied "+esc(fmt(ap)):"Applied"}</span>`:""}</div></div>`;
-}
+  const sch=inShort?scholsForCollege(col).filter(scholShort).length:0;
+  return `<article class="dgroup"><div class="dghead"><div class="who"><h3><a href="#college-${esc(col.id)}">${esc(col.name)}</a></h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${sch?` · <a href="#short/scholarships">${I("i-gift","sm")} ${plural(sch,"shortlisted scholarship")}</a>`:""}</div></div>${nd}</div>
+    ${g.cs.map(c=>crowHtml(c,inShort)).join("")}</article>`}
+function crowHtml(c,inShort){
+  const on=courseShort(c),first=c.links[0],ap=appliedOn(c);
+  const dls=c.deadlines.length?dlRows(c.deadlines):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
+  const nS=scholsFor(c).length;
+  return `<div class="crow">
+    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}${!inShort?`<div class="hint">${esc(c.college.short)}</div>`:""}${nS?`<div class="hint">${I("i-gift","sm")} ${plural(nS,"scholarship")} on this site</div>`:""}</div></div>
+    <div class="dlist">${dls}<div>${coursePill(c)}</div></div>
+    <div class="act">${starBtn("course",c.id,on)}${on?statusSel("course",c.id,applied(c)):""}${on&&applied(c)&&ap?`<span class="hint">Applied ${esc(fmt(ap))}</span>`:""}</div></div>`}
 
-/* ---------- Colleges view ---------- */
+/* ---------- Colleges & Courses > All deadlines ---------- */
+function renderBoard(){
+  const fc=$("fCollege").value,fco=$("fCountry").value,fs=$("fShort").value,dir=$("fSort").value==="desc"?-1:1;
+  const cs=COURSES.filter(c=>(!fc||c.college.id===fc)&&(!fco||c.college.country===fco)&&(!fs||(fs==="y")===courseShort(c)));
+  const groups=groupByCollege(cs,dir);
+  $("count").textContent=`${plural(cs.length,"course")} at ${plural(groups.length,"college")}`;
+  $("board").innerHTML=groups.length?groups.map(g=>groupHtml(g,true)).join(""):`<div class="empty">No courses match these filters. <button class="reset" type="button" data-reset="f">Clear filters</button></div>`}
+
+/* ---------- Colleges cards ---------- */
 function renderCards(){
   const countries=[...new Set(DATA.colleges.map(c=>c.country))];
-  document.getElementById("cardsView").innerHTML=countries.map(ct=>{const cols=DATA.colleges.filter(c=>c.country===ct);return `<section class="country"><h2>${I("i-pin","sm")}${esc(ct)}<span class="n">${cols.length}</span></h2><div class="cards">${cols.map(cardHtml).join("")}</div></section>`}).join("");
-}
+  $("cardsView").innerHTML=`<div class="intro">${I("i-info")}<span>Open a college to see its fees, courses and scholarships. Press <b>Shortlist</b> on a college (all its courses) or on single courses; they then appear under <a href="#short/colleges">Shortlisted</a>.</span></div>`+countries.map(ct=>{const cols=DATA.colleges.filter(c=>c.country===ct);return `<section class="country"><h2>${I("i-pin","sm")}${esc(ct)}<span class="n">${cols.length}</span></h2><div class="cards">${cols.map(cardHtml).join("")}</div></section>`}).join("")}
 function ranksHtml(r){
   const top=v=>/^=?\d+$/.test(v)&&parseInt(v.replace("=",""),10)<=10;
-  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall)}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div></div>`;
-}
+  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall)}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div></div>`}
 function cardHtml(col){
-  const cs=COURSES.filter(c=>c.college===col),mk=collegeMark(col);
-  const live=cs.filter(c=>statusOf(c)==="Application pending"&&nextDl(c)).map(c=>({c,n:nextDl(c)})).sort((a,b)=>a.n.d.localeCompare(b.n.d));
+  const cs=COURSES.filter(c=>c.college===col),on=collegeShort(col),nsh=cs.filter(courseShort).length;
+  const live=cs.filter(c=>nextDl(c)).map(c=>({c,n:nextDl(c)})).sort((a,b)=>a.n.d.localeCompare(b.n.d));
   let hero;
   if(live.length){const {c,n}=live[0],d=daysTo(n.d),same=live.filter(x=>x.n.d===n.d).length;
     hero=`<div class="hero h-${urg(d)}"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">${esc(fmt(n.d))}</div><div class="cn">${same>1?same+" courses":esc(c.name)}</div></div><div class="days d-${urg(d)}"><b>${d}</b><small>${d===1?"day left":"days left"}</small></div></div>`}
-  else{const app=cs.filter(c=>statusOf(c)==="Applied").length;
-    hero=`<div class="hero"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">—</div><div class="cn">${!cs.length?"No master's to apply to":app?"Applied to "+app+" course"+(app>1?"s":""):mk==="Do not have to apply"?"Marked: not applying":"No open deadline"}</div></div><div class="days d-past"><b>—</b></div></div>`}
-  const degs={};cs.forEach(c=>degs[c.deg]=(degs[c.deg]||0)+1);
+  else hero=`<div class="hero"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">—</div><div class="cn">${!cs.length?"No master's to apply to":"No open deadline"}</div></div><div class="days d-past"><b>—</b></div></div>`;
+  const degs={};cs.forEach(c=>degs[c.deg]=(degs[c.deg]||0)+1);const ns=scholsForCollege(col).length;
   return `<a class="ccard" href="#college-${esc(col.id)}">
-    <div class="hd"><div><h3>${esc(col.name)}</h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}</div></div>${mk?`<span class="mark m-${STKEY[mk]}">${I(STICON[mk],"sm")}${esc(mk==="Do not have to apply"?"Not applying":mk==="Application pending"?"Pending":mk)}</span>`:""}</div>
-    ${ranksHtml(col.rank)}
-    ${hero}
-    <div class="ft"><div class="degs">${Object.entries(degs).map(([d,n])=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${esc(d)}${n>1?" ×"+n:""}</span>`).join("")}</div><span class="cnt">${cs.length?cs.length+" course"+(cs.length>1?"s":""):"No courses"}</span></div></a>`;
-}
+    <div class="hd"><div><h3>${esc(col.name)}</h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}</div></div>${on?`<span class="mark m-short">${I("i-star","sm")}${nsh===cs.length||!cs.length?"Shortlisted":nsh+" shortlisted"}</span>`:""}</div>
+    ${ranksHtml(col.rank)}${hero}
+    <div class="ft"><div class="degs">${Object.entries(degs).map(([d,n])=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${esc(d)}${n>1?" ×"+n:""}</span>`).join("")}</div><span class="cnt">${cs.length?plural(cs.length,"course"):"No courses"}${ns?" · "+plural(ns,"scholarship"):""}</span></div></a>`}
 
 /* ---------- College page ---------- */
 const currentCollege=()=>{const m=location.hash.match(/^#college-([a-z0-9-]+)$/);return m&&DATA?DATA.colleges.find(c=>c.id===m[1]):null};
 const npItems=col=>{const it=(col.recheck||[]).slice();const have=new Set(it.map(x=>x.w));
   if(!it.length)COURSES.filter(c=>c.college===col&&!c.deadlines.length&&!c.tag).forEach(c=>{const w=`${c.name}: application deadline`;if(!have.has(w))it.push({w,x:"No date on the official site yet",u:c.links[0]&&c.links[0].u})});return it};
 const npList=its=>`<ul>${its.map(r=>`<li>${I("i-clock","sm")}<span><span class="tagnp">Not published</span><span class="w">${esc(r.w)}</span><span class="x">${esc(r.x||"")}${r.u?` · ${EXT("",r.u,"",`Recheck on official page${I("i-ext","sm")}`)}`:""}</span></span></li>`).join("")}</ul>`;
-function npHtml(col,sec){const its=npItems(col);if(!its.length)return"";
+function npHtml(col){const its=npItems(col);if(!its.length)return"";
   return `<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">Recheck later · last checked ${esc(fmt(DATA.updated))}</span></div><div class="np">${npList(its)}</div></section>`}
-function renderRecheck(){const el=document.getElementById("recheckView");if(!DATA)return;
+function renderRecheck(){if(!DATA)return;
   const groups=DATA.colleges.map(col=>({col,its:npItems(col)})).filter(g=>g.its.length);const n=groups.reduce((a,g)=>a+g.its.length,0);
-  document.getElementById("nRecheck").textContent=n||"";
-  el.innerHTML=`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${n} item${n===1?"":"s"} at ${groups.length} college${groups.length===1?"":"s"}</span></div>
+  $("nRecheck").textContent=n||"";
+  $("recheckView").innerHTML=`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")} at ${plural(groups.length,"college")}</span></div>
   <p class="rintro">These dates, fees and details weren't on the official sites when last checked (${esc(fmt(DATA.updated))}). Open each page again later to see if they're out.</p>
   ${groups.map(g=>`<div class="rgroup"><h3><a href="#college-${esc(g.col.id)}">${esc(g.col.name)}</a></h3><div class="np">${npList(g.its)}</div></div>`).join("")}</section>`}
 const GICON={"Apply":"i-send","Requirements":"i-shield","Visa & Arrival":"i-plane","Arrival":"i-plane","Fees":"i-coin"};
 function renderDetail(){
-  const col=currentCollege(),el=document.getElementById("detail");
+  const col=currentCollege(),el=$("detail");
   if(!col){el.innerHTML="";return}
-  const cs=COURSES.filter(x=>x.college===col),mk=collegeMark(col),my=(S.colleges[col.id]||{}).notes||"";
-  el.innerHTML=`<div class="crumbs"><a href="#colleges">${I("i-back","sm")}Colleges</a><span>/</span><span>${esc(col.country)}</span></div>
+  const cs=COURSES.filter(x=>x.college===col),own=!!rec(S.colleges,col.id).short,my=rec(S.colleges,col.id).notes||"",ss=scholsForCollege(col);
+  el.innerHTML=`<div class="crumbs"><a href="#courses/colleges">${I("i-back","sm")}Colleges</a><span>/</span><span>${esc(col.country)}</span></div>
   <div class="phead"><div><h2>${esc(col.name)}</h2><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${col.route?` · <b>${esc(col.route)}</b>`:""}</div></div>${ranksHtml(col.rank)}
-    <div class="markbar"><span class="k">Mark this college</span><div class="seg" role="group" aria-label="Mark this college">${ST.map(s=>`<button type="button" class="v-${STKEY[s]}" data-mark="${esc(s)}" aria-pressed="${mk===s}">${I(STICON[s],"sm")}${esc(s)}</button>`).join("")}</div>${mk?`<button class="reset" type="button" data-mark="">Clear mark</button>`:""}</div></div>
-
-  ${npHtml(col,true)}
-
+    <div class="markbar">${cs.length?starBtn("college",col.id,own,{big:true}):""}<span class="hint">${cs.length?(own?"All courses here are shortlisted unless you remove one below.":"Shortlists every course here; you can also pick single courses below."):"No courses to shortlist."}</span></div></div>
+  ${npHtml(col)}
   <section class="sec"><div class="sh"><span class="shi">${I("i-coin")}</span><h3>Fee Structure</h3></div><div class="panel">
     <div class="tablewrap"><table><thead><tr>${col.fees.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${col.fees.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
     ${col.fees.links.length?`<div class="linkrow" style="margin-top:12px">${col.fees.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}
     ${col.fees.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(col.fees.foot)}</span></div>`:""}</div></section>
-
-  <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${cs.length} course${cs.length===1?"":"s"}</span></div>${cs.length?`<div class="courses">${cs.map(courseHtml).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in Data Science &amp; AI or CS &amp; Information Systems is open to you here. See the notes below.</span></li></ul></div>`}</section>
-
+  <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${plural(cs.length,"course")}</span></div>${cs.length?`<div class="courses">${cs.map(courseHtml).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in Data Science &amp; AI or CS &amp; Information Systems is open to you here. See the notes below.</span></li></ul></div>`}</section>
+  <section class="sec"><div class="sh"><span class="shi">${I("i-gift")}</span><h3>Scholarships</h3><span class="aside">${ss.length?plural(ss.length,"scholarship"):""}</span></div>${ss.length?`<div class="slist">${ss.map(s=>srowHtml(s,col)).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>${SCHOLS.length?"No scholarships on this site apply here yet.":"Scholarship research for this college hasn't been done yet."}</span></li></ul></div>`}</section>
   ${col.pages&&col.pages.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-list")}</span><h3>Other Pages to Visit</h3></div><div class="panel"><div class="pages">${col.pages.map(g=>`<div class="pgroup"><h4>${I(GICON[g.cat]||"i-list")}${esc(g.cat)}</h4><ul>${g.items.map(l=>`<li>${EXT(l.t,l.u,"",esc(l.t)+I("i-ext","sm"))}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`:""}
-
   ${col.notes.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-info")}</span><h3>Notes</h3><span class="aside">What I found on the official site</span></div><div class="panel notes"><ul>${col.notes.map(n=>`<li>${I("i-info","sm")}<span>${esc(n)}</span></li>`).join("")}</ul></div></section>`:""}
-
-  <section class="sec"><div class="sh"><span class="shi">${I("i-pen")}</span><h3>My Notes</h3></div><div class="panel"><label class="sr" for="mynotes">My notes for ${esc(col.name)}</label><textarea class="mynotes" id="mynotes" data-college="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references…">${esc(my)}</textarea><div class="savestate" id="savestate">${I("i-info","sm")}Saved in this browser as you type.</div></div></section>`;
-}
+  <section class="sec"><div class="sh"><span class="shi">${I("i-pen")}</span><h3>My Notes</h3></div><div class="panel"><label class="sr" for="mynotes">My notes for ${esc(col.name)}</label><textarea class="mynotes" id="mynotes" data-college="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references…">${esc(my)}</textarea><div class="savestate" id="savestate">${I("i-info","sm")}Saved in this browser as you type.</div></div></section>`}
 function courseHtml(c){
-  const st=statusOf(c),ap=appliedOn(c),n=nextDl(c),main=n||lastDl(c);
+  const on=courseShort(c),ap=appliedOn(c),n=nextDl(c),main=n||lastDl(c),ss=scholsFor(c);
   let dl;
   if(main){const d=daysTo(main.d);
-    dl=`<div class="dlbox${n?" h-"+urg(d):""}"><div class="k">${I("i-cal","sm")}${esc(main.l)}</div><div class="big${n?"":" gone"}">${esc(fmt(main.d))}</div><div class="row2">${pill(c)}<span class="k" style="margin:0">${esc(parse(main.d).toLocaleDateString("en-GB",{weekday:"long"}))}</span></div>
+    dl=`<div class="dlbox${n?" h-"+urg(d):""}"><div class="k">${I("i-cal","sm")}${esc(main.l)}</div><div class="big${n?"":" gone"}">${esc(fmt(main.d))}</div><div class="row2">${coursePill(c)}<span class="k" style="margin:0">${esc(parse(main.d).toLocaleDateString("en-GB",{weekday:"long"}))}</span></div>
       ${c.deadlines.length>1?`<div class="others">${c.deadlines.filter(x=>x!==main).map(x=>`<span class="${daysTo(x.d)<0?"gone":""}">${esc(x.l)}: <b class="mono">${esc(fmt(x.d))}</b></span>`).join("")}</div>`:""}</div>`}
   else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published yet")}</div></div>`;
-  return `<article class="course">
+  return `<article class="course" id="c-${esc(c.id)}">
     <div class="main">
       <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4>${c.tag&&c.deadlines.length?`<span class="ctag">${esc(c.tag)}</span>`:""}</div>
       <div><div class="lbl">${I("i-list","sm")}Details</div><ol class="details">${c.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol></div>
       ${c.note?`<div class="cnote">${I("i-info","sm")}<span>${esc(c.note)}</span></div>`:""}
+      ${ss.length?`<div><div class="lbl">${I("i-gift","sm")}Scholarships for this course</div><div class="chips">${ss.map(s=>`<a class="chip" href="#scholarship-${esc(s.id)}">${esc(s.name)}${covText(s)?` · ${esc(covText(s))}`:""}</a>`).join("")}</div></div>`:""}
     </div>
     <div class="track">
       ${dl}
-      <div><div class="k">${I("i-flag","sm")}My status</div>${statusSel(c)}</div>
-      <div class="appliedbox${ap?" on":""}"><label class="k" for="ad-${esc(c.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="ad-${esc(c.id)}" data-applied="${esc(c.id)}" value="${esc(ap)}"></div>
-    </div></article>`;
-}
+      <div><div class="k">${I("i-star","sm")}Shortlist</div>${starBtn("course",c.id,on)}</div>
+      ${on?`<div><div class="k">${I("i-flag","sm")}My status</div>${statusSel("course",c.id,applied(c))}</div>
+      <div class="appliedbox${ap?" on":""}"><label class="k" for="ad-${esc(c.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="ad-${esc(c.id)}" data-applied="course" data-id="${esc(c.id)}" value="${esc(ap)}"></div>`:""}
+    </div></article>`}
 
-/* ---------- Summary ---------- */
-function renderSummary(){
-  const pend=COURSES.filter(c=>statusOf(c)==="Application pending");
-  const open=pend.filter(nextDl),missed=pend.filter(c=>c.deadlines.length&&!nextDl(c)).length;
-  document.getElementById("nPend").textContent=open.length;
-  document.getElementById("nPendSub").textContent=missed?`open · ${missed} missed`:"deadline still open";
-  document.getElementById("nApp").textContent=COURSES.filter(c=>statusOf(c)==="Applied").length;
-  document.getElementById("nSkip").textContent=COURSES.filter(c=>statusOf(c)==="Do not have to apply").length;
-  const up=open.map(c=>({c,n:nextDl(c)})).sort((a,b)=>a.n.d.localeCompare(b.n.d));
-  if(up.length){const {c,n}=up[0],same=up.filter(x=>x.n.d===n.d&&x.c.college===c.college).length,d=daysTo(n.d);
-    document.getElementById("nextDl").textContent=`${c.college.short} · ${fmt(n.d,{day:"numeric",month:"short"})}`;
-    document.getElementById("nextSub").textContent=`${d===0?"Today":d===1?"Tomorrow":"In "+d+" days"} · ${same>1?same+" courses":c.name}`;
-  }else{document.getElementById("nextDl").textContent="Nothing pending";document.getElementById("nextSub").textContent=""}
-  const fs=document.getElementById("fStatus").value;
-  document.querySelectorAll(".tile[data-filter]").forEach(t=>t.setAttribute("aria-pressed",String(t.dataset.filter===fs)));
-}
-function renderAll(keepScroll){const y=window.scrollY;renderSummary();renderBoard();renderCards();renderDetail();renderRecheck();if(keepScroll!==false)window.scrollTo(0,y)}
+/* ---------- Scholarships ---------- */
+function covBlock(s,col){
+  let rows=s.cover||[];if(col){const f=rows.filter(x=>!x.college||x.college===col.id);if(f.length)rows=f}
+  if(!rows.length)return `<div><div class="k">${I("i-coin","sm")}Covers</div><span class="hint">${esc(s.coverNote||"Coverage not worked out yet")}</span></div>`;
+  const ps=rows.map(x=>x.pct),lo=Math.min(...ps),hi=Math.max(...ps);
+  return `<div><div class="k">${I("i-coin","sm")}Covers of total fees</div><div class="cov">${lo===hi?lo:lo+"–"+hi}%<small>${lo!==hi?"varies by course":rows.length>1?"for each course":"of total fees"}</small></div><div class="covbar"><i style="width:${Math.min(100,hi)}%"></i></div></div>`}
+function covTable(s){const rows=s.cover||[];if(!rows.length)return"";
+  return `<div class="tablewrap covtab"><table><thead><tr><th>For</th><th>Total fees</th><th>Scholarship</th><th>Covers</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(x.for)}</td><td>${esc(x.fee)}</td><td>${esc(x.amount)}</td><td>${esc(x.pct)}%</td></tr>`).join("")}</tbody></table></div>`}
+function appliesHtml(s){const sc=s.scope||{};
+  if(sc.countries&&sc.countries.length&&!(sc.colleges||[]).length&&!(sc.courses||[]).length)return `All ${esc(sc.countries.join(", "))} universities on this site (${plural(scopeColleges(s).length,"college")})`;
+  const cols=scopeColleges(s);if(!cols.length)return "No college on this site";
+  const cs=(sc.courses||[]).length?scopeCourses(s):null;
+  return cols.map(col=>`<a href="#college-${esc(col.id)}">${esc(col.short)}</a>${cs?` (${cs.filter(c=>c.college===col).map(c=>esc(c.name)).join("; ")})`:""}`).join(", ")}
+function scardHtml(s,open){
+  const on=scholShort(s),auto=on&&rec(S.schol,s.id).short===undefined,n=sNext(s),ap=sAppliedOn(s);
+  return `<article class="scard${on?" on":""}" id="s-${esc(s.id)}">
+    <div class="main">
+      <div><h4><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h4><div class="prov">${esc(s.provider||"")}</div></div>
+      <div class="chips"><span class="chip ${KINDC[s.kind]||""}">${esc(KIND[s.kind]||s.kind)}</span><span class="chip ${APPLYC[s.apply]||""}">${esc(APPLY[s.apply]||s.apply)}</span>${s.tag?`<span class="ctag" style="margin:0">${esc(s.tag)}</span>`:""}</div>
+      ${s.value?`<div class="val">${I("i-trophy","sm")} ${esc(s.value)}</div>`:""}
+      <div class="applies">${I("i-cap","sm")} <b>Applies to:</b> ${appliesHtml(s)}</div>
+      <details${open?" open":""}><summary>Eligibility, fees covered and official links</summary>
+        ${(s.elig||[]).length?`<ul class="el">${s.elig.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+        ${covTable(s)}
+        ${(s.links||[]).length?`<ol class="details" style="margin-top:10px">${s.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol>`:""}
+        ${s.note?`<div class="cnote" style="margin-top:10px">${I("i-info","sm")}<span>${esc(s.note)}</span></div>`:""}
+        ${(s.recheck||[]).length?`<div class="np" style="margin-top:10px">${npList(s.recheck)}</div>`:""}
+      </details>
+    </div>
+    <div class="side">
+      ${covBlock(s)}
+      <div><div class="k">${I("i-cal","sm")}Deadline</div>${(s.deadlines||[]).length?dlRows(s.deadlines):`<span class="hint">${s.apply==="auto"?"Same as the course deadline":"Not published yet"}</span>`}<div style="margin-top:6px">${s.apply==="auto"&&!(s.deadlines||[]).length?"":dlPill(n,(s.deadlines||[]).length)}</div></div>
+      <div><div class="k">${I("i-star","sm")}Shortlist</div>${starBtn("schol",s.id,on,{auto})}${auto?`<div class="autonote" style="margin-top:6px">${I("i-info","sm")}<span>Added because a course it covers is shortlisted.</span></div>`:""}</div>
+      ${on&&s.apply==="separate"?`<div><div class="k">${I("i-flag","sm")}My status</div>${statusSel("schol",s.id,sApplied(s))}</div><div class="appliedbox${ap?" on":""}"><label class="k" for="sd-${esc(s.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="sd-${esc(s.id)}" data-applied="schol" data-id="${esc(s.id)}" value="${esc(ap)}"></div>`:""}
+    </div></article>`}
+const regionOrder=r=>{const i=(SCH.regions||[]).indexOf(r);return i<0?999:i};
+const kindOrder={gov:0,uni:1,ext:2};
+function filteredSchols(){
+  const r=$("gRegion").value,k=$("gKind").value,a=$("gApply").value,c=$("gCollege").value,sh=$("gShort").value;
+  return SCHOLS.filter(s=>(!r||s.region===r)&&(!k||s.kind===k)&&(!a||s.apply===a)&&(!c||scopeColleges(s).some(x=>x.id===c))&&(!sh||(sh==="y")===scholShort(s)))}
+function renderSchol(){
+  $("nSchol").textContent=SCHOLS.length||"";
+  if(!SCHOLS.length){$("gCount").textContent="";$("scholView").innerHTML=`<div class="empty">${I("i-gift")} Scholarship research hasn't started yet. Scholarships will be added country by country: government scholarships first, then university and course scholarships, each with eligibility, deadlines, official links and the share of total fees it covers.</div>`;return}
+  const list=filteredSchols();
+  $("gCount").textContent=`${plural(list.length,"scholarship")}`;
+  const regions=[...new Set(list.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b)||a.localeCompare(b));
+  $("scholView").innerHTML=list.length?regions.map(rg=>{const rs=list.filter(s=>s.region===rg);
+    return `<section class="region"><h2>${I("i-pin","sm")}${esc(rg)}<span class="n">${rs.length}</span></h2>${["gov","uni","ext"].map(k=>{const ks=rs.filter(s=>s.kind===k).sort((a,b)=>{const x=sNext(a),y=sNext(b);return (x?0:1)-(y?0:1)||(x&&y?x.d.localeCompare(y.d):0)||a.name.localeCompare(b.name)});
+      return ks.length?`<div class="kindh">${I(k==="gov"?"i-flag":k==="uni"?"i-cap":"i-trophy","sm")}${esc(KIND[k])} scholarships</div><div class="scards">${ks.map(s=>scardHtml(s)).join("")}</div>`:""}).join("")}</section>`}).join(""):`<div class="empty">No scholarships match these filters. <button class="reset" type="button" data-reset="g">Clear filters</button></div>`}
+function renderScholOne(){const m=location.hash.match(/^#scholarship-([a-z0-9-]+)$/),s=m&&SCHOLS.find(x=>x.id===m[1]);
+  $("scholOne").innerHTML=s?`<div class="crumbs"><a href="#schol/all">${I("i-back","sm")}Scholarships</a><span>/</span><span>${esc(s.region)}</span></div><div class="scards" style="margin-top:12px">${scardHtml(s,true)}</div>`:""}
+function srowHtml(s,col){
+  const on=scholShort(s),n=sNext(s);
+  return `<div class="srow"><div class="nm"><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a><div class="chips" style="margin-top:5px"><span class="chip ${KINDC[s.kind]||""}">${esc(KIND[s.kind]||"")}</span><span class="chip ${APPLYC[s.apply]||""}">${esc(APPLYS[s.apply]||"")}</span></div></div>
+    <div class="dlist">${covBlock(s,col)}${(s.deadlines||[]).length?dlRows(s.deadlines)+`<div>${on&&s.apply==="separate"&&sApplied(s)?`<span class="pill p-ok">${I("i-check","sm")}Applied${sAppliedOn(s)?" "+esc(fmt(sAppliedOn(s))):""}</span>`:dlPill(n,true)}</div>`:`<div class="dl"><span class="lab">${s.apply==="auto"?"Same as the course deadline":"Deadline not published yet"}</span></div>`}</div>
+    <div class="act">${starBtn("schol",s.id,on,{auto:on&&rec(S.schol,s.id).short===undefined})}${on&&s.apply==="separate"?statusSel("schol",s.id,sApplied(s)):""}</div></div>`}
+function renderShortSchol(){
+  const sh=SCHOLS.filter(scholShort),sep=sh.filter(s=>s.apply==="separate");
+  $("nShortS").textContent=sh.length||"";$("sShort").textContent=sh.length;
+  $("sShortSub").textContent=sh.length?`${sh.filter(s=>s.apply!=="separate").length} come with course applications`:"scholarships";
+  const open=sep.filter(s=>!sApplied(s)&&sNext(s));$("sPend").textContent=open.length;$("sApp").textContent=sep.filter(sApplied).length;
+  tilesNext("sNext","sNextSub",open.map(s=>({label:s.name,sub:s.region,d:sNext(s).d})));
+  const el=$("shortSchol");
+  if(!sh.length){$("ssCount").textContent="";el.innerHTML=`<div class="empty">${I("i-star")} No scholarships shortlisted yet. Shortlist them in <a href="#schol/all">Scholarships</a>. Scholarships that come automatically with a course application are added here as soon as you shortlist that course.</div>`;return}
+  $("ssCount").textContent=plural(sh.length,"scholarship");
+  const regions=[...new Set(sh.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b));
+  el.innerHTML=regions.map(rg=>{const rs=sh.filter(s=>s.region===rg).sort((a,b)=>kindOrder[a.kind]-kindOrder[b.kind]||((sNext(a)||{d:"9"}).d).localeCompare((sNext(b)||{d:"9"}).d));
+    return `<article class="dgroup"><div class="dghead"><div class="who"><h3>${esc(rg)}</h3><div class="loc">${plural(rs.length,"scholarship")}</div></div></div>${rs.map(s=>srowHtml(s)).join("")}</article>`}).join("")}
+function renderSRecheck(){
+  const its=SCHOLS.filter(s=>(s.recheck||[]).length);const n=its.reduce((a,s)=>a+s.recheck.length,0);$("nSRecheck").textContent=n||"";
+  $("srecheckView").innerHTML=!SCHOLS.length?`<div class="empty">Nothing yet: scholarship research hasn't started.</div>`:`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")}</span></div>
+  <p class="rintro">Scholarship dates and details that weren't on the official sites when last checked${SCH.updated?` (${esc(fmt(SCH.updated))})`:""}.</p>
+  ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck)}</div></div>`).join("")}</section>`}
 
-/* ---------- Events ---------- */
+function renderAll(keep){const y=window.scrollY;
+  renderShortColleges();renderShortSchol();renderBoard();renderCards();renderDetail();renderRecheck();renderSchol();renderScholOne();renderSRecheck();
+  if(keep!==false)window.scrollTo(0,y)}
+
+/* ---------- events ---------- */
+document.addEventListener("click",e=>{
+  const st=e.target.closest("[data-star]");
+  if(st){e.preventDefault();const k=st.dataset.star,id=st.dataset.id,on=st.getAttribute("aria-pressed")==="true";
+    if(k==="college"){S.colleges[id]=Object.assign({},S.colleges[id],{short:!on});
+      if(on)COURSES.filter(c=>c.college.id===id).forEach(c=>{if(S.courses[c.id])delete S.courses[c.id].short})}
+    else if(k==="course"){const c=COURSES.find(x=>x.id===id);const r=Object.assign({},S.courses[id]);
+      const followsCollege=!!rec(S.colleges,c.college.id).short;
+      if(!on){if(followsCollege)delete r.short;else r.short=true}else r.short=false;S.courses[id]=r}
+    else if(k==="schol"){const s=SCHOLS.find(x=>x.id===id);const r=Object.assign({},S.schol[id]);
+      if(!on){if(autoShort(s))delete r.short;else r.short=true}else r.short=false;S.schol[id]=r}
+    save();renderAll();return}
+  const rs=e.target.closest("[data-reset]");
+  if(rs||e.target.closest("#fReset")){["fCollege","fCountry","fShort"].forEach(id=>$(id).value="");$("fSort").value="asc";renderBoard()}
+  if(rs&&rs.dataset.reset==="g"||e.target.closest("#gReset")){["gRegion","gKind","gApply","gCollege","gShort"].forEach(id=>$(id).value="");renderSchol()}
+});
 document.addEventListener("change",e=>{
-  const s=e.target.closest("select[data-course]");
-  if(s){const c=COURSES.find(x=>x.id===s.dataset.course);const rec=Object.assign({},S.courses[c.id],{status:s.value});
-    if(s.value==="Applied"&&!rec.applied)rec.applied=iso(today);
-    S.courses[c.id]=rec;save();renderAll();return}
+  const s=e.target.closest("select[data-status]");
+  if(s){const store=s.dataset.status==="course"?S.courses:S.schol,id=s.dataset.id;const r=Object.assign({},store[id],{status:s.value});
+    if(s.value==="Applied"&&!r.applied)r.applied=iso(today);store[id]=r;save();renderAll();return}
   const d=e.target.closest("input[data-applied]");
-  if(d){S.courses[d.dataset.applied]=Object.assign({},S.courses[d.dataset.applied],{applied:d.value});save();renderAll()}
+  if(d){const store=d.dataset.applied==="course"?S.courses:S.schol;store[d.dataset.id]=Object.assign({},store[d.dataset.id],{applied:d.value});save();renderAll()}
 });
 let noteTimer=null;
-document.addEventListener("input",e=>{
-  const t=e.target.closest("textarea[data-college]");
-  if(!t)return;
+document.addEventListener("input",e=>{const t=e.target.closest("textarea[data-college]");if(!t)return;
   clearTimeout(noteTimer);const id=t.dataset.college,v=t.value;
-  noteTimer=setTimeout(()=>{S.colleges[id]=Object.assign({},S.colleges[id],{notes:v});save();const ss=document.getElementById("savestate");if(ss){ss.className="savestate ok";ss.innerHTML=I("i-check","sm")+"Saved"}},400);
-});
-document.addEventListener("click",e=>{
-  const m=e.target.closest("[data-mark]");
-  if(m){const col=currentCollege();if(!col)return;S.colleges[col.id]=Object.assign({},S.colleges[col.id],{mark:m.dataset.mark});save();renderAll();return}
-  const t=e.target.closest(".tile[data-filter]");
-  if(t){const f=document.getElementById("fStatus");f.value=f.value===t.dataset.filter?"":t.dataset.filter;if(location.hash!=="#deadlines"&&location.hash!=="")location.hash="deadlines";renderSummary();renderBoard();return}
-  if(e.target.closest("#fReset,[data-reset]")){["fCollege","fCountry","fStatus"].forEach(id=>document.getElementById(id).value="");document.getElementById("fSort").value="asc";renderSummary();renderBoard()}
-});
-["fCollege","fCountry","fSort"].forEach(id=>document.getElementById(id).addEventListener("change",renderBoard));
-document.getElementById("fStatus").addEventListener("change",()=>{renderSummary();renderBoard()});
+  noteTimer=setTimeout(()=>{S.colleges[id]=Object.assign({},S.colleges[id],{notes:v});save();const ss=$("savestate");if(ss){ss.className="savestate ok";ss.innerHTML=I("i-check","sm")+"Saved"}},400)});
+["fCollege","fCountry","fShort","fSort"].forEach(id=>$(id).addEventListener("change",renderBoard));
+["scStatus","scSort"].forEach(id=>$(id).addEventListener("change",renderShortColleges));
+["gRegion","gKind","gApply","gCollege","gShort"].forEach(id=>$(id).addEventListener("change",renderSchol));
 
 /* theme */
-const root=document.documentElement,themeBtn=document.getElementById("themeBtn");
+const root=document.documentElement,themeBtn=$("themeBtn");
 const isDark=()=>root.getAttribute("data-theme")==="dark"||(root.getAttribute("data-theme")!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);
 function paintThemeBtn(){const d=isDark();themeBtn.innerHTML=I(d?"i-sun":"i-moon","lg");themeBtn.setAttribute("aria-label",d?"Switch to day mode":"Switch to night mode");themeBtn.title=d?"Day mode":"Night mode"}
 themeBtn.addEventListener("click",()=>{const next=isDark()?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("ms27-theme",next)}catch(e){}paintThemeBtn()});
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",paintThemeBtn);
 paintThemeBtn();
 
+/* routing */
+const VIEWS={"short/colleges":"v-short-colleges","short/scholarships":"v-short-schol","courses/deadlines":"v-deadlines","courses/colleges":"v-colleges","courses/recheck":"v-recheck","schol/all":"v-schol","schol/recheck":"v-srecheck"};
+const OLD={"#deadlines":"courses/deadlines","#colleges":"courses/colleges","#recheck":"courses/recheck","":"short/colleges","#":"short/colleges"};
 function route(){
-  const h=location.hash;
-  const v=h==="#colleges"?"colleges":h==="#recheck"?"recheck":/^#college-/.test(h)?"college":"deadlines";
-  document.getElementById("v-deadlines").hidden=v!=="deadlines";
-  document.getElementById("v-colleges").hidden=v!=="colleges";
-  document.getElementById("v-college").hidden=v!=="college";
-  document.getElementById("v-recheck").hidden=v!=="recheck";
-  document.getElementById("summary").hidden=v==="college"||v==="recheck";
-  const nav=v==="college"?"colleges":v;
-  document.querySelectorAll("nav.views a").forEach(a=>{if(a.dataset.view===nav)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  if(v==="college"){if(DATA&&!currentCollege()){location.hash="colleges";return}renderDetail()}
-  window.scrollTo(0,0);
-}
+  let h=location.hash;if(OLD[h]!==undefined){location.replace("#"+OLD[h]);return}
+  let key=h.slice(1),sec;
+  if(/^college-/.test(key)){sec="v-college";key="courses/colleges"}
+  else if(/^scholarship-/.test(key)){sec="v-scholone";key="schol/all"}
+  else if(VIEWS[key])sec=VIEWS[key];else{location.replace("#short/colleges");return}
+  Object.values(VIEWS).concat(["v-college","v-scholone"]).forEach(v=>$(v).hidden=v!==sec);
+  const top=key.split("/")[0];
+  ["short","courses","schol"].forEach(t=>$("sub-"+t).hidden=t!==top);
+  document.querySelectorAll("nav.views a").forEach(a=>{if(a.dataset.view===top)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  document.querySelectorAll(".subnav a").forEach(a=>{if(a.dataset.sub===key&&!/^#(college|scholarship)-/.test(h))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  if(sec==="v-college"){if(DATA&&!currentCollege()){location.replace("#courses/colleges");return}renderDetail()}
+  if(sec==="v-scholone"){renderScholOne();if(DATA&&!$("scholOne").innerHTML){location.replace("#schol/all");return}}
+  window.scrollTo(0,0)}
 window.addEventListener("hashchange",route);
 
-fetch("colleges.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+Promise.all([
+  fetch("colleges.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("colleges "+r.status);return r.json()}),
+  fetch("scholarships.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)
+]).then(([d,sd])=>{
   DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({},c,{college:col})));
-  document.getElementById("meta").textContent=`CS, Data Science & AI · ${d.batch}`;
-  document.getElementById("srcnote").textContent=`${d.rankNote} Admission details, deadlines and fees come only from each university's official website (checked ${fmt(d.updated)}). Your marks, dates and notes are saved in this browser.`;
-  const fc=document.getElementById("fCollege");d.colleges.forEach(c=>fc.insertAdjacentHTML("beforeend",`<option value="${esc(c.id)}">${esc(c.name)}</option>`));
-  const fco=document.getElementById("fCountry");[...new Set(d.colleges.map(c=>c.country))].forEach(c=>fco.insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
+  if(sd&&Array.isArray(sd.scholarships)){SCH=sd;SCHOLS=sd.scholarships}
+  $("meta").textContent=`CS, Data Science & AI · ${d.batch}`;
+  $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships checked ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
+  const fc=$("fCollege"),gc=$("gCollege");d.colleges.forEach(c=>{const o=`<option value="${esc(c.id)}">${esc(c.name)}</option>`;fc.insertAdjacentHTML("beforeend",o);gc.insertAdjacentHTML("beforeend",o)});
+  [...new Set(d.colleges.map(c=>c.country))].forEach(c=>$("fCountry").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
+  [...new Set(SCHOLS.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b)).forEach(r=>$("gRegion").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`));
   route();renderAll(false);
-}).catch(e=>{document.getElementById("board").innerHTML=`<div class="empty">The college data didn't load (${esc(e.message)}). Reload the page to try again.</div>`});
+}).catch(e=>{$("shortColleges").innerHTML=`<div class="empty">The data didn't load (${esc(e.message)}). Reload the page to try again.</div>`;route()});
 })();
 </script>
 </body>
+
 </html>
