@@ -11,7 +11,8 @@
   "Denmark",
   "Ireland",
   "Italy",
-  "USA"
+  "USA",
+  "India (study anywhere)"
  ],
  "scholarships": [
   {
@@ -1701,14 +1702,11 @@
     {
      "l": "Master's application paid and validated by",
      "d": "2026-12-15"
-    },
-    {
-     "l": "Two professors' recommendation letters by",
-     "d": "2027-01-31"
     }
    ],
    "elig": [
-    "Only master's applications submitted (paid and validated) in the first window, by 15 Dec 2026, are considered.",
+    "Tick the excellence-fellowship box in the master's application; it must be paid and validated by 15 Dec 2026. Reference letters are uploaded about a week later (date in your confirmation email).",
+    "Can't be combined with other substantial scholarships; selected candidates are told in late March.",
     "Renewed for year 2 with at least 50 ECTS and an average of 5.0/6."
    ],
    "links": [
@@ -1910,7 +1908,7 @@
     ]
    },
    "apply": "separate",
-   "value": "€1,500 a semester tuition waived (up to 5% of international students)",
+   "value": "€1,500 a semester tuition waived (limited quota set by the state ministry)",
    "cover": [
     {
      "for": "Heidelberg: all 2 courses",
@@ -1934,6 +1932,10 @@
     {
      "t": "Tuition fees for international students",
      "u": "https://www.uni-heidelberg.de/en/study/management-of-studies/semester-fees/tuition-fees-for-international-students"
+    },
+    {
+     "t": "Exemption application form (PDF)",
+     "u": "https://www.uni-heidelberg.de/md/studium/download/antrag_befreiung_studiengebuhren_en.pdf"
     }
    ],
    "recheck": []
@@ -2667,8 +2669,13 @@
     {
      "t": "Trinity's GOI-IES page",
      "u": "https://www.tcd.ie/study/international/scholarships/postgraduate/goi/"
+    },
+    {
+     "t": "2026 call document (PDF)",
+     "u": "https://hea.ie/assets/uploads/2026/01/2026-GOI-IES-Call-Document.pdf"
     }
    ],
+   "note": "The 2026 call closed on 12 Mar 2026; the 2027 call is expected around the same time.",
    "recheck": [
     {
      "w": "2027 call and deadline",
@@ -2795,7 +2802,7 @@
     ]
    },
    "apply": "separate",
-   "value": "€10,800 for 9 months plus tuition exemption (2026-27 terms)",
+   "value": "€10,800 a year plus exemption from enrolment fees and university contributions (2026-27 terms)",
    "cover": [
     {
      "for": "Polimi: MSc Computer Science and Engineering (if in the programme)",
@@ -3102,6 +3109,10 @@
     {
      "t": "Course page",
      "u": "https://oge.mit.edu/programs/electrical-engineering-and-computer-science/"
+    },
+    {
+     "t": "EECS graduate admissions FAQ",
+     "u": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
     }
    ],
    "recheck": []
@@ -3129,7 +3140,8 @@
    ],
    "deadlines": [],
    "elig": [
-    "Comes with admission to the 2-year research MS (very small; strong preference for Cornell undergraduates)."
+    "Comes with admission to the 2-year research MS (very small; strong preference for Cornell undergraduates).",
+    "TA support covers fall and spring while in good standing; summer support isn't guaranteed."
    ],
    "links": [
     {
@@ -3512,6 +3524,1343 @@
    ],
    "cover": [],
    "recheck": []
+  },
+  {
+   "id": "uk-sparck",
+   "name": "Spärck AI Scholarship",
+   "provider": "UK Government (with 9 universities)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "imp-applications-innovation",
+     "imp-applied-machine-learning",
+     "imp-computing-artificial-intelligence-msc",
+     "imp-computing-security-reliability-msc",
+     "imp-computing-visual-computing-robotics-msc",
+     "imp-computing-software-engineering-msc",
+     "cam-acs",
+     "cam-mlmi",
+     "cam-hiai",
+     "cam-dis",
+     "ox-acs",
+     "ucl-data-science-msc",
+     "ucl-integrated-machine-learning-systems-msc",
+     "ucl-scientific-and-data-intensive-computing-msc",
+     "man-ai",
+     "man-ml",
+     "man-acs",
+     "man-cyber",
+     "bris-ai"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition plus a living stipend (2026-27: £20,780-£22,780), cohort events and a chance of an industry placement",
+   "cover": [
+    {
+     "for": "Eligible courses at Imperial, Cambridge, Oxford, UCL, Manchester, Bristol (2026-27 lists)",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Open to UK and international students on named AI-related master's courses; can't be held with any other UK government scholarship.",
+    "Cambridge and Oxford: considered automatically if you apply by the course's funding/January deadline. Imperial, UCL, Manchester, Bristol: separate form after you hold an offer (2026 deadlines were 17 Apr, 1 May, 30 Apr and spring).",
+    "Manchester asks for a first-class (70%) degree; one Spärck application only (Bristol)."
+   ],
+   "links": [
+    {
+     "t": "GOV.UK: Spärck Master's Scholarship",
+     "u": "https://www.gov.uk/guidance/sparck-masters-scholarship"
+    },
+    {
+     "t": "Imperial (2026-27 course list)",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/sparck-ai-scholarships-20262027.php"
+    },
+    {
+     "t": "UCL (2026-27 course list)",
+     "u": "https://www.ucl.ac.uk/scholarships/sparck-ai-scholarship"
+    },
+    {
+     "t": "Manchester",
+     "u": "https://www.manchester.ac.uk/study/masters/fees-and-funding/masters-student-funding/sparck-ai-scholarship/"
+    },
+    {
+     "t": "Bristol",
+     "u": "https://www.bristol.ac.uk/students/support/finances/scholarships/sparck-ai-scholarship/"
+    },
+    {
+     "t": "Cambridge (C2D3)",
+     "u": "https://www.c2d3.cam.ac.uk/opportunities/sparck-ai-scholarship"
+    },
+    {
+     "t": "Oxford A-Z of scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+    }
+   ],
+   "note": "Course lists are from the 2026-27 round. Edinburgh also takes part (its 2026 list included MSc AI and Data Science) but its Informatics page is offline.",
+   "recheck": [
+    {
+     "w": "2027-28 courses and deadlines",
+     "x": "Only the 2026-27 round is published; Oxford lists 2027-28 details as 'to be confirmed'.",
+     "u": "https://www.gov.uk/guidance/sparck-masters-scholarship"
+    }
+   ],
+   "region": "United Kingdom"
+  },
+  {
+   "id": "ox-indira-gandhi",
+   "name": "Oxford-Indira Gandhi Graduate Scholarship",
+   "provider": "University of Oxford (Oxford India Centre for Sustainable Development)",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "auto",
+   "value": "Two full scholarships (fees and living costs)",
+   "cover": [
+    {
+     "for": "Oxford courses, if on the eligible list",
+     "fee": "Full tuition",
+     "amount": "Full scholarship",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Ordinarily resident in India, or previously studied at an Indian higher-education institution.",
+    "For eligible master's courses (to be confirmed) or a DPhil on sustainable development and India; considered automatically if you apply by the course deadline."
+   ],
+   "links": [
+    {
+     "t": "Oxford A-Z of scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "Eligible master's courses for 2027-28",
+     "x": "Oxford says eligible courses will be confirmed in due course.",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+    }
+   ],
+   "region": "United Kingdom"
+  },
+  {
+   "id": "de-tum-need-waiver",
+   "region": "Germany",
+   "name": "TUM Waiver Scholarship based on Financial Need",
+   "provider": "Technical University of Munich",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "tum-inf",
+     "tum-dea",
+     "tum-rci",
+     "tum-games",
+     "tum-is",
+     "tum-mds",
+     "tum-cse"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition waived for the standard length of the degree (limited number)",
+   "cover": [
+    {
+     "for": "TUM: MSc Informatics; MSc Data Engineering & Analytics; MSc Robotics, Cognition, Intelligence; MSc Informatics: Games Engineering; MSc Information Systems (Wirtschaftsinformatik); MSc Mathematics in Data Science; MSc Computational Science & Engineering (tuition, 4 semesters)",
+     "college": "tum",
+     "fee": "€27,200",
+     "amount": "€27,200",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply (window 1 Jan - 31 May for winter start)",
+     "d": "2027-05-31"
+    }
+   ],
+   "elig": [
+    "New students who can't cover the tuition because of financial hardship; your parents' (or spouse's) finances are reviewed too.",
+    "Needs your TUM application number and financial documents; nothing is paid out, the fee is waived."
+   ],
+   "links": [
+    {
+     "t": "Waiver scholarships, exemptions and waivers",
+     "u": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "de-tum-intl-grant",
+   "region": "Germany",
+   "name": "Scholarship for International Students of TUM",
+   "provider": "Technical University of Munich (Bavarian government funds)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "tum-inf",
+     "tum-dea",
+     "tum-rci",
+     "tum-games",
+     "tum-is",
+     "tum-mds",
+     "tum-cse"
+    ]
+   },
+   "apply": "separate",
+   "value": "€500-€1,800 per semester, from your 2nd master's semester (reapply each semester)",
+   "coverNote": "€500-€1,800 a semester for living costs; not for the first semester",
+   "deadlines": [],
+   "elig": [
+    "Good academic results and financial need; from the 2nd semester of a TUM master's.",
+    "Needs a motivation letter, CV, two letters from TUM lecturers and income proofs; deadlines 15 Nov (winter) / 15 May (summer). Paid into a German bank account."
+   ],
+   "links": [
+    {
+     "t": "Scholarship for international students of TUM",
+     "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/scholarship-for-international-students-of-tum"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "fr-ipp-phdtrack",
+   "region": "France",
+   "name": "IP Paris PhD Track Scholarship",
+   "provider": "Institut Polytechnique de Paris",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ipp-phd"
+    ]
+   },
+   "apply": "auto",
+   "value": "Master's excellence scholarship of €10,000 a year, often with a 3-year doctoral funding commitment",
+   "cover": [
+    {
+     "for": "IP Paris: PhD Track in Data & AI / Computer Science",
+     "fee": "Full tuition",
+     "amount": "€10,000/year (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "No extra steps: admitted PhD Track applicants are reviewed by a jury for a Full Package, Master's-only or Doctoral-only award, or put on a waiting list.",
+    "All admitted PhD Track students get subsidised tuition."
+   ],
+   "links": [
+    {
+     "t": "IP Paris scholarships",
+     "u": "https://www.ip-paris.fr/en/education/scholarships"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "be-science-leuven",
+   "region": "Belgium",
+   "name": "Science@Leuven Scholarship",
+   "provider": "KU Leuven Faculty of Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kul-sds"
+    ]
+   },
+   "apply": "separate",
+   "value": "€12,000 a year for up to 2 years plus a partial tuition waiver",
+   "cover": [
+    {
+     "for": "KU Leuven: Master of Statistics and Data Science",
+     "fee": "Full tuition",
+     "amount": "€12,000/year + fee cut",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by (with the master's application)",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "All nationalities except Belgian; admitted to the programme; not previously studied or worked at KU Leuven; no master's or PhD yet.",
+    "Letters of recommendation needed; awards announced in early May 2027."
+   ],
+   "links": [
+    {
+     "t": "Science@Leuven Scholarship 2027-2028",
+     "u": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "be-sc-fee-waiver",
+   "region": "Belgium",
+   "name": "KU Leuven Faculty of Science Fee Waiver",
+   "provider": "KU Leuven Faculty of Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kul-sds"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition cut to €5,368.60 a year for the whole programme (India: Procedure 2)",
+   "cover": [
+    {
+     "for": "KU Leuven: Master of Statistics and Data Science (on campus, Leuven)",
+     "college": "kuleuven",
+     "fee": "€23,778.80 (2 years)",
+     "amount": "€13,041.60 saved",
+     "pct": 55
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Register (Procedure 2) by",
+     "d": "2027-03-01"
+    }
+   ],
+   "elig": [
+    "Indian nationals are under Procedure 2: register by 1 Mar 2027 with proof of your KU Leuven application. Unlimited awards for those who qualify."
+   ],
+   "links": [
+    {
+     "t": "Faculty of Science Fee Waiver 2027-2028",
+     "u": "https://www.kuleuven.be/scholarships/year/2027-2028/science-fee-waiver"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "se-kth-joint",
+   "region": "Sweden",
+   "name": "KTH Joint Programme Scholarship",
+   "provider": "KTH Royal Institute of Technology",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kth-csse"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition for the period studied at KTH (not living costs)",
+   "cover": [
+    {
+     "for": "KTH: Computer Simulations for Science and Engineering (KTH period)",
+     "fee": "Full tuition",
+     "amount": "Tuition at KTH",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "For fee-paying students on eligible joint programmes (incl. COSSE) spending one or two semesters at KTH."
+   ],
+   "links": [
+    {
+     "t": "KTH Joint Programme Scholarship",
+     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-joint-programme-scholarship-1.611327"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application window",
+     "x": "The page shows the 2026 round (1-15 Apr 2026).",
+     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-joint-programme-scholarship-1.611327"
+    }
+   ]
+  },
+  {
+   "id": "it-dsu-lombardy",
+   "region": "Italy",
+   "name": "DSU Right-to-Study Scholarship (Lombardy)",
+   "provider": "Politecnico di Milano / Lombardy Region",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "polimi"
+    ]
+   },
+   "apply": "separate",
+   "value": "Need-based regional scholarship; amounts set each year by the Lombardy Region",
+   "coverNote": "Need-based; amount set each year",
+   "deadlines": [],
+   "elig": [
+    "Need-based (family income/assets assessed); the call is published each year, usually around June-August."
+   ],
+   "links": [
+    {
+     "t": "Polimi scholarships and financial aid",
+     "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
+    },
+    {
+     "t": "2026-2027 DSU call (PDF)",
+     "u": "https://www.polimi.it/fileadmin/user_upload/studenti/tasse-borse-agevolazioni-economiche/dsu/bando_2026-2027/DSU_Call_a.y._2026-2027.pdf"
+    }
+   ],
+   "note": "Polimi's merit scholarships can't be combined with other scholarships, so check which suits you.",
+   "recheck": [
+    {
+     "w": "2027-28 DSU call",
+     "x": "Not published yet; it usually opens in summer.",
+     "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "col-shardashish",
+   "region": "USA",
+   "name": "Shardashish Interschool Fellowship (Columbia Engineering)",
+   "provider": "Columbia Engineering (UNM Foundation)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-cs",
+     "col-ai",
+     "col-ce"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to $50,000 for one year, applied to tuition and fees",
+   "cover": [
+    {
+     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "up to $50,000",
+     "pct": 59
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Master's students with financial need and a strong commitment to India and its future (preference to those who show it).",
+    "Apply after submitting your Columbia Engineering application."
+   ],
+   "links": [
+    {
+     "t": "Columbia Engineering graduate funding",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
+    }
+   ],
+   "tag": "India link",
+   "recheck": []
+  },
+  {
+   "id": "col-cmacgm",
+   "region": "USA",
+   "name": "CMA CGM Excellence Fund for Education",
+   "provider": "Columbia Engineering (CMA CGM)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-cs",
+     "col-ai",
+     "col-ce"
+    ]
+   },
+   "apply": "separate",
+   "value": "$50,000",
+   "cover": [
+    {
+     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "$ 50,000",
+     "pct": 59
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Master's students with academic excellence and financial need, interested in areas such as AI, data-driven decisions, sustainability or logistics (extra consideration for links to Lebanon).",
+    "Apply after submitting your Columbia Engineering application."
+   ],
+   "links": [
+    {
+     "t": "Columbia Engineering graduate funding",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "cmu-ini-funding",
+   "region": "USA",
+   "name": "CMU INI Scholarships & Fellowships",
+   "provider": "Carnegie Mellon Information Networking Institute",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cmu-msis",
+     "cmu-msin"
+    ]
+   },
+   "apply": "optin",
+   "value": "Partial and full tuition scholarships",
+   "coverNote": "Partial or full tuition; amounts vary",
+   "deadlines": [],
+   "elig": [
+    "All admitted applicants, domestic and international, can be considered: fill in the Request for Funding form in your Application Status Page after applying.",
+    "Doesn't affect the admission decision; no amount is guaranteed."
+   ],
+   "links": [
+    {
+     "t": "INI scholarships, fellowships and awards",
+     "u": "https://www.cmu.edu/ini/admissions/financial/scholarship.html"
+    },
+    {
+     "t": "INI financial assistance",
+     "u": "https://www.cmu.edu/ini/admissions/financial/index.html"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "um-msi-schol",
+   "region": "USA",
+   "name": "UMSI Scholarship (Master of Science in Information)",
+   "provider": "University of Michigan School of Information",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "um-msi"
+    ]
+   },
+   "apply": "auto",
+   "value": "Partial to full tuition for up to four semesters",
+   "coverNote": "Partial to full tuition",
+   "deadlines": [
+    {
+     "l": "Apply by for first funding consideration",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "All MSI applicants are considered automatically; merit first, also motivation and need."
+   ],
+   "links": [
+    {
+     "t": "UMSI scholarships",
+     "u": "https://www.si.umich.edu/programs/master-science-information/tuition-and-funding/umsi-scholarships"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "corn-meng-schol",
+   "region": "USA",
+   "name": "Cornell CS MEng Scholarship",
+   "provider": "Cornell Computer Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-meng"
+    ]
+   },
+   "apply": "optin",
+   "value": "Scholarships decided with the admission offer",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [],
+   "elig": [
+    "Tick the scholarship box in the MEng application; your personal statement and materials are used. The decision comes in the offer letter."
+   ],
+   "links": [
+    {
+     "t": "CS MEng financial aid",
+     "u": "https://www.cs.cornell.edu/masters/apply/financialaid"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "uiuc-msim-funding",
+   "region": "USA",
+   "name": "Illinois iSchool MSIM First-Semester Funding",
+   "provider": "University of Illinois iSchool",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uiuc-msim"
+    ]
+   },
+   "apply": "auto",
+   "value": "First-semester funding for some incoming students (merit, need, diverse experiences)",
+   "coverNote": "Amount not published",
+   "deadlines": [],
+   "elig": [
+    "Incoming MSIM students are evaluated through the application; continuing students can apply each semester for small donor scholarships."
+   ],
+   "links": [
+    {
+     "t": "MSIM tuition & financial support",
+     "u": "https://ischool.illinois.edu/academics/graduate/ms-information-management/tuition-financial-support"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-ucsd",
+   "region": "USA",
+   "name": "UCSD CSE Teaching Assistantship",
+   "provider": "University of California, San Diego (UCSD)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucsd-cse"
+    ]
+   },
+   "apply": "separate",
+   "value": "TA salary plus tuition, fee and health-insurance remission at 25% or 50% appointments",
+   "coverNote": "Tuition and fee remission (not nonresident tuition) while appointed",
+   "deadlines": [],
+   "elig": [
+    "Not guaranteed for MS students; apply after accepting admission.",
+    "Nonresident supplemental tuition is still yours to pay."
+   ],
+   "links": [
+    {
+     "t": "CSE teaching assistantships",
+     "u": "https://cse.ucsd.edu/graduate/financial-opportunities/teaching-assistantships"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-purdue",
+   "region": "USA",
+   "name": "Purdue CS Teaching / Research Assistantship",
+   "provider": "Purdue University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "pur-cs"
+    ]
+   },
+   "apply": "separate",
+   "value": "Stipend with fee remission; selected MS students are funded",
+   "coverNote": "Fee remission + stipend when appointed",
+   "deadlines": [],
+   "elig": [
+    "Admitted applicants are considered automatically for fellowships and TAships; PhD-track candidates get priority.",
+    "Students without funding can apply to be CS TAs or find support elsewhere at Purdue."
+   ],
+   "links": [
+    {
+     "t": "CS financial support",
+     "u": "https://www.cs.purdue.edu/graduate/financial_support/index.html"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-utaustin",
+   "region": "USA",
+   "name": "UT Austin Teaching Assistantship (Tuition Reduction Benefit)",
+   "provider": "The University of Texas at Austin",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uta-mscs",
+     "uta-ece",
+     "uta-msis"
+    ]
+   },
+   "apply": "separate",
+   "value": "TAs on 20+ hours a week get 9 credit hours of in-state tuition covered and pay in-state rates",
+   "coverNote": "In-state tuition rate + 9 credit hours covered when appointed",
+   "deadlines": [],
+   "elig": [
+    "The CS master's has no automatic funding, but TA and research posts may be available.",
+    "10-19 hours a week gives half the benefit."
+   ],
+   "links": [
+    {
+     "t": "Tuition Reduction Benefit",
+     "u": "https://gradschool.utexas.edu/funding/student-employment/academic/tuition-benefit"
+    },
+    {
+     "t": "CS cost and aid",
+     "u": "https://www.cs.utexas.edu/graduate/cost-and-aid"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-pennstate",
+   "region": "USA",
+   "name": "Penn State Graduate Assistantship",
+   "provider": "Pennsylvania State University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psu-cse",
+     "psu-inf"
+    ]
+   },
+   "apply": "separate",
+   "value": "Stipend, full tuition and a health-insurance subsidy",
+   "coverNote": "Full tuition + stipend when appointed",
+   "deadlines": [],
+   "elig": [
+    "Given by each programme, mainly to thesis-based MS and doctoral students; enrol in 9+ credits."
+   ],
+   "links": [
+    {
+     "t": "Funding FAQ",
+     "u": "https://gradschool.psu.edu/funding/funding-faq"
+    },
+    {
+     "t": "Information for graduate assistants",
+     "u": "https://gradschool.psu.edu/funding/information-for-graduate-assistants"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-uiuc",
+   "region": "USA",
+   "name": "Illinois CS Assistantship (MS with thesis)",
+   "provider": "University of Illinois Urbana-Champaign",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uiuc-mscs"
+    ]
+   },
+   "apply": "separate",
+   "value": "Research or teaching assistantship with a tuition waiver and stipend, subject to funds",
+   "coverNote": "Full tuition waiver + stipend when appointed",
+   "deadlines": [],
+   "elig": [
+    "Thesis MS students may get funding if funds allow; the professional MCS can't hold waiver-generating assistantships from Fall 2027."
+   ],
+   "links": [
+    {
+     "t": "Siebel School financial aid",
+     "u": "https://siebelschool.illinois.edu/admissions/financial-aid"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-stanford",
+   "region": "USA",
+   "name": "Stanford CS Course / Research Assistantship",
+   "provider": "Stanford University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "stan-cs"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid 25% or 50% CA, TA and RA posts",
+   "coverNote": "Pay; tuition benefit depends on the appointment",
+   "deadlines": [],
+   "elig": [
+    "Not open in your first quarter; PhD students get first priority, then MS students.",
+    "The department says MS students shouldn't count on an assistantship to pay tuition."
+   ],
+   "links": [
+    {
+     "t": "MS course & research assistant overview",
+     "u": "https://www.cs.stanford.edu/masters-course-assistant-and-research-assistant"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-cornell-meng",
+   "region": "USA",
+   "name": "Cornell CS MEng Course Staff (hourly)",
+   "provider": "Cornell University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-meng"
+    ]
+   },
+   "apply": "separate",
+   "value": "Hourly grading, office-hours and course-support jobs",
+   "coverNote": "Hourly pay only",
+   "deadlines": [],
+   "elig": [
+    "Open to MEng students; limited teaching assistantships also exist."
+   ],
+   "links": [
+    {
+     "t": "CS MEng financial aid",
+     "u": "https://www.cs.cornell.edu/masters/apply/financialaid"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-columbia",
+   "region": "USA",
+   "name": "Columbia Engineering Course Assistant",
+   "provider": "Columbia University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-cs",
+     "col-ai",
+     "col-ce"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid Course Assistant posts (10-15 hours a week), generally filled by MS students",
+   "coverNote": "Hourly pay only",
+   "deadlines": [],
+   "elig": [
+    "Also lab assistant and grader posts; TA posts (20 hours) are mostly for PhD students."
+   ],
+   "links": [
+    {
+     "t": "Columbia Engineering graduate funding",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "in-nsf",
+   "region": "India (study anywhere)",
+   "name": "Narotam Sekhsaria Foundation PG Scholarship",
+   "provider": "Narotam Sekhsaria Foundation",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Interest-free, repayable assistance plus mentoring",
+   "coverNote": "Interest-free loan; repay from one year after the course",
+   "deadlines": [
+    {
+     "l": "Applications open",
+     "d": "2027-01-04"
+    },
+    {
+     "l": "Applications close",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "Indian national living in India, under 30 on 31 Jan 2027, graduate of an Indian university (final-year students can apply).",
+    "For master's study starting Fall 2027 in India or abroad; you can apply before admission. Interviews April-June 2027."
+   ],
+   "links": [
+    {
+     "t": "How to apply",
+     "u": "https://pg.nsfoundation.co.in/application-process/"
+    },
+    {
+     "t": "FAQs",
+     "u": "https://pg.nsfoundation.co.in/faqs/"
+    }
+   ],
+   "tag": "Loan scholarship",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "in-jn-tata",
+   "region": "India (study anywhere)",
+   "name": "J N Tata Endowment Loan Scholarship",
+   "provider": "The J N Tata Endowment (Tata Trusts)",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Loan scholarship of up to ₹20 lakh for master's study abroad",
+   "coverNote": "Repayable loan scholarship (up to ₹20 lakh)",
+   "deadlines": [],
+   "elig": [
+    "Indian citizen, 45 or younger, graduate of a recognised Indian university with at least 60% average.",
+    "Admission isn't needed to apply; repay in five instalments between years 3 and 7."
+   ],
+   "links": [
+    {
+     "t": "J N Tata Endowment",
+     "u": "https://jntataendowment.org/"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://jntataendowment.org/eligibility-criteria/"
+    }
+   ],
+   "tag": "Loan scholarship",
+   "recheck": [
+    {
+     "w": "Form dates for Fall 2027",
+     "x": "Last cycle's form was open 5 Jan - 29 Mar 2026; 2027 dates not published.",
+     "u": "https://jntataendowment.org/"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "in-kc-mahindra",
+   "region": "India (study anywhere)",
+   "name": "K. C. Mahindra Scholarship for Post-Graduate Studies Abroad",
+   "provider": "K. C. Mahindra Education Trust",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Interest-free loan scholarship: up to ₹10 lakh (top 3) or up to ₹5 lakh",
+   "coverNote": "Interest-free loan (up to ₹5-10 lakh)",
+   "deadlines": [],
+   "elig": [
+    "Indian citizen with a first-class degree (final-year students can apply)."
+   ],
+   "links": [
+    {
+     "t": "K. C. Mahindra scholarships",
+     "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx"
+    }
+   ],
+   "tag": "Loan scholarship",
+   "recheck": [
+    {
+     "w": "Cycle for courses starting in 2027",
+     "x": "The current cycle is for courses starting Aug 2026 - Feb 2027.",
+     "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "in-akf-isp",
+   "region": "India (study anywhere)",
+   "name": "Aga Khan Foundation International Scholarship",
+   "provider": "Aga Khan Foundation",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Half grant, half loan for postgraduate study",
+   "coverNote": "50% grant + 50% loan; amount by need",
+   "deadlines": [],
+   "elig": [
+    "Outstanding students from listed countries (India is one) with no other means to fund their studies and a multi-source funding plan.",
+    "Must be starting the first year of a full-time postgraduate programme; master's degrees get priority."
+   ],
+   "links": [
+    {
+     "t": "AKF International Scholarship Programme",
+     "u": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 cycle",
+     "x": "The 2026-27 cycle is closed; the next opens in early 2027.",
+     "u": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "us-peo-ips",
+   "region": "USA",
+   "name": "P.E.O. International Peace Scholarship",
+   "provider": "P.E.O. International",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "USA",
+     "Canada"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to $12,500 (need-based)",
+   "cover": [
+    {
+     "for": "MIT",
+     "college": "mit",
+     "fee": "$66,720 a year (2 terms)",
+     "amount": "$12,500",
+     "pct": 19
+    },
+    {
+     "for": "Stanford",
+     "college": "stanford",
+     "fee": "$69,717 a year (3 quarters, Engineering)",
+     "amount": "$12,500",
+     "pct": 18
+    },
+    {
+     "for": "Harvard",
+     "college": "harvard",
+     "fee": "$67,504 (year 1)",
+     "amount": "$12,500",
+     "pct": 19
+    },
+    {
+     "for": "UPenn",
+     "college": "upenn",
+     "fee": "$88,250 (10 course units)",
+     "amount": "$12,500",
+     "pct": 14
+    },
+    {
+     "for": "Cornell",
+     "college": "cornell",
+     "fee": "$73,946 a year",
+     "amount": "$12,500",
+     "pct": 17
+    },
+    {
+     "for": "Yale",
+     "college": "yale",
+     "fee": "$52,400 a year",
+     "amount": "$12,500",
+     "pct": 24
+    },
+    {
+     "for": "JHU",
+     "college": "jhu",
+     "fee": "$68,670 a year",
+     "amount": "$12,500",
+     "pct": 18
+    },
+    {
+     "for": "UC Berkeley",
+     "college": "berkeley",
+     "fee": "$74,005 a year (MEng)",
+     "amount": "$12,500",
+     "pct": 17
+    },
+    {
+     "for": "UChicago",
+     "college": "uchicago",
+     "fee": "about $61,700 (MPCS 9-course, whole programme)",
+     "amount": "$12,500",
+     "pct": 20
+    },
+    {
+     "for": "Princeton",
+     "college": "princeton",
+     "fee": "$65,210 a year",
+     "amount": "$12,500",
+     "pct": 19
+    },
+    {
+     "for": "Columbia",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "$12,500",
+     "pct": 15
+    },
+    {
+     "for": "Northwestern",
+     "college": "northwestern",
+     "fee": "$70,986 (3 quarters)",
+     "amount": "$12,500",
+     "pct": 18
+    },
+    {
+     "for": "UCLA",
+     "college": "ucla",
+     "fee": "$36,891 a year",
+     "amount": "$12,500",
+     "pct": 34
+    },
+    {
+     "for": "Michigan",
+     "college": "umich",
+     "fee": "$66,934 a year (CSE/ECE)",
+     "amount": "$12,500",
+     "pct": 19
+    },
+    {
+     "for": "CMU",
+     "college": "cmu",
+     "fee": "$62,200 a year (SCS)",
+     "amount": "$12,500",
+     "pct": 20
+    },
+    {
+     "for": "NYU",
+     "college": "nyu",
+     "fee": "$61,174 a year (Courant, 24 credits + fees)",
+     "amount": "$12,500",
+     "pct": 20
+    },
+    {
+     "for": "Brown",
+     "college": "brown",
+     "fee": "$87,816 (CS, 8 courses)",
+     "amount": "$12,500",
+     "pct": 14
+    },
+    {
+     "for": "Duke",
+     "college": "duke",
+     "fee": "$69,880 a year (Graduate School)",
+     "amount": "$12,500",
+     "pct": 18
+    },
+    {
+     "for": "UT Austin",
+     "college": "utaustin",
+     "fee": "$21,940 a year (MS CS)",
+     "amount": "$12,500",
+     "pct": 57
+    },
+    {
+     "for": "UCSD",
+     "college": "ucsd",
+     "fee": "$38,087 a year",
+     "amount": "$12,500",
+     "pct": 33
+    },
+    {
+     "for": "Penn State",
+     "college": "pennstate",
+     "fee": "$52,632 a year (Fall 2027 rate)",
+     "amount": "$12,500",
+     "pct": 24
+    },
+    {
+     "for": "UW",
+     "college": "uw",
+     "fee": "about $55,980 (MS Data Science, whole programme)",
+     "amount": "$12,500",
+     "pct": 22
+    },
+    {
+     "for": "BU",
+     "college": "bu",
+     "fee": "$73,024 a year",
+     "amount": "$12,500",
+     "pct": 17
+    },
+    {
+     "for": "Purdue",
+     "college": "purdue",
+     "fee": "$30,318 a year",
+     "amount": "$12,500",
+     "pct": 41
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Eligibility form by",
+     "d": "2026-12-15"
+    },
+    {
+     "l": "Full application (not yet enrolled) by",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "Women who aren't US/Canadian citizens or permanent residents, seeking a graduate degree in the US or Canada, with a full year of coursework left.",
+    "Must plan to return home; you must show other funding covering the rest of your costs."
+   ],
+   "links": [
+    {
+     "t": "2027-2028 IPS application calendar",
+     "u": "https://www.peointernational.org/resource/ips-application-calendar/"
+    },
+    {
+     "t": "Eligibility and application process",
+     "u": "https://www.peointernational.org/educational-support/international-peace-scholarship-fund/eligibility-and-application-process/"
+    }
+   ],
+   "tag": "Women only",
+   "recheck": []
+  },
+  {
+   "id": "in-nos",
+   "region": "India (study anywhere)",
+   "name": "National Overseas Scholarship (Government of India)",
+   "provider": "Ministry of Social Justice & Empowerment / Ministry of Tribal Affairs",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Government of India scholarship for master's/PhD abroad for SC (and related) and ST students",
+   "coverNote": "Not verified: the ministry site was down on 7 Dec 2026",
+   "deadlines": [],
+   "elig": [
+    "Only for candidates from the eligible categories, with a family-income limit; details must be checked on the ministry portals."
+   ],
+   "links": [
+    {
+     "t": "NOS (SC etc.) FAQs (PDF)",
+     "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
+    },
+    {
+     "t": "Ministry of Tribal Affairs scholarships",
+     "u": "https://tribal.nic.in/Scholarship.aspx"
+    }
+   ],
+   "tag": "SC/ST categories only",
+   "recheck": [
+    {
+     "w": "2027-28 guidelines, income limit and dates",
+     "x": "socialjustice.gov.in returned 'Service Unavailable' on 7 Dec 2026; the ST page still shows 2021-22.",
+     "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
+    }
+   ],
+   "cover": []
   }
  ]
 }
