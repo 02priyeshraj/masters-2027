@@ -5051,7 +5051,8 @@
    "coverNote": "Not verified: the ministry site was down on 7 Dec 2026",
    "deadlines": [],
    "elig": [
-    "Only for candidates from the eligible categories, with a family-income limit; details must be checked on the ministry portals."
+    "Only for candidates from the eligible categories, with a family-income limit; details must be checked on the ministry portals.",
+    "Not open to OBC candidates - see the OBC interest subsidy and the Jharkhand MGOS scholarship instead."
    ],
    "links": [
     {
@@ -7855,6 +7856,699 @@
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
    "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "in-mgos",
+   "region": "India (study anywhere)",
+   "name": "Marang Gomke Jaipal Singh Munda Overseas Scholarship (Jharkhand)",
+   "provider": "Government of Jharkhand (Scheduled Tribes, Scheduled Castes, Minority & Backward Class Welfare Dept.)",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "UK"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition (paid to the university) + £20,000 a year maintenance in London or £16,500 elsewhere, £1,000 contingency, visa, economy airfare, medical insurance/IHS and travel allowances",
+   "cover": [
+    {
+     "for": "Any one-year UK master's on this site (all are QS top 1000)",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2026-27 window closed",
+     "d": "2026-06-20"
+    }
+   ],
+   "elig": [
+    "Up to 50 awards a year: 14 reserved for OBC/BC candidates (20 ST, 10 SC, 6 minority); 30% of seats reserved for girls.",
+    "Jharkhand domicile with a caste certificate; family income up to ₹12 lakh a year (ITR needed); age 35 or under on 1 April.",
+    "Bachelor's with at least 55% and at least 2 years' relevant teaching or professional work experience (mandatory).",
+    "One-year Master's/MRes/MPhil in the UK; Data Science & ML, Data Science & AI and Engineering & Technology are listed subjects. Applicants who already hold an offer letter get priority; interview.",
+    "Not combined with another government overseas scholarship; bond to return, with repayment at 12% compound interest if broken."
+   ],
+   "links": [
+    {
+     "t": "MGOS portal",
+     "u": "https://mgos.jharkhand.gov.in/"
+    },
+    {
+     "t": "Sankalp (rules) 2026 (PDF)",
+     "u": "https://mgos.jharkhand.gov.in/images/MGOS_sankalp_2026.pdf"
+    },
+    {
+     "t": "Eligible subjects (PDF)",
+     "u": "https://mgos.jharkhand.gov.in/subjects.pdf"
+    },
+    {
+     "t": "Eligible universities (PDF)",
+     "u": "https://mgos.jharkhand.gov.in/universities.pdf"
+    }
+   ],
+   "note": "Also run with Chevening as the Chevening Marang Gomke Jaipal Singh Munda Scholarship (up to 5 a year), through the Chevening application, which is closed for 2027-28.",
+   "tag": "Needs 2 yrs work experience",
+   "recheck": [
+    {
+     "w": "2027-28 application window",
+     "x": "The 2026-27 window ran 14 May - 20 Jun 2026; the next one is expected around May-June 2027.",
+     "u": "https://mgos.jharkhand.gov.in/"
+    }
+   ],
+   "when": "Selected after the May-June window and an interview, before the course starts; applicants with an offer letter get priority.",
+   "paid": "Tuition is paid straight to the university; maintenance, contingency and allowances are paid by DBT to your AD Category II bank account."
+  },
+  {
+   "id": "in-obc-interest",
+   "region": "India (study anywhere)",
+   "name": "Dr. Ambedkar Interest Subsidy on Education Loans for Overseas Studies (OBC/EBC)",
+   "provider": "Ministry of Social Justice & Empowerment, Government of India",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "The government pays the interest on your education loan during the moratorium (course + 1 year, or 6 months after you get a job)",
+   "coverNote": "Pays loan interest only; doesn't pay fees directly",
+   "elig": [
+    "OBC (non-creamy layer) or EBC; family income within the limit (₹8 lakh a year for OBC).",
+    "Loan taken under the IBA education-loan scheme from a scheduled bank, for a Master's, MPhil or PhD abroad; subsidy on loans up to ₹20 lakh, once only.",
+    "Apply through the bank that gives the loan; 50% of awards are earmarked for girls."
+   ],
+   "links": [
+    {
+     "t": "PIB: scheme details",
+     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1654523"
+    },
+    {
+     "t": "Ministry scheme page",
+     "u": "https://socialjustice.gov.in/schemes/11"
+    }
+   ],
+   "tag": "Loan support",
+   "recheck": [
+    {
+     "w": "Current guidelines and bank list",
+     "x": "socialjustice.gov.in was down (503) on 8 Dec 2026; details here are from PIB.",
+     "u": "https://socialjustice.gov.in/schemes/11"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+  },
+  {
+   "id": "in-guruji-scc",
+   "region": "India (study anywhere)",
+   "name": "Guruji Student Credit Card (Jharkhand)",
+   "provider": "Government of Jharkhand (Higher & Technical Education Dept.)",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Education loan up to ₹15 lakh at 4% simple interest, no collateral",
+   "coverNote": "Low-interest loan; overseas use not confirmed",
+   "elig": [
+    "Passed Class 10 and 12 from Jharkhand; age up to 40.",
+    "The guidelines define eligible institutions by Indian NIRF/NAAC rankings, so it may only apply to study in India - confirm before relying on it."
+   ],
+   "links": [
+    {
+     "t": "Guruji SCC portal",
+     "u": "https://gscc.jharkhand.gov.in/"
+    },
+    {
+     "t": "Guidelines (PDF)",
+     "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
+    }
+   ],
+   "tag": "Loan",
+   "recheck": [
+    {
+     "w": "Is foreign study covered?",
+     "x": "The guidelines don't list foreign institutions; ask the portal helpdesk.",
+     "u": "https://gscc.jharkhand.gov.in/"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+  },
+  {
+   "id": "in-sbi-edvantage",
+   "region": "India (study anywhere)",
+   "name": "SBI Global Ed-Vantage Education Loan",
+   "provider": "State Bank of India",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Loan of ₹7.5 lakh to ₹3 crore; collateral-free up to ₹50 lakh for select premier institutions; EMI repayment up to 15 years",
+   "coverNote": "Bank loan; can be sanctioned before your I-20/visa",
+   "elig": [
+    "For regular master's courses abroad in the USA, UK, Canada, Australia, Singapore, Japan, Hong Kong, New Zealand and Europe.",
+    "Sanction/disbursement can happen before the I-20 or visa; interest qualifies for tax benefit under Section 80E.",
+    "Can be combined with the OBC interest subsidy above (it's a scheduled bank)."
+   ],
+   "links": [
+    {
+     "t": "SBI Global Ed-Vantage",
+     "u": "https://sbi.co.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+    }
+   ],
+   "tag": "Loan",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+  },
+  {
+   "id": "in-prodigy",
+   "region": "India (study anywhere)",
+   "name": "Prodigy Finance Loan",
+   "provider": "Prodigy Finance",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to $220,000 with no collateral and no co-signer; master's loans from 11.01%",
+   "coverNote": "Private loan; Fall 2027 waitlist open",
+   "elig": [
+    "International students at universities Prodigy supports - check your school and course on its site.",
+    "Join the waitlist for the Fall 2027 intake."
+   ],
+   "links": [
+    {
+     "t": "Prodigy Finance",
+     "u": "https://prodigyfinance.com/"
+    }
+   ],
+   "tag": "Loan",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+  },
+  {
+   "id": "in-mpower",
+   "region": "India (study anywhere)",
+   "name": "MPOWER Financing Loan & Scholarships",
+   "provider": "MPOWER Financing",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "USA",
+     "Canada"
+    ]
+   },
+   "apply": "separate",
+   "value": "Fixed-rate loans of $2,001-$100,000 with no co-signer or collateral; small scholarships for borrowers' schools",
+   "coverNote": "Private loan (US/Canada); at capacity for 2026",
+   "elig": [
+    "Admitted to or enrolled in a full-time degree at an MPOWER-eligible US or Canadian school.",
+    "MPOWER says it has reached its funding capacity for 2026 (loans and scholarships) - join the waitlist."
+   ],
+   "links": [
+    {
+     "t": "MPOWER loans",
+     "u": "https://www.mpowerfinancing.com/"
+    },
+    {
+     "t": "MPOWER scholarships",
+     "u": "https://www.mpowerfinancing.com/scholarships"
+    }
+   ],
+   "tag": "Loan",
+   "recheck": [
+    {
+     "w": "2027 loans and scholarships",
+     "x": "Currently paused (funding capacity reached for 2026).",
+     "u": "https://www.mpowerfinancing.com/scholarships"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+  },
+  {
+   "id": "in-rotary",
+   "region": "India (study anywhere)",
+   "name": "Rotary District Grant Scholarship",
+   "provider": "Rotary clubs / districts (The Rotary Foundation)",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "Set by your local Rotary district; can fund graduate study abroad in any subject",
+   "coverNote": "Amount varies by district",
+   "elig": [
+    "District grants can sponsor graduate students in any subject, locally or abroad; apply through your local Rotary club.",
+    "Rotary global grant scholarships are only for its areas of focus (peace, disease, water, maternal health, education, economic development, environment)."
+   ],
+   "links": [
+    {
+     "t": "Rotary scholarships",
+     "u": "https://www.rotary.org/en/our-programs/scholarships"
+    },
+    {
+     "t": "Find a local club",
+     "u": "https://my.rotary.org/en/search/club-finder"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Your district's dates and amount",
+     "x": "Each district sets its own; contact a Rotary club in your area (e.g. in Jharkhand).",
+     "u": "https://my.rotary.org/en/search/club-finder"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "Set by your Rotary district - usually decided months before the course starts.",
+   "paid": "Depends on the district - often paid to you or the university in instalments."
+  },
+  {
+   "id": "ox-optiver",
+   "name": "Optiver Foundation Scholarship (Oxford)",
+   "provider": "University of Oxford / Optiver Foundation",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ox-acs",
+     "ox-mfocs",
+     "ox-mmsc"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full course fees + a grant for living costs (up to 6 awards)",
+   "cover": [
+    {
+     "for": "Oxford: MSc ACS, MFoCS and MMSC",
+     "fee": "Full tuition",
+     "amount": "Full fees + living grant",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MFoCS / MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Women ordinarily resident in an eligible low/middle-income country (India is on the list).",
+    "Tick the box on the graduate application form; you're then asked to fill a socio-economic form. Not for deferred offers."
+   ],
+   "links": [
+    {
+     "t": "Optiver Foundation Scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/optiver-foundation-scholarships"
+    }
+   ],
+   "tag": "Women only",
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Offer holders who fill the extra form are assessed; told in spring 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "ox-weidenfeld",
+   "name": "Weidenfeld-Hoffmann Scholarship (Oxford)",
+   "provider": "Weidenfeld-Hoffmann Trust / University of Oxford",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ox-acs",
+     "ox-mmsc"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full course fees + living costs, plus a leadership programme and mentoring",
+   "cover": [
+    {
+     "for": "Oxford: MSc ACS and MMSC",
+     "fee": "Full tuition",
+     "amount": "Full fees + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Mainly for graduates from developing and emerging economies (India is eligible) who couldn't otherwise fund Oxford.",
+    "Select the programme on the graduate application form and upload the Weidenfeld-Hoffmann Scholarships Statement by the course deadline.",
+    "Must intend to return home and link your course to improving public life there; shortlisted candidates are interviewed."
+   ],
+   "links": [
+    {
+     "t": "Weidenfeld-Hoffmann at Oxford",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/weidenfeld-hoffmann-scholarships-and-leadership-programme"
+    },
+    {
+     "t": "Check eligibility (WH Trust)",
+     "u": "https://whtrust.org/scholarship-application/check-eligibility/"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Shortlisted candidates are interviewed; decisions in spring 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "ox-helmore",
+   "name": "Helmore Graduate Scholarship (Oxford)",
+   "provider": "University of Oxford",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "auto",
+   "value": "Usually given together with a Clarendon Scholarship (full fees + living grant)",
+   "cover": [
+    {
+     "for": "All Oxford courses on this site",
+     "fee": "Full tuition",
+     "amount": "With Clarendon: full fees + living grant",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MFoCS / MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Any full-time graduate course (not PGCert/PGDip); any nationality.",
+    "No separate application: apply for the course by its December/January deadline."
+   ],
+   "links": [
+    {
+     "t": "Oxford A-Z of scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "ox-reuben",
+   "name": "Oxford-Reuben Graduate Scholarship",
+   "provider": "University of Oxford / Reuben College",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "oxford"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full course fees + a grant for living costs",
+   "cover": [
+    {
+     "for": "All Oxford courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + living grant",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to ACS by",
+     "d": "2027-01-06"
+    },
+    {
+     "l": "Apply to MFoCS / MMSC by",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Shared between students from under-represented backgrounds and students in relevant interdisciplinary areas.",
+    "No separate application: apply for the course by its deadline; winners move to Reuben College. Selection by end of May 2027."
+   ],
+   "links": [
+    {
+     "t": "Oxford A-Z of scholarships",
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "jp-adb-jsp",
+   "region": "Japan",
+   "name": "ADB-Japan Scholarship Program (Institute of Science Tokyo)",
+   "provider": "Asian Development Bank (funded by the Government of Japan)",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "st-cs",
+     "st-mcs"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, monthly subsistence allowance (incl. housing), books, medical insurance and travel",
+   "cover": [
+    {
+     "for": "Science Tokyo: Computer Science; Mathematical and Computing Science",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living allowance",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Citizen of an ADB borrowing member country (India is eligible); no dual citizenship of a developed country.",
+    "At least 2 years' full-time work experience after your degree; 35 or under; admitted to the approved master's course.",
+    "Not living or working outside India when applying; must return and work in India for at least 2 years after the course.",
+    "Apply through Science Tokyo (September intake; ADB lists the deadline as early April)."
+   ],
+   "links": [
+    {
+     "t": "ADB-JSP overview & eligibility",
+     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
+    },
+    {
+     "t": "Approved institutions & courses",
+     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+    }
+   ],
+   "tag": "Needs 2 yrs work experience",
+   "recheck": [
+    {
+     "w": "Science Tokyo ADB-JSP deadline for 2027",
+     "x": "ADB lists 'early April' only; check with Science Tokyo.",
+     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+    }
+   ],
+   "deadlines": [],
+   "when": "Shortlisted by Science Tokyo, then final selection by ADB before the September intake.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "de-boell",
+   "region": "Germany",
+   "name": "Heinrich Böll Foundation Scholarship",
+   "provider": "Heinrich Böll Stiftung (funded by the German government)",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "tum",
+     "lmu",
+     "heidelberg",
+     "fuberlin"
+    ]
+   },
+   "apply": "separate",
+   "value": "€992 a month plus individual allowances (possibly health insurance); tuition only in certain cases",
+   "coverNote": "Monthly stipend; doesn't normally pay tuition",
+   "deadlines": [
+    {
+     "l": "Portal opens",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Apply by (Winter 2027 start)",
+     "d": "2027-03-01"
+    },
+    {
+     "l": "Autumn round closes",
+     "d": "2027-09-01"
+    }
+   ],
+   "elig": [
+    "International graduates with a first degree from abroad can apply before starting a master's in Germany; priority for DAC countries (India is one).",
+    "Needs German at B2/DSH 1, a very good academic record, and social and political engagement.",
+    "Three stages: written application, interview with a liaison lecturer, then a committee interview. Results May-July; payments from October at the latest."
+   ],
+   "links": [
+    {
+     "t": "Scholarships for graduates",
+     "u": "https://www.boell.de/en/scholarships"
+    },
+    {
+     "t": "Info sheet for students (PDF)",
+     "u": "https://www.boell.de/sites/default/files/2026-03/a1-1b-info_checklist_application_stud_june_2025.pdf"
+    }
+   ],
+   "tag": "Needs German B2",
+   "cover": [],
+   "recheck": [],
+   "when": "Results May-July for the 1 March round.",
+   "paid": "Paid monthly into your account during your studies."
   }
  ],
  "checked": {
@@ -7930,11 +8624,167 @@
     "u": "https://www.i.u-tokyo.ac.jp/edu/inter_ex/oir/scholarship_e.shtml"
    }
   ],
+  "oxford": [
+   {
+    "t": "Oxford A-Z of scholarships checked (8 Dec 2026): Academic Futures is for UK residents only; Radcliffe, Ashton and most college-matched awards are for other subjects or DPhils.",
+    "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+   }
+  ],
+  "cambridge": [
+   {
+    "t": "Cambridge Trust finder (India, master's) checked: apart from the awards listed here, the others are for the LLM, theology/religion, or Inlaks (which excludes Computer Science).",
+    "u": "https://www.cambridgetrust.org/find-a-scholarship/?jump-to=scholarship-listing&country=india&degree%5B%5D=masters#scholarship-listing"
+   }
+  ],
   "mcgill": [
    {
     "t": "McGill non-thesis MSc / MEng: no programme funding; most funding goes to thesis students.",
     "u": "https://www.cs.mcgill.ca/academic/graduate/faq/"
    }
   ]
- }
+ },
+ "notForYou": [
+  {
+   "n": "Inlaks Shivdasani Scholarship",
+   "x": "Computer Science is an excluded subject (Engineering only at Imperial).",
+   "u": "https://www.inlaksfoundation.org/scholarships/"
+  },
+  {
+   "n": "Fulbright-Nehru (USIEF)",
+   "x": "USIEF's current fellowships for Indian citizens are doctoral, postdoctoral and professional - no master's fellowship.",
+   "u": "https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/"
+  },
+  {
+   "n": "Joint Japan/World Bank Graduate Scholarship",
+   "x": "Only for 44 participating development-related master's programmes (economics, policy, etc.), not CS/Data Science.",
+   "u": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp"
+  },
+  {
+   "n": "IsDB Scholarships",
+   "x": "The master's programme is for least-developed member countries; India is a non-member (its route there is undergraduate only).",
+   "u": "https://www.isdb.org/scholarships"
+  },
+  {
+   "n": "Oxford Academic Futures",
+   "x": "Only for applicants ordinarily resident in the UK.",
+   "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/academic-futures"
+  },
+  {
+   "n": "National Overseas Scholarship (GoI)",
+   "x": "For SC and related categories (and ST via the Tribal ministry), not OBC.",
+   "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
+  },
+  {
+   "n": "Prathiba M Singh Cambridge Scholarship",
+   "x": "India-only, but for the Cambridge LLM (law).",
+   "u": "https://www.cambridgetrust.org/scholarship/prathiba-m-singh-cambridge-scholarship/"
+  }
+ ],
+ "work": [
+  {
+   "r": "United Kingdom",
+   "x": "Up to 20 hours a week in term time (degree level); full-time outside term.",
+   "u": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student"
+  },
+  {
+   "r": "Switzerland",
+   "x": "Up to 15 hours a week during semesters, from 6 months after the course starts (ETH: no wait for jobs in your own department); full-time in holidays. Employer needs a permit.",
+   "u": "https://ethz.ch/en/studies/international/after-arrival/employment/non-eu.html"
+  },
+  {
+   "r": "Germany",
+   "x": "Up to 140 full days or 280 half days a year without approval.",
+   "u": "https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/work"
+  },
+  {
+   "r": "France",
+   "x": "Up to 964 hours a year (60% of full-time); no separate work permit.",
+   "u": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en"
+  },
+  {
+   "r": "Netherlands",
+   "x": "Up to 16 hours a week, or full-time in June-August only; the employer needs a work permit (TWV). Self-employment allowed.",
+   "u": "https://ind.nl/en/forms/3087.pdf"
+  },
+  {
+   "r": "Belgium",
+   "x": "Up to 20 hours a week during the academic year; no limit in school holidays.",
+   "u": "https://www.kuleuven.be/english/stuvo/working-volunteering-career/info-for-employers/recruiting-international-students"
+  },
+  {
+   "r": "Sweden",
+   "x": "New rules from 11 June 2026: up to 15 hours a week in semesters, unlimited in June-August; study-related work at your university is unlimited.",
+   "u": "https://www.migrationsverket.se/nyheter/news-archive/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html"
+  },
+  {
+   "r": "Denmark",
+   "x": "Up to 90 hours a month Sep-May and full-time in June-August (permits from 1 July 2024).",
+   "u": "https://studyindenmark.dk/live-in-denmark/student-jobs"
+  },
+  {
+   "r": "Ireland",
+   "x": "Up to 20 hours a week in term and 40 in holidays (June-September and 15 Dec-15 Jan).",
+   "u": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/"
+  },
+  {
+   "r": "Italy",
+   "x": "Up to 20 hours a week, max 1,040 hours a year.",
+   "u": "https://www.esteri.it/en/ministero/sportello_info/domandefrequenti/studiare-in-italia/"
+  },
+  {
+   "r": "USA",
+   "x": "On-campus jobs up to 20 hours a week while school is in session, full-time in breaks; off-campus only via CPT/OPT.",
+   "u": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2#p-214.2(f)(9)(i)"
+  },
+  {
+   "r": "Canada",
+   "x": "On campus: no hour limit. Off campus: up to 24 hours a week in term, full-time in scheduled breaks.",
+   "u": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html"
+  },
+  {
+   "r": "Australia",
+   "x": "Up to 48 hours a fortnight while your course is in session.",
+   "u": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500"
+  },
+  {
+   "r": "New Zealand",
+   "x": "Up to 25 hours a week while studying and full-time in holidays (per your visa conditions).",
+   "u": "https://www.immigration.govt.nz/visas/fee-paying-student-visa/"
+  },
+  {
+   "r": "China",
+   "x": "Off-campus work needs university consent and a residence-permit annotation; Peking/Zhejiang cap it at 8 hours a week in term (16 in vacations). On-campus assistant posts need no extra permit at PKU.",
+   "u": "https://isd.pku.edu.cn/en/detail.php?id=304"
+  },
+  {
+   "r": "Hong Kong",
+   "x": "Full-time non-local postgraduates: no limit on hours or location (temporary exemption since Nov 2023, under review).",
+   "u": "https://www.info.gov.hk/gia/general/202607/15/P2026071500327.htm"
+  },
+  {
+   "r": "Singapore",
+   "x": "Up to 16 hours a week during term (work pass exemption for listed universities).",
+   "u": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students"
+  },
+  {
+   "r": "Japan",
+   "x": "Up to 28 hours a week with permission from immigration; up to 8 hours a day in long holidays.",
+   "u": "https://www.studyinjapan.go.jp/en/work-in-japan/part-time-jobs/"
+  },
+  {
+   "r": "South Korea",
+   "x": "Master's: 15 hours a week on weekdays, or 30 with Korean proficiency (e.g. TOPIK 4); permission from immigration needed.",
+   "u": "https://studyinkorea.go.kr/ko/life/residenceAndStayInfo.do?tab=part-time-job"
+  },
+  {
+   "r": "Taiwan",
+   "x": "Up to 20 hours a week in term with a Ministry of Labor work permit; relaxed in summer/winter breaks.",
+   "u": "https://www.wda.gov.tw/en/News_Content.aspx?n=179&sms=10373&s=13639"
+  },
+  {
+   "r": "Malaysia",
+   "x": "Up to 20 hours a week, only in semester breaks longer than 7 days, with immigration approval.",
+   "u": "https://educationmalaysia.gov.my/get-in-touch/faq"
+  }
+ ]
 }
