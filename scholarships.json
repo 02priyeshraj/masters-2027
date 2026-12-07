@@ -5047,34 +5047,33 @@
     ]
    },
    "apply": "separate",
-   "value": "Government of India scholarship for master's/PhD abroad for SC (and related) and ST students",
-   "coverNote": "Not verified: the ministry site was down on 7 Dec 2026",
-   "deadlines": [],
+   "value": "Government of India scholarship for a master's or PhD abroad",
+   "coverNote": "Not for OBC - listed for completeness",
+   "deadlines": [
+    {
+     "l": "2026-27 round 2 closed",
+     "d": "2026-12-02"
+    }
+   ],
    "elig": [
-    "Only for candidates from the eligible categories, with a family-income limit; details must be checked on the ministry portals.",
+    "For low-income students who are Scheduled Castes, Denotified/Nomadic/Semi-Nomadic Tribes, Landless Agricultural Labourers or Traditional Artisans (ST students have a separate Tribal Affairs scheme).",
     "Not open to OBC candidates - see the OBC interest subsidy and the Jharkhand MGOS scholarship instead."
    ],
    "links": [
     {
-     "t": "NOS (SC etc.) FAQs (PDF)",
-     "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
+     "t": "NOS on the ministry portal",
+     "u": "https://www.dosje.gov.in/organisation/national-overseas-scholarship/"
     },
     {
-     "t": "Ministry of Tribal Affairs scholarships",
-     "u": "https://tribal.nic.in/Scholarship.aspx"
+     "t": "NOS guidelines 2026-27 (PDF)",
+     "u": "https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2026/10/NOS-Scheme-guidelines-2026-27-Eng.pdf"
     }
    ],
    "tag": "SC/ST categories only",
-   "recheck": [
-    {
-     "w": "2027-28 guidelines, income limit and dates",
-     "x": "socialjustice.gov.in returned 'Service Unavailable' on 7 Dec 2026; the ST page still shows 2021-22.",
-     "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
-    }
-   ],
    "cover": [],
+   "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Check the ministry guidelines (site was down when checked)."
+   "paid": "See the NOS guidelines (this scheme isn't open to OBC)."
   },
   {
    "id": "cn-cgs",
@@ -7901,6 +7900,10 @@
      "u": "https://mgos.jharkhand.gov.in/images/MGOS_sankalp_2026.pdf"
     },
     {
+     "t": "2026-27 selection order (PDF)",
+     "u": "https://mgos.jharkhand.gov.in/result/MGO_Scholarship_2026_27_Order_No_1623_Dt_11_09_2026.pdf"
+    },
+    {
      "t": "Eligible subjects (PDF)",
      "u": "https://mgos.jharkhand.gov.in/subjects.pdf"
     },
@@ -7918,14 +7921,14 @@
      "u": "https://mgos.jharkhand.gov.in/"
     }
    ],
-   "when": "Selected after the May-June window and an interview, before the course starts; applicants with an offer letter get priority.",
+   "when": "Late: in 2026 the window closed 20 Jun, interviews were 11-17 Aug and the final list came on 11 Sep - so apply to courses and hold your offer first.",
    "paid": "Tuition is paid straight to the university; maintenance, contingency and allowances are paid by DBT to your AD Category II bank account."
   },
   {
    "id": "in-obc-interest",
    "region": "India (study anywhere)",
    "name": "Dr. Ambedkar Interest Subsidy on Education Loans for Overseas Studies (OBC/EBC)",
-   "provider": "Ministry of Social Justice & Empowerment, Government of India",
+   "provider": "Ministry of Social Justice & Empowerment, Government of India (nodal bank: Canara Bank)",
    "kind": "gov",
    "scope": {
     "countries": [
@@ -7955,98 +7958,34 @@
     ]
    },
    "apply": "separate",
-   "value": "The government pays the interest on your education loan during the moratorium (course + 1 year, or 6 months after you get a job)",
+   "value": "The government pays the interest on your education loan during the moratorium (course period + 1 year, or 6 months after you get a job, whichever is earlier)",
    "coverNote": "Pays loan interest only; doesn't pay fees directly",
    "elig": [
-    "OBC (non-creamy layer) or EBC; family income within the limit (₹8 lakh a year for OBC).",
-    "Loan taken under the IBA education-loan scheme from a scheduled bank, for a Master's, MPhil or PhD abroad; subsidy on loans up to ₹20 lakh, once only.",
-    "Apply through the bank that gives the loan; 50% of awards are earmarked for girls."
+    "OBC below the creamy layer: family income up to ₹8 lakh a year (your own income if you're employed); EBC also ₹8 lakh.",
+    "Admission to a Master's, MPhil or PhD abroad and a loan from a scheduled bank under the IBA education-loan scheme; subsidy counted on loans up to ₹20 lakh, available once only.",
+    "Subjects include Engineering and IT/Computer Engineering/Software, and Automation & Robotics including AI.",
+    "Claimed through your bank; funds are limited and given first-come first-served, with at least 50% earmarked for girls."
    ],
    "links": [
     {
-     "t": "PIB: scheme details",
-     "u": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1654523"
+     "t": "Scheme guidelines (PDF)",
+     "u": "https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2025/11/Guidelines-ISEL-Scheme-wef-01-Oct-2017.pdf"
     },
     {
-     "t": "Ministry scheme page",
-     "u": "https://socialjustice.gov.in/schemes/11"
+     "t": "Revised income limit ₹8 lakh (PDF)",
+     "u": "https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2025/11/RICfor-ISSC.pdf"
+    },
+    {
+     "t": "Ministry page",
+     "u": "https://www.dosje.gov.in/scheme-documents/guidelines-of-scheme-of-interest-subsidy-on-educational-loan-for-overseas-studies-for-obcs-and-ebcs-revised-w-e-f-01-10-2017/"
     }
    ],
    "tag": "Loan support",
-   "recheck": [
-    {
-     "w": "Current guidelines and bank list",
-     "x": "socialjustice.gov.in was down (503) on 8 Dec 2026; details here are from PIB.",
-     "u": "https://socialjustice.gov.in/schemes/11"
-    }
-   ],
    "cover": [],
    "deadlines": [],
-   "when": "Selected before the course starts (interviews and offers come before you travel).",
-   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
-  },
-  {
-   "id": "in-guruji-scc",
-   "region": "India (study anywhere)",
-   "name": "Guruji Student Credit Card (Jharkhand)",
-   "provider": "Government of Jharkhand (Higher & Technical Education Dept.)",
-   "kind": "gov",
-   "scope": {
-    "countries": [
-     "Argentina",
-     "Australia",
-     "Belgium",
-     "Canada",
-     "China",
-     "Denmark",
-     "France",
-     "Germany",
-     "Hong Kong",
-     "Ireland",
-     "Italy",
-     "Japan",
-     "Malaysia",
-     "Netherlands",
-     "New Zealand",
-     "Saudi Arabia",
-     "Singapore",
-     "South Korea",
-     "Sweden",
-     "Switzerland",
-     "Taiwan",
-     "UK",
-     "USA"
-    ]
-   },
-   "apply": "separate",
-   "value": "Education loan up to ₹15 lakh at 4% simple interest, no collateral",
-   "coverNote": "Low-interest loan; overseas use not confirmed",
-   "elig": [
-    "Passed Class 10 and 12 from Jharkhand; age up to 40.",
-    "The guidelines define eligible institutions by Indian NIRF/NAAC rankings, so it may only apply to study in India - confirm before relying on it."
-   ],
-   "links": [
-    {
-     "t": "Guruji SCC portal",
-     "u": "https://gscc.jharkhand.gov.in/"
-    },
-    {
-     "t": "Guidelines (PDF)",
-     "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
-    }
-   ],
-   "tag": "Loan",
-   "recheck": [
-    {
-     "w": "Is foreign study covered?",
-     "x": "The guidelines don't list foreign institutions; ask the portal helpdesk.",
-     "u": "https://gscc.jharkhand.gov.in/"
-    }
-   ],
-   "cover": [],
-   "deadlines": [],
-   "when": "Selected before the course starts (interviews and offers come before you travel).",
-   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
+   "recheck": [],
+   "when": "Claimed through your bank once the loan is sanctioned; funds are first-come first-served each year.",
+   "paid": "Never paid to you: the government pays the loan interest to the bank for the moratorium period; you repay the principal (and later interest)."
   },
   {
    "id": "in-sbi-edvantage",
@@ -8461,7 +8400,7 @@
     ]
    },
    "apply": "separate",
-   "value": "Full tuition, monthly subsistence allowance (incl. housing), books, medical insurance and travel",
+   "value": "Application, enrolment and tuition fees, ¥147,000 a month, ¥100,000 book and ¥116,250 thesis allowances a year, medical insurance and return airfare (1 year, extendable to 2)",
    "cover": [
     {
      "for": "Science Tokyo: Computer Science; Mathematical and Computing Science",
@@ -8474,9 +8413,13 @@
     "Citizen of an ADB borrowing member country (India is eligible); no dual citizenship of a developed country.",
     "At least 2 years' full-time work experience after your degree; 35 or under; admitted to the approved master's course.",
     "Not living or working outside India when applying; must return and work in India for at least 2 years after the course.",
-    "Apply through Science Tokyo (September intake; ADB lists the deadline as early April)."
+    "Apply to Science Tokyo's International Graduate Program (C) for September entry; first get an academic supervisor's consent by email. Preference for family income under USD 50,000."
    ],
    "links": [
+    {
+     "t": "Science Tokyo: ADB-JSP",
+     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
+    },
     {
      "t": "ADB-JSP overview & eligibility",
      "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
@@ -8489,9 +8432,9 @@
    "tag": "Needs 2 yrs work experience",
    "recheck": [
     {
-     "w": "Science Tokyo ADB-JSP deadline for 2027",
-     "x": "ADB lists 'early April' only; check with Science Tokyo.",
-     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
+     "w": "Exact 2027 application dates",
+     "x": "Science Tokyo gives the window as mid-January to mid-April; the 2027 call (expected January 2027) isn't out yet.",
+     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
     }
    ],
    "deadlines": [],
@@ -8671,8 +8614,13 @@
   },
   {
    "n": "National Overseas Scholarship (GoI)",
-   "x": "For SC and related categories (and ST via the Tribal ministry), not OBC.",
-   "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
+   "x": "For SC, denotified tribes, landless agricultural labourers and traditional artisans (ST via the Tribal ministry), not OBC.",
+   "u": "https://www.dosje.gov.in/organisation/national-overseas-scholarship/"
+  },
+  {
+   "n": "Guruji Student Credit Card (Jharkhand)",
+   "x": "Only for study in India: the guidelines cover institutions 'within the country' ranked by NIRF/NAAC.",
+   "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
   },
   {
    "n": "Prathiba M Singh Cambridge Scholarship",
