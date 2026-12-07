@@ -18,6 +18,7 @@
   "Japan",
   "South Korea",
   "Taiwan",
+  "Malaysia",
   "Saudi Arabia",
   "India (study anywhere)"
  ],
@@ -5976,6 +5977,138 @@
      "u": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
     }
    ],
+   "recheck": []
+  },
+  {
+   "id": "asst-kyoto",
+   "region": "Japan",
+   "name": "Kyoto University TA / RA posts",
+   "provider": "Kyoto University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "kyoto"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid teaching and research assistant work at the university",
+   "coverNote": "Hourly pay; no tuition benefit",
+   "deadlines": [],
+   "elig": [
+    "TA, RA and tutor work assisting education or research at Kyoto University needs no separate part-time work permit.",
+    "Student-visa holders may work up to 28 hours a week (40 in long holidays); no work outside enrolment."
+   ],
+   "links": [
+    {
+     "t": "Part-time work permit (TA/RA rule)",
+     "u": "https://kuiso.oc.kyoto-u.ac.jp/en/visa/work_permit/"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-ntutw",
+   "region": "Taiwan",
+   "name": "NTU Taiwan Teaching Assistant Scholarship",
+   "provider": "National Taiwan University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "ntu-tw"
+    ]
+   },
+   "apply": "separate",
+   "value": "Master's TAs: NT$4,500-6,000 a month (double for two courses), up to 40 hours a month",
+   "coverNote": "Monthly pay; no tuition benefit",
+   "deadlines": [],
+   "elig": [
+    "TAs are in principle master's or doctoral students; ask your advisor, instructors or department about openings. Rates are from the regulations (last amended 2013).",
+    "Attend NTU's TA orientation workshop (English-medium TAs also need the instructor's recommendation and the NTU TA certificate); a valid work permit is needed for part-time jobs."
+   ],
+   "links": [
+    {
+     "t": "NTU TA scholarship regulations (PDF)",
+     "u": "https://www.dlc.ntu.edu.tw/wp-content/uploads/Regulations-Governing-Scholarship-for-Teaching-Assistantship.pdf"
+    },
+    {
+     "t": "International graduate student guide (PDF)",
+     "u": "https://www.aca.ntu.edu.tw/WebUPD/acaEN/GAADNews/114%E6%96%B0%E7%94%9F%E6%8C%87%E5%8D%972025-2026InternationalGraduateStudentGuide.pdf"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-tsinghua",
+   "region": "China",
+   "name": "Tsinghua Teaching / Research / Management Assistantships",
+   "provider": "Tsinghua University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "tsinghua"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid assistantships for current graduate students; Shenzhen (SIGS) master's students also get RMB 600 a month living allowance",
+   "coverNote": "Pay/allowance; no tuition benefit",
+   "deadlines": [],
+   "elig": [
+    "Applications usually open at the start of each semester; competitive.",
+    "SIGS's 2027 admissions notice lists an institute-level living allowance of RMB 600 a month for master's students."
+   ],
+   "links": [
+    {
+     "t": "Tsinghua financial aid (assistantships)",
+     "u": "https://www.tsinghua.edu.cn/enven/EAA/Financial_Aids.htm"
+    },
+    {
+     "t": "Tsinghua SIGS 2027 admissions (living allowance)",
+     "u": "https://www.sigs.tsinghua.edu.cn/en/2026/0917/c7519a293346/page.htm"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "asst-um-gra",
+   "region": "Malaysia",
+   "name": "Universiti Malaya Graduate Research Assistant (UMSS)",
+   "provider": "Universiti Malaya",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "malaya"
+    ]
+   },
+   "apply": "separate",
+   "value": "GRA stipend of at least RM1,000 a month for a GRA post of 4+ months; a tuition fee waiver may also apply",
+   "coverNote": "Stipend (RM1,000+/month); fee waiver unclear for coursework",
+   "deadlines": [],
+   "elig": [
+    "Open to Malaysian and non-Malaysian master's students in coursework, mixed-mode or research programmes (2023 guideline).",
+    "International GRAs must keep a valid visa/pass; UM's financial-aid FAQ says the fee waiver is for research-mode master's only, so check with UM."
+   ],
+   "links": [
+    {
+     "t": "UM Scholarship Scheme (UMSS)",
+     "u": "https://umresearch.um.edu.my/join-us/universiti-malaya-scholarshipscheme-umss/"
+    },
+    {
+     "t": "UMSS guideline (PDF)",
+     "u": "https://umresearch.um.edu.my/wp-content/uploads/2023/07/Guideline-for-UM-Scholarship-Scheme-UMSS@030423.pdf"
+    },
+    {
+     "t": "UM financial aid FAQ",
+     "u": "https://aasd.um.edu.my/faq-financial-aid"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
    "recheck": []
   }
  ]
