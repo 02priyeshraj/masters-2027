@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "regions": [
   "United Kingdom",
   "Switzerland",
@@ -12,6 +12,13 @@
   "Ireland",
   "Italy",
   "USA",
+  "China",
+  "Hong Kong",
+  "Singapore",
+  "Japan",
+  "South Korea",
+  "Taiwan",
+  "Saudi Arabia",
   "India (study anywhere)"
  ],
  "scholarships": [
@@ -3170,7 +3177,7 @@
      "for": "Cornell: MEng Computer Science (Ithaca); MEng Computer Science (Cornell Tech, NYC)",
      "college": "cornell",
      "fee": "$73,946 a year",
-     "amount": "$ 30,000",
+     "amount": "$30,000",
      "pct": 41
     }
    ],
@@ -3466,7 +3473,7 @@
      "for": "BU: MS Data Science (Faculty of Computing & Data Sciences)",
      "college": "bu",
      "fee": "$74,072 (whole programme)",
-     "amount": "$ 10,000",
+     "amount": "$10,000",
      "pct": 14
     }
    ],
@@ -3977,7 +3984,7 @@
      "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering",
      "college": "columbia",
      "fee": "about $84,660 (30-credit MS)",
-     "amount": "$ 50,000",
+     "amount": "$50,000",
      "pct": 59
     }
    ],
@@ -4861,6 +4868,1115 @@
     }
    ],
    "cover": []
+  },
+  {
+   "id": "cn-cgs",
+   "region": "China",
+   "name": "Chinese Government Scholarship (Chinese University Program, Type B)",
+   "provider": "China Scholarship Council (Ministry of Education)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "pku",
+     "tsinghua",
+     "fudan",
+     "sjtu",
+     "zju",
+     "nanjing"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition, free dorm (or housing subsidy), CNY 3,000 a month and medical insurance (CNY 800 a year)",
+   "cover": [
+    {
+     "for": "All Chinese courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Fudan (Round 1, the only CGS round)",
+     "d": "2026-12-10"
+    },
+    {
+     "l": "Tsinghua (Round 1)",
+     "d": "2026-12-15"
+    },
+    {
+     "l": "SJTU (first round)",
+     "d": "2026-12-15"
+    },
+    {
+     "l": "Zhejiang University",
+     "d": "2026-12-31"
+    },
+    {
+     "l": "Nanjing University",
+     "d": "2027-01-20"
+    },
+    {
+     "l": "SJTU (final)",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "Non-Chinese citizen with a bachelor's degree, under 35, applying for a master's; English-taught programmes don't need HSK.",
+    "Apply through the university: choose the CSC/CGS option in its application system; the university nominates you to CSC.",
+    "Type A (Bilateral) goes through your home country's dispatching agency instead."
+   ],
+   "links": [
+    {
+     "t": "CSC: introduction to Chinese Government Scholarships",
+     "u": "https://campuschina.org/content/details3_74776.html"
+    },
+    {
+     "t": "Nanjing University CGS Type B 2027",
+     "u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Scholarships/ChineseGovernmentScholarship/20230414/i242759.html"
+    },
+    {
+     "t": "Zhejiang University application guide (scholarship deadlines)",
+     "u": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    },
+    {
+     "t": "PKU 2027 application information",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ],
+   "note": "Deadlines are each university's own CGS dates on this site's course pages. Some cover only part of the tuition (partial awards).",
+   "recheck": [
+    {
+     "w": "PKU scholarship dates for 2027",
+     "x": "PKU lists the scholarships but not 2027 dates (2026: PKU form 9 Mar, CSC 17 Mar).",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ]
+  },
+  {
+   "id": "cn-beijing-pku",
+   "region": "China",
+   "name": "Beijing Government Scholarship (Peking University)",
+   "provider": "Beijing Municipal Government via PKU",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "pku"
+    ]
+   },
+   "apply": "separate",
+   "value": "Type A: tuition, dorm, insurance and living costs; Type B: no living costs; Type C: tuition and insurance",
+   "cover": [
+    {
+     "for": "PKU: Master's in Computer Science",
+     "fee": "Full tuition",
+     "amount": "Tuition waiver (+ more by type)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "New international students at PKU can apply alongside the PKU and Chinese Government scholarships."
+   ],
+   "links": [
+    {
+     "t": "PKU 2027 application information",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "PKU hasn't posted the 2027 scholarship dates.",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ]
+  },
+  {
+   "id": "cn-pku-schol",
+   "region": "China",
+   "name": "Peking University Scholarship for New International Students",
+   "provider": "Peking University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "pku"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full or partial tuition waiver, monthly living costs and medical insurance",
+   "coverNote": "Full or partial tuition + living costs",
+   "deadlines": [],
+   "elig": [
+    "New international master's/PhD students; applied for together with PKU's scholarship process."
+   ],
+   "links": [
+    {
+     "t": "PKU 2027 application information",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "PKU hasn't posted the 2027 scholarship dates.",
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "cn-thu-aflsp",
+   "region": "China",
+   "name": "Asian Future Leaders Scholarship (Tsinghua)",
+   "provider": "Tsinghua University & Bai Xian Asia Institute",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "tsinghua"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition plus a living allowance (housing, books etc.) for 1-2 years",
+   "cover": [
+    {
+     "for": "All Tsinghua courses on this site",
+     "fee": "Full tuition",
+     "amount": "Tuition + living allowance",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship materials to your department by (Beijing time)",
+     "d": "2027-03-01"
+    }
+   ],
+   "elig": [
+    "Non-Chinese citizens from Asia applying for a full-time Tsinghua master's.",
+    "Apply for the programme first (Nov 2026 - Feb 2027), then email the scholarship form to the target department."
+   ],
+   "links": [
+    {
+     "t": "2027 Asian Future Leaders Scholarship Program",
+     "u": "https://yz.tsinghua.edu.cn/en/info/1027/1477.htm"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "cn-shanghai",
+   "region": "China",
+   "name": "Shanghai Government Scholarship",
+   "provider": "Shanghai Municipal Government via Fudan / SJTU",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "fudan",
+     "sjtu"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full or partial scholarship (terms set by each university)",
+   "coverNote": "Full or partial; see each university's terms",
+   "deadlines": [
+    {
+     "l": "Fudan (Round 1 only)",
+     "d": "2026-12-10"
+    },
+    {
+     "l": "SJTU (with the SJTU Scholarship)",
+     "d": "2027-03-31"
+    }
+   ],
+   "elig": [
+    "SJTU: no separate application; choose 'Apply for scholarships through SJTU' in the programme application.",
+    "Fudan: only Round 1 applicants are considered for the Chinese Government and Shanghai Government scholarships."
+   ],
+   "links": [
+    {
+     "t": "SJTU: Shanghai Government Scholarship",
+     "u": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61"
+    },
+    {
+     "t": "SJTU 2027 English-taught master's catalogue (PDF)",
+     "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "cn-zhejiang",
+   "region": "China",
+   "name": "Zhejiang Government Scholarship",
+   "provider": "Zhejiang Provincial Government via Zhejiang University",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "zju"
+    ]
+   },
+   "apply": "separate",
+   "value": "Provincial scholarship for new international students",
+   "coverNote": "Amount in the scholarship instructions",
+   "deadlines": [
+    {
+     "l": "Apply by",
+     "d": "2027-02-28"
+    }
+   ],
+   "elig": [
+    "Apply following Zhejiang University's scholarship instructions by the deadline."
+   ],
+   "links": [
+    {
+     "t": "Zhejiang University application guide (scholarship table)",
+     "u": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "hk-hkust-aflsp",
+   "region": "Hong Kong",
+   "name": "Asian Future Leaders Scholarship (HKUST)",
+   "provider": "HKUST & Bai Xian Asia Institute",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "hkust"
+    ]
+   },
+   "apply": "optin",
+   "value": "Tuition waiver of ~HK$97,190 a year plus a stipend of ~HK$97,190 a year (MSc/MEng); about 10 scholars a year",
+   "cover": [
+    {
+     "for": "HKUST: MSc Artificial Intelligence",
+     "college": "hkust",
+     "fee": "HK$400,000",
+     "amount": "~HK$194,380",
+     "pct": 49
+    },
+    {
+     "for": "HKUST: MSc Big Data Technology",
+     "college": "hkust",
+     "fee": "HK$350,000",
+     "amount": "~HK$194,380",
+     "pct": 56
+    },
+    {
+     "for": "HKUST: MSc Information Technology",
+     "college": "hkust",
+     "fee": "HK$320,000",
+     "amount": "~HK$194,380",
+     "pct": 61
+    },
+    {
+     "for": "HKUST: MEng AI and Entrepreneurship",
+     "college": "hkust",
+     "fee": "HK$540,000",
+     "amount": "~HK$388,760",
+     "pct": 72
+    },
+    {
+     "for": "HKUST: MSc Data-Driven Modeling",
+     "college": "hkust",
+     "fee": "HK$286,000",
+     "amount": "~HK$194,380",
+     "pct": 68
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "AFLSP form uploaded by",
+     "d": "2027-01-24"
+    }
+   ],
+   "elig": [
+    "Non-local student from Asia (past scholars include Indians) admitted to a full-time master's in a participating programme.",
+    "Tick AFLSP in the online application and upload the form; results by late April 2027."
+   ],
+   "links": [
+    {
+     "t": "Asian Future Leaders Scholarship Program",
+     "u": "https://fytgs.hkust.edu.hk/asian-future-leaders-scholarship-program"
+    }
+   ],
+   "note": "Check that your programme is on HKUST's list of participating programmes.",
+   "recheck": []
+  },
+  {
+   "id": "hk-hkust-seng-intl",
+   "region": "Hong Kong",
+   "name": "HKUST Engineering MSc International Scholarship",
+   "provider": "HKUST School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hkust-ai",
+     "hkust-bdt",
+     "hkust-it",
+     "hkust-aie"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to HK$100,000",
+   "cover": [
+    {
+     "for": "HKUST: MSc Artificial Intelligence",
+     "college": "hkust",
+     "fee": "HK$400,000",
+     "amount": "up to HK$100,000",
+     "pct": 25
+    },
+    {
+     "for": "HKUST: MSc Big Data Technology",
+     "college": "hkust",
+     "fee": "HK$350,000",
+     "amount": "up to HK$100,000",
+     "pct": 29
+    },
+    {
+     "for": "HKUST: MSc Information Technology",
+     "college": "hkust",
+     "fee": "HK$320,000",
+     "amount": "up to HK$100,000",
+     "pct": 31
+    },
+    {
+     "for": "HKUST: MEng AI and Entrepreneurship",
+     "college": "hkust",
+     "fee": "HK$540,000",
+     "amount": "up to HK$100,000",
+     "pct": 19
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by (Fall 2027)",
+     "d": "2027-06-01"
+    }
+   ],
+   "elig": [
+    "New full-time non-Chinese international applicants; B+ average (CGA 3.15) or upper second-class, or strong diversity/work/other achievements."
+   ],
+   "links": [
+    {
+     "t": "SENG taught postgraduate scholarships",
+     "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/scholarships-and-financial-aids"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "hk-hkust-seng-entrance",
+   "region": "Hong Kong",
+   "name": "HKUST Engineering Entrance Scholarship",
+   "provider": "HKUST School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hkust-ai",
+     "hkust-bdt",
+     "hkust-it",
+     "hkust-aie"
+    ]
+   },
+   "apply": "separate",
+   "value": "Entrance scholarship for outstanding applicants",
+   "coverNote": "Amount not published",
+   "deadlines": [
+    {
+     "l": "Apply by (Fall 2027)",
+     "d": "2027-06-01"
+    }
+   ],
+   "elig": [
+    "B+ average (CGA 3.15) or upper second-class, or strong professional/work/extracurricular record."
+   ],
+   "links": [
+    {
+     "t": "SENG taught postgraduate scholarships",
+     "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/scholarships-and-financial-aids"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "hk-hku-deltax",
+   "region": "Hong Kong",
+   "name": "HKU Delta X Tech Immersion Fellowship",
+   "provider": "HKU School of Computing and Data Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hku-msccs-ai",
+     "hku-msccs",
+     "hku-ecom",
+     "hku-mdasc"
+    ]
+   },
+   "apply": "separate",
+   "value": "2026-27: free Shanghai dorm, RMB 25,000 living allowance and RMB 3,000 travel subsidy",
+   "coverNote": "Living support (RMB 25,000 + dorm), not tuition",
+   "deadlines": [],
+   "elig": [
+    "Included automatically in the MSc(CompSc) AI & Decentralized Technologies stream; outstanding students in other MSc(CompSc) streams, MSc(ECom&IComp) and MDASC may be selected."
+   ],
+   "links": [
+    {
+     "t": "Delta X Tech Immersion Fellowship (2026-27)",
+     "u": "https://master.cds.hku.hk/delta-x-26-27/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 fellowship terms",
+     "x": "Only the 2026-27 package is published.",
+     "u": "https://master.cds.hku.hk/delta-x-26-27/"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "sg-nus-grtii",
+   "region": "Singapore",
+   "name": "NUS GRTII Master's Scholarship (Guangzhou)",
+   "provider": "NUS / Huangpu District Government, Guangzhou",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "nus-mcs",
+     "nus-mis"
+    ]
+   },
+   "apply": "separate",
+   "value": "S$45,000 towards tuition, with a 2-year work bond in Huangpu District, Guangzhou",
+   "cover": [
+    {
+     "for": "NUS: MComp, Computer Science specialisation; MComp, Information Systems specialisation",
+     "college": "nus",
+     "fee": "S$69,215",
+     "amount": "S$45,000",
+     "pct": 65
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Merit scholarship for the MComp Computer Science and Information Systems specialisations.",
+    "You must work in Huangpu District (Guangzhou, China) for at least 2 years after graduating."
+   ],
+   "links": [
+    {
+     "t": "MComp (CS) fees and scholarships",
+     "u": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+    }
+   ],
+   "tag": "Work bond",
+   "recheck": []
+  },
+  {
+   "id": "sg-ntu-ccds",
+   "region": "Singapore",
+   "name": "NTU CCDS PGC Study Award",
+   "provider": "Nanyang Technological University (CCDS)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ntu-msai",
+     "ntu-msds",
+     "ntu-cyber",
+     "ntu-mcaai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to S$10,000",
+   "cover": [
+    {
+     "for": "NTU: MSc Artificial Intelligence; MSc Data Science; MSc Cybersecurity (Applied Cybersecurity)",
+     "college": "ntu",
+     "fee": "S$65,748.8",
+     "amount": "up to S$10,000",
+     "pct": 15
+    },
+    {
+     "for": "NTU: Master of Computing in Applied AI (MCAAI)",
+     "college": "ntu",
+     "fee": "S$65,400",
+     "amount": "up to S$10,000",
+     "pct": 15
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "New students from the AY2027 intake; no application, exceptional applicants are picked from their admission applications.",
+    "Can't be held with another scholarship or sponsorship."
+   ],
+   "links": [
+    {
+     "t": "MSc AI: fees and awards",
+     "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "sg-ntu-msbt",
+   "region": "Singapore",
+   "name": "NTU MSc Blockchain Study Award",
+   "provider": "Nanyang Technological University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ntu-blockchain"
+    ]
+   },
+   "apply": "auto",
+   "value": "Gold up to S$15,000, Silver up to S$10,000, Bronze up to S$5,000",
+   "cover": [
+    {
+     "for": "NTU: MSc Blockchain (Bronze)",
+     "college": "ntu",
+     "fee": "S$65,748.8",
+     "amount": "up to S$5,000",
+     "pct": 8
+    },
+    {
+     "for": "NTU: MSc Blockchain (Gold)",
+     "college": "ntu",
+     "fee": "S$65,748.8",
+     "amount": "up to S$15,000",
+     "pct": 23
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Full-time applicants of all nationalities; shortlisted applicants are emailed."
+   ],
+   "links": [
+    {
+     "t": "MSc Blockchain",
+     "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-blockchain"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "sg-ntu-gate",
+   "region": "Singapore",
+   "name": "NTU GATE Scholarship (Enterprise AI)",
+   "provider": "NTU PACE (Interdisciplinary Graduate Programme)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ntu-eai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to S$10,000, offset against the later part of tuition",
+   "cover": [
+    {
+     "for": "NTU: MSc Enterprise Artificial Intelligence (NTU PACE)",
+     "college": "ntu",
+     "fee": "S$60,085",
+     "amount": "up to S$10,000",
+     "pct": 17
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply for the programme by (for GATE consideration)",
+     "d": "2026-11-30"
+    }
+   ],
+   "elig": [
+    "All nationalities; strong undergraduate results plus leadership or industry experience; shortlisted by programme directors."
+   ],
+   "links": [
+    {
+     "t": "MSc Enterprise AI",
+     "u": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-In-Enterprise-Artificial-Intelligence-Programme"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "jp-mext-embassy",
+   "region": "Japan",
+   "name": "Japanese Government (MEXT) Scholarship - Embassy Recommendation",
+   "provider": "Japanese Government (MEXT) via Embassy of Japan in India",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "utokyo",
+     "kyoto",
+     "osaka",
+     "sciencetokyo"
+    ]
+   },
+   "apply": "separate",
+   "value": "No admission or tuition fees, ¥144,000 a month (master's) and round-trip airfare",
+   "cover": [
+    {
+     "for": "All Japanese courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full fees + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2027 round closed (preliminary form)",
+     "d": "2026-05-15"
+    }
+   ],
+   "elig": [
+    "Under 35; bachelor's in a relevant field with at least 70%; Computer Science / IT is an eligible field.",
+    "India: preliminary form by email, then written test and interview at the Embassy."
+   ],
+   "links": [
+    {
+     "t": "Embassy of Japan in India: Research Students 2027",
+     "u": "https://www.in.emb-japan.go.jp/Education/Research_Student.html"
+    }
+   ],
+   "note": "Closed for 2027; the next India round usually takes preliminary forms in April-May. Tokyo, Kyoto and Osaka have ended the university-recommended MEXT route from 2027.",
+   "recheck": []
+  },
+  {
+   "id": "jp-jasso-honors",
+   "region": "Japan",
+   "name": "JASSO Monbukagakusho Honors Scholarship",
+   "provider": "Japan Student Services Organization (JASSO)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "utokyo",
+     "kyoto",
+     "osaka",
+     "sciencetokyo"
+    ]
+   },
+   "apply": "separate",
+   "value": "¥48,000 a month, usually for one year",
+   "cover": [
+    {
+     "for": "UTokyo",
+     "college": "utokyo",
+     "fee": "¥1,353,600 (2 years incl. admission fee)",
+     "amount": "¥576,000 (12 months)",
+     "pct": 43
+    },
+    {
+     "for": "Kyoto",
+     "college": "kyoto",
+     "fee": "¥1,353,600 (2 years incl. admission fee)",
+     "amount": "¥576,000 (12 months)",
+     "pct": 43
+    },
+    {
+     "for": "Osaka",
+     "college": "osaka",
+     "fee": "¥1,353,600 (2 years incl. admission fee)",
+     "amount": "¥576,000 (12 months)",
+     "pct": 43
+    },
+    {
+     "for": "Science Tokyo",
+     "college": "sciencetokyo",
+     "fee": "¥1,552,800 (2 years incl. admission fee)",
+     "amount": "¥576,000 (12 months)",
+     "pct": 37
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Privately financed international students (student visa) at a Japanese graduate school; applied for through your university."
+   ],
+   "links": [
+    {
+     "t": "JASSO scholarships",
+     "u": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "kr-gks",
+   "region": "South Korea",
+   "name": "Global Korea Scholarship (Graduate)",
+   "provider": "Korean Government (NIIED)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "snu",
+     "yonsei",
+     "korea",
+     "kaist"
+    ]
+   },
+   "apply": "separate",
+   "value": "Airfare, 1 year of Korean language training, tuition and a monthly allowance (1 + 2 years for a master's)",
+   "cover": [
+    {
+     "for": "All Korean courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + allowance",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Citizen of an invited country; bachelor's by 31 July of the inviting year; age limit applies.",
+    "Apply via the Korean Embassy (embassy track) or a GKS-designated university (university track)."
+   ],
+   "links": [
+    {
+     "t": "NIIED: GKS degree programmes",
+     "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 GKS graduate guidelines",
+     "x": "Not published yet (usually around February-March).",
+     "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
+    }
+   ]
+  },
+  {
+   "id": "kr-kaist",
+   "region": "South Korea",
+   "name": "KAIST Scholarship / Global Presidential Scholarship",
+   "provider": "KAIST",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "kaist"
+    ]
+   },
+   "apply": "optin",
+   "value": "KAIST Scholarship: full tuition, health insurance and a stipend (94% of international students); Presidential: full tuition + KRW 1,000,000 a month",
+   "cover": [
+    {
+     "for": "All KAIST courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Choose 'KAIST Scholarship' as your funding source in the application; you're considered automatically."
+   ],
+   "links": [
+    {
+     "t": "KAIST scholarship (international graduate)",
+     "u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "kr-ku-sk",
+   "region": "South Korea",
+   "name": "SK Global Scholarship (Korea University)",
+   "provider": "Korea University & SK",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "korea"
+    ]
+   },
+   "apply": "separate",
+   "value": "Entrance fee, full tuition for 4 semesters, KRW 1.5M a month, airfare and insurance (up to 10 AI/IT places)",
+   "cover": [
+    {
+     "for": "Korea University: MS CSE; MS AI",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Indian citizens eligible; AI/IT track includes Computer Science & Engineering and AI."
+   ],
+   "links": [
+    {
+     "t": "SK Global Scholarship",
+     "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 guide and dates",
+     "x": "Not published yet.",
+     "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
+    }
+   ]
+  },
+  {
+   "id": "kr-snu-gsfs",
+   "region": "South Korea",
+   "name": "SNU Graduate Scholarship for Excellent Foreign Students (GSFS)",
+   "provider": "Seoul National University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "snu"
+    ]
+   },
+   "apply": "optin",
+   "value": "Full tuition for up to 4 semesters plus at least KRW 500,000 a month (about 20 recipients)",
+   "cover": [
+    {
+     "for": "SNU courses in participating colleges",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Non-Korean applicants from eligible countries applying to a participating college/school; the country and college lists change each semester.",
+    "Applied for with the admission application."
+   ],
+   "links": [
+    {
+     "t": "SNU scholarships before application",
+     "u": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "kr-snu-global",
+   "region": "South Korea",
+   "name": "SNU Global Scholarship",
+   "provider": "Seoul National University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "snu"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition, living costs, airfare and housing (amounts vary; about 160 students)",
+   "coverNote": "Amounts vary by individual",
+   "deadlines": [],
+   "elig": [
+    "International students in SNU graduate programmes; apply after admission."
+   ],
+   "links": [
+    {
+     "t": "SNU scholarships after admission",
+     "u": "https://en.snu.ac.kr/admission/graduate/scholarships/after_admission"
+    }
+   ],
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "kr-yonsei-companion",
+   "region": "South Korea",
+   "name": "Yonsei International Student Companion Scholarship",
+   "provider": "Yonsei University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "yonsei"
+    ]
+   },
+   "apply": "auto",
+   "value": "KRW 2,000,000 a semester for up to 4 semesters",
+   "cover": [
+    {
+     "for": "Yonsei: MS Computer Science (Graduate School); MS Artificial Intelligence (Graduate School)",
+     "college": "yonsei",
+     "fee": "KRW 31,872,000",
+     "amount": "KRW 8,000,000",
+     "pct": 25
+    },
+    {
+     "for": "Yonsei: MS Statistics and Data Science (Graduate School)",
+     "college": "yonsei",
+     "fee": "KRW 23,060,000",
+     "amount": "KRW 8,000,000",
+     "pct": 35
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Automatic for non-Korean students admitted through the international track."
+   ],
+   "links": [
+    {
+     "t": "Yonsei graduate scholarships for international students",
+     "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "kr-yonsei-merit",
+   "region": "South Korea",
+   "name": "Yonsei Global Leader Fellowship / Outstanding International Student Scholarships",
+   "provider": "Yonsei University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "yonsei"
+    ]
+   },
+   "apply": "separate",
+   "value": "Global Leader: full entrance fee, tuition and a stipend for 4 semesters; Outstanding I-III: full or 50% fees for 1-4 semesters",
+   "cover": [
+    {
+     "for": "All Yonsei courses on this site (Global Leader Fellowship)",
+     "fee": "Full tuition",
+     "amount": "Full fees + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Recommended by your college/department; keep a 3.4/4.3 GPA to continue."
+   ],
+   "links": [
+    {
+     "t": "Yonsei graduate scholarships for international students",
+     "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "tw-moe",
+   "region": "Taiwan",
+   "name": "MOE Taiwan Scholarship",
+   "provider": "Taiwan Ministry of Education (via TECC India)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "ntu-tw"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition and fees waived up to TWD 40,000 a semester plus TWD 20,000 a month (graduate)",
+   "cover": [
+    {
+     "for": "NTU: all courses on this site",
+     "fee": "Full tuition",
+     "amount": "Tuition + TWD 20,000/month",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Apply through the Taipei Economic and Cultural Center in India; recipients can't also take NTU scholarships."
+   ],
+   "links": [
+    {
+     "t": "NTU: Taiwan government scholarships",
+     "u": "https://isss.ntu.edu.tw/finances/scholarships/"
+    },
+    {
+     "t": "Taiwan Scholarship availability by office",
+     "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application dates for India",
+     "x": "The MOE site shows no 2027 dates for TECC India yet.",
+     "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus"
+    }
+   ]
+  },
+  {
+   "id": "tw-ntu-ois",
+   "region": "Taiwan",
+   "name": "NTU Outstanding International Graduate Student Scholarship",
+   "provider": "National Taiwan University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "ntu-tw"
+    ]
+   },
+   "apply": "optin",
+   "value": "Tuition waiver up to TWD 100,000 a semester plus TWD 8,000-15,000 a month",
+   "cover": [
+    {
+     "for": "NTU: all courses on this site",
+     "fee": "Full tuition",
+     "amount": "Tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Round 2 online application (4 pm)",
+     "d": "2027-01-19"
+    }
+   ],
+   "elig": [
+    "Tick the NTU scholarship option in the online degree application; recommended by your college. Round 1 closed 5 Nov 2026."
+   ],
+   "links": [
+    {
+     "t": "Study at NTU, 2027 entry (PDF)",
+     "u": "https://admissions.ntu.edu.tw/wp-content/uploads/Study-at-NTU_2027-Entry_0820.pdf"
+    },
+    {
+     "t": "2027/28 admission guidelines (PDF)",
+     "u": "https://admissions.ntu.edu.tw/wp-content/uploads/116-1Admission-Guidelines-for-Intl-Degree-Students_ENG-1.pdf"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "sa-kfupm",
+   "region": "Saudi Arabia",
+   "name": "KFUPM Graduate Scholarship (thesis MS)",
+   "provider": "King Fahd University of Petroleum & Minerals",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kfupm-cs",
+     "kfupm-ce"
+    ]
+   },
+   "apply": "optin",
+   "value": "No tuition, monthly stipend, free housing, air tickets and medical care",
+   "cover": [
+    {
+     "for": "KFUPM: MS Computer Science; MS Computer Engineering (thesis)",
+     "fee": "Full tuition",
+     "amount": "Full funding",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "MS (thesis) applications close",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "Thesis-based MS applicants with a GPA of 3.0/4 or more can be admitted with the full scholarship."
+   ],
+   "links": [
+    {
+     "t": "KFUPM scholarship",
+     "u": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
+    }
+   ],
+   "recheck": []
   }
  ]
 }
