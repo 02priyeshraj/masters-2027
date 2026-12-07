@@ -78,7 +78,9 @@
    "note": "The 2027-28 India window ran 4 Aug - 6 Oct 2026 and is closed. The next window (for 2028-29) usually opens in August.",
    "tag": "Needs 2 yrs work experience",
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "uk-csc-masters",
@@ -119,7 +121,9 @@
    ],
    "note": "Closed at 16:00 BST on 20 Oct 2026 for 2027-28. The related Commonwealth Shared Scholarships (closing 8 Dec 2026) don't cover any course on this site.",
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "uk-great-bristol",
@@ -190,7 +194,9 @@
      "pct": 34
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "uk-great-durham",
@@ -245,7 +251,9 @@
      "pct": 43
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Shortlisted candidates invited the week of 26 Apr 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "uk-women-stem",
@@ -297,7 +305,9 @@
      "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
     }
    ],
-   "region": "United Kingdom"
+   "region": "United Kingdom",
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "imp-inspires",
@@ -370,7 +380,9 @@
      "pct": 33
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Invited after you apply; outcome by the end of your admissions round.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "ox-clarendon",
@@ -413,7 +425,9 @@
     }
    ],
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ox-felix",
@@ -464,7 +478,9 @@
      "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships"
     }
    ],
-   "region": "United Kingdom"
+   "region": "United Kingdom",
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ox-rhodes-india",
@@ -513,7 +529,9 @@
    "note": "Closed for 2027 entry. The next India round usually opens in June and closes in late July.",
    "tag": "Age limit",
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cam-gates",
@@ -565,7 +583,9 @@
     }
    ],
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Shortlist outcomes by 8 Mar 2027; interviews 22-23 Mar; offers in early April - before you have to pay fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cam-trust-masters",
@@ -622,7 +642,9 @@
    ],
    "note": "Covers tuition only, not living costs.",
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "cam-pemanda",
@@ -667,7 +689,9 @@
    ],
    "tag": "South India link",
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ucl-global-masters",
@@ -735,7 +759,9 @@
      "amount": "£15,000",
      "pct": 37
     }
-   ]
+   ],
+   "when": "Shortlist contacted mid-May, results by late June (2026 timing).",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "ed-india-merit",
@@ -789,7 +815,9 @@
      "pct": 14
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Automatic for qualifying unconditional offer holders; the £5,000 is deducted after you enrol (your CAS shows it).",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "ed-john-fisher",
@@ -831,7 +859,9 @@
      "amount": "£16,000",
      "pct": 39
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "kcl-vc-india",
@@ -876,7 +906,9 @@
      "amount": "£5,000",
      "pct": 12
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "man-global-futures",
@@ -929,7 +961,9 @@
      "pct": 32
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Half the awards by 15 Mar 2027, the rest by 1 Jun 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "bris-think-big",
@@ -1023,7 +1057,9 @@
      "pct": 68
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Outcome early May 2027; accept by end of May; award letter in July.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "bham-high-fliers",
@@ -1077,7 +1113,9 @@
      "pct": 21
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Applied automatically once you pay the deposit; deducted from tuition at enrolment.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "bham-future-skills",
@@ -1118,7 +1156,9 @@
      "pct": 35
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Confirmed in a Notification of Award once the offer is unconditional; applied to your fees at enrolment.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "bham-chancellors-india",
@@ -1160,7 +1200,9 @@
      "amount": "£10,000",
      "pct": 28
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "leeds-regional",
@@ -1196,7 +1238,9 @@
      "pct": 17
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Told shortly after the course offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "leeds-excellence",
@@ -1248,7 +1292,9 @@
      "pct": 46
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Round 1 results by 2 Apr 2027; round 2 by 11 Jun 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "gla-india-excellence",
@@ -1289,7 +1335,9 @@
      "pct": 36
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Results by 14 Apr 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "gla-world-changers",
@@ -1324,7 +1372,9 @@
      "pct": 14
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "shef-intl-pg",
@@ -1371,7 +1421,9 @@
      "pct": 19
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Automatic when you accept the offer by 6 Jul 2027; taken off tuition.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "dur-inspiring",
@@ -1426,7 +1478,9 @@
      "pct": 29
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Results 18 Dec 2026 / 29 Mar / 15 May 2027 by round.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "nott-intl-pg",
@@ -1475,7 +1529,9 @@
      "pct": 9
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "nott-dev-solutions",
@@ -1523,7 +1579,9 @@
     }
    ],
    "region": "United Kingdom",
-   "recheck": []
+   "recheck": [],
+   "when": "Results by the end of May 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "lse-excellence",
@@ -1559,7 +1617,9 @@
      "pct": 48
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "lse-gss",
@@ -1598,7 +1658,9 @@
    "tag": "Need-based",
    "region": "United Kingdom",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "war-wmg-excellence",
@@ -1645,7 +1707,9 @@
      "pct": 38
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "ch-eth-esop",
@@ -1686,7 +1750,9 @@
     }
    ],
    "note": "The window for autumn 2027 (1-30 Nov 2026) has closed; the next one should be November 2027.",
-   "recheck": []
+   "recheck": [],
+   "when": "Decision at the end of March 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ch-epfl-excellence",
@@ -1735,7 +1801,9 @@
     }
    ],
    "note": "Tuition is about CHF 2,190 a semester, so the fellowship more than covers it.",
-   "recheck": []
+   "recheck": [],
+   "when": "Selected candidates told in late March.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "de-deutschlandstipendium",
@@ -1805,7 +1873,9 @@
      "x": "TUM says its next round is in summer 2027, with dates from spring 2027.",
      "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Paid monthly (€300) during your studies; TUM needs a German address and bank account."
   },
   {
    "id": "de-relai",
@@ -1858,7 +1928,9 @@
      "x": "The 2026 call is closed; relAI opens MSc calls in spring/summer.",
      "u": "https://zuseschoolrelai.de/application/"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Paid monthly (€934) during your MSc."
   },
   {
    "id": "de-tum-waiver",
@@ -1905,7 +1977,9 @@
      "u": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "de-hd-exemption",
@@ -1949,7 +2023,9 @@
      "u": "https://www.uni-heidelberg.de/md/studium/download/antrag_befreiung_studiengebuhren_en.pdf"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "fr-eiffel",
@@ -2009,7 +2085,9 @@
     }
    ],
    "note": "Most universities' internal deadlines were in November 2026, so ask your programme now if it still accepts nominations.",
-   "recheck": []
+   "recheck": [],
+   "when": "Results from 12 Apr 2027.",
+   "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France; tuition isn't paid by Eiffel."
   },
   {
    "id": "fr-charpak-master",
@@ -2046,7 +2124,9 @@
      "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "fr-psl-cs-grant",
@@ -2086,7 +2166,9 @@
      "u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/translate-to-anglais-bourses-dexcellence"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Paid monthly for 10 months (Sep-Jun); you still pay the registration fee."
   },
   {
    "id": "fr-psl-phdtrack",
@@ -2124,7 +2206,9 @@
      "u": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "fr-saclay-ims",
@@ -2168,7 +2252,9 @@
      "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
      "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "nl-tud-excellence",
@@ -2208,7 +2294,9 @@
     }
    ],
    "note": "The 2027 deadline (1 Dec 2026) has passed.",
-   "recheck": []
+   "recheck": [],
+   "when": "Told by the end of March 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "nl-uva-ams",
@@ -2261,7 +2349,9 @@
     }
    ],
    "note": "UvA doesn't say whether €26,125 is per year; the 2-year % assumes it's the whole award.",
-   "recheck": []
+   "recheck": [],
+   "when": "Selection in March, result in April.",
+   "paid": "Paid in monthly instalments; you still pay full tuition."
   },
   {
    "id": "nl-vufp",
@@ -2305,7 +2395,9 @@
     }
    ],
    "note": "Only for the joint Computer Science master's, which VU administers. TU Delft and UvA aren't in the NL Scholarship for 2027-28.",
-   "recheck": []
+   "recheck": [],
+   "when": "Results mid-March 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "be-master-mind",
@@ -2345,7 +2437,9 @@
      "u": "https://www.kuleuven.be/scholarships/year/2027-2028/master-mind-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "be-kul-inspiring",
@@ -2383,7 +2477,9 @@
      "u": "https://www.kuleuven.be/scholarships/year/2027-2028/inspiring-the-outstanding-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "se-kth",
@@ -2431,7 +2527,9 @@
      "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-scholarship-1.72827"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Results 1 Apr 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "se-kth-india",
@@ -2480,7 +2578,9 @@
     }
    ],
    "tag": "India only",
-   "recheck": []
+   "recheck": [],
+   "when": "Results 1 Apr 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "se-28digital",
@@ -2532,7 +2632,9 @@
     }
    ],
    "note": "ICT Innovation is applied for through 28DIGITAL, not University Admissions, so the KTH Scholarship doesn't apply.",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "se-lund-global",
@@ -2566,7 +2668,9 @@
      "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "se-uu-global",
@@ -2609,7 +2713,9 @@
      "u": "https://www.uu.se/en/study/masters-studies/scholarships/uppsala-university-scholarships"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "dk-danish-gov",
@@ -2643,7 +2749,9 @@
      "u": "https://www.ku.dk/studies/masters/application-and-admission/scholarships"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Offered with the admission decision through the application portal.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ie-goi-ies",
@@ -2693,7 +2801,9 @@
      "x": "Only the 2026 call is published.",
      "u": "https://hea.ie/policy/internationalisation/goi-ies/"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ie-ucd-ge",
@@ -2750,7 +2860,9 @@
      "x": "UCD's 'Eligible Programmes 2027' PDF link gives a 404, so it isn't confirmed that both courses are eligible.",
      "u": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/"
     }
-   ]
+   ],
+   "when": "Results about seven weeks after the regional deadline.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "it-polimi-merit",
@@ -2799,7 +2911,9 @@
     }
    ],
    "note": "Only open to those who applied in the 1st admission call (closed 1 Dec 2026).",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "it-iyt",
@@ -2843,7 +2957,9 @@
      "x": "The site says 2027-2028 applications aren't open yet.",
      "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "us-aauw",
@@ -3046,7 +3162,9 @@
    ],
    "note": "The 2027-28 window (17 Aug - 17 Sep 2026) has closed. UIUC isn't in the % table because it doesn't publish a fee.",
    "tag": "Women only",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "us-knight-hennessy",
@@ -3089,7 +3207,9 @@
     }
    ],
    "note": "Closed for 2027; the next round usually opens in June and closes in early October.",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "mit-eecs-funding",
@@ -3126,7 +3246,9 @@
      "u": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/graduate-admissions-faqs/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "corn-mscs-ta",
@@ -3160,7 +3282,9 @@
      "u": "https://www.cs.cornell.edu/master-science-computer-science"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "corn-knight",
@@ -3201,7 +3325,9 @@
      "u": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/lester-b-knight-scholarship/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "corn-tech-merit",
@@ -3247,7 +3373,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided at admission.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "duke-mids-schol",
@@ -3274,7 +3402,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "duke-mission",
@@ -3303,7 +3433,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "nu-mlds-schol",
@@ -3345,7 +3477,9 @@
      "u": "https://www.mccormick.northwestern.edu/machine-learning-data-science/admissions/tuition-financial-aid.html"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "uc-dsi-schol",
@@ -3386,7 +3520,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "bu-grs-merit",
@@ -3421,7 +3557,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Told at admission.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "bu-eng-merit",
@@ -3457,7 +3595,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "bu-cds-merit",
@@ -3496,7 +3636,9 @@
      "u": "https://www.bu.edu/cds-faculty/programs-admissions/ms-data-science/msds-tuition-scholarship-and-financial-aid/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "nyu-tandon-merit",
@@ -3534,7 +3676,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "uk-sparck",
@@ -3618,7 +3762,9 @@
      "u": "https://www.gov.uk/guidance/sparck-masters-scholarship"
     }
    ],
-   "region": "United Kingdom"
+   "region": "United Kingdom",
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "ox-indira-gandhi",
@@ -3659,7 +3805,9 @@
      "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
     }
    ],
-   "region": "United Kingdom"
+   "region": "United Kingdom",
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "de-tum-need-waiver",
@@ -3705,7 +3853,9 @@
      "u": "https://www.tum.de/en/studies/fees/tuition/scholarships-and-waivers"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "de-tum-intl-grant",
@@ -3739,7 +3889,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "One-off payment each semester into a German bank account, from your 2nd semester."
   },
   {
    "id": "fr-ipp-phdtrack",
@@ -3773,7 +3925,9 @@
      "u": "https://www.ip-paris.fr/en/education/scholarships"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "be-science-leuven",
@@ -3812,7 +3966,9 @@
      "u": "https://www.kuleuven.be/scholarships/year/2027-2028/science-leuven-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Awarded in early May 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "be-sc-fee-waiver",
@@ -3851,7 +4007,9 @@
      "u": "https://www.kuleuven.be/scholarships/year/2027-2028/science-fee-waiver"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "se-kth-joint",
@@ -3890,7 +4048,9 @@
      "x": "The page shows the 2026 round (1-15 Apr 2026).",
      "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-joint-programme-scholarship-1.611327"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "it-dsu-lombardy",
@@ -3928,7 +4088,9 @@
      "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "col-shardashish",
@@ -3966,7 +4128,9 @@
     }
    ],
    "tag": "India link",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "col-cmacgm",
@@ -4003,7 +4167,9 @@
      "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "cmu-ini-funding",
@@ -4036,7 +4202,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "um-msi-schol",
@@ -4068,7 +4236,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "corn-meng-schol",
@@ -4095,7 +4265,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "In the MEng offer letter.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "uiuc-msim-funding",
@@ -4122,7 +4294,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "asst-ucsd",
@@ -4151,7 +4325,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-purdue",
@@ -4180,7 +4356,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-utaustin",
@@ -4215,7 +4393,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-pennstate",
@@ -4248,7 +4428,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-uiuc",
@@ -4276,7 +4458,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-stanford",
@@ -4305,7 +4489,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-cornell-meng",
@@ -4333,7 +4519,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-columbia",
@@ -4363,7 +4551,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "in-nsf",
@@ -4427,7 +4617,9 @@
    ],
    "tag": "Loan scholarship",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
   },
   {
    "id": "in-jn-tata",
@@ -4488,7 +4680,9 @@
      "u": "https://jntataendowment.org/"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
   },
   {
    "id": "in-kc-mahindra",
@@ -4544,7 +4738,9 @@
      "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
   },
   {
    "id": "in-akf-isp",
@@ -4600,7 +4796,9 @@
      "u": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Selected before the course starts (interviews and offers come before you travel).",
+   "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
   },
   {
    "id": "us-peo-ips",
@@ -4811,7 +5009,9 @@
     }
    ],
    "tag": "Women only",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "in-nos",
@@ -4871,7 +5071,9 @@
      "u": "https://nosmsje.gov.in/public/faqs/FAQs_under_NOS.pdf"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Check the ministry guidelines (site was down when checked)."
   },
   {
    "id": "cn-cgs",
@@ -4955,7 +5157,9 @@
      "x": "PKU lists the scholarships but not 2027 dates (2026: PKU form 9 Mar, CSC 17 Mar).",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
     }
-   ]
+   ],
+   "when": "Usually announced in summer (ZJU: late July/early August 2027).",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cn-beijing-pku",
@@ -4994,7 +5198,9 @@
      "x": "PKU hasn't posted the 2027 scholarship dates.",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cn-pku-schol",
@@ -5027,7 +5233,9 @@
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cn-thu-aflsp",
@@ -5066,7 +5274,9 @@
      "u": "https://yz.tsinghua.edu.cn/en/info/1027/1477.htm"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cn-shanghai",
@@ -5108,7 +5318,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "cn-zhejiang",
@@ -5140,7 +5352,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "hk-hkust-aflsp",
@@ -5209,7 +5423,9 @@
     }
    ],
    "note": "Check that your programme is on HKUST's list of participating programmes.",
-   "recheck": []
+   "recheck": [],
+   "when": "Notified by late April 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "hk-hkust-seng-intl",
@@ -5272,7 +5488,9 @@
      "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/scholarships-and-financial-aids"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "hk-hkust-seng-entrance",
@@ -5307,7 +5525,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "hk-hku-deltax",
@@ -5343,7 +5563,9 @@
      "u": "https://master.cds.hku.hk/delta-x-26-27/"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Living allowance and travel subsidy paid during the Shanghai immersion; dorm provided."
   },
   {
    "id": "sg-nus-grtii",
@@ -5380,7 +5602,9 @@
     }
    ],
    "tag": "Work bond",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "sg-ntu-ccds",
@@ -5425,7 +5649,9 @@
      "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "sg-ntu-msbt",
@@ -5466,7 +5692,9 @@
      "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-blockchain"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "sg-ntu-gate",
@@ -5505,7 +5733,9 @@
      "u": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-In-Enterprise-Artificial-Intelligence-Programme"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "jp-mext-embassy",
@@ -5548,7 +5778,9 @@
     }
    ],
    "note": "Closed for 2027; the next India round usually takes preliminary forms in April-May. Tokyo, Kyoto and Osaka have ended the university-recommended MEXT route from 2027.",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "jp-jasso-honors",
@@ -5606,7 +5838,9 @@
      "u": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Monthly payments after you start, usually for one year."
   },
   {
    "id": "kr-gks",
@@ -5649,7 +5883,9 @@
      "x": "Not published yet (usually around February-March).",
      "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "kr-kaist",
@@ -5682,7 +5918,9 @@
      "u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "kr-ku-sk",
@@ -5721,7 +5959,9 @@
      "x": "Not published yet.",
      "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "kr-snu-gsfs",
@@ -5755,7 +5995,9 @@
      "u": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "kr-snu-global",
@@ -5782,7 +6024,9 @@
     }
    ],
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "kr-yonsei-companion",
@@ -5823,7 +6067,9 @@
      "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Paid each semester while you're enrolled."
   },
   {
    "id": "kr-yonsei-merit",
@@ -5856,7 +6102,9 @@
      "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "tw-moe",
@@ -5899,7 +6147,9 @@
      "x": "The MOE site shows no 2027 dates for TECC India yet.",
      "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "tw-ntu-ois",
@@ -5941,7 +6191,9 @@
      "u": "https://admissions.ntu.edu.tw/wp-content/uploads/116-1Admission-Guidelines-for-Intl-Degree-Students_ENG-1.pdf"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Results with admission (22 Apr 2027 for round 2).",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "sa-kfupm",
@@ -5980,7 +6232,9 @@
      "u": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "asst-kyoto",
@@ -6009,7 +6263,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-ntutw",
@@ -6042,7 +6298,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-tsinghua",
@@ -6075,7 +6333,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "asst-um-gra",
@@ -6112,7 +6372,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "au-maitri",
@@ -6146,7 +6408,9 @@
      "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program"
     }
    ],
-   "cover": []
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "au-unsw-isa",
@@ -6180,7 +6444,9 @@
      "u": "https://www.unsw.edu.au/study/your-future/india-scholarships"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-unsw-scientia",
@@ -6240,7 +6506,9 @@
      "x": "Not published yet.",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/search"
     }
-   ]
+   ],
+   "when": "Offers from late November for Term 1.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-mel-mies",
@@ -6274,7 +6542,9 @@
      "u": "https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Told within five working days of the course offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-mel-eit",
@@ -6337,7 +6607,9 @@
      "u": "https://scholarships.unimelb.edu.au/awards/engineering-and-it-graduate-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually offered in December (start-year) or May (mid-year).",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "au-anu-chancellors",
@@ -6371,7 +6643,9 @@
      "u": "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-syd-sisa",
@@ -6406,7 +6680,9 @@
      "u": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "A conditional award comes with your offer and becomes full once you meet all conditions.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-syd-vcis",
@@ -6474,7 +6750,9 @@
      "u": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "au-syd-india",
@@ -6526,7 +6804,9 @@
      "x": "The last round ran 1 Apr - 24 May 2026.",
      "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html"
     }
-   ]
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "au-uq-excellence",
@@ -6560,7 +6840,9 @@
      "u": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uq-high",
@@ -6594,7 +6876,9 @@
      "u": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award-india"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uq-faculty",
@@ -6628,7 +6912,9 @@
      "u": "https://scholarships.uq.edu.au/scholarship/uq-faculty-international-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uwa-ges",
@@ -6669,7 +6955,9 @@
      "u": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/global-excellence-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-adl-auto",
@@ -6714,7 +7002,9 @@
      "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-adl-50",
@@ -6748,7 +7038,9 @@
      "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uts-ae",
@@ -6782,7 +7074,9 @@
      "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship"
     }
    ],
-   "recheck": []
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uts-vc",
@@ -6823,7 +7117,9 @@
      "x": "UTS says it opens mid-March 2027.",
      "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
     }
-   ]
+   ],
+   "when": "Outcome early December for the February intake.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "ca-pbeee",
@@ -6860,7 +7156,9 @@
    ],
    "note": "The 2027-28 round has closed; the next round's preselection is usually in October.",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "Results in April 2027.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "ca-ogs-intl",
@@ -6915,7 +7213,9 @@
     }
    ],
    "note": "Ask your department (Computer Science, ECE, MScAC) for its OGS deadline and quota.",
-   "recheck": []
+   "recheck": [],
+   "when": "International results in May.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "ca-arbour",
@@ -6963,7 +7263,9 @@
     }
    ],
    "note": "McGill lists the deadline as 13 June, or the Friday before if it falls on a weekend (13 Jun 2027 is a Sunday).",
-   "recheck": []
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "ca-uoft-mscs",
@@ -6997,7 +7299,9 @@
     }
    ],
    "tag": "Assistantship (job)",
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "ca-ubc-mscs",
@@ -7031,7 +7335,9 @@
     }
    ],
    "tag": "Assistantship (job)",
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "ca-ua-msc",
@@ -7070,7 +7376,9 @@
     }
    ],
    "tag": "Assistantship (job)",
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "ca-mcgill-msc-funding",
@@ -7103,7 +7411,9 @@
    ],
    "tag": "Assistantship (job)",
    "cover": [],
-   "recheck": []
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
    "id": "nz-auck-india",
@@ -7149,7 +7459,9 @@
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html"
     }
-   ]
+   ],
+   "when": "Notified from 30 Nov 2026 (Semester One round).",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "nz-auck-ises",
@@ -7194,7 +7506,435 @@
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html"
     }
-   ]
+   ],
+   "when": "Notified from 30 Nov 2026 (Semester One round).",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "cn-sjtu-schol",
+   "region": "China",
+   "name": "SJTU Scholarships (incl. Tuition Waiver and School Scholarships)",
+   "provider": "Shanghai Jiao Tong University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "sjtu"
+    ]
+   },
+   "apply": "optin",
+   "value": "Master's: SJTU Scholarships, SJTU Tuition Waiver Scholarships and School Scholarships (amounts shown in the application system)",
+   "coverNote": "Amounts shown in SJTU's application system",
+   "deadlines": [
+    {
+     "l": "Apply by (choose 'through SJTU')",
+     "d": "2027-03-31"
+    }
+   ],
+   "elig": [
+    "Not receiving any other scholarship; apply in the SJTU application system (one channel only: SJTU or an embassy)."
+   ],
+   "links": [
+    {
+     "t": "SJTU 2027 English-taught master's catalogue (PDF)",
+     "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "cn-nanjing-gov",
+   "region": "China",
+   "name": "Nanjing Government Scholarship",
+   "provider": "Nanjing Municipal Government via Nanjing University",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "nanjing"
+    ]
+   },
+   "apply": "separate",
+   "value": "RMB 20,000 a year for postgraduate students",
+   "cover": [
+    {
+     "for": "Nanjing: all 2 courses",
+     "college": "nanjing",
+     "fee": "RMB 76,000 (2 years' tuition)",
+     "amount": "RMB 20,000 (one year)",
+     "pct": 26
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students at Nanjing University; NJU lists the application period as 1 March - 15 June."
+   ],
+   "links": [
+    {
+     "t": "NJU scholarships for international students",
+     "u": "https://stuex.nju.edu.cn/en_/23291/list.htm"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "NJU's page gives the period (1 Mar - 15 Jun) without a year.",
+     "u": "https://stuex.nju.edu.cn/en_/23291/list.htm"
+    }
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "kr-ku-intl",
+   "region": "South Korea",
+   "name": "Korea University Graduate School Scholarship for International Students",
+   "provider": "Korea University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "korea"
+    ]
+   },
+   "apply": "optin",
+   "value": "Type A: 100% of entrance and tuition fees + living support; Type C (science & engineering): 65% of tuition (first semester)",
+   "cover": [
+    {
+     "for": "Korea U: all 2 courses (Type C, first semester)",
+     "college": "korea",
+     "fee": "KRW 30,710,000 (4 semesters + entrance fee)",
+     "amount": "KRW 4,804,800",
+     "pct": 16
+    },
+    {
+     "for": "Korea U: all 2 courses (Type A, first semester)",
+     "college": "korea",
+     "fee": "KRW 30,710,000 (4 semesters + entrance fee)",
+     "amount": "KRW 8,534,000",
+     "pct": 28
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Apply with the admission application; GPA and English thresholds (Type A: e.g. GPA 3.57/4.0 or 90/100 and IELTS 7.0; Type C: 3.14/4.0 or 85/100 and IELTS 6.0) plus department recommendation.",
+    "First semester only; later semesters are awarded on GPA. Can't be held with GKS or foundation scholarships."
+   ],
+   "links": [
+    {
+     "t": "KU scholarships",
+     "u": "https://graduate2.korea.ac.kr/scholarship/scholarships.html"
+    }
+   ],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "nyu-cds-schol",
+   "region": "USA",
+   "name": "NYU Center for Data Science Scholarships (incl. Pathbreaker)",
+   "provider": "NYU Center for Data Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nyu-msds"
+    ]
+   },
+   "apply": "auto",
+   "value": "Limited tuition scholarships; the Pathbreaker covers full tuition (36 points) for two Fall 2027 students",
+   "coverNote": "Partial to full tuition",
+   "deadlines": [],
+   "elig": [
+    "All applicants are considered automatically; awards come with the admit letter.",
+    "Pathbreaker: for people from non-traditional paths (e.g. first-generation students); mention it in your personal statement."
+   ],
+   "links": [
+    {
+     "t": "MS Data Science: financial aid & scholarships",
+     "u": "https://cds.nyu.edu/masters-in-data-science-financial-aid-fellowships/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "In your admit letter.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "ucb-fung",
+   "region": "USA",
+   "name": "Berkeley MEng Fung Excellence Scholarship / Opportunity Grant",
+   "provider": "UC Berkeley Fung Institute",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucb-meng"
+    ]
+   },
+   "apply": "optin",
+   "value": "Fung Excellence Scholarship: about 25-50% of MEng tuition and fees; Opportunity Grant: need-based, amount varies",
+   "cover": [
+    {
+     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences (25% award)",
+     "college": "berkeley",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    },
+    {
+     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences (50% award)",
+     "college": "berkeley",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "All full-time MEng applicants are considered for the Fung Excellence Scholarship; fill in the grant section of the application for the Opportunity Grant.",
+    "International students are eligible for both (but not for US loans)."
+   ],
+   "links": [
+    {
+     "t": "Fung Institute tuition & financial aid",
+     "u": "https://funginstitute.berkeley.edu/programs-centers/full-time-program/learn-more/tuition-financial-aid/"
+    }
+   ],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "brown-cs-schol",
+   "region": "USA",
+   "name": "Brown CS ScM Scholarship",
+   "provider": "Brown University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "brown-cs",
+     "brown-aiml"
+    ]
+   },
+   "apply": "optin",
+   "value": "A limited number of scholarships",
+   "coverNote": "Amount not published",
+   "deadlines": [],
+   "elig": [
+    "Answer the optional scholarship question in the CS application. Graduate and teaching assistantships aren't available for this master's."
+   ],
+   "links": [
+    {
+     "t": "ScM Computer Science (funding)",
+     "u": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "jhu-wse-fellow",
+   "region": "USA",
+   "name": "Johns Hopkins Whiting School Graduate Fellowships",
+   "provider": "Johns Hopkins University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "jhu"
+    ]
+   },
+   "apply": "auto",
+   "value": "Internal WSE fellowships (amounts vary)",
+   "coverNote": "Amount varies; limited assistantships for master's",
+   "deadlines": [],
+   "elig": [
+    "Full-time degree-seeking applicants are considered automatically when they apply; only limited assistantships go to terminal master's students."
+   ],
+   "links": [
+    {
+     "t": "Funding your master's or PhD (WSE)",
+     "u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "asst-umich",
+   "region": "USA",
+   "name": "Michigan CSE GSI / GSRA posts",
+   "provider": "University of Michigan-Ann Arbor",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "um-cse",
+     "um-ece"
+    ]
+   },
+   "apply": "separate",
+   "value": "16-20 hours a week with full tuition and fees, a monthly stipend and health cover",
+   "coverNote": "Full tuition + stipend when appointed (not guaranteed)",
+   "deadlines": [],
+   "elig": [
+    "MS admission comes with no funding; incoming students may be offered posts from their application, current students apply twice a year.",
+    "Michigan advises MS students to be ready to fund the whole degree."
+   ],
+   "links": [
+    {
+     "t": "CSE graduate funding",
+     "u": "https://cse.engin.umich.edu/academics/graduate/admissions/funding/"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "asst-mit-cse",
+   "region": "USA",
+   "name": "MIT CSE SM research assistantship",
+   "provider": "Massachusetts Institute of Technology",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mit-cse"
+    ]
+   },
+   "apply": "separate",
+   "value": "RA/TA funding through a faculty member's sponsored research, when available",
+   "coverNote": "Full funding if matched (not guaranteed)",
+   "deadlines": [],
+   "elig": [
+    "Not guaranteed; MIT tries to match admitted students with faculty who can fund them. Funded students should plan on about 2 years."
+   ],
+   "links": [
+    {
+     "t": "CSE SM programme (funding)",
+     "u": "https://cse.mit.edu/programs-admissions/cse-sm/"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "asst-purdue-ece",
+   "region": "USA",
+   "name": "Purdue ECE fellowships / TA / RA",
+   "provider": "Purdue University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "pur-ece"
+    ]
+   },
+   "apply": "separate",
+   "value": "Offered at admission to highly qualified applicants (TA posts include tuition, insurance and salary)",
+   "coverNote": "Tuition + salary when appointed",
+   "deadlines": [],
+   "elig": [
+    "Apply for a Fall start by the 1 December priority date; funding offers by 1 March. Many find posts after arriving.",
+    "The MS Software Engineering can't hold tuition-remission posts."
+   ],
+   "links": [
+    {
+     "t": "Funding for ECE graduate students",
+     "u": "https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS/finding-ta-ra-positions"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   }
- ]
+ ],
+ "checked": {
+  "ucla": [
+   {
+    "t": "UCLA CS: MS applicants aren't eligible for departmental funding, and TA/GSR/reader posts aren't guaranteed (you can't apply for them during admission).",
+    "u": "https://www.cs.ucla.edu/graduate-requirements/"
+   }
+  ],
+  "princeton": [
+   {
+    "t": "Princeton CS isn't accepting MSE applications for Fall 2027 (the MSE is normally funded with a TA post).",
+    "u": "https://www.cs.princeton.edu/grad/funding"
+   }
+  ],
+  "uzh": [
+   {
+    "t": "UZH: prospective international master's students can only apply for UZH support if they hold a Swiss bachelor's.",
+    "u": "https://www.studienfinanzierung.uzh.ch/en/financial_support.html"
+   }
+  ],
+  "hkust": [
+   {
+    "t": "HKUST: MSc students can't take graduate teaching or research assistant posts.",
+    "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/faq"
+   }
+  ],
+  "cuhk": [
+   {
+    "t": "CUHK: the Future Talents Scholarship is for local students only; no non-local award found for these MSc courses.",
+    "u": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/ftss"
+   }
+  ],
+  "ipparis": [
+   {
+    "t": "IP Paris Data AI master: the programme has no scholarships and doesn't nominate for Eiffel; funding is through the PhD Track.",
+    "u": "https://dataai.telecom-paris.fr/"
+   }
+  ],
+  "uw": [
+   {
+    "t": "UW: only some assistantships include a tuition waiver; the MS Data Science, MSIM and MHCI+D are fee-based programmes.",
+    "u": "https://grad.uw.edu/graduate-student-funding/assistantships/"
+   }
+  ],
+  "brown": [
+   {
+    "t": "Brown CS ScM: graduate and teaching assistantships aren't available.",
+    "u": "https://graduateprograms.brown.edu/graduate-program/computer-science-scm"
+   }
+  ],
+  "uiuc": [
+   {
+    "t": "UIUC MCS: from Fall 2027 MCS students can't hold waiver-generating assistantships.",
+    "u": "https://siebelschool.illinois.edu/admissions/financial-aid"
+   }
+  ],
+  "monash": [
+   {
+    "t": "Monash: its International Merit Scholarship is for undergraduates; no postgraduate coursework award was found for these courses.",
+    "u": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770"
+   }
+  ],
+  "uba": [
+   {
+    "t": "UBA: its master's scholarships need a degree from UBA or another Argentine national university; the course is taught in Spanish.",
+    "u": "https://exactas.uba.ar/becas-de-investigacion/becas-uba/"
+   }
+  ],
+  "utokyo": [
+   {
+    "t": "Tokyo: the university-recommended MEXT route ends from AY2027; private scholarships are registered via the school in February and August.",
+    "u": "https://www.i.u-tokyo.ac.jp/edu/inter_ex/oir/scholarship_e.shtml"
+   }
+  ],
+  "mcgill": [
+   {
+    "t": "McGill non-thesis MSc / MEng: no programme funding; most funding goes to thesis students.",
+    "u": "https://www.cs.mcgill.ca/academic/graduate/faq/"
+   }
+  ]
+ }
 }
