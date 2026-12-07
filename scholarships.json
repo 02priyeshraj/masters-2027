@@ -12,6 +12,7 @@
   "Ireland",
   "Italy",
   "USA",
+  "Australia",
   "China",
   "Hong Kong",
   "Singapore",
@@ -6110,6 +6111,717 @@
    "tag": "Assistantship (job)",
    "cover": [],
    "recheck": []
+  },
+  {
+   "id": "au-maitri",
+   "region": "Australia",
+   "name": "Maitri Scholars Program",
+   "provider": "Australian Government (Centre for Australia-India Relations)",
+   "kind": "gov",
+   "scope": {
+    "countries": [
+     "Australia"
+    ]
+   },
+   "apply": "separate",
+   "value": "Scholarships for Indian students in Australian master's and PhD programmes, nominated by universities",
+   "coverNote": "Value set by the nominating university",
+   "deadlines": [],
+   "elig": [
+    "Indian students; universities nominate master's and PhD students, with priority for STEM fields."
+   ],
+   "links": [
+    {
+     "t": "Announcement: inaugural Maitri Scholars Program",
+     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "Which universities offer it for 2027 and how to apply",
+     "x": "Only the 2023 launch announcement is published.",
+     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program"
+    }
+   ],
+   "cover": []
+  },
+  {
+   "id": "au-unsw-isa",
+   "region": "Australia",
+   "name": "UNSW International Student Award",
+   "provider": "UNSW Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "unsw"
+    ]
+   },
+   "apply": "auto",
+   "value": "20% off tuition every year of the programme",
+   "cover": [
+    {
+     "for": "UNSW: all 2 courses",
+     "college": "unsw",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "All Indian students starting at UNSW in 2027 are eligible; can be combined with other international scholarships."
+   ],
+   "links": [
+    {
+     "t": "UNSW scholarships for students from India",
+     "u": "https://www.unsw.edu.au/study/your-future/india-scholarships"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-unsw-scientia",
+   "region": "Australia",
+   "name": "UNSW International Scientia Coursework Scholarship",
+   "provider": "UNSW Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "unsw"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, or A$20,000 a year towards tuition, for the minimum length of the programme",
+   "cover": [
+    {
+     "for": "UNSW: Master of Information Technology (8543) (A$20,000 a year)",
+     "college": "unsw",
+     "fee": "A$130,500",
+     "amount": "A$40,000",
+     "pct": 31
+    },
+    {
+     "for": "UNSW: Master of Data Science & Decisions (8959) (A$20,000 a year)",
+     "college": "unsw",
+     "fee": "A$128,000",
+     "amount": "A$40,000",
+     "pct": 31
+    },
+    {
+     "for": "UNSW: all 2 courses (full award)",
+     "college": "unsw",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Term 1 2027 round closed",
+     "d": "2026-10-30"
+    }
+   ],
+   "elig": [
+    "International student with a UNSW coursework offer by the round deadline; selected on merit, leadership, extracurriculars and motivation."
+   ],
+   "links": [
+    {
+     "t": "UNSW scholarships for international students commencing Term 1, 2027",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1988"
+    }
+   ],
+   "note": "The Term 1 2027 round closed on 30 Oct 2026; Data Science & Decisions also has a Term 3 intake.",
+   "recheck": [
+    {
+     "w": "Term 3 2027 round",
+     "x": "Not published yet.",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/search"
+    }
+   ]
+  },
+  {
+   "id": "au-mel-mies",
+   "region": "Australia",
+   "name": "Melbourne International Excellence Scholarship (Graduate)",
+   "provider": "The University of Melbourne",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "melbourne"
+    ]
+   },
+   "apply": "auto",
+   "value": "20% off tuition for the whole course (at least 180 awards)",
+   "cover": [
+    {
+     "for": "Melbourne: all 5 courses",
+     "college": "melbourne",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "High-achieving international students with an offer for a master's starting from 2027; told within five working days of the course offer."
+   ],
+   "links": [
+    {
+     "t": "Melbourne International Excellence Scholarship (Graduate)",
+     "u": "https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-mel-eit",
+   "region": "Australia",
+   "name": "Melbourne Engineering and IT Graduate Scholarship",
+   "provider": "The University of Melbourne",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "melbourne"
+    ]
+   },
+   "apply": "auto",
+   "value": "A$10,000-A$20,000 (up to 80 awards)",
+   "cover": [
+    {
+     "for": "Melbourne: Master of Computer Science",
+     "college": "melbourne",
+     "fee": "A$136,960 (2 years at the 2027 first-year fee)",
+     "amount": "up to A$20,000",
+     "pct": 15
+    },
+    {
+     "for": "Melbourne: Master of Data Science",
+     "college": "melbourne",
+     "fee": "A$122,880 (2 years at the 2027 first-year fee)",
+     "amount": "up to A$20,000",
+     "pct": 16
+    },
+    {
+     "for": "Melbourne: Master of Information Technology",
+     "college": "melbourne",
+     "fee": "A$136,960 (2 years at the 2027 first-year fee)",
+     "amount": "up to A$20,000",
+     "pct": 15
+    },
+    {
+     "for": "Melbourne: Master of Software Engineering",
+     "college": "melbourne",
+     "fee": "A$133,504 (2 years at the 2027 first-year fee)",
+     "amount": "up to A$20,000",
+     "pct": 15
+    },
+    {
+     "for": "Melbourne: Master of Information Systems",
+     "college": "melbourne",
+     "fee": "A$136,960 (2 years at the 2027 first-year fee)",
+     "amount": "up to A$20,000",
+     "pct": 15
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students from eligible countries (India included) applying for an Engineering and IT coursework master's; ranked on course entry score.",
+    "Offers usually in December (start-year) or May (mid-year)."
+   ],
+   "links": [
+    {
+     "t": "Engineering and IT Graduate Scholarship",
+     "u": "https://scholarships.unimelb.edu.au/awards/engineering-and-it-graduate-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-anu-chancellors",
+   "region": "Australia",
+   "name": "ANU Chancellor's International Scholarship (India)",
+   "provider": "Australian National University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "anu"
+    ]
+   },
+   "apply": "auto",
+   "value": "25% off tuition for the whole degree",
+   "cover": [
+    {
+     "for": "ANU: all 3 courses",
+     "college": "anu",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Commencing international students with an ANU offer; assessed automatically by citizenship category (India: 25%), on academic merit."
+   ],
+   "links": [
+    {
+     "t": "ANU Chancellor's International Scholarship",
+     "u": "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-syd-sisa",
+   "region": "Australia",
+   "name": "Sydney International Student Award",
+   "provider": "The University of Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "sydney"
+    ]
+   },
+   "apply": "optin",
+   "value": "20% off tuition for the whole course",
+   "cover": [
+    {
+     "for": "Sydney: all 4 courses",
+     "college": "sydney",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Citizens of eligible countries (India included) starting a full-time postgraduate coursework degree in 2027.",
+    "Submit the award personal statement (template) with your course application."
+   ],
+   "links": [
+    {
+     "t": "Sydney International Student Award",
+     "u": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-syd-vcis",
+   "region": "Australia",
+   "name": "Sydney Vice-Chancellor's International Scholarships Scheme",
+   "provider": "The University of Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "sydney"
+    ]
+   },
+   "apply": "auto",
+   "value": "A$60,000, A$40,000 (one year), A$20,000, A$10,000 or A$5,000 (one semester)",
+   "cover": [
+    {
+     "for": "Sydney: Master of Computer Science (advanced entry) (smallest award)",
+     "college": "sydney",
+     "fee": "A$121,600",
+     "amount": "A$5,000",
+     "pct": 4
+    },
+    {
+     "for": "Sydney: Master of Computer Science (advanced entry) (largest award)",
+     "college": "sydney",
+     "fee": "A$121,600",
+     "amount": "A$60,000",
+     "pct": 49
+    },
+    {
+     "for": "Sydney: Master of Data Science; Master of Cybersecurity; Master of Engineering (Software Engineering) (smallest award)",
+     "college": "sydney",
+     "fee": "A$91,200",
+     "amount": "A$5,000",
+     "pct": 5
+    },
+    {
+     "for": "Sydney: Master of Data Science; Master of Cybersecurity; Master of Engineering (Software Engineering) (largest award)",
+     "college": "sydney",
+     "fee": "A$91,200",
+     "amount": "A$60,000",
+     "pct": 66
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Semester 2 2027, round 1 (unconditional offer by)",
+     "d": "2027-02-15"
+    },
+    {
+     "l": "Semester 2 2027, round 2",
+     "d": "2027-03-22"
+    },
+    {
+     "l": "Semester 2 2027, round 3",
+     "d": "2027-05-03"
+    }
+   ],
+   "elig": [
+    "No application: everyone holding an unconditional offer for a coursework degree by a round's close date is considered. Semester 1 2027 rounds closed (last 16 Nov 2026)."
+   ],
+   "links": [
+    {
+     "t": "Vice-Chancellor's International Scholarships Scheme",
+     "u": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-syd-india",
+   "region": "Australia",
+   "name": "Sydney Scholars India Scholarship",
+   "provider": "The University of Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "sydney"
+    ]
+   },
+   "apply": "separate",
+   "value": "Postgraduate: A$20,000 (10 awards) or A$10,000 (16 awards) for the first year",
+   "cover": [
+    {
+     "for": "Sydney: Master of Computer Science (advanced entry)",
+     "college": "sydney",
+     "fee": "A$121,600",
+     "amount": "up to A$20,000",
+     "pct": 16
+    },
+    {
+     "for": "Sydney: Master of Data Science; Master of Cybersecurity; Master of Engineering (Software Engineering)",
+     "college": "sydney",
+     "fee": "A$91,200",
+     "amount": "up to A$20,000",
+     "pct": 22
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Indian citizen currently living in India with an unconditional offer for a coursework degree not yet started."
+   ],
+   "links": [
+    {
+     "t": "Sydney Scholars India Scholarship Program",
+     "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html"
+    },
+    {
+     "t": "Scholarships for Indian students",
+     "u": "https://www.sydney.edu.au/scholarships/international/scholarships-for-indian-students.html"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "Next application window",
+     "x": "The last round ran 1 Apr - 24 May 2026.",
+     "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html"
+    }
+   ]
+  },
+  {
+   "id": "au-uq-excellence",
+   "region": "Australia",
+   "name": "UQ International Excellence Scholarship",
+   "provider": "The University of Queensland",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uq"
+    ]
+   },
+   "apply": "auto",
+   "value": "25% off tuition each semester",
+   "cover": [
+    {
+     "for": "UQ: all 3 courses",
+     "college": "uq",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students starting full-time in 2027 with a competitive score among offer holders; not with another tuition scholarship."
+   ],
+   "links": [
+    {
+     "t": "UQ International Excellence Scholarship",
+     "u": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-uq-high",
+   "region": "Australia",
+   "name": "UQ International High Achievers Scholarship",
+   "provider": "The University of Queensland",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uq"
+    ]
+   },
+   "apply": "auto",
+   "value": "20% off tuition each semester",
+   "cover": [
+    {
+     "for": "UQ: all 3 courses",
+     "college": "uq",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students starting full-time in 2027 with a competitive score; assessed automatically."
+   ],
+   "links": [
+    {
+     "t": "UQ International High Achievers Scholarship",
+     "u": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award-india"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-uq-faculty",
+   "region": "Australia",
+   "name": "UQ Faculty International Scholarship (Engineering, Architecture & IT)",
+   "provider": "The University of Queensland",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uq"
+    ]
+   },
+   "apply": "auto",
+   "value": "10% off tuition each semester",
+   "cover": [
+    {
+     "for": "UQ: all 3 courses",
+     "college": "uq",
+     "fee": "Tuition",
+     "amount": "10% of tuition",
+     "pct": 10
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students starting full-time in 2027; assessed automatically."
+   ],
+   "links": [
+    {
+     "t": "UQ Faculty International Scholarship",
+     "u": "https://scholarships.uq.edu.au/scholarship/uq-faculty-international-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-uwa-ges",
+   "region": "Australia",
+   "name": "UWA Global Excellence Scholarship",
+   "provider": "The University of Western Australia",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uwa"
+    ]
+   },
+   "apply": "auto",
+   "value": "10% off tuition (WAM 65+) or 20% (WAM 75+) for the whole course",
+   "cover": [
+    {
+     "for": "UWA: all 2 courses (10% award)",
+     "college": "uwa",
+     "fee": "Tuition",
+     "amount": "10% of tuition",
+     "pct": 10
+    },
+    {
+     "for": "UWA: all 2 courses (20% award)",
+     "college": "uwa",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Students from all countries with a 2027 offer; awarded automatically on your weighted average mark."
+   ],
+   "links": [
+    {
+     "t": "Global Excellence Scholarship",
+     "u": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/global-excellence-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-adl-auto",
+   "region": "Australia",
+   "name": "Adelaide Merit Scholarship / Emerging Leaders Award",
+   "provider": "Adelaide University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "adelaide"
+    ]
+   },
+   "apply": "auto",
+   "value": "15% off tuition (credit average) or 25% (distinction average)",
+   "cover": [
+    {
+     "for": "Adelaide: all 3 courses (15% award)",
+     "college": "adelaide",
+     "fee": "Tuition",
+     "amount": "15% of tuition",
+     "pct": 15
+    },
+    {
+     "for": "Adelaide: all 3 courses (25% award)",
+     "college": "adelaide",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "International students starting a coursework degree; assessed and awarded automatically."
+   ],
+   "links": [
+    {
+     "t": "International student guide (PDF)",
+     "u": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/au-international-student-guide.pdf"
+    },
+    {
+     "t": "Adelaide Emerging Leaders Award (25%)",
+     "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-adl-50",
+   "region": "Australia",
+   "name": "Adelaide Academic Excellence Scholarship (50%)",
+   "provider": "Adelaide University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "adelaide"
+    ]
+   },
+   "apply": "separate",
+   "value": "50% off tuition for the standard length of the degree (limited places)",
+   "cover": [
+    {
+     "for": "Adelaide: all 3 courses",
+     "college": "adelaide",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Postgraduate: overall GPA of at least 6.7/7 (or comparable); selection panel; not with a sponsor's fee waiver."
+   ],
+   "links": [
+    {
+     "t": "Adelaide Academic Excellence Scholarship (50%)",
+     "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-uts-ae",
+   "region": "Australia",
+   "name": "UTS Academic Excellence International Scholarship",
+   "provider": "University of Technology Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uts"
+    ]
+   },
+   "apply": "auto",
+   "value": "30% off tuition for the standard course length",
+   "cover": [
+    {
+     "for": "UTS: all 4 courses",
+     "college": "uts",
+     "fee": "Tuition",
+     "amount": "30% of tuition",
+     "pct": 30
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Commencing international coursework students (2025-2028 intakes); considered automatically on the academic merit of your bachelor's."
+   ],
+   "links": [
+    {
+     "t": "UTS Academic Excellence International Scholarship",
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship"
+    }
+   ],
+   "recheck": []
+  },
+  {
+   "id": "au-uts-vc",
+   "region": "Australia",
+   "name": "UTS Vice-Chancellor's International Postgraduate Coursework Scholarship",
+   "provider": "University of Technology Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uts"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full UTS tuition for the standard course length",
+   "cover": [
+    {
+     "for": "UTS: all 4 courses",
+     "college": "uts",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Bachelor's finished within 3 years before starting, with a 90% average (pass mark 50%) or equivalent; full-time on campus.",
+    "Autumn (Feb) 2027 round closed 2 Nov 2026; the Spring (July) 2027 round opens mid-March 2027."
+   ],
+   "links": [
+    {
+     "t": "UTS Vice-Chancellor's International Postgraduate Coursework Scholarship",
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Spring 2027 round dates",
+     "x": "UTS says it opens mid-March 2027.",
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
+    }
+   ]
   }
  ]
 }
