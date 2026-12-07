@@ -12,7 +12,9 @@
   "Ireland",
   "Italy",
   "USA",
+  "Canada",
   "Australia",
+  "New Zealand",
   "China",
   "Hong Kong",
   "Singapore",
@@ -6820,6 +6822,377 @@
      "w": "Spring 2027 round dates",
      "x": "UTS says it opens mid-March 2027.",
      "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
+    }
+   ]
+  },
+  {
+   "id": "ca-pbeee",
+   "region": "Canada",
+   "name": "Quebec Merit Scholarship for Foreign Students (PBEEE) - research master's",
+   "provider": "Fonds de recherche du Québec (Quebec Government)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "mcg-msc-thesis"
+    ]
+   },
+   "apply": "separate",
+   "value": "Research-master's scholarship; includes a component reserved for students from India",
+   "coverNote": "Amount set in the programme rules",
+   "deadlines": [
+    {
+     "l": "University preselection (closed)",
+     "d": "2026-10-27"
+    },
+    {
+     "l": "Application by preselected candidates (closed)",
+     "d": "2026-12-02"
+    }
+   ],
+   "elig": [
+    "Research (thesis) master's at the Quebec university that preselects you; not for professional master's. Results in April 2027."
+   ],
+   "links": [
+    {
+     "t": "PBEEE 2027-2028 (FRQ)",
+     "u": "https://frq.gouv.qc.ca/programme/bourses-dexcellence-pour-etudiantes-etrangeres-et-etudiants-etrangers-pbeee-2027-2028/"
+    }
+   ],
+   "note": "The 2027-28 round has closed; the next round's preselection is usually in October.",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "ca-ogs-intl",
+   "region": "Canada",
+   "name": "Ontario Graduate Scholarship (international)",
+   "provider": "Ontario Government via University of Toronto",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "toronto"
+    ]
+   },
+   "apply": "separate",
+   "value": "C$15,000 for one year (C$5,000 a session)",
+   "cover": [
+    {
+     "for": "U of T: Master of Information (Human-Centred Data Science / Information Systems & Design / UX Design)",
+     "college": "toronto",
+     "fee": "C$94,920 (2 years at the 2027-28 planned fee)",
+     "amount": "C$15,000",
+     "pct": 16
+    },
+    {
+     "for": "U of T: MEng Electrical & Computer Engineering",
+     "college": "toronto",
+     "fee": "C$76,090 (2026-27)",
+     "amount": "C$15,000",
+     "pct": 20
+    },
+    {
+     "for": "U of T: MSc in Applied Computing (MScAC)",
+     "college": "toronto",
+     "fee": "about C$90,050 (whole programme)",
+     "amount": "C$15,000",
+     "pct": 17
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Master of Information: apply by",
+     "d": "2027-03-01"
+    }
+   ],
+   "elig": [
+    "International students with a valid study permit; course-based programmes such as the MI are eligible.",
+    "Each department has a small quota for international applicants and sets its own deadline; international results in May."
+   ],
+   "links": [
+    {
+     "t": "OGS (U of T Faculty of Information)",
+     "u": "https://ischool.utoronto.ca/award/ontario-graduate-scholarship/"
+    }
+   ],
+   "note": "Ask your department (Computer Science, ECE, MScAC) for its OGS deadline and quota.",
+   "recheck": []
+  },
+  {
+   "id": "ca-arbour",
+   "region": "Canada",
+   "name": "Arbour Foundation Scholarship (McGill)",
+   "provider": "Fondation Arbour via McGill University",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "mcgill"
+    ]
+   },
+   "apply": "separate",
+   "value": "C$23,000 for a master's, renewable once",
+   "cover": [
+    {
+     "for": "McGill: MSc Computer Science (Thesis)",
+     "college": "mcgill",
+     "fee": "C$42,697.20 (2 years' thesis tuition)",
+     "amount": "C$46,000 (2 years, if renewed)",
+     "pct": 100
+    },
+    {
+     "for": "McGill: MSc Computer Science (Non-Thesis); MEng Electrical Engineering, Applied Artificial Intelligence (Non-Thesis)",
+     "college": "mcgill",
+     "fee": "C$65,665.20 (2 years' non-thesis tuition)",
+     "amount": "C$46,000 (2 years, if renewed)",
+     "pct": 70
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply via McGill by (2027 round)",
+     "d": "2027-06-11"
+    }
+   ],
+   "elig": [
+    "Master's or doctoral study in Computer Science, Engineering or Management; financial need matters.",
+    "Only one international applicant per McGill unit is forwarded; see the Foundation's site for full rules."
+   ],
+   "links": [
+    {
+     "t": "Arbour Foundation (McGill GPS)",
+     "u": "https://www.mcgill.ca/gps/funding/fac-staff/awards/arbour-foundation"
+    }
+   ],
+   "note": "McGill lists the deadline as 13 June, or the Friday before if it falls on a weekend (13 Jun 2027 is a Sunday).",
+   "recheck": []
+  },
+  {
+   "id": "ca-uoft-mscs",
+   "region": "Canada",
+   "name": "U of T MSc Computer Science funding package",
+   "provider": "University of Toronto",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uoft-mscs"
+    ]
+   },
+   "apply": "auto",
+   "value": "Guaranteed funding package covering tuition and living costs (about 16 months)",
+   "cover": [
+    {
+     "for": "U of T: MSc Computer Science (research, thesis)",
+     "fee": "Full tuition",
+     "amount": "Tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Comes with admission to the research MSc."
+   ],
+   "links": [
+    {
+     "t": "Course page",
+     "u": "https://web.cs.toronto.edu/graduate/msc"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "recheck": []
+  },
+  {
+   "id": "ca-ubc-mscs",
+   "region": "Canada",
+   "name": "UBC MSc Computer Science funding package",
+   "provider": "University of British Columbia",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ubc-mscs"
+    ]
+   },
+   "apply": "auto",
+   "value": "Funding package (thesis master's about C$32,171 a year) that covers tuition",
+   "cover": [
+    {
+     "for": "UBC: MSc Computer Science (research)",
+     "fee": "Full tuition",
+     "amount": "Tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Comes with admission to the research MSc."
+   ],
+   "links": [
+    {
+     "t": "Course page",
+     "u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "recheck": []
+  },
+  {
+   "id": "ca-ua-msc",
+   "region": "Canada",
+   "name": "Alberta Computing Science MSc (thesis) TA/RA funding",
+   "provider": "University of Alberta",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ua-msc"
+    ]
+   },
+   "apply": "auto",
+   "value": "Minimum C$30,800 a year from TA (Sep-Apr) and RA (May-Aug) posts, with an extra component for international students",
+   "cover": [
+    {
+     "for": "Alberta: MSc Computing Science (thesis)",
+     "fee": "Full tuition",
+     "amount": "Tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Most thesis MSc students are admitted with guaranteed TA/RA funding, set out in the admission letter; about the first 20 months.",
+    "Find a supervisor by April of year 1 to keep summer funding."
+   ],
+   "links": [
+    {
+     "t": "Course page",
+     "u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
+    },
+    {
+     "t": "Computing Science financial support",
+     "u": "https://www.ualberta.ca/en/computing-science/graduate-studies/financial-support-and-awards/index.html"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "recheck": []
+  },
+  {
+   "id": "ca-mcgill-msc-funding",
+   "region": "Canada",
+   "name": "McGill CS MSc funding (RA/TA/scholarships)",
+   "provider": "McGill University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mcg-msc-thesis"
+    ]
+   },
+   "apply": "auto",
+   "value": "Some years there's a small amount of funding for strong MSc applicants; most MSc students are funded by scholarships, RA or TA posts",
+   "coverNote": "Not guaranteed for MSc students",
+   "deadlines": [
+    {
+     "l": "Complete application by (automatic consideration)",
+     "d": "2027-01-01"
+    }
+   ],
+   "elig": [
+    "Applications complete by 1 January are considered automatically."
+   ],
+   "links": [
+    {
+     "t": "McGill CS graduate FAQ (tuition and funding)",
+     "u": "https://www.cs.mcgill.ca/academic/graduate/faq/"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": []
+  },
+  {
+   "id": "nz-auck-india",
+   "region": "New Zealand",
+   "name": "University of Auckland India High Achievers Scholarship",
+   "provider": "University of Auckland",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "auckland"
+    ]
+   },
+   "apply": "optin",
+   "value": "25% of one year's tuition",
+   "cover": [
+    {
+     "for": "Auckland: all 5 courses (first year)",
+     "college": "auckland",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Semester One 2027: supplementary form (closed)",
+     "d": "2026-11-04"
+    }
+   ],
+   "elig": [
+    "New Indian master's students with an offer by 20 Oct 2026 were invited to fill in a supplementary form. Offered twice a year."
+   ],
+   "links": [
+    {
+     "t": "India High Achievers Scholarship",
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "Second-half 2027 round",
+     "x": "Offered twice a year; the next round's dates aren't published.",
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html"
+    }
+   ]
+  },
+  {
+   "id": "nz-auck-ises",
+   "region": "New Zealand",
+   "name": "University of Auckland International Student Excellence Scholarship",
+   "provider": "University of Auckland",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "auckland"
+    ]
+   },
+   "apply": "optin",
+   "value": "25% of one year's tuition",
+   "cover": [
+    {
+     "for": "Auckland: all 5 courses (first year)",
+     "college": "auckland",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Semester One 2027: supplementary form (closed)",
+     "d": "2026-11-04"
+    }
+   ],
+   "elig": [
+    "New international master's students with an offer by 20 Oct 2026 were invited to fill in a supplementary form. Offered twice a year."
+   ],
+   "links": [
+    {
+     "t": "International Student Excellence Scholarship",
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Second-half 2027 round",
+     "x": "Offered twice a year; the next round's dates aren't published.",
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html"
     }
    ]
   }
