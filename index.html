@@ -641,14 +641,14 @@ function cardHtml(col){
 const currentCollege=()=>{const m=location.hash.match(/^#college-([a-z0-9-]+)$/);return m&&DATA?DATA.colleges.find(c=>c.id===m[1]):null};
 const npItems=col=>{const it=(col.recheck||[]).slice();const have=new Set(it.map(x=>x.w));
   if(!it.length)COURSES.filter(c=>c.college===col&&!c.deadlines.length&&!c.tag).forEach(c=>{const w=`${c.name}: application deadline`;if(!have.has(w))it.push({w,x:"No date on the official site yet",u:c.links[0]&&c.links[0].u})});return it};
-const npList=its=>`<ul>${its.map(r=>`<li>${I("i-clock","sm")}<span><span class="tagnp">Not published</span><span class="w">${esc(r.w)}</span><span class="x">${esc(r.x||"")}${r.u?` · ${EXT("",r.u,"",`Recheck on official page${I("i-ext","sm")}`)}`:""}</span></span></li>`).join("")}</ul>`;
+const npList=(its,day)=>`<ul>${its.map(r=>`<li>${I("i-clock","sm")}<span><span class="tagnp">Not published</span><span class="w">${esc(r.w)}</span><span class="x">${esc(r.x||"")} · checked ${esc(fmt(r.d||day||DATA.updated))}${r.u?` · ${EXT("",r.u,"",`Recheck on official page${I("i-ext","sm")}`)}`:""}</span></span></li>`).join("")}</ul>`;
 function npHtml(col){const its=npItems(col);if(!its.length)return"";
-  return `<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">Recheck later · last checked ${esc(fmt(DATA.updated))}</span></div><div class="np">${npList(its)}</div></section>`}
+  return `<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">Recheck later</span></div><div class="np">${npList(its)}</div></section>`}
 function renderRecheck(){if(!DATA)return;
   const groups=DATA.colleges.map(col=>({col,its:npItems(col)})).filter(g=>g.its.length);const n=groups.reduce((a,g)=>a+g.its.length,0);
   $("nRecheck").textContent=n||"";
   $("recheckView").innerHTML=`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")} at ${plural(groups.length,"college")}</span></div>
-  <p class="rintro">These dates, fees and details weren't on the official sites when last checked (${esc(fmt(DATA.updated))}). Open each page again later to see if they're out.</p>
+  <p class="rintro">These dates, fees and details weren't on the official sites, or I couldn't confirm them, on the date shown. Open each page again later to see if they're out.</p>
   ${groups.map(g=>`<div class="rgroup"><h3><a href="#college-${esc(g.col.id)}">${esc(g.col.name)}</a></h3><div class="np">${npList(g.its)}</div></div>`).join("")}</section>`}
 const GICON={"Apply":"i-send","Requirements":"i-shield","Visa & Arrival":"i-plane","Arrival":"i-plane","Fees":"i-coin"};
 function renderDetail(){
@@ -716,7 +716,7 @@ function scardHtml(s,open){
         ${covTable(s)}
         ${(s.links||[]).length?`<ol class="details" style="margin-top:10px">${s.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol>`:""}
         ${s.note?`<div class="cnote" style="margin-top:10px">${I("i-info","sm")}<span>${esc(s.note)}</span></div>`:""}
-        ${(s.recheck||[]).length?`<div class="np" style="margin-top:10px">${npList(s.recheck)}</div>`:""}
+        ${(s.recheck||[]).length?`<div class="np" style="margin-top:10px">${npList(s.recheck,SCH.updated)}</div>`:""}
       </details>
     </div>
     <div class="side">
@@ -762,7 +762,7 @@ function renderSRecheck(){
   const its=SCHOLS.filter(s=>(s.recheck||[]).length);const n=its.reduce((a,s)=>a+s.recheck.length,0);$("nSRecheck").textContent=n||"";
   $("srecheckView").innerHTML=!SCHOLS.length?`<div class="empty">Nothing yet: scholarship research hasn't started.</div>`:`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")}</span></div>
   <p class="rintro">Scholarship dates and details that weren't on the official sites when last checked${SCH.updated?` (${esc(fmt(SCH.updated))})`:""}.</p>
-  ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck)}</div></div>`).join("")}</section>`}
+  ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck,SCH.updated)}</div></div>`).join("")}</section>`}
 
 function renderAll(keep){const y=window.scrollY;
   renderShortColleges();renderShortSchol();renderFbars();renderBoard();renderCards();renderRankings();renderDetail();renderRecheck();renderSchol();renderScholOne();renderSRecheck();
