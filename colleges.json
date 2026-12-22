@@ -332,7 +332,7 @@
 "55",
 "KIT, Karlsruhe Institute of Technology",
 "Germany",
-""
+"kit"
 ],
 [
 "56",
@@ -356,13 +356,13 @@
 "=57",
 "University of Colorado Boulder",
 "United States",
-""
+"colorado"
 ],
 [
 "60",
 "Nagoya University",
 "Japan",
-""
+"nagoya"
 ],
 [
 "=61",
@@ -608,7 +608,7 @@
 "=100",
 "The University of Arizona",
 "United States",
-""
+"arizona"
 ],
 [
 "=100",
@@ -730,7 +730,7 @@
 "19",
 "Copenhagen Business School",
 "Denmark",
-""
+"cbs"
 ],
 [
 "20",
@@ -754,7 +754,7 @@
 "=22",
 "Tecnológico de Monterrey",
 "Mexico",
-""
+"tecmty"
 ],
 [
 "=24",
@@ -838,7 +838,7 @@
 "=36",
 "University of Navarra",
 "Spain",
-""
+"navarra"
 ],
 [
 "=36",
@@ -898,7 +898,7 @@
 "47",
 "Indian Institute of Management (IIM) - Calcutta",
 "India",
-""
+"iimc"
 ],
 [
 "48",
@@ -1266,6 +1266,32 @@
 "uiuc",
 "toronto"
 ]
+},
+"fieldNone": {
+"phys": {
+"University of California, Santa Barbara (UCSB)": [
+"PhD only",
+"Physics FAQs",
+"https://www.physics.ucsb.edu/academics/graduate/faqs"
+],
+"Georgia Institute of Technology": [
+"MS Physics needs upper-year mechanics, electromagnetism, quantum and statistical physics courses",
+"Admissions info",
+"https://physics.gatech.edu/academics/graduate/admissions-info"
+],
+"Michigan State University": [
+"no physics master's; its Accelerator Science master's closed on 15 December",
+"Applicant page",
+"https://pa.msu.edu/graduate-program/prospective-grad-students/index.aspx"
+]
+},
+"biz": {
+"University of St.Gallen": [
+"Business Innovation needs at least 40 ECTS of business, economics and law",
+"Admission rules",
+"https://www.unisg.ch/en/studying/admission/admission-master/business-innovation/"
+]
+}
 },
 "colleges": [
 {
@@ -7305,6 +7331,39 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "unsw-mcom",
+"name": "Master of Commerce",
+"deg": "MCom",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Term 1 2027 closed (offshore)",
+"d": "2026-11-15"
+},
+{
+"l": "Term 2 2027 closes (offshore)",
+"d": "2027-02-25"
+},
+{
+"l": "Term 3 2027 closes (offshore)",
+"d": "2027-06-10"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+},
+{
+"t": "2027 Closing Dates",
+"u": "https://www.unsw.edu.au/study/international-students/admissions-info"
+}
+],
+"note": "Any recognised degree with a 65% average (60-64% can work with a strong GMAT). You pick a business specialisation, such as Strategy & Innovation. About 1.7 years. UNSW says popular courses can close earlier."
 }
 ],
 "fees": {
@@ -7367,6 +7426,27 @@
 "u": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027, international)",
+"Master of Commerce"
+],
+"rows": [
+[
+"Indicative first-year fee",
+"AUD $65,000"
+],
+[
+"Indicative total",
+"AUD $100,500"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -8438,7 +8518,8 @@
 "All five courses close on 2 Jan 2027 for the March intake. IT, Software Engineering and Information Systems also take a July intake (closes 31 May 2027).",
 "English: IELTS 6.5 with no band below 6.0, or previous study taught and assessed entirely in English (see the English requirements page).",
 "Left out: the online-only Master of AI and Master of Cyber Security, Business Analytics, Bioinformatics and Digital Infrastructure Engineering.",
-"The Master of Entrepreneurship isn't listed yet: I still have to confirm its 2027 entry rules on its own page."
+"The Master of Entrepreneurship isn't listed yet: I still have to confirm its 2027 entry rules on its own page.",
+"Physics: the MSc Physics is left out; it needs second- and third-year quantum mechanics (https://study.unimelb.edu.au/find/courses/graduate/master-of-science-physics/entry-requirements/)."
 ],
 "recheck": [
 {
@@ -9523,6 +9604,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "syd-mom",
+"name": "Master of Management",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Semester 1 2027 closed",
+"d": "2026-12-01"
+},
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-29"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Dates",
+"u": "https://www.sydney.edu.au/courses/courses/pc/master-of-management.html"
+},
+{
+"t": "Business School Page",
+"u": "https://www.sydney.edu.au/business/study/mba/master-of-management.html"
+}
+],
+"note": "Any subject, no work experience needed. 65% average, or at least 50% with a good GMAT. Also asks for a CV, a two-page statement and a short video. It's a small group of about 50 and can fill before the closing date."
 }
 ],
 "fees": {
@@ -9584,6 +9694,27 @@
 "u": "https://www.sydney.edu.au/study/applying/apply-for-a-visa.html"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027)",
+"Master of Management"
+],
+"rows": [
+[
+"Indicative tuition for 48 credits (a full-time year)",
+"AUD $56,800"
+],
+[
+"Credits in the whole degree",
+"60"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -9912,6 +10043,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "mcg-mmr",
+"name": "Master of Management in Retailing",
+"deg": "MMR",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Earlier deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Final deadline for international applicants",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions"
+},
+{
+"t": "Tuition & Financial Aid",
+"u": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions/tuition-and-financial-aid"
+}
+],
+"note": "For recent graduates, with engineering and science named, who can show strong quantitative skills. No work experience needed. It's focused on retail, so only choose it if that industry interests you."
 }
 ],
 "fees": {
@@ -9987,6 +10147,28 @@
 "u": "https://www.mcgill.ca/internationalstudents/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (Fall 2027)",
+"Management in Retailing"
+],
+"rows": [
+[
+"Tuition",
+"C$60,761"
+]
+],
+"links": [
+{
+"t": "Tuition & Financial Aid",
+"u": "https://www.mcgill.ca/desautels/programs/master-management-retailing-mmr/admissions/tuition-and-financial-aid"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -10099,6 +10281,22 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "mon-mgt",
+"name": "Master of Management",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.monash.edu/study/courses/find-a-course/management-b6041?international=true"
+}
+],
+"note": "Takes a bachelor's in a related field with a 65% average, and engineering and science count as related. Otherwise you need two years of work experience. 1.5 years. Monash gives no single closing date, so apply early."
 }
 ],
 "fees": {
@@ -10189,6 +10387,23 @@
 "u": "https://www.monash.edu/study/how-to-apply/application-process/international-students/after-you-apply/accept-your-offer"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027)",
+"Master of Management"
+],
+"rows": [
+[
+"Tuition (per year)",
+"AUD $62,140"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -13816,7 +14031,8 @@
 "notes": [
 "MS CS decisions follow the round you apply in (e.g. by 31 Dec -> decision by 10 Feb). With 1,700+ applications for ~250 offers, apply in an early round.",
 "Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
-"Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes."
+"Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes.",
+"Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html)."
 ],
 "recheck": [
 {
@@ -14762,6 +14978,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "poly-ktm",
+"name": "MSc Knowledge & Technology Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Main round",
+"d": "2027-02-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/45100-mt-mtt"
+}
+],
+"note": "A good fit: a bachelor's in engineering, business or science. It's about managing technology and innovation. 1.5 years full-time."
 }
 ],
 "fees": {
@@ -14818,7 +15055,8 @@
 "notes": [
 "All seven: Early Round closed 20 Oct 2026; the Main Round closes 25 Feb 2027 (Generative AI has a single 25 Feb deadline). Quotas are limited, so apply early.",
 "If your bachelor's wasn't taught in English you must meet PolyU's minimum English requirement (see each programme's Admission Requirements).",
-"Left out: MSc Metaverse Technology, AI for Architectural & Habitat Design, Intelligent Construction, and the business/finance analytics programmes."
+"Left out: MSc Metaverse Technology, AI for Architectural & Habitat Design, Intelligent Construction, and the business/finance analytics programmes.",
+"Business: Engineering Business Management (with Warwick) is left out because it asks for an employer's recommendation."
 ],
 "recheck": [],
 "pages": [
@@ -14830,6 +15068,23 @@
 "u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027/28)",
+"Knowledge & Technology Management"
+],
+"rows": [
+[
+"Tuition, whole course",
+"HK$267,000"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -19168,6 +19423,31 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "bham-ptnr",
+"name": "MSc Physics & Technology of Nuclear Reactors",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Overseas applicants (Sep 2027 start)",
+"d": "2027-07-02"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fee",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/nuclear-and-energy-courses/physics-technology-nuclear-reactors-msc"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
+}
+],
+"note": "2:1 in a relevant subject: physics, engineering, maths or a physical science. CS isn't named, so ask first, especially if your degree is a BTech/BE."
 }
 ],
 "fees": {
@@ -19236,6 +19516,23 @@
 "u": "https://www.birmingham.ac.uk/study/international/fees/international-deposits"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (September 2027, international)",
+"Nuclear Reactors"
+],
+"rows": [
+[
+"Tuition",
+"£32,580"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -24445,6 +24742,696 @@
 ]
 }
 ]
+},
+{
+"id": "cbs",
+"name": "Copenhagen Business School",
+"short": "CBS",
+"city": "Copenhagen",
+"country": "Denmark",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "19"
+},
+"courses": [
+{
+"id": "cbs-dib",
+"name": "MSc Business Administration & Digital Business",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a student visa (English test result too)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/msc-business-administration-and-digital-business"
+},
+{
+"t": "Deadlines, Application Fee, Tuition & Scholarship",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
+}
+],
+"note": "An excellent fit: needs 30 ECTS (about half a year of study) in areas that include IT, and computer science, programming and algorithms are named. IELTS 7.0 with 6.0 in each part. Two years."
+},
+{
+"id": "cbs-dsc",
+"name": "MSc Business Administration & Data Science",
+"deg": "MSc",
+"fields": [
+"it",
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a student visa (English test result too)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/msc-business-administration-and-data-science"
+},
+{
+"t": "Deadlines, Application Fee, Tuition & Scholarship",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
+}
+],
+"note": "An excellent fit: needs 30 ECTS in quantitative methods, IT (computer science and programming are named) or economics. About 60% technology and 40% economics and maths. IELTS 7.0 with 6.0 in each part. Two years."
+},
+{
+"id": "cbs-aib",
+"name": "MSc Artificial Intelligence for Business",
+"deg": "MSc",
+"fields": [
+"it",
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a student visa (English test result too)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/msc-artificial-intelligence-business"
+},
+{
+"t": "Deadlines, Application Fee, Tuition & Scholarship",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
+}
+],
+"note": "Shorter and cheaper overall: 1.25 years. Needs 30 ECTS across business, IT (programming and algorithms are named) or quantitative methods. Check the accepted English tests on the course page."
+},
+{
+"id": "cbs-ihc",
+"name": "MSc Business Administration & Innovation in Health Care",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a student visa (English test result too)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/msc-business-administration-and-innovation-health-care"
+},
+{
+"t": "Deadlines, Application Fee, Tuition & Scholarship",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
+}
+],
+"note": "Needs 30 ECTS in areas that include IT and quantitative methods. IELTS 6.5. For anyone drawn to health-tech. Two years."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU/EEA)",
+"Digital Business, Data Science, Health Care",
+"AI for Business"
+],
+"rows": [
+[
+"Tuition",
+"€16,000 per year (€32,000 total)",
+"€20,025 total"
+],
+[
+"Application fee",
+"€200 per round",
+"€200 per round"
+]
+],
+"links": [
+{
+"t": "Tuition & Application Fee",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
+}
+],
+"foot": ""
+},
+"notes": [
+"CBS gives about 25 scholarships a year to non-EU students: free tuition plus DKK 8,000 a month. You ask for it in the same application by 15 January, with a personal statement.",
+"Left out: Information Systems (needs 25 ECTS of business and 5 of microeconomics as well as 30 of IT), Management of Innovation (90 ECTS of business and economics), Bioentrepreneurship (biology), and Organisational Innovation & Entrepreneurship and Strategic Design & Entrepreneurship (30 ECTS in areas that don't include IT)."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "tecmty",
+"name": "Tecnológico de Monterrey (EGADE)",
+"short": "EGADE (Tec de Monterrey)",
+"city": "Monterrey",
+"country": "Mexico",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "301-350",
+"biz": "=22"
+},
+"courses": [
+{
+"id": "egade-mbm",
+"name": "Master in Business Management (EGADE)",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://egade.tec.mx/en/programs/master-business-management"
+},
+{
+"t": "Admission Steps",
+"u": "https://egade.tec.mx/en/admissions"
+}
+],
+"note": "For young professionals with little or no work experience. 12 months, full-time, in Monterrey, starting in September. The school interviews you and tells you whether you need its admission test (PAEP) or an English test."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "EGADE Master in Business Management: closing date and tuition for September 2027",
+"x": "Neither is on the course or admissions page; the school asks you to contact an adviser",
+"u": "https://egade.tec.mx/en/programs/master-business-management",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "navarra",
+"name": "University of Navarra (IESE)",
+"short": "IESE (Navarra)",
+"city": "Madrid",
+"country": "Spain",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "=36"
+},
+"courses": [
+{
+"id": "iese-mim",
+"name": "IESE Master in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-01-15"
+},
+{
+"l": "Round 2",
+"d": "2027-02-22"
+},
+{
+"l": "Round 3",
+"d": "2027-03-26"
+},
+{
+"l": "Last day to apply without an EU passport",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Requirements, Rounds & Fees",
+"u": "https://www.iese.edu/master-in-management/admissions-fees/"
+},
+{
+"t": "Who It's For (FAQs)",
+"u": "https://www.iese.edu/master-in-management/faqs/"
+}
+],
+"note": "For recent graduates of any subject with up to two years of work. Needs a GMAT, GRE or IESE Test, and TOEFL 100 or IELTS 7.0. 11 months in Madrid with a week in New York. Without an EU passport you must apply before 1 May."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Master in Management"
+],
+"rows": [
+[
+"Tuition, whole course",
+"€55,500"
+],
+[
+"Paid up front to hold your place (part of tuition)",
+"€10,000"
+],
+[
+"Application fee",
+"€180"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "iimc",
+"name": "Indian Institute of Management (IIM) - Calcutta",
+"short": "IIM Calcutta",
+"city": "Kolkata",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "47"
+},
+"courses": [
+{
+"id": "iimc-mba",
+"name": "MBA 2027-29",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "CAT 2026 registration (needed for 2027 entry)",
+"d": "2026-09-15"
+}
+],
+"links": [
+{
+"t": "Admission Policy 2027-29",
+"u": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates"
+},
+{
+"t": "CAT 2026 Bulletin: Eligibility, Reservation & Dates (PDF)",
+"u": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf"
+}
+],
+"note": "Only if you sat CAT 2026: registration closed on 15 September 2026, so otherwise this is for the next round. Any bachelor's with 50% marks; NC-OBC candidates also need 50%, but 27% of seats are reserved for the non-creamy-layer OBC category. Minimum overall percentile to be considered: 75 for NC-OBC, 85 for open; the real cut-offs may be much higher.",
+"tag": "Needs CAT score"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "IIM Calcutta MBA fee for 2027-29",
+"x": "The course page still shows the 2024-26 fee table",
+"u": "https://www.iimcal.ac.in/programs/mba",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "kit",
+"name": "KIT, Karlsruhe Institute of Technology",
+"short": "KIT",
+"city": "Karlsruhe",
+"country": "Germany",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "55",
+"biz": "351-400"
+},
+"courses": [
+{
+"id": "kit-ksop",
+"name": "MSc Optics & Photonics (KSOP)",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Early deadline 1",
+"d": "2027-01-08"
+},
+{
+"l": "Early deadline 2",
+"d": "2027-02-19"
+},
+{
+"l": "Early deadline 3",
+"d": "2027-03-26"
+},
+{
+"l": "Final deadline (non-EU)",
+"d": "2027-06-15"
+}
+],
+"links": [
+{
+"t": "Who Can Apply, Deadlines & Documents",
+"u": "https://www.ksop.kit.edu/aspiring-msc-applicants.php"
+},
+{
+"t": "Costs & Fees",
+"u": "https://www.ksop.kit.edu/costs-and-fees.php"
+},
+{
+"t": "KIT Admission Page",
+"u": "https://www.sle.kit.edu/english/vorstudium/master-optics-photonics.php"
+}
+],
+"note": "One of the best physics options: computer science is a named degree, it's taught in English and it's cheap. You need at least 12 credits each in maths and physics, so count your physics credits first. Applicants from India need an APS certificate, which takes time."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU)",
+"Optics & Photonics"
+],
+"rows": [
+[
+"Tuition (per semester)",
+"€1,500"
+],
+[
+"Administrative contribution (per semester)",
+"€201.50"
+]
+],
+"links": [
+{
+"t": "Costs & Fees",
+"u": "https://www.ksop.kit.edu/costs-and-fees.php"
+}
+],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "colorado",
+"name": "University of Colorado Boulder",
+"short": "Colorado Boulder",
+"city": "Boulder, CO",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=57",
+"biz": "301-350"
+},
+"courses": [
+{
+"id": "cub-qe",
+"name": "MS Electrical & Computer Engineering: Quantum Engineering",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://www.colorado.edu/ecee/academics/graduate-programs/professional-masters/quantum-engineering"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.colorado.edu/ecee/admissions/graduate-admissions"
+},
+{
+"t": "Tuition",
+"u": "https://www.colorado.edu/bursar/costs/graduate-costs/professional-masters/professional-masters-engineering"
+}
+],
+"note": "Takes any STEM bachelor's with solid calculus, physics, linear algebra and probability. 30 credits (10 classes), in one of the main US quantum hubs. No thesis."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27, international)",
+"Quantum Engineering"
+],
+"rows": [
+[
+"Tuition, 9 credits in a semester",
+"$15,966"
+],
+[
+"Tuition, 6 credits in a semester",
+"$10,785"
+],
+[
+"Student fees per semester",
+"$149-$445"
+]
+],
+"links": [
+{
+"t": "Professional Master's Tuition",
+"u": "https://www.colorado.edu/bursar/costs/graduate-costs/professional-masters/professional-masters-engineering"
+}
+],
+"foot": "The whole degree is 30 credits."
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "nagoya",
+"name": "Nagoya University",
+"short": "Nagoya",
+"city": "Nagoya",
+"country": "Japan",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "60",
+"biz": "501-550"
+},
+"courses": [
+{
+"id": "nag-ep",
+"name": "Master's in Engineering Physics (G30, English)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "First round closes (noon, Japan time)",
+"d": "2027-01-13"
+},
+{
+"l": "Second round opens",
+"d": "2027-05-11"
+},
+{
+"l": "Second round closes (noon, Japan time)",
+"d": "2027-05-19"
+}
+],
+"links": [
+{
+"t": "Application Guide 2027 (PDF)",
+"u": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/06_AY2027_G30_MEngPh_AdmissionRequirement.pdf"
+},
+{
+"t": "Dates & Online Application",
+"u": "https://admissions.g30.nagoya-u.ac.jp/admissions/graduateprograms/"
+}
+],
+"note": "Taught in English and starts in October 2027. No physics degree is demanded, but they look for a solid base in a related field, a research proposal of about two pages, and an interview. IELTS 6.0, TOEFL 80, or proof that your degree was taught in English. Contact a possible supervisor early."
+},
+{
+"id": "nag-pm",
+"name": "Master's in Physics & Mathematics (G30, English)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "First round closes (noon, Japan time)",
+"d": "2027-01-13"
+},
+{
+"l": "Second round opens",
+"d": "2027-05-11"
+},
+{
+"l": "Second round closes (noon, Japan time)",
+"d": "2027-05-19"
+}
+],
+"links": [
+{
+"t": "Application Guide 2027 (PDF)",
+"u": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/08_AY2027_G30_MPhSci_AdmissionRequirement.pdf"
+},
+{
+"t": "Dates & Online Application",
+"u": "https://admissions.g30.nagoya-u.ac.jp/admissions/graduateprograms/"
+}
+],
+"note": "The purer physics route, with the same entry rules. A stretch from CS: the interview checks your knowledge of the field, and a GRE Physics score is recommended but not required."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Both courses"
+],
+"rows": [
+[
+"Tuition (per year)",
+"¥535,800"
+],
+[
+"Registration fee (once)",
+"¥282,000"
+],
+[
+"Application fee",
+"¥20,000"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "arizona",
+"name": "The University of Arizona",
+"short": "Arizona",
+"city": "Tucson, AZ",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=100",
+"biz": "251-300"
+},
+"courses": [
+{
+"id": "ari-opt",
+"name": "MS Optical Sciences",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "International deadline (Fall 2027, on campus)",
+"d": "2027-06-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://optics.arizona.edu/prospective-students/graduate-programs/ms-optical-sciences"
+}
+],
+"note": "Prefers optics, engineering, physics or maths degrees, but considers others with enough maths and physics or engineering. Needs four semesters of calculus, including vector calculus and differential equations; two semesters of physics are strongly recommended. 3.0 GPA, TOEFL 79 or IELTS 7.0."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [
+"The Quantum Information emphasis inside this MS also needs quantum mechanics."
+],
+"recheck": [
+{
+"w": "Arizona MS Optical Sciences tuition for 2027-28",
+"x": "The college's tuition page didn't show a figure; the university's calculator gives it for the options you choose",
+"u": "https://tuitioncalculator.fso.arizona.edu/#!/selections",
+"d": "2026-12-23"
+}
+],
+"pages": []
 },
 {
 "id": "insead",
