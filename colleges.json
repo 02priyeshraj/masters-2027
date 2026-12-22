@@ -688,7 +688,7 @@
 "12",
 "HEC Paris",
 "France",
-""
+"hec"
 ],
 [
 "13",
@@ -1234,7 +1234,12 @@
 "bocconi",
 "berkeley",
 "imperial",
-"eth"
+"eth",
+"epfl",
+"leeds",
+"bristol",
+"durham",
+"kcl"
 ],
 "phys": [
 "mit",
@@ -1243,7 +1248,10 @@
 "stanford",
 "eth",
 "nus",
-"imperial"
+"imperial",
+"leeds",
+"durham",
+"kcl"
 ]
 },
 "colleges": [
@@ -3918,6 +3926,48 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ucl-ent",
+"name": "MSc Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a visa (5 pm UK)",
+"d": "2027-06-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/entrepreneurship-msc"
+}
+],
+"note": "2:1 with no subject restriction. You must show real entrepreneurial activity, such as a startup, side project or early-stage venture work; interest alone isn't enough."
+},
+{
+"id": "ucl-qt",
+"name": "MSc Quantum Technologies",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Deadline if you need a visa (5 pm UK)",
+"d": "2027-06-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/quantum-technologies-msc"
+}
+],
+"note": "Run by Physics & Astronomy. Names computer science as an accepted degree (2:1), with evidence that you know basic quantum mechanics. A short online quantum course would help."
 }
 ],
 "fees": {
@@ -4012,6 +4062,25 @@
 "u": "https://www.ucl.ac.uk/study/accommodation"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense (2027/28, international)",
+"Entrepreneurship",
+"Quantum Technologies"
+],
+"rows": [
+[
+"Tuition",
+"£44,400",
+"£44,400"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -5299,6 +5368,64 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ntu-tip",
+"name": "MSc Technopreneurship & Innovation",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application closes (2027 intake)",
+"d": "2027-02-26"
+}
+],
+"links": [
+{
+"t": "Admission Requirements",
+"u": "https://www.ntu.edu.sg/ntupreneur/programmes/postgraduate-programmes/msctip-en/admission-requirement"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://www.ntu.edu.sg/ntupreneur/programmes/postgraduate-programmes/msctip-en/application-guide"
+},
+{
+"t": "Tuition, Awards & Grants",
+"u": "https://www.ntu.edu.sg/ntupreneur/programmes/postgraduate-programmes/msctip-en/tuition-fees-funding-grants-and-financial-aid"
+}
+],
+"note": "NTU's startup master's. A good bachelor's in any discipline and a strong passion for entrepreneurship; work experience is preferred. Its own study award pays up to S$30,000 and closes on the same day, with a separate form."
+},
+{
+"id": "ntu-mim",
+"name": "Master in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-31"
+},
+{
+"l": "Round 3",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & Fees",
+"u": "https://www.ntu.edu.sg/education/graduate-programme/master-in-management"
+},
+{
+"t": "Course Details",
+"u": "https://www.ntu.edu.sg/business/admissions/graduate-studies/master-in-management"
+}
+],
+"note": "A good bachelor's in any discipline. GMAT/GRE and work experience are optional, with up to two years of work accepted."
 }
 ],
 "fees": {
@@ -5378,6 +5505,35 @@
 }
 ]
 }
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027 intake, with GST)",
+"Technopreneurship & Innovation",
+"Master in Management"
+],
+"rows": [
+[
+"Tuition, whole course",
+"S$63,481.60",
+"S$70,850"
+],
+[
+"Application fee",
+"S$50",
+"S$100"
+],
+[
+"Deposit (counts toward tuition)",
+"S$18,530",
+"See course page"
+]
+],
+"links": [],
+"foot": ""
+}
 ]
 },
 {
@@ -5422,6 +5578,60 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "pku-gmim",
+"name": "Global Master in Management (Guanghua, Beijing)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "2027 Application Guide: Requirements, Fees & Deadline (PDF)",
+"u": "https://en.gsm.pku.edu.cn/__local/2/B7/0D/238ED699441B9A99F4D8FFE29B8_2078FBE8_23ADB.pdf"
+}
+],
+"note": "Two years, taught in English. Needs a bachelor's degree and TOEFL, IELTS or other English proof. New international students can be considered for the Chinese Government Scholarship (Type B), which covers all or part of tuition."
+},
+{
+"id": "pku-phbs",
+"name": "Master's in Management (HSBC Business School, Shenzhen)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Second round",
+"d": "2026-12-31"
+},
+{
+"l": "Third round",
+"d": "2027-02-28"
+},
+{
+"l": "Fourth round",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://english.phbs.pku.edu.cn/Academics/Master/How_to_apply.htm"
+},
+{
+"t": "Course Details",
+"u": "https://english.phbs.pku.edu.cn/Academics/Master/Master_of_Management.htm"
+}
+],
+"note": "Taught entirely in English, with entrepreneurship in the core. Full-time bachelor's in any subject; TOEFL or IELTS unless your degree was fully in English. No application fee; GMAT/GRE recommended, not required."
 }
 ],
 "fees": {
@@ -5461,6 +5671,11 @@
 "w": "Official 2027 tuition list for science master's",
 "x": "The 2027 CS guide already gives RMB 50,000 a year",
 "u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf"
+},
+{
+"w": "PHBS Master's in Management tuition for 2027",
+"x": "Its pages show two different figures, RMB 60,000 and 64,000 a year",
+"u": "https://english.phbs.pku.edu.cn/Academics/Master/Master_of_Management.htm"
 }
 ],
 "pages": [
@@ -5476,6 +5691,30 @@
 "u": "https://isd.pku.edu.cn/en/detail.php?id=734"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027 intake)",
+"Global MiM (Beijing)",
+"MiM (Shenzhen)"
+],
+"rows": [
+[
+"Tuition",
+"RMB 128,000 for the whole course",
+"Not confirmed (see recheck list)"
+],
+[
+"Application fee",
+"RMB 800",
+"None"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -5627,6 +5866,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ts-mim",
+"name": "Master in Management (SEM)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2 (5 pm Beijing)",
+"d": "2027-02-26"
+}
+],
+"links": [
+{
+"t": "Requirements, Fees & Deadlines",
+"u": "https://masters.sem.tsinghua.edu.cn/en/info/1007/2172.htm"
+}
+],
+"note": "Taught in both Chinese and English, so check how much Chinese you'd need before applying. Needs a bachelor's degree. Very low tuition."
 }
 ],
 "fees": {
@@ -5691,6 +5951,31 @@
 "u": "https://yz.tsinghua.edu.cn/en/Campus_Life/Visa_Application_and_Registration.htm"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027)",
+"Amount"
+],
+"rows": [
+[
+"Tuition (per year)",
+"RMB 30,000"
+],
+[
+"Application fee",
+"RMB 800"
+],
+[
+"Medical insurance (per year)",
+"RMB 800"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -6364,6 +6649,32 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "yale-silver",
+"name": "Yale MBA (Silver Scholars)",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-06"
+},
+{
+"l": "Round 3",
+"d": "2027-04-07"
+}
+],
+"links": [
+{
+"t": "Eligibility & Deadlines",
+"u": "https://som.yale.edu/programs/mba/admissions/silver-scholars"
+}
+],
+"note": "Go straight from a bachelor's into the Yale MBA, with work experience built into the middle. For final-year students whose degree is awarded between 1 Aug 2026 and 31 Jul 2027, or who went straight on to a graduate programme.",
+"tag": "Final-year students only"
 }
 ],
 "fees": {
@@ -6395,7 +6706,8 @@
 },
 "notes": [
 "Yale's master's degrees are generally not funded; you pay tuition or find outside funding.",
-"Yale waives TOEFL/IELTS if your undergraduate college taught mainly in English and you studied there for at least three years, which usually covers an English-medium Indian bachelor's."
+"Yale waives TOEFL/IELTS if your undergraduate college taught mainly in English and you studied there for at least three years, which usually covers an English-medium Indian bachelor's.",
+"The Master's in Technology Management is left out: it's only for Yale College students and recent graduates."
 ],
 "recheck": [],
 "pages": [
@@ -6426,7 +6738,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "cuhk",
@@ -7384,6 +7697,81 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "epfl-mte",
+"name": "Master in Management Science & Engineering (was Management, Technology & Entrepreneurship)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Second application window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.epfl.ch/schools/cdm/college-of-management-of-technology/education/masters/master_in_management_technology_entrepreneurship/"
+},
+{
+"t": "Requirements, Fees & Deadlines",
+"u": "https://www.epfl.ch/schools/cdm/college-of-management-of-technology/education/masters/master_in_management_technology_entrepreneurship/mte-application-admission/"
+}
+],
+"note": "For engineers and scientists; renamed from September 2027 with the same curriculum. Needs a bachelor's in engineering or a scientific discipline, plus solid analysis and linear algebra. EPFL advises people who need a visa to use the December window, which has closed, so allow extra time."
+},
+{
+"id": "epfl-qse",
+"name": "Master in Quantum Science & Engineering",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Second application window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/quantum-science/"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/"
+}
+],
+"note": "A stretch: it follows on from physics or chemistry, but the page also names computer science graduates as eligible on their file with excellent grades. Extra credits may be required."
+},
+{
+"id": "epfl-smt",
+"name": "Master in Sustainable Management & Technology",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Second application window closes",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Admission Criteria",
+"u": "https://www.epfl.ch/education/master/programs/sustainable-management-and-technology/"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/"
+}
+],
+"note": "For science, engineering, architecture or management graduates with excellent grades. There are set prerequisites on the page; extra credits may be required."
 }
 ],
 "fees": {
@@ -7471,6 +7859,23 @@
 "u": "https://www.epfl.ch/campus/services/housing/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense",
+"Management Science & Engineering"
+],
+"rows": [
+[
+"Tuition (per semester)",
+"CHF 730 to 2,190"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -7950,6 +8355,39 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "booth-mim",
+"name": "Booth Master in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-07"
+},
+{
+"l": "Round 3",
+"d": "2027-03-04"
+},
+{
+"l": "Round 4",
+"d": "2027-04-29"
+}
+],
+"links": [
+{
+"t": "How to Apply, Deadlines & Requirements",
+"u": "https://www.chicagobooth.edu/master-in-management/admissions/how-to-apply"
+},
+{
+"t": "Course Details",
+"u": "https://www.chicagobooth.edu/master-in-management"
+}
+],
+"note": "STEM graduates welcome. Your bachelor's must finish between September 2025 and August 2027. GMAT or GRE compulsory, plus at least one college-level maths or statistics course."
 }
 ],
 "fees": {
@@ -8011,7 +8449,13 @@
 "Applied Data Science and Applied AI have their own deadlines; apply by 26 Jan 2027 if you need a visa.",
 "Left out: Computational Analysis & Public Policy, Financial Mathematics, Biomedical Informatics and the online Applied Data Science programme."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Booth Master in Management tuition for 2027-28",
+"x": "Not on the pages I could read",
+"u": "https://www.chicagobooth.edu/master-in-management"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -8039,7 +8483,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "tum",
@@ -9772,6 +10217,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "hkust-tle",
+"name": "MSc Technology Leadership & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for non-local applicants",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements, Fees & Deadline",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-tle"
+}
+],
+"note": "Strong fit: an engineering or science bachelor's is highly preferred, and the course is about building technology ventures. 1.5 years full-time. Rolling admission, so apply early."
 }
 ],
 "fees": {
@@ -9861,6 +10327,27 @@
 "u": "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/after-getting-an-offer/applying-student-visa"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027/28)",
+"Technology Leadership & Entrepreneurship"
+],
+"rows": [
+[
+"Tuition, whole course",
+"HK$300,000"
+],
+[
+"Application fee",
+"HK$450"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -10426,6 +10913,43 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ed-ei",
+"name": "MSc Entrepreneurship & Innovation",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3",
+"d": "2027-02-10"
+},
+{
+"l": "Round 4",
+"d": "2027-04-21"
+},
+{
+"l": "Round 5",
+"d": "2027-06-09"
+}
+],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/897-entrepreneurship-and-innovation"
+},
+{
+"t": "Application Rounds",
+"u": "https://www.business-school.ed.ac.uk/msc/entrepreneurship-innovation/apply/application-deadlines"
+},
+{
+"t": "Fees & Living Costs",
+"u": "https://www.business-school.ed.ac.uk/msc/entrepreneurship-innovation/fees-living-expenses"
+}
+],
+"note": "First or 2:1 in any discipline. Work experience isn't required but can help. The £60 application fee must be paid before your application counts in a round."
 }
 ],
 "fees": {
@@ -10473,7 +10997,13 @@
 "Most Informatics courses ask for IELTS 7.0 (6.5 in three bands, 6.0 in the fourth); a degree taught in English counts only from Edinburgh's approved list of non-majority-English-country universities.",
 "Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "MSc Entrepreneurship & Innovation overseas tuition for 2027/28",
+"x": "I haven't confirmed the figure on the page itself",
+"u": "https://www.business-school.ed.ac.uk/msc/entrepreneurship-innovation/fees-living-expenses"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -10487,6 +11017,27 @@
 "u": "https://study.ed.ac.uk/postgraduate/applying/entry-requirements/english-language"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense",
+"Entrepreneurship & Innovation"
+],
+"rows": [
+[
+"Application fee",
+"£60"
+],
+[
+"Deposit (counts toward tuition)",
+"£2,500"
+]
+],
+"links": [],
+"foot": "Tuition: see the fees page."
 }
 ]
 },
@@ -10816,6 +11367,46 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "kcl-im",
+"name": "MSc International Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/international-management-msc"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/international-management-msc/requirements"
+}
+],
+"note": "High 2:1 (65% or above on the UK scale) in any academic subject."
+},
+{
+"id": "kcl-ewm",
+"name": "MSc Engineering with Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Entry Requirements",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/engineering-with-management-msc/requirements"
+},
+{
+"t": "Course Details",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/engineering-with-management-msc"
+}
+],
+"note": "2:1 in engineering or another relevant subject; the page names computer science."
 }
 ],
 "fees": {
@@ -10849,9 +11440,16 @@
 "First deadline 9 Mar 2027; after that King's keeps accepting applications until places fill, with a final international deadline of 25 Jul 2027. Apply by March to be safe.",
 "India (for these high-2:1 courses): 67% or 8.3/10 from a university King's considers prestigious, otherwise 70% or 8.5/10.",
 "English: Band B, i.e. IELTS 7.0 with 6.5 in each skill (or TOEFL 100 with 25 writing, 23 others).",
-"Left out: Robotics (Department of Engineering), AI for Science, AI for Health, Health Data Science, Urban Informatics, Computational Finance, Financial Mathematics with Data Science, Statistics and Complex Systems & Data Modelling."
+"Left out: Robotics (Department of Engineering), AI for Science, AI for Health, Health Data Science, Urban Informatics, Computational Finance, Financial Mathematics with Data Science, Statistics and Complex Systems & Data Modelling.",
+"Physics: MSc Physics needs a 2:1 in physics and MSc Theoretical Physics a 2:1 in physics or maths. Related subjects are looked at case by case, so neither is listed."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Deadlines and overseas fees for International Management and Engineering with Management",
+"x": "Not on the page text I read",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/international-management-msc"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -10871,7 +11469,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "snu",
@@ -11547,6 +12146,43 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "man-ime",
+"name": "MSc Innovation Management & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+},
+{
+"l": "Stage 5",
+"d": "2027-08-23"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/08199/msc-innovation-management-and-entrepreneurship/"
+},
+{
+"t": "Selection Stages",
+"u": "https://www.alliancembs.manchester.ac.uk/study/masters/how-to-apply/"
+}
+],
+"note": "2:1 with a 60% average. Your grades, class position and university's standing all count. Apply early: later stages may be nearly full."
 }
 ],
 "fees": {
@@ -11605,6 +12241,27 @@
 "u": "https://www.manchester.ac.uk/study/international/admissions/language-requirements/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (September 2027)",
+"Innovation Management & Entrepreneurship"
+],
+"rows": [
+[
+"Tuition (international)",
+"£33,600"
+],
+[
+"Deposit (counts toward tuition)",
+"£2,500"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -12063,6 +12720,88 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "col-mse",
+"name": "MS Management Science & Engineering",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Regular deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/industrial-engineering-operations-research/graduate-programs/management-science-engineering-ms/"
+},
+{
+"t": "Deadlines",
+"u": "https://ieor.columbia.edu/graduate-programs-timelines"
+},
+{
+"t": "Application Requirements",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
+}
+],
+"note": "36 credits, with an Entrepreneurship & Innovation concentration and Business School electives. The admissions page asks for an appropriate engineering bachelor's, so check that yours fits if your degree is a BSc or BCA."
+},
+{
+"id": "col-tm",
+"name": "MS Technology Management",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://sps.columbia.edu/academics/masters/technology-management"
+},
+{
+"t": "Admission Requirements",
+"u": "https://sps.columbia.edu/academics/masters/technology-management/admissions"
+},
+{
+"t": "Tuition & Fees",
+"u": "https://sps.columbia.edu/academics/masters/technology-management/full-time-master-science/tuition-fees"
+}
+],
+"note": "Needs a US bachelor's or equivalent. The full-time on-campus option is described as suiting career switchers and future technology leaders. Decisions are rolling."
+},
+{
+"id": "col-qst",
+"name": "MS Quantum Science & Technology",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Admission Requirements & Deadline",
+"u": "https://quantum.engineering.columbia.edu/content/admissions"
+},
+{
+"t": "Course Details",
+"u": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/electrical-engineering/graduate-programs/quantum-science-and-technology-ms/"
+}
+],
+"note": "One of the most open physics-side options: asks for an undergraduate degree in any STEM field. A GPA of 3.5 or more is recommended, not required."
 }
 ],
 "fees": {
@@ -12098,7 +12837,13 @@
 "GRE is not required for the 2027 cycle. Indian degrees need TOEFL, IELTS, PTE or Duolingo; materials must be submitted by you, not an agent.",
 "Left out: Business Analytics, Financial Engineering, Electrical Engineering, Operations Research, Management Science, the online/CVN degrees and the CS@CU Bridge programme."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "MS Technology Management Fall 2027 deadline",
+"x": "The deadlines page needs a programme to be picked from a menu",
+"u": "https://sps.columbia.edu/admissions/masters-degree-applicants"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -12122,7 +12867,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "ipparis",
@@ -12455,6 +13201,31 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "nw-mim",
+"name": "Kellogg Master in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2 (last round if you need a US visa)",
+"d": "2027-01-13"
+}
+],
+"links": [
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.kellogg.northwestern.edu/admissions/mim-admissions/mim-how-to-apply/"
+},
+{
+"t": "Course Details",
+"u": "https://www.kellogg.northwestern.edu/programs/master-in-management/"
+}
+],
+"note": "10 months, designed for STEM and other non-business graduates. You must have graduated in or after January 2025 and have under two years of work experience by September 2027. Rounds 3 and 4 are only for people who don't need a visa."
 }
 ],
 "fees": {
@@ -12506,6 +13277,11 @@
 "w": "MS Computer Engineering deadline",
 "x": "No fixed deadline; the portal may close when full",
 "u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/computer-engineering/index.html"
+},
+{
+"w": "Kellogg Master in Management tuition for 2027-28",
+"x": "Not on the pages I could read",
+"u": "https://www.kellogg.northwestern.edu/programs/master-in-management/"
 }
 ],
 "pages": [
@@ -12518,7 +13294,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "ubc",
@@ -12960,6 +13737,31 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "tud-qist",
+"name": "MSc Quantum Information Science & Technology (with Leiden)",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Deadline with a non-Dutch degree",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology"
+},
+{
+"t": "Admission Requirements",
+"u": "https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology/admission-application"
+}
+],
+"note": "Names computer science as an accepted bachelor's. You also need at least 5 EC each of linear algebra, calculus and quantum mechanics or quantum information, and a final-year individual project of at least 12 EC. The page prints the deadline as 1 April without a year."
 }
 ],
 "fees": {
@@ -13015,7 +13817,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "ucla",
@@ -13072,6 +13875,39 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ucla-mqst",
+"name": "Master of Quantum Science & Technology",
+"deg": "MQST",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Early decision",
+"d": "2027-01-01"
+},
+{
+"l": "Regular deadline",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details & Dates",
+"u": "https://qst.ucla.edu/"
+},
+{
+"t": "Admission Requirements",
+"u": "https://grad.ucla.edu/requirements/?app=admission&major=00HP"
+},
+{
+"t": "FAQ",
+"u": "https://qst.ucla.edu/faq.html"
+}
+],
+"note": "Only if you've taken the right courses: needs a college-level course in upper-division quantum mechanics and another in electricity & magnetism, which most CS degrees don't include. GRE not required."
 }
 ],
 "fees": {
@@ -13103,7 +13939,13 @@
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine.",
 "UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "UCLA MQST fee per unit for 2027-28",
+"x": "Set each year",
+"u": "https://registrar.ucla.edu/fees-residence/self-supporting-degrees"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -13127,7 +13969,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "polyu",
@@ -14824,6 +15667,111 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "bris-ie",
+"name": "MSc Innovation & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for overseas applicants",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-innovation-and-entrepreneurship/"
+}
+],
+"note": "2:1 in any discipline; aimed at people heading for a startup or a large company. May close early if full."
+},
+{
+"id": "bris-sie",
+"name": "MSc Social Innovation & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for overseas applicants",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-social-innovation-and-entrepreneurship/"
+}
+],
+"note": "2:1 in any discipline. May close early if full."
+},
+{
+"id": "bris-man",
+"name": "MSc Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for overseas applicants",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-management/"
+}
+],
+"note": "2:1 in any discipline. May close early if full."
+},
+{
+"id": "bris-dbi",
+"name": "MA Digital Business Innovation",
+"deg": "MA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for overseas applicants",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/ma-digital-business-innovation/"
+}
+],
+"note": "2:1 in any discipline. May close early if full."
+},
+{
+"id": "bris-mid",
+"name": "MSc Management of Integrated Design",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for overseas applicants",
+"d": "2027-08-12"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-management-of-integrated-design/"
+}
+],
+"note": "2:1 in any subject, with some maths or quantitative units in your degree. May close early if full."
 }
 ],
 "fees": {
@@ -14860,7 +15808,8 @@
 "notes": [
 "Overseas deadline 12 Aug 2027, but places are allocated continuously from Sep 2026 and courses may close early when full; apply early.",
 "The UK government's Spärck AI scholarship (full funding for AI master's) reopens in early 2027 and is mentioned on the AI page.",
-"Left out: MSc Computer Science and Human-Centred AI (conversion courses that don't accept CS graduates), Robotics, Engineering with AI, and the business, finance, health, environment and governance AI/data programmes."
+"Left out: MSc Computer Science and Human-Centred AI (conversion courses that don't accept CS graduates), Robotics, Engineering with AI, and the business, finance, health, environment and governance AI/data programmes.",
+"MSc Engineering with Management is left out: it's built on an engineering background."
 ],
 "recheck": [
 {
@@ -14878,6 +15827,25 @@
 "u": "https://www.bristol.ac.uk/study/postgraduate/admissions-statements/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027, overseas)",
+"Innovation & Entrepreneurship",
+"Management"
+],
+"rows": [
+[
+"Tuition",
+"£37,700",
+"£34,500"
+]
+],
+"links": [],
+"foot": "Digital Business Innovation is also £37,700 and Management of Integrated Design £34,500. Social Innovation & Entrepreneurship: see the course page."
 }
 ]
 },
@@ -15078,6 +16046,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "nyu-mot",
+"name": "MS Management of Technology (Tandon)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Deadline",
+"u": "https://grad.engineering.nyu.edu/management-technology/"
+}
+],
+"note": "Names computer science graduates as a target group. 36 credits; GRE and recommendation letters are optional. You can start in London or Shanghai and finish in New York."
 }
 ],
 "fees": {
@@ -15130,7 +16119,8 @@
 "notes": [
 "Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
 "Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
-"Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's."
+"Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's.",
+"Stern's one-year Tech MBA starts in May 2027; people who aren't US citizens must apply by 5 January 2027. I couldn't confirm how much work experience it expects, so it isn't listed as a course."
 ],
 "recheck": [
 {
@@ -15149,7 +16139,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "kuleuven",
@@ -15686,6 +16677,90 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "lse-misdi",
+"name": "MSc Management of Information Systems & Digital Innovation",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "No fixed deadline; apply early (funding deadline for LSE awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-management-information-systems-and-digital-innovation"
+}
+],
+"note": "A strong fit: LSE names computer science graduates among its typical students. 2:1 in any discipline; GRE/GMAT not required, though a strong score helps. Rolling admission, closes when full."
+},
+{
+"id": "lse-mim",
+"name": "Master's in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "No fixed deadline; apply early (funding deadline for LSE awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/masters-in-management"
+}
+],
+"note": "12 months. 2:1 in any academic background; under 12 months of work experience is ideal but not required. Check the GMAT/GRE rule under 'Additional tests'. Rolling admission."
+},
+{
+"id": "lse-gmim",
+"name": "Global Master's in Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "No fixed deadline; apply early (funding deadline for LSE awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/global-masters-management"
+}
+],
+"note": "Two years, with an internship window between them. First or 2:1 in any discipline. GMAT or GRE is compulsory if you don't hold a UK degree. Rolling admission."
+},
+{
+"id": "lse-sie",
+"name": "MSc Social Innovation & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "No fixed deadline; apply early (funding deadline for LSE awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-social-innovation-and-entrepreneurship"
+}
+],
+"note": "2:1 in any academic background. Most students have two or more years of work experience, but people with less can apply. Rolling admission."
 }
 ],
 "fees": {
@@ -15719,7 +16794,8 @@
 "Indian degrees: a 2:1 equivalent is a CGPA of 7.6/10 (8.0 for a high 2:1, 8.5 for a First), from a bachelor's of at least three years.",
 "English 'Standard' level: IELTS 7.0 with at least 6.5 in each part; tests must be under two years old on 1 Oct 2027.",
 "Needs-based awards (Graduate Support Scheme, LSE Excellence Scholarship) need an offer plus a Graduate Financial Support application by 22 Apr 2027.",
-"Left out: Health, Geographic and Applied Social Data Science, the MPA in Data Science for Public Policy, Statistics, and management/IS programmes."
+"Left out: Health, Geographic and Applied Social Data Science, the MPA in Data Science for Public Policy, Statistics, and management/IS programmes.",
+"MSc Management, Strategy & Economic Analysis isn't checked yet."
 ],
 "recheck": [],
 "pages": [
@@ -15744,6 +16820,29 @@
 "u": "https://www.lse.ac.uk/study-at-lse/graduate/prospective-students/how-to-apply"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027/28, overseas)",
+"MISDI",
+"Master's in Mgmt",
+"Global MiM",
+"Social Innovation"
+],
+"rows": [
+[
+"Tuition",
+"£41,900",
+"£44,900",
+"£44,200 (charged in both years)",
+"£39,400"
+]
+],
+"links": [],
+"foot": "LSE sets no closing date for these; 22 April 2027 is its funding deadline."
 }
 ]
 },
@@ -16941,6 +18040,56 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "war-ie",
+"name": "MSc Innovation & Entrepreneurship (WMG)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-08-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/entrepreneurship/"
+}
+],
+"note": "Venture design for technology businesses. 2:1; students join from all disciplines, engineering included. Closes early if full."
+},
+{
+"id": "war-man",
+"name": "MSc Management (WBS)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-08-02"
+}
+],
+"links": [
+{
+"t": "Course Details & Fees",
+"u": "https://www.wbs.ac.uk/courses/masters/management/"
+},
+{
+"t": "Entry Requirements",
+"u": "https://www.wbs.ac.uk/courses/masters/management/requirements/"
+},
+{
+"t": "How to Apply & Deadline",
+"u": "https://www.wbs.ac.uk/courses/masters/management/how-to-apply/"
+}
+],
+"note": "Built for graduates without a business degree."
 }
 ],
 "fees": {
@@ -17000,6 +18149,30 @@
 "u": "https://warwick.ac.uk/study/international/countryinformation/southasia/india/india-entry-requirements/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027 entry, overseas)",
+"Innovation & Entrepreneurship",
+"Management"
+],
+"rows": [
+[
+"Tuition",
+"£42,780",
+"£41,500"
+],
+[
+"Deposit (counts toward tuition)",
+"See course page",
+"£3,000"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -17325,6 +18498,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "duke-mem",
+"name": "Master of Engineering Management",
+"deg": "MEM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-19"
+},
+{
+"l": "Round 3",
+"d": "2027-03-17"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://masters.pratt.duke.edu/management/"
+},
+{
+"t": "Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
+}
+],
+"note": "Takes any engineering or science degree. One year on campus, with a required internship. Apply in Round 2 to leave time for the visa."
 }
 ],
 "fees": {
@@ -17372,6 +18574,16 @@
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Duke confirms tuition each May",
 "u": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipend-schedule/"
+},
+{
+"w": "Duke MEM tuition for 2027-28",
+"x": "Not on the pages I could read",
+"u": "https://masters.pratt.duke.edu/management/"
+},
+{
+"w": "Fuqua Master of Management Studies: 2027 rounds, eligibility and fees",
+"x": "Fuqua's site wouldn't open in either browser, so the course isn't listed yet",
+"u": "https://www.fuqua.duke.edu/programs/mms-foundations-of-business/admissions-facts-dates"
 }
 ],
 "pages": [
@@ -17392,7 +18604,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "lund",
@@ -18530,6 +19743,75 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "leeds-qt",
+"name": "MSc Quantum Technologies",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Deadline for international applicants",
+"d": "2027-07-30"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://courses.leeds.ac.uk/K147/quantum_technologies_msc"
+}
+],
+"note": "Names computer science as an accepted degree (2:1), with substantial physics and maths content. You must show you're familiar with quantum physics."
+},
+{
+"id": "leeds-ent",
+"name": "MSc Enterprise & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://courses.leeds.ac.uk/G183/enterprise_and_entrepreneurship_msc"
+}
+],
+"note": "2:1 in any subject; a business background is desirable, not required."
+},
+{
+"id": "leeds-mis",
+"name": "MSc Management of Information Systems & Digital Innovation",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://courses.leeds.ac.uk/J796/management_of_information_systems_and_digital_innovation_msc"
+}
+],
+"note": "2:1 in business, management or a relevant subject; the page names computing, information systems and engineering."
+},
+{
+"id": "leeds-gsi",
+"name": "MSc Global Strategy & Innovation Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://courses.leeds.ac.uk/I285/global_strategy_and_innovation_management_msc"
+}
+],
+"note": "2:1 in any subject. Includes two weeks of guaranteed work experience."
 }
 ],
 "fees": {
@@ -18554,9 +19836,16 @@
 "notes": [
 "Indian degrees: a 3-4 year UGC-recognised bachelor's; Leeds treats 60% or CGPA 6/10 as a 2:1 (65% / 6.5 for a First). English: IELTS 6.5 (no part below 6.0), or Class XII English at 70-75% depending on the board.",
 "International deadline 30 Jul 2027 for all five, but apply early.",
-"Left out: MSc Computer Science and Computer Science with Software Engineering (conversion courses), the online AI MSc, Statistics, Urban and Health data science, and Embedded Systems Engineering."
+"Left out: MSc Computer Science and Computer Science with Software Engineering (conversion courses), the online AI MSc, Statistics, Urban and Health data science, and Embedded Systems Engineering.",
+"Physics: MSc Physics and MSc Astrophysics are left out; both need a strong foundation in physics."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Leeds business master's deadlines for 2027",
+"x": "Not on the course page text I read",
+"u": "https://courses.leeds.ac.uk/G183/enterprise_and_entrepreneurship_msc"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -18566,6 +19855,25 @@
 "u": "https://www.leeds.ac.uk/admissions-qualifications/21864/india"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense (2027, international)",
+"Quantum Technologies",
+"Enterprise & Entrepreneurship"
+],
+"rows": [
+[
+"Tuition",
+"£33,800",
+"£32,600"
+]
+],
+"links": [],
+"foot": "The other two business courses are also £32,600."
 }
 ]
 },
@@ -18813,6 +20121,31 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "gla-qt",
+"name": "MSc Quantum Technology",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 3 closes",
+"d": "2027-02-04"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-03-25"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gla.ac.uk/postgraduate/taught/quantumtechnology/"
+}
+],
+"note": "Accepts computing science at 2:1, but only with a credit-bearing physics module and a modern physics / quantum mechanics module, so check your transcript."
 }
 ],
 "fees": {
@@ -18858,6 +20191,23 @@
 "u": "https://www.gla.ac.uk/international/country/india/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2027-28)",
+"Quantum Technology"
+],
+"rows": [
+[
+"Tuition (international)",
+"£31,515"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -19585,6 +20935,38 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "dur-ent",
+"name": "MSc Management (Entrepreneurship)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.durham.ac.uk/business/courses/management-entrepreneurship-n2p309/"
+}
+],
+"note": "First or 2:1 in any subject; no business study needed."
+},
+{
+"id": "dur-ca",
+"name": "MSc Computational Astrophysics",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.durham.ac.uk/study/courses/computational-astrophysics-g6t209/"
+}
+],
+"note": "A good bridge from CS to physics: algorithms, HPC and machine learning applied to astrophysics. Needs a 2:1 with strong quantitative and computational content, introductory physics modules, and good programming (C or C++ preferred)."
 }
 ],
 "fees": {
@@ -19622,9 +21004,16 @@
 "Inspiring Excellence Scholarship (self-funded internationals, 1-year MSc): rounds close 7 Dec 2026, 15 Mar 2027 and 1 May 2027 (23:59 GMT); results 18 Dec, 29 Mar and 15 May.",
 "GREAT Scholarship for India: apply for an eligible course with all documents by midnight GMT on 7 Mar 2027 and hold an unconditional offer by 18 Apr 2027.",
 "The course pages don't give a closing date; Durham's admissions policy asks international applicants to apply at least 8 weeks before the start.",
-"Left out: Applied AI & Data Science (for any degree subject), the domain data-science MScs, Computational FinTech, Computational Astrophysics, Business Analytics and AI for Engineering."
+"Left out: Applied AI & Data Science (for any degree subject), the domain data-science MScs, Computational FinTech, Computational Astrophysics, Business Analytics and AI for Engineering.",
+"MSc Engineering Management asks for engineering or a relevant subject, without naming computer science, so ask Durham before applying."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Durham deadlines for Management (Entrepreneurship) and Computational Astrophysics",
+"x": "Not on the course page text I read",
+"u": "https://www.durham.ac.uk/study/courses/computational-astrophysics-g6t209/"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -19634,6 +21023,25 @@
 "u": "https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense (2027, international)",
+"Management (Entrepreneurship)",
+"Computational Astrophysics"
+],
+"rows": [
+[
+"Tuition (per year)",
+"£34,500",
+"£35,000"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -22191,6 +23599,83 @@
 },
 "notes": [
 "The course pages don't list accepted bachelor's subjects, so ask Bocconi admissions if you're unsure about a CS degree."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "hec",
+"name": "HEC Paris",
+"short": "HEC Paris",
+"city": "Jouy-en-Josas",
+"country": "France",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "12"
+},
+"courses": [
+{
+"id": "hec-mim",
+"name": "Master in Management (Grande École)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3 (noon Paris)",
+"d": "2027-02-17"
+},
+{
+"l": "Round 4 (noon Paris)",
+"d": "2027-04-28"
+}
+],
+"links": [
+{
+"t": "Eligibility & Deadlines",
+"u": "https://www.hec.edu/en/master-s-programs/master-management/admissions"
+},
+{
+"t": "Fees & Financing",
+"u": "https://www.hec.edu/en/master-s-programs/master-management/fees-and-financing"
+}
+],
+"note": "Two years. At least a three-year bachelor's in any field and little or no work experience. Final-year students can apply."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 intake)",
+"Amount"
+],
+"rows": [
+[
+"Fees, two years",
+"€58,970"
+],
+[
+"Extra for students from outside the EU",
+"€2,500"
+],
+[
+"Extra if you take the optional gap year",
+"€2,985"
+],
+[
+"Application fee",
+"€180"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [
+"The MBA isn't listed: it's a separate programme for people with work experience."
 ],
 "recheck": [],
 "pages": []
