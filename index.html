@@ -174,7 +174,14 @@ nav.views a .nb{font:700 .7rem var(--f-mono);background:var(--warm-soft);color:v
 .ccard .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .ccard h3{font-size:1.12rem;font-weight:700}
 .ccard .loc{display:flex;align-items:center;gap:5px;color:var(--ink-3);font-size:.8rem;margin-top:3px}
-.ranks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.ranks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.ranks .rk{grid-column:span 2}.ranks .rk:nth-child(n+4){grid-column:span 3}
+.fbadge{display:inline-block;font:700 .66rem var(--f-body);letter-spacing:.03em;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap;background:var(--sunk);color:var(--ink-2,var(--ink))}
+.fbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.fbar button{font:600 .86rem var(--f-body);padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.fbar button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.fbar button .n{font:600 .74rem var(--f-mono);opacity:.75;margin-left:6px}
+.rankt th,.rankt td,.rankt td:not(:first-child),.rankt th:not(:first-child){text-align:left;font-family:var(--f-body);white-space:normal}.rankt td:first-child{font-family:var(--f-mono);width:64px}
 .rk{background:var(--sunk);border-radius:var(--r-sm);padding:8px 6px;text-align:center;min-width:0}
 .rk b{display:block;font:800 1.15rem/1.1 var(--f-display);color:var(--ink)}
 .rk span{display:block;font:700 .6rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -364,7 +371,7 @@ a.chip:hover{color:var(--link)}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS, Data Science &amp; AI</small></span></a>
+    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS &amp; Data · Business &amp; Startup · Physics</small></span></a>
     <div class="bar-right">
       <nav class="views" aria-label="Sections">
         <a href="#short/colleges" data-view="short"><svg class="ic sm"><use href="#i-star"/></svg>Shortlisted</a>
@@ -384,6 +391,7 @@ a.chip:hover{color:var(--link)}
   <nav class="subnav" id="sub-courses" aria-label="Colleges and courses" hidden>
     <a href="#courses/deadlines" data-sub="courses/deadlines"><svg class="ic sm"><use href="#i-cal"/></svg>All deadlines</a>
     <a href="#courses/colleges" data-sub="courses/colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
+    <a href="#courses/rankings" data-sub="courses/rankings"><svg class="ic sm"><use href="#i-trophy"/></svg>Rankings</a>
     <a href="#courses/recheck" data-sub="courses/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nRecheck"></span></a>
   </nav>
   <nav class="subnav" id="sub-schol" aria-label="Scholarships" hidden>
@@ -421,6 +429,7 @@ a.chip:hover{color:var(--link)}
 
   <!-- Colleges & Courses -->
   <section id="v-deadlines" hidden>
+    <div class="fbar" data-fbar="field" role="group" aria-label="Field of study"></div>
     <div class="filters">
       <label>College<select class="sel" id="fCollege"><option value="">All colleges</option></select></label>
       <label>Country<select class="sel" id="fCountry"><option value="">All countries</option></select></label>
@@ -431,8 +440,9 @@ a.chip:hover{color:var(--link)}
     <div class="count" id="count"></div>
     <div id="board"></div>
   </section>
-  <section id="v-colleges" hidden><div id="cardsView"></div></section>
+  <section id="v-colleges" hidden><div class="fbar" data-fbar="field" role="group" aria-label="Field of study"></div><div id="cardsView"></div></section>
   <section id="v-college" hidden><div id="detail"></div></section>
+  <section id="v-rankings" hidden><div class="fbar" data-fbar="rank" role="group" aria-label="Subject ranking"></div><div id="rankView"></div></section>
   <section id="v-recheck" hidden><div id="recheckView"></div></section>
 
   <!-- Scholarships -->
@@ -457,7 +467,7 @@ a.chip:hover{color:var(--link)}
 <script>
 (function(){
 "use strict";
-const DEG={MSc:"Master of Science",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",MAIML:"Master of Artificial Intelligence and Machine Learning","MHCI+D":"Master of Human-Computer Interaction + Design",PhD:"Doctorate (PhD)"};
+const DEG={MSc:"Master of Science",MBA:"Master of Business Administration",MiM:"Masters in Management",MIM:"Master in Management",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",MAIML:"Master of Artificial Intelligence and Machine Learning","MHCI+D":"Master of Human-Computer Interaction + Design",PhD:"Doctorate (PhD)"};
 const degCls=d=>/PhD/.test(d)?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
@@ -504,15 +514,17 @@ const KINDC={gov:"k-gov",uni:"k-uni",ext:"k-ext"};
 const APPLY={auto:"Automatic with course application",optin:"Tick a box on course application",separate:"Separate application"};
 const APPLYS={auto:"Automatic",optin:"Tick-box",separate:"Separate application"};
 const APPLYC={auto:"a-auto",optin:"a-optin",separate:"a-sep"};
+/* a scholarship covers the CS & data courses in its scope unless its "fields" list adds others */
+const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f));
 const scopeCourses=s=>{const sc=s.scope||{};
   if(sc.courses&&sc.courses.length)return COURSES.filter(c=>sc.courses.includes(c.id));
-  if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id));
-  if(sc.countries&&sc.countries.length)return COURSES.filter(c=>sc.countries.includes(c.college.country));
+  if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id)&&inField(s,c));
+  if(sc.countries&&sc.countries.length)return COURSES.filter(c=>sc.countries.includes(c.college.country)&&inField(s,c));
   return []};
 const scopeColleges=s=>{const sc=s.scope||{};
   if(sc.colleges&&sc.colleges.length)return DATA.colleges.filter(c=>sc.colleges.includes(c.id));
   if(sc.courses&&sc.courses.length)return DATA.colleges.filter(col=>col.courses.some(c=>sc.courses.includes(c.id)));
-  if(sc.countries&&sc.countries.length)return DATA.colleges.filter(c=>sc.countries.includes(c.country));
+  if(sc.countries&&sc.countries.length)return DATA.colleges.filter(c=>sc.countries.includes(c.country)&&(!c.courses.length||c.courses.some(k=>inField(s,k))));
   return []};
 const autoShort=s=>(s.apply==="auto"||s.apply==="optin")&&scopeCourses(s).some(courseShort);
 const scholShort=s=>{const o=rec(S.schol,s.id).short;return o!==undefined?o:autoShort(s)};
@@ -523,6 +535,25 @@ const covRange=s=>{const p=(s.cover||[]).map(x=>x.pct).filter(x=>typeof x==="num
 const covText=s=>{const r=covRange(s);if(!r)return "";return r[0]===r[1]?`${r[0]}%`:`${r[0]}–${r[1]}%`};
 const scholsFor=c=>SCHOLS.filter(s=>scopeCourses(s).includes(c));
 const scholsForCollege=col=>SCHOLS.filter(s=>scopeColleges(s).includes(col));
+
+/* ---------- fields ---------- */
+const FIELD={it:"CS & Data",biz:"Business & startup",phys:"Physics"};
+let FLD="",RFLD="biz";try{FLD=localStorage.getItem("ms27-field")||"";if(FLD&&!FIELD[FLD])FLD=""}catch(e){}
+const hasF=c=>!FLD||c.fields.includes(FLD);
+const fBadge=c=>c.fields.filter(f=>f!=="it").map(f=>`<span class="fbadge">${esc(FIELD[f])}</span>`).join("");
+function renderFbars(){
+  const n=f=>COURSES.filter(c=>!f||c.fields.includes(f)).length;
+  document.querySelectorAll('[data-fbar="field"]').forEach(el=>el.innerHTML=[["","All fields"],...Object.entries(FIELD)].map(([k,t])=>`<button type="button" data-field="${k}" aria-pressed="${FLD===k}">${esc(t)}<span class="n">${n(k)}</span></button>`).join(""));
+  document.querySelectorAll('[data-fbar="rank"]').forEach(el=>el.innerHTML=["biz","phys"].map(k=>`<button type="button" data-rfield="${k}" aria-pressed="${RFLD===k}">${esc(FIELD[k])}</button>`).join(""))}
+function renderRankings(){
+  const top=(DATA.rankings||{})[RFLD]||[];
+  const src=RFLD==="biz"?["Business & Management Studies","https://www.topuniversities.com/university-subject-rankings/business-management-studies"]:["Physics & Astronomy","https://www.topuniversities.com/university-subject-rankings/physics-astronomy"];
+  $("rankView").innerHTML=`<div class="intro">${I("i-info")}<span>Top 100 in ${EXT(src[0],src[1])}, QS Rankings by Subject 2026. Colleges are being researched from the top down; "To be researched" means I haven't checked its courses for this field yet.</span></div>
+  <div class="panel" style="margin-top:14px"><div class="tablewrap"><table class="rankt"><thead><tr><th>Rank</th><th>College</th><th>Country</th><th>Courses open to a CS graduate</th></tr></thead><tbody>${top.map(([rk,t,ct,id])=>{const c=id&&DATA.colleges.find(x=>x.id===id),k=c?COURSES.filter(x=>x.college===c&&x.fields.includes(RFLD)):[];const done=c&&(DATA.fieldDone||{})[RFLD]&&DATA.fieldDone[RFLD].includes(c.id);
+    return `<tr><td>${esc(rk)}</td><td>${c?`<a href="#college-${esc(c.id)}">${esc(t)}</a>`:esc(t)}</td><td>${esc(ct)}</td><td>${k.length?`<b>${plural(k.length,"course")}</b>`:done?"None found (see college notes)":`<span class="hint">To be researched</span>`}</td></tr>`}).join("")}</tbody></table></div></div>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-field],[data-rfield]");if(!b)return;
+  if(b.dataset.rfield){RFLD=b.dataset.rfield;renderFbars();renderRankings();return}
+  FLD=b.dataset.field;try{localStorage.setItem("ms27-field",FLD)}catch(e){}renderFbars();renderBoard();renderCards()});
 
 /* ---------- shared bits ---------- */
 function dlPill(n,hasAny){
@@ -574,27 +605,27 @@ function crowHtml(c,inShort){
   const dls=c.deadlines.length?dlRows(c.deadlines):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
   const nS=scholsFor(c).length;
   return `<div class="crow">
-    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}${!inShort?`<div class="hint">${esc(c.college.short)}</div>`:""}${nS?`<div class="hint">${I("i-gift","sm")} ${plural(nS,"scholarship")} on this site</div>`:""}</div></div>
+    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${fBadge(c)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}${!inShort?`<div class="hint">${esc(c.college.short)}</div>`:""}${nS?`<div class="hint">${I("i-gift","sm")} ${plural(nS,"scholarship")} on this site</div>`:""}</div></div>
     <div class="dlist">${dls}<div>${coursePill(c)}</div></div>
     <div class="act">${starBtn("course",c.id,on)}${on?statusSel("course",c.id,applied(c)):""}${on&&applied(c)&&ap?`<span class="hint">Applied ${esc(fmt(ap))}</span>`:""}</div></div>`}
 
 /* ---------- Colleges & Courses > All deadlines ---------- */
 function renderBoard(){
   const fc=$("fCollege").value,fco=$("fCountry").value,fs=$("fShort").value,dir=$("fSort").value==="desc"?-1:1;
-  const cs=COURSES.filter(c=>(!fc||c.college.id===fc)&&(!fco||c.college.country===fco)&&(!fs||(fs==="y")===courseShort(c)));
+  const cs=COURSES.filter(c=>hasF(c)&&(!fc||c.college.id===fc)&&(!fco||c.college.country===fco)&&(!fs||(fs==="y")===courseShort(c)));
   const groups=groupByCollege(cs,dir);
   $("count").textContent=`${plural(cs.length,"course")} at ${plural(groups.length,"college")}`;
   $("board").innerHTML=groups.length?groups.map(g=>groupHtml(g,true)).join(""):`<div class="empty">No courses match these filters. <button class="reset" type="button" data-reset="f">Clear filters</button></div>`}
 
 /* ---------- Colleges cards ---------- */
 function renderCards(){
-  const countries=[...new Set(DATA.colleges.map(c=>c.country))];
-  $("cardsView").innerHTML=`<div class="intro">${I("i-info")}<span>Open a college to see its fees, courses and scholarships. Press <b>Shortlist</b> on a college (all its courses) or on single courses; they then appear under <a href="#short/colleges">Shortlisted</a>.</span></div>`+countries.map(ct=>{const cols=DATA.colleges.filter(c=>c.country===ct);return `<section class="country"><h2>${I("i-pin","sm")}${esc(ct)}<span class="n">${cols.length}</span></h2><div class="cards">${cols.map(cardHtml).join("")}</div></section>`}).join("")}
+  const shown=DATA.colleges.filter(c=>!FLD||c.courses.some(hasF)),countries=[...new Set(shown.map(c=>c.country))];
+  $("cardsView").innerHTML=`<div class="intro">${I("i-info")}<span>Open a college to see its fees, courses and scholarships. Press <b>Shortlist</b> on a college (all its courses) or on single courses; they then appear under <a href="#short/colleges">Shortlisted</a>.</span></div>`+countries.map(ct=>{const cols=shown.filter(c=>c.country===ct);return `<section class="country"><h2>${I("i-pin","sm")}${esc(ct)}<span class="n">${cols.length}</span></h2><div class="cards">${cols.map(cardHtml).join("")}</div></section>`}).join("")}
 function ranksHtml(r){
   const top=v=>/^=?\d+$/.test(v)&&parseInt(v.replace("=",""),10)<=10;
-  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall)}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div></div>`}
+  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall.replace("Not ranked","—"))}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div>${[["biz","Business"],["phys","Physics"]].map(([k,t])=>`<div class="rk${top(r[k]||"")?" top":""}"><b>${esc((r[k]||"—").replace("Not ranked","—"))}</b><span>${t}</span></div>`).join("")}</div>`}
 function cardHtml(col){
-  const cs=COURSES.filter(c=>c.college===col),on=collegeShort(col),nsh=cs.filter(courseShort).length;
+  const cs=COURSES.filter(c=>c.college===col&&hasF(c)),on=collegeShort(col),nsh=cs.filter(courseShort).length;
   const live=cs.filter(c=>nextDl(c)).map(c=>({c,n:nextDl(c)})).sort((a,b)=>a.n.d.localeCompare(b.n.d));
   let hero;
   if(live.length){const {c,n}=live[0],d=daysTo(n.d),same=live.filter(x=>x.n.d===n.d).length;
@@ -631,7 +662,7 @@ function renderDetail(){
   <section class="sec"><div class="sh"><span class="shi">${I("i-coin")}</span><h3>Fee Structure</h3></div><div class="panel">
     <div class="tablewrap"><table><thead><tr>${col.fees.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${col.fees.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
     ${col.fees.links.length?`<div class="linkrow" style="margin-top:12px">${col.fees.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}
-    ${col.fees.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(col.fees.foot)}</span></div>`:""}</div></section>
+    ${col.fees.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(col.fees.foot)}</span></div>`:""}</div>${(col.feesMore||[]).map(f=>`<div class="panel" style="margin-top:12px"><h4 style="margin-bottom:10px">${esc(f.title)}</h4><div class="tablewrap"><table><thead><tr>${f.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${f.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${f.links.length?`<div class="linkrow" style="margin-top:12px">${f.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}${f.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(f.foot)}</span></div>`:""}</div>`).join("")}</section>
   <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${plural(cs.length,"course")}</span></div>${cs.length?`<div class="courses">${cs.map(courseHtml).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in Data Science &amp; AI or CS &amp; Information Systems is open to you here. See the notes below.</span></li></ul></div>`}</section>
   <section class="sec"><div class="sh"><span class="shi">${I("i-gift")}</span><h3>Scholarships</h3><span class="aside">${ss.length?plural(ss.length,"scholarship"):""}</span></div>${ss.length?`<div class="slist">${ss.map(s=>srowHtml(s,col)).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>${SCHOLS.length?"No scholarships on this site apply here yet.":"Scholarship research for this college hasn't been done yet."}</span></li></ul></div>`}${((SCH.checked||{})[col.id]||[]).length?`<div class="panel notes" style="margin-top:10px"><div class="lbl">${I("i-check","sm")}Checked on the official site</div><ul>${SCH.checked[col.id].map(x=>`<li>${I("i-info","sm")}<span>${esc(x.t)} ${EXT("",x.u,"",`Source${I("i-ext","sm")}`)}</span></li>`).join("")}</ul></div>`:""}</section>
   ${col.pages&&col.pages.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-list")}</span><h3>Other Pages to Visit</h3></div><div class="panel"><div class="pages">${col.pages.map(g=>`<div class="pgroup"><h4>${I(GICON[g.cat]||"i-list")}${esc(g.cat)}</h4><ul>${g.items.map(l=>`<li>${EXT(l.t,l.u,"",esc(l.t)+I("i-ext","sm"))}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`:""}
@@ -646,7 +677,7 @@ function courseHtml(c){
   else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published yet")}</div></div>`;
   return `<article class="course" id="c-${esc(c.id)}">
     <div class="main">
-      <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4>${c.tag&&c.deadlines.length?`<span class="ctag">${esc(c.tag)}</span>`:""}</div>
+      <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4>${fBadge(c)}${c.tag&&c.deadlines.length?`<span class="ctag">${esc(c.tag)}</span>`:""}</div>
       <div><div class="lbl">${I("i-list","sm")}Details</div><ol class="details">${c.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol></div>
       ${c.note?`<div class="cnote">${I("i-info","sm")}<span>${esc(c.note)}</span></div>`:""}
       ${ss.length?`<div><div class="lbl">${I("i-gift","sm")}Scholarships for this course</div><div class="chips">${ss.map(s=>`<a class="chip" href="#scholarship-${esc(s.id)}">${esc(s.name)}${covText(s)?` · ${esc(covText(s))}`:""}</a>`).join("")}</div></div>`:""}
@@ -734,7 +765,7 @@ function renderSRecheck(){
   ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck)}</div></div>`).join("")}</section>`}
 
 function renderAll(keep){const y=window.scrollY;
-  renderShortColleges();renderShortSchol();renderBoard();renderCards();renderDetail();renderRecheck();renderSchol();renderScholOne();renderSRecheck();
+  renderShortColleges();renderShortSchol();renderFbars();renderBoard();renderCards();renderRankings();renderDetail();renderRecheck();renderSchol();renderScholOne();renderSRecheck();
   if(keep!==false)window.scrollTo(0,y)}
 
 /* ---------- events ---------- */
@@ -777,7 +808,7 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",paintThem
 paintThemeBtn();
 
 /* routing */
-const VIEWS={"short/colleges":"v-short-colleges","short/scholarships":"v-short-schol","courses/deadlines":"v-deadlines","courses/colleges":"v-colleges","courses/recheck":"v-recheck","schol/all":"v-schol","schol/recheck":"v-srecheck"};
+const VIEWS={"short/colleges":"v-short-colleges","short/scholarships":"v-short-schol","courses/deadlines":"v-deadlines","courses/colleges":"v-colleges","courses/rankings":"v-rankings","courses/recheck":"v-recheck","schol/all":"v-schol","schol/recheck":"v-srecheck"};
 const OLD={"#deadlines":"courses/deadlines","#colleges":"courses/colleges","#recheck":"courses/recheck","":"short/colleges","#":"short/colleges"};
 function route(){
   let h=location.hash;if(OLD[h]!==undefined){location.replace("#"+OLD[h]);return}
@@ -799,9 +830,9 @@ Promise.all([
   fetch("colleges.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("colleges "+r.status);return r.json()}),
   fetch("scholarships.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,sd])=>{
-  DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({},c,{college:col})));
+  DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({fields:["it"]},c,{college:col})));
   if(sd&&Array.isArray(sd.scholarships)){SCH=sd;SCHOLS=sd.scholarships}
-  $("meta").textContent=`CS, Data Science & AI · ${d.batch}`;
+  $("meta").textContent=`CS & Data · Business & Startup · Physics`;
   $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships checked ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
   const fc=$("fCollege"),gc=$("gCollege");d.colleges.forEach(c=>{const o=`<option value="${esc(c.id)}">${esc(c.name)}</option>`;fc.insertAdjacentHTML("beforeend",o);gc.insertAdjacentHTML("beforeend",o)});
   [...new Set(d.colleges.map(c=>c.country))].forEach(c=>$("fCountry").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
