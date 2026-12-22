@@ -248,7 +248,7 @@
 "41",
 "University of Maryland, College Park",
 "United States",
-""
+"umd"
 ],
 [
 "42",
@@ -476,13 +476,13 @@
 "=78",
 "University of Waterloo",
 "Canada",
-""
+"waterloo"
 ],
 [
 "=78",
 "Università di Padova",
 "Italy",
-""
+"padova"
 ],
 [
 "=81",
@@ -512,7 +512,7 @@
 "=85",
 "Stony Brook University, State University of New York",
 "United States",
-""
+"stonybrook"
 ],
 [
 "=85",
@@ -542,7 +542,7 @@
 "=90",
 "Indian Institute of Science (IISc) Bangalore",
 "India",
-""
+"iisc"
 ],
 [
 "=90",
@@ -614,7 +614,7 @@
 "=100",
 "University of Wisconsin-Madison",
 "United States",
-""
+"wisc"
 ]
 ],
 "biz": [
@@ -1255,7 +1255,16 @@
 "durham",
 "kcl",
 "glasgow",
-"cityu"
+"cityu",
+"hkust",
+"manchester",
+"caltech",
+"princeton",
+"berkeley",
+"ucsd",
+"upenn",
+"uiuc",
+"toronto"
 ]
 },
 "colleges": [
@@ -1979,7 +1988,8 @@
 },
 "notes": [
 "Caltech CS, CMS and Applied & Computational Mathematics admit to the PhD only; there is no terminal master's and no integrated master's + PhD, so no course is listed.",
-"Kept on the site so it isn't re-added by mistake when later batches are researched."
+"Kept on the site so it isn't re-added by mistake when later batches are researched.",
+"Physics: no master's to apply for. Caltech only takes direct master's applicants in aeronautics, electrical engineering and space engineering (https://www.gradoffice.caltech.edu/admissions/faq-applicants)."
 ],
 "recheck": [],
 "pages": [
@@ -2009,7 +2019,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "imperial",
@@ -2262,7 +2273,8 @@
 }
 ],
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -4563,7 +4575,8 @@
 ],
 "note": "Run by NUS SCALE; offers are made on a rolling basis.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -5055,6 +5068,72 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "hku-it",
+"name": "MSc Innovation & Technology",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details & Admissions",
+"u": "https://msc.ischool.hku.hk/"
+},
+{
+"t": "Entrance Requirements",
+"u": "https://portal.hku.hk/tpg-admissions/programme-details?programme=master-of-science-in-innovation-and-technology"
+}
+],
+"note": "An excellent fit: made for STEM graduates who want to lead innovation or launch a venture. Needs a STEM degree or a portfolio showing technical skill. New in September 2027, 10 months full-time. Applications are open."
+},
+{
+"id": "hku-mgm",
+"name": "Master of Global Management",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Next application round",
+"d": "2027-02-26"
+}
+],
+"links": [
+{
+"t": "Programmes & Next Deadline",
+"u": "https://masters.hkubs.hku.hk/"
+},
+{
+"t": "Requirements & Fees",
+"u": "https://masters.hkubs.hku.hk/admissions/"
+}
+],
+"note": "HKU Business School's general management master's. The date is the next round shown on the school's home page."
+},
+{
+"id": "hku-phys",
+"name": "MSc Physics",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Deadline for non-local applicants",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.physics.hku.hk/graduate_studies/for_prospective_students/master_of_science_program/1/"
+}
+],
+"note": "Accepts engineering degrees and includes computational physics and quantum information, but asks for university electromagnetism, quantum mechanics and thermodynamics, and may set you an exam. A stretch unless you add those subjects first."
 }
 ],
 "fees": {
@@ -5109,7 +5188,14 @@
 "Left out: MSc(Eng) Robotics & Intelligent Systems, a mechanical robotics engineering degree, and Master of Statistics.",
 "HKU's new MSc in Innovation and Technology (I-School, first cohort September 2027) is left out for now: it is an innovation programme rather than a CS or data science degree."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "HKU MSc Innovation & Technology fee and closing date",
+"x": "Neither is on the course site or HKU's admissions page",
+"u": "https://msc.ischool.hku.hk/#admissions",
+"d": "2026-12-23"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -5128,6 +5214,25 @@
 "u": "https://portal.hku.hk/tpg-admissions/applying/admission-requirements"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense (2027-28)",
+"Global Management",
+"MSc Physics"
+],
+"rows": [
+[
+"Tuition, whole course",
+"HK$468,000",
+"HK$230,000"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -5454,6 +5559,39 @@
 }
 ],
 "note": "A good bachelor's in any discipline. GMAT/GRE and work experience are optional, with up to two years of work accepted."
+},
+{
+"id": "ntu-psi",
+"name": "MSc Precision Scientific Instrumentation",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "August 2027 intake",
+"d": "2027-02-26"
+},
+{
+"l": "November 2027 intake",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details & Timeline",
+"u": "https://www.ntu.edu.sg/spms/about-us/physics/grad/msc-in-precision-scientific-instrumentation"
+},
+{
+"t": "Admission Requirements",
+"u": "https://www.ntu.edu.sg/science/admissions/graduate/msc-programmes-by-coursework/msc-in-precision-scientific-instrumentation/admissions"
+},
+{
+"t": "Tuition Fees",
+"u": "https://www.ntu.edu.sg/science/admissions/graduate/msc-programmes-by-coursework/msc-in-precision-scientific-instrumentation/tuition-fees"
+}
+],
+"note": "Run by the physics division, with specialisations in interdisciplinary AI, quantum communication, chips and nano-photonics. Takes degrees in a quantitative subject, with engineering named. One year full-time, evenings and Saturdays."
 }
 ],
 "fees": {
@@ -5510,7 +5648,8 @@
 "notes": [
 "NTU's Aug 2027 windows: CCDS and EEE courses run 1 Oct 2026-31 Mar 2027; Enterprise AI 1 Sep 2026-31 Mar 2027; Blockchain and MCAAI close earlier, on 26 Feb 2027.",
 "CCDS courses need IELTS 6.5 / TOEFL iBT 100, or a certificate that your degree was taught in English; EEE and PACE ask for IELTS 6.0 / TOEFL iBT 85-90.",
-"NTU's admission guide also lists a January intake for CCDS courses (applications 1 Mar-31 May 2027); the course pages don't say which CCDS courses run it, so check before relying on it."
+"NTU's admission guide also lists a January intake for CCDS courses (applications 1 Mar-31 May 2027); the course pages don't say which CCDS courses run it, so check before relying on it.",
+"Physics: the research MSc in Physics is left out; it asks for a degree in physics or a related discipline."
 ],
 "recheck": [
 {
@@ -5557,6 +5696,29 @@
 "Deposit (counts toward tuition)",
 "S$18,530",
 "See course page"
+]
+],
+"links": [],
+"foot": ""
+},
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2027/28)",
+"Precision Scientific Instrumentation"
+],
+"rows": [
+[
+"Tuition, whole course",
+"S$49,515.65"
+],
+[
+"Deposit",
+"S$5,450"
+],
+[
+"Application fee",
+"S$50"
 ]
 ],
 "links": [],
@@ -6279,7 +6441,8 @@
 "notes": [
 "Every Penn Engineering master's has the same dates: early deadline 1 Nov 2026 (passed) and regular deadline 1 Feb 2027. Applications are reviewed on a rolling basis and all decisions come by 1 April.",
 "The GRE is optional for all Penn Engineering master's.",
-"Left out: the online MSE programmes and MAS-CS (built for non-CS graduates)."
+"Left out: the online MSE programmes and MAS-CS (built for non-CS graduates).",
+"Physics: PhD only; there's no terminal master's (https://physics.upenn.edu/graduate/frequently-asked-questions)."
 ],
 "recheck": [
 {
@@ -7610,7 +7773,8 @@
 },
 "notes": [
 "Berkeley asks Indian applicants for TOEFL or IELTS; the MIMS page names India in its list.",
-"Left out: the online Master of Information & Data Science (MIDS) and the business-analytics Master of Analytics."
+"Left out: the online Master of Information & Data Science (MIDS) and the business-analytics Master of Analytics.",
+"Physics: PhD only; the department doesn't consider people who want just the master's (https://physics.berkeley.edu/academics/graduate-degree/ma-degree)."
 ],
 "recheck": [
 {
@@ -9199,7 +9363,8 @@
 },
 "notes": [
 "Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, so the ECE MEng (deadline 21 Dec 2026) is the only computing master's open.",
-"Left out: the ORFE master's (operations research & financial engineering)."
+"Left out: the ORFE master's (operations research & financial engineering).",
+"Physics: PhD only; there's no separate master's (https://phy.princeton.edu/academics/graduate-program/graduate-admissions)."
 ],
 "recheck": [],
 "pages": [
@@ -9242,7 +9407,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "sydney",
@@ -9545,6 +9711,22 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "anu-qt",
+"name": "Master of Science in Quantum Technology",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees (2027)",
+"u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT"
+}
+],
+"note": "Needs at least 8 courses in physics, engineering or maths, with a GPA of 5.0 out of 7.0 both overall and in those 8. Maths courses in a CS degree can count, but CS itself isn't on the list. Two years."
 }
 ],
 "fees": {
@@ -9583,7 +9765,14 @@
 "ANU converts every grade to its 7-point GPA scale and ranks applicants, so meeting the minimum does not guarantee a place.",
 "Left out: the standard Master of Computing (for non-computing graduates), Business Information Systems, Applied Cybernetics and Statistical Data Analysis."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "ANU Quantum Technology: is there a July 2027 start?",
+"x": "Not on the course page. ANU's closing date for February 2027 was 15 December, so July or 2028 would be next",
+"u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
+"d": "2026-12-23"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -9611,6 +9800,23 @@
 "u": "https://study.anu.edu.au/apply/international-student-visa-requirements"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2027)",
+"Quantum Technology"
+],
+"rows": [
+[
+"Indicative tuition (per year)",
+"AUD $57,640"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -10197,7 +10403,8 @@
 "The research MSc in Computer Science does not accept international applicants: U of T asks international students to apply to the direct-entry PhD instead. The CS department's Fall 2027 cycle has also closed.",
 "MScAC closed on 1 Dec 2026 for Fall 2027; Fall 2028 applications open in October 2027.",
 "All three courses use the School of Graduate Studies online application. Check your Indian degree in U of T's International Credentials Equivalencies tool.",
-"Left out: ECE MASc (research, all of ECE; deadline 7 Jan 2027), Health Informatics, and the other Master of Information concentrations (library, archives, policy)."
+"Left out: ECE MASc (research, all of ECE; deadline 7 Jan 2027), Health Informatics, and the other Master of Information concentrations (library, archives, policy).",
+"Physics: the MSc is left out; it's a research-focused degree and its deadline for September 2027 (11 December) has passed."
 ],
 "recheck": [
 {
@@ -10388,7 +10595,8 @@
 ],
 "note": "2 years full-time; the second year is a year-long internship (or startup) in Shanghai. Needs a CS/computer engineering bachelor's.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -10425,7 +10633,8 @@
 ],
 "note": "1 year full-time, run by the Physics and Mathematics departments. Needs a science or engineering bachelor's.",
 "fields": [
-"it"
+"it",
+"phys"
 ]
 },
 {
@@ -10713,7 +10922,8 @@
 "Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
 "The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
 "Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
-"Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks."
+"Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks.",
+"Physics: the Quantum Engineering master's is left out; it needs an excellent physics background."
 ],
 "recheck": [
 {
@@ -10758,7 +10968,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "edinburgh",
@@ -12419,6 +12630,59 @@
 }
 ],
 "note": "2:1 with a 60% average. Your grades, class position and university's standing all count. Apply early: later stages may be nearly full."
+},
+{
+"id": "man-man",
+"name": "MSc Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+},
+{
+"l": "Stage 5",
+"d": "2027-08-23"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/08633/msc-management/"
+},
+{
+"t": "Selection Stages & Application Fee",
+"u": "https://www.alliancembs.manchester.ac.uk/study/masters/how-to-apply/"
+}
+],
+"note": "2:1 (60% average) with no subject stated; designed for people with little or no business experience, and it covers entrepreneurship. Apply early: later stages may be nearly full."
+},
+{
+"id": "man-nst",
+"name": "MSc Nuclear Science & Technology",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/02275/msc-nuclear-science-and-technology/"
+}
+],
+"note": "Run through the physics department. Lower second-class degree in a \"relevant\" science or engineering subject, so ask whether CS counts. IELTS 7.0."
 }
 ],
 "fees": {
@@ -12456,7 +12720,8 @@
 "India (CS department courses): at least 65% or a First Class with Distinction (depending on the institution) in a BE/BTech/BSc Eng. Manchester prefers applicants from high-ranking institutions.",
 "CS department stages: 6 Nov 2026 (passed), 1 Jan, 26 Feb and 21 May 2027. Data Science & AI stages: 6 Dec 2026, 1 Mar, 4 May and 4 Jul 2027. Offers are made throughout, so apply early.",
 "Submit only one application to the Department of Computer Science; you can hold only one offer there. English: IELTS 7.0 with no skill below 6.5.",
-"Left out: Robotics (Electrical & Electronic Engineering), the business, social, urban, environmental and health Data Science pathways, Business Analytics & AI, Statistics and Computational Linguistics."
+"Left out: Robotics (Electrical & Electronic Engineering), the business, social, urban, environmental and health Data Science pathways, Business Analytics & AI, Statistics and Computational Linguistics.",
+"Physics: this is the only taught physics master's open to other subjects; Medical Physics in Cancer Radiation Therapy needs a physics-related degree."
 ],
 "recheck": [],
 "pages": [
@@ -12494,6 +12759,28 @@
 [
 "Deposit (counts toward tuition)",
 "£2,500"
+]
+],
+"links": [],
+"foot": ""
+},
+{
+"title": "Business & startup courses and physics",
+"cols": [
+"Expense (September 2027, international)",
+"MSc Management",
+"Nuclear Science & Technology"
+],
+"rows": [
+[
+"Tuition",
+"£34,800",
+"£37,000"
+],
+[
+"Application fee",
+"£60",
+"Not stated on the course page"
 ]
 ],
 "links": [],
@@ -13236,6 +13523,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ipp-qmi",
+"name": "QMI: Master's in Quantum Information (Year 2)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "First wave and PhD track close",
+"d": "2027-01-14"
+}
+],
+"links": [
+{
+"t": "Who Can Apply & Deadlines",
+"u": "https://quriosity.telecom-paris.fr/qmi/apply.html"
+}
+],
+"note": "For people who have finished the first year of a master's, or equal, in maths, computer science, physics or a related field. Ask whether your four-year degree counts. One quantum course already done is preferred. The PhD track is the only way to get its living-cost scholarship. Two more waves follow the first."
 }
 ],
 "fees": {
@@ -13300,7 +13608,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "northwestern",
@@ -15478,7 +15787,8 @@
 ],
 "note": "LTI; 4 semesters with a required internship. 2025: 58 of 526 admitted (11%); GRE Quant 165-170; median salary $149,000.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -16417,7 +16727,8 @@
 ],
 "note": "Courant; one admissions cycle a year. GRE recommended but not required.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -16967,6 +17278,32 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "uva-qcs",
+"name": "MSc Quantum Computer Science",
+"deg": "MSc",
+"fields": [
+"it",
+"phys"
+],
+"deadlines": [
+{
+"l": "Non-EU/EEA deadline",
+"d": "2027-01-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/quantum-computer-science"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/quantum-computer-science/application-and-admission/international-prior-education-foldout-menu-kopie"
+}
+],
+"note": "Computer science is a named degree, and it's run by a leading quantum research centre. You must also show mathematical maturity, for example 24 ECTS of courses that teach formal proofs, so check your maths courses first. A GPA of about 3.0 (US) or a 2:1 is advised. Two years."
 }
 ],
 "fees": {
@@ -17015,6 +17352,28 @@
 "u": "https://www.uva.nl/en/masters/masters-programmes"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2027-28, non-EEA)",
+"Quantum Computer Science"
+],
+"rows": [
+[
+"Two-year master's, Faculty of Science (per year)",
+"€26,000"
+]
+],
+"links": [
+{
+"t": "Tuition Fees (open 'Faculty of Science')",
+"u": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -17122,7 +17481,8 @@
 "notes": [
 "International applicants apply twice: to the programme and through LMU's application portal (non-EU deadline 15 Jan for summer, 15 Jul for winter). Indian degrees need the original APS certificate.",
 "LMU's English-taught master's list has no computer-science degree; the CS master's is German-taught.",
-"Left out: Media Informatics and Human-Computer Interaction master's (also German C1), Bioinformatics, Computational Linguistics (needs a linguistics background), the Elite Software Engineering master's run from Augsburg, and Computational Social Science."
+"Left out: Media Informatics and Human-Computer Interaction master's (also German C1), Bioinformatics, Computational Linguistics (needs a linguistics background), the Elite Software Engineering master's run from Augsburg, and Computational Social Science.",
+"Physics: the MSc Physics isn't listed. It accepts physics or \"another mathematical-scientific subject\" after an aptitude check, so CS is uncertain (https://www.physik.lmu.de/en/studies/study-programs/applying-to-a-masters-program/). Non-EU deadlines are 15 January for a summer start; 15 July for the winter aptitude check."
 ],
 "recheck": [],
 "pages": [
@@ -17135,7 +17495,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "lse",
@@ -17255,6 +17616,27 @@
 }
 ],
 "note": "2:1 in any academic background. Most students have two or more years of work experience, but people with less can apply. Rolling admission."
+},
+{
+"id": "lse-msea",
+"name": "MSc Management, Strategy & Economic Analysis",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "No fixed deadline; apply early (funding deadline for LSE awards)",
+"d": "2027-04-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-management-strategy-and-economic-analysis"
+}
+],
+"note": "2:1 in an engineering or science discipline is accepted without two years of economics. You need some calculus and basic statistics, and a GMAT or GRE score. No work experience needed. 12 months."
 }
 ],
 "fees": {
@@ -17288,8 +17670,7 @@
 "Indian degrees: a 2:1 equivalent is a CGPA of 7.6/10 (8.0 for a high 2:1, 8.5 for a First), from a bachelor's of at least three years.",
 "English 'Standard' level: IELTS 7.0 with at least 6.5 in each part; tests must be under two years old on 1 Oct 2027.",
 "Needs-based awards (Graduate Support Scheme, LSE Excellence Scholarship) need an offer plus a Graduate Financial Support application by 22 Apr 2027.",
-"Left out: Health, Geographic and Applied Social Data Science, the MPA in Data Science for Public Policy, Statistics, and management/IS programmes.",
-"MSc Management, Strategy & Economic Analysis isn't checked yet."
+"Left out: Health, Geographic and Applied Social Data Science, the MPA in Data Science for Public Policy, Statistics, and management/IS programmes."
 ],
 "recheck": [],
 "pages": [
@@ -17337,6 +17718,25 @@
 ],
 "links": [],
 "foot": "LSE sets no closing date for these; 22 April 2027 is its funding deadline."
+},
+{
+"title": "Business & startup courses (more)",
+"cols": [
+"Expense (2027/28)",
+"Management, Strategy & Economic Analysis"
+],
+"rows": [
+[
+"Tuition",
+"£41,900"
+],
+[
+"Deposit after an offer",
+"Normally 10% of tuition"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -17763,7 +18163,8 @@
 "The February 2027 round (October 2027 entry, plus a supplementary round for April 2027) takes online applications 9-22 Dec 2026 until 5 pm JST; documents go by trackable mail in the same window. Results: 17 Feb 2027.",
 "Overseas graduates must first complete Kyoto University's AAO educational-background check; register well before 22 Dec 2026.",
 "Exams are in person in Kyoto on 8-10 Feb 2027. English is scored only from TOEFL iBT or TOEIC L&R (no IELTS), taken within two years and uploaded by the deadline.",
-"Left out: Advanced Mathematical Sciences, Applied Mathematics and Physics, and Systems Science."
+"Left out: Advanced Mathematical Sciences, Applied Mathematics and Physics, and Systems Science.",
+"Physics: the Graduate School of Science says its master's isn't taught in English, so it's left out."
 ],
 "recheck": [
 {
@@ -17803,7 +18204,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "kaist",
@@ -18915,7 +19317,8 @@
 ],
 "note": "Campus programme: two semesters and a summer (online version also offered). Round 1 (3 Nov 2026) has passed.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -19437,6 +19840,23 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "sor-qi",
+"name": "Master of Computer Science: Quantum Information",
+"deg": "Master's",
+"fields": [
+"it",
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & How to Apply",
+"u": "https://sciences.sorbonne-universite.fr/en/study/masters-quantum-information-qi"
+}
+],
+"note": "Made for computer science, computer engineering and maths graduates. Quantum physics isn't required for Year 1, because it's taught there. Two years, in English."
 }
 ],
 "fees": {
@@ -19485,6 +19905,12 @@
 "w": "2027-28 fee exemption policy for non-EU students",
 "x": "2026-27 policy charged everyone €255",
 "u": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees"
+},
+{
+"w": "Sorbonne Quantum Information application dates for 2027",
+"x": "The page still shows an older year's dates. Applicants from India normally go through Études en France, so check there early",
+"u": "https://sciences.sorbonne-universite.fr/en/study/masters-quantum-information-qi",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -19510,7 +19936,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "uiuc",
@@ -19666,7 +20093,8 @@
 "notes": [
 "Siebel School: you need a 4-year bachelor's (a 3-year degree may not be eligible), GPA 3.0 in the last two years, and CS background (programming, data structures & algorithms, architecture, theory). Everything, including the $90 fee, must arrive by 11:59 pm CT; submit a month early.",
 "You can't apply to the MS or MCS if you already hold an equivalent CS master's.",
-"Left out: online MCS and MCS-DS, MS Bioinformatics, iCAN (for non-CS graduates), the 5-year programmes and Statistics."
+"Left out: online MCS and MCS-DS, MS Bioinformatics, iCAN (for non-CS graduates), the 5-year programmes and Statistics.",
+"Physics: the MEng in Instrumentation & Applied Physics is left out; it needs a degree in physics, astronomy or a related field (or a physics minor), plus mechanics, electrodynamics and quantum mechanics courses."
 ],
 "recheck": [
 {
@@ -19685,7 +20113,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "tcd",
@@ -20940,7 +21369,8 @@
 "foot": "Charged per quarter (about $12,660-12,770). 2027-28 rates not published yet."
 },
 "notes": [
-"Left out: the online Master of Data Science (MDS) and the part-time MAS in Data Science & Engineering."
+"Left out: the online Master of Data Science (MDS) and the part-time MAS in Data Science & Engineering.",
+"Physics: PhD only; there's no stand-alone MS (https://physics.ucsd.edu/students/graduate/degree-programs)."
 ],
 "recheck": [
 {
@@ -20959,7 +21389,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "kth",
@@ -21146,7 +21577,8 @@
 ],
 "note": "Needs at least 60 ECTS of CS plus basic electronics, control theory and computer systems/architecture.",
 "fields": [
-"it"
+"it",
+"biz"
 ]
 },
 {
@@ -21238,7 +21670,8 @@
 "notes": [
 "Apply on universityadmissions.se between 16 Oct 2026 and 15 Jan 2027; documents and the SEK 900 fee by 1 Feb 2027.",
 "KTH India Scholarship (Indian citizens with an Indian bachelor's) and the general KTH Scholarship: full tuition; apply 1 Dec 2026-15 Jan 2027, results 1 Apr 2027. The KTH programme must be your first priority and the application fee paid.",
-"Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation."
+"Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation.",
+"Physics: MSc Engineering Physics is left out; it needs about 45 ECTS of physics, including quantum mechanics."
 ],
 "recheck": [],
 "pages": [
@@ -21255,7 +21688,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "sheffield",
@@ -22924,6 +23358,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "bu-qse",
+"name": "MS Quantum Science & Engineering",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Priority deadline",
+"d": "2027-01-15"
+},
+{
+"l": "Final deadline",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Application Requirements & Deadlines",
+"u": "https://www.bu.edu/physics/graduate-program/ms-quantum/application-requirements/"
+},
+{
+"t": "FAQs",
+"u": "https://www.bu.edu/physics/graduate-program/ms-quantum/faqs/"
+}
+],
+"note": "One of the best fits: computer science is a named degree and the FAQ says you don't need a physics background. Linear algebra and multivariable calculus help. About one year on campus. Everyone is considered for a merit-based part-tuition scholarship."
 }
 ],
 "fees": {
@@ -22981,6 +23444,32 @@
 "u": "https://www.bu.edu/cs/masters/program/faq/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2026-27, full-time)",
+"Quantum Science & Engineering"
+],
+"rows": [
+[
+"Tuition per semester",
+"$36,512"
+],
+[
+"Fees per semester",
+"$524"
+]
+],
+"links": [
+{
+"t": "Tuition & Mandatory Fees",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/"
+}
+],
+"foot": "Usually takes one year. 2027-28 rates aren't out yet."
 }
 ]
 },
@@ -23406,7 +23895,8 @@
 ],
 "note": "Run by Physics & Astronomy with Computer Science and Mathematical Sciences; machine learning applied to scientific problems. 2:1 in physics, maths, CS, chemistry or engineering (a high 2:2 may be considered).",
 "fields": [
-"it"
+"it",
+"phys"
 ]
 }
 ],
@@ -24253,6 +24743,454 @@
 "notes": [
 "The course pages don't list accepted bachelor's subjects, so ask Bocconi admissions if you're unsure about a CS degree."
 ],
+"recheck": [],
+"pages": []
+},
+{
+"id": "umd",
+"name": "University of Maryland, College Park",
+"short": "Maryland",
+"city": "College Park, MD",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "41",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "umd-qc",
+"name": "MS Quantum Computing",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "International deadline (Fall 2027)",
+"d": "2027-02-26"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Deadline",
+"u": "https://cmns.umd.edu/graduate/science-academy/quantum-computing/masters"
+},
+{
+"t": "Tuition & Fees",
+"u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees"
+}
+],
+"note": "One of the best fits: the page says no quantum background is needed and that many students are moving over from other STEM fields. Needs a four-year degree (or equal), linear algebra, calculus and programming, preferably Python. In person, less than two years."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27)",
+"MS Quantum Computing"
+],
+"rows": [
+[
+"Tuition, 10 courses",
+"$44,840"
+],
+[
+"Per course",
+"$4,484"
+]
+],
+"links": [],
+"foot": "Mandatory fees are extra. 2027-28 rates aren't out yet."
+},
+"notes": [],
+"recheck": [
+{
+"w": "Maryland MS Quantum Computing fees",
+"x": "2027-28 rates (2026-27 shown)",
+"u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "stonybrook",
+"name": "Stony Brook University, State University of New York",
+"short": "Stony Brook",
+"city": "Stony Brook, NY",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=85",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "sbu-qist",
+"name": "MSc Quantum Information Science & Technology",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Final deadline for international applicants (rolling)",
+"d": "2027-05-01"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.stonybrook.edu/physics/graduate/degrees/msqist.html"
+},
+{
+"t": "Requirements & Deadlines",
+"u": "https://www.stonybrook.edu/physics/graduate/apply.html"
+}
+],
+"note": "Any science or engineering degree, but you need calculus-based introductory physics and a modern physics course or equal. Most successful applicants have gone further than that, so it's a stretch without extra physics."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27 estimate, out-of-state)",
+"MS Quantum Information"
+],
+"rows": [
+[
+"Tuition per year",
+"$27,800"
+],
+[
+"Fees per year",
+"$2,912"
+]
+],
+"links": [
+{
+"t": "Graduate Cost of Attendance",
+"u": "https://www.stonybrook.edu/commcms/finaid/students/graduate/grad_coa.php"
+}
+],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "Stony Brook graduate tuition",
+"x": "2027-28 rates (2026-27 estimate shown)",
+"u": "https://www.stonybrook.edu/commcms/finaid/students/graduate/grad_coa.php",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "iisc",
+"name": "Indian Institute of Science (IISc) Bangalore",
+"short": "IISc",
+"city": "Bengaluru",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=90",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "iisc-qt",
+"name": "MTech Quantum Technology",
+"deg": "MTech",
+"fields": [
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Eligibility & Selection (all MTech courses)",
+"u": "https://www.iisc.ac.in/admissions/m-tech-m-des/"
+},
+{
+"t": "Fees & Stipend",
+"u": "https://www.iisc.ac.in/admissions/fees-and-scholarships/"
+}
+],
+"note": "BE/BTech in any discipline with a valid GATE score and strong maths. Very small: 7 seats in 2026-27, with government reservation rules (you need a current OBC-NCL certificate). IISc lists a stipend of ₹12,400 a month for MTech students, which makes this one of the cheapest routes into quantum.",
+"tag": "Needs GATE score"
+}
+],
+"fees": {
+"cols": [
+"Expense (per year, OBC/general/EWS)",
+"MTech Quantum Technology"
+],
+"rows": [
+[
+"Tuition",
+"₹15,000"
+],
+[
+"Other yearly charges",
+"₹5,800"
+],
+[
+"Refundable deposits (first year only)",
+"₹15,000"
+],
+[
+"First-year total",
+"₹35,800"
+]
+],
+"links": [],
+"foot": "IISc says tuition and other charges rise 5% a year."
+},
+"notes": [],
+"recheck": [
+{
+"w": "IISc MTech application dates for 2027-28",
+"x": "The 2027-28 notice isn't out; last year applications opened on 11 February",
+"u": "https://www.iisc.ac.in/admissions/m-tech-m-des/",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "waterloo",
+"name": "University of Waterloo",
+"short": "Waterloo",
+"city": "Waterloo, ON",
+"country": "Canada",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=78",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "wat-qt",
+"name": "MSc Physics: Quantum Technology (course-based)",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-01-09"
+}
+],
+"links": [
+{
+"t": "Course Details & Deadline",
+"u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/programs/msc-physics-quantum-technology-specialization-course-based"
+},
+{
+"t": "Requirements",
+"u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/programs/msc-phys-coursework/requirements"
+}
+],
+"note": "12 months, lab-heavy. Asks for an honours bachelor's in Science with 75%, and the course includes graduate quantum mechanics, so ask whether an engineering or CS degree counts before paying the fee."
+},
+{
+"id": "wat-amqi",
+"name": "MMath Applied Mathematics (Quantum Information)",
+"deg": "MMath",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Deadline for September 2027",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadline",
+"u": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/math/applied-mathematics-quantum-information-master-math-mmath"
+}
+],
+"note": "Four-year honours degree in maths, or in science or engineering with a strong concentration in maths, with 78% overall. Strong students with some gaps in applied maths may still be admitted, with extra courses."
+}
+],
+"fees": {
+"cols": [
+"Expense (winter 2027 rates, international)",
+"Quantum Technology",
+"Applied Maths (Quantum Information)"
+],
+"rows": [
+[
+"Tuition per term",
+"C$7,696",
+"C$7,696"
+],
+[
+"Other fees per term",
+"C$1,014.11",
+"C$1,014.11"
+],
+[
+"Length",
+"12 months",
+"24 months"
+]
+],
+"links": [
+{
+"t": "International Master's Tuition",
+"u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international"
+}
+],
+"foot": "Waterloo has three terms a year."
+},
+"notes": [
+"The Computer Science (Quantum Information) MMath, the closest match to a CS degree, closed on 1 December for September 2027.",
+"Physics (Quantum Information) MSc closes 9 January but asks for a science degree; Combinatorics & Optimization (Quantum Information) closes 15 January and asks for maths or a closely related field."
+],
+"recheck": [
+{
+"w": "Waterloo international master's tuition",
+"x": "Rates from fall 2027 (winter 2027 shown)",
+"u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "padova",
+"name": "Università di Padova",
+"short": "Padova",
+"city": "Padua",
+"country": "Italy",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=78",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "pad-pod",
+"name": "MSc Physics of Data",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Call Two closes (last one for applicants outside the EU)",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://apply.unipd.it/courses/course/30-physics-data"
+},
+{
+"t": "Entry Rules by Country",
+"u": "https://www.unipd.it/en/requisiti-accesso-specifici-titoli-esteri"
+}
+],
+"note": "Physics and data science together, in English, and one of the cheapest options here. Needs a three-year degree or longer with proven skills in physics and maths, so check how much physics is on your transcript."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Physics of Data"
+],
+"rows": [
+[
+"Tuition (per year)",
+"€2,950"
+],
+[
+"Application fee",
+"€60"
+],
+[
+"Deposit",
+"€212"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "wisc",
+"name": "University of Wisconsin-Madison",
+"short": "Wisconsin",
+"city": "Madison, WI",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=100",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "wisc-qc",
+"name": "MS Quantum Computing",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Application deadline (Fall 2027)",
+"d": "2027-03-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & FAQs",
+"u": "https://www.physics.wisc.edu/graduate/msqc-program/"
+}
+],
+"note": "Built for people from many STEM backgrounds, and finished in one calendar year. But international students can't be admitted until the US student-visa programme approves this course, so check that first."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"MS Quantum Computing"
+],
+"rows": [
+[
+"Programme cost",
+"$51,000"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
 "recheck": [],
 "pages": []
 },
