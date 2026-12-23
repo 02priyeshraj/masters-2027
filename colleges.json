@@ -26175,17 +26175,21 @@
 ],
 "deadlines": [
 {
-"l": "Application deadline",
+"l": "On-time deadline",
+"d": "2027-08-02"
+},
+{
+"l": "WMG official deadline (may close early)",
 "d": "2027-08-31"
 }
 ],
 "links": [
 {
-"t": "Course Page, Requirements & Fees",
+"t": "Course Page & Requirements",
 "u": "https://warwick.ac.uk/study/postgraduate/courses/msc-cyber-security-management/"
 }
 ],
-"note": "The management side of cyber security. Needs a 2:1. IELTS 6.5 with 6.0 in each part. Warwick's Cyber Security Engineering is the more technical choice.",
+"note": "The management side of cyber security. Needs a 2:1 in IT, computer science or a related subject. IELTS 6.5 with 6.0 in each part. Warwick's Cyber Security Engineering is the more technical choice.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -26358,8 +26362,8 @@
 ],
 "links": [
 {
-"t": "Course Page",
-"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-cyber-security-management/"
+"t": "Postgraduate Taught Fees Table",
+"u": "https://warwick.ac.uk/services/finance/studentfinance/fees/postgraduatefees/"
 }
 ],
 "foot": ""
@@ -37566,7 +37570,7 @@
 "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
 }
 ],
-"note": "Needs one statistics course that covers probability, inference and linear regression. GMAT and GRE aren't required. Work experience helps but isn't needed.",
+"note": "Needs one statistics course that covers probability, inference and linear regression. GMAT and GRE aren't required. Work experience helps but isn't needed. USC urges international applicants to use Round 2, because it can't promise a Round 3 decision in time for a visa.",
 "fit": {
 "k": "yes",
 "w": ""
