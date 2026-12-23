@@ -554,7 +554,7 @@
 "92",
 "Alma Mater Studiorum - Università di Bologna",
 "Italy",
-""
+"bologna"
 ],
 [
 "=93",
@@ -1244,6 +1244,11 @@
 "cityu"
 ],
 "phys": [
+"lmu",
+"psl",
+"melbourne",
+"northwestern",
+"utokyo",
 "gatech",
 "kth",
 "mit",
@@ -1271,6 +1276,16 @@
 },
 "fieldNone": {
 "phys": {
+"Technische Universität Dresden": [
+"needs a degree in physics or a closely related subject, plus an aptitude check",
+"Physics master's",
+"https://tu-dresden.de/mn/physik/studium/master?set_language=en"
+],
+"Universität Hamburg": [
+"needs a physics degree or one the committee finds comparable",
+"Physics M.Sc. (PDF)",
+"https://www.uni-hamburg.de/onTEAM/studiengaenge/physics.pdf"
+],
 "University of California, Santa Barbara (UCSB)": [
 "PhD only",
 "Physics FAQs",
@@ -1283,6 +1298,11 @@
 ]
 },
 "biz": {
+"IMD": [
+"its MBA needs at least two years of full-time work after graduating",
+"Admission criteria",
+"https://www.imd.org/degree/mba/admission/admission-criteria/"
+],
 "University of St.Gallen": [
 "Business Innovation needs at least 40 ECTS of business, economics and law",
 "Admission rules",
@@ -9975,7 +9995,8 @@
 "notes": [
 "ANU closes Semester 1 2027 applications on 15 Dec 2026 and Semester 2 2027 on 15 May 2027. These dates are university-wide; the course pages do not say which courses take a July start, so check before planning on Semester 2.",
 "ANU converts every grade to its 7-point GPA scale and ranks applicants, so meeting the minimum does not guarantee a place.",
-"Left out: the standard Master of Computing (for non-computing graduates), Business Information Systems, Applied Cybernetics and Statistical Data Analysis."
+"Left out: the standard Master of Computing (for non-computing graduates), Business Information Systems, Applied Cybernetics and Statistical Data Analysis.",
+"Business: the Master of Management is left out; it needs a degree in one of its listed related subjects (https://programsandcourses.anu.edu.au/program/mmgnt)."
 ],
 "recheck": [
 {
@@ -11736,7 +11757,8 @@
 "India: a 2:1 means 60% / 8.0 CGPA, or 55% / 7.0 if your university is on Edinburgh's Indian universities list.",
 "Informatics courses use selection rounds (31 Mar, then 31 May 2027); Statistics courses had a 15 Dec round too. Edinburgh considers at most 3 applications per person and there is no application fee.",
 "Most Informatics courses ask for IELTS 7.0 (6.5 in three bands, 6.0 in the fourth); a degree taught in English counts only from Edinburgh's approved list of non-majority-English-country universities.",
-"Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt)."
+"Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt).",
+"Physics: Theoretical Physics is left out; it needs a physics or maths degree with a lot of theoretical physics (https://study.ed.ac.uk/programmes/postgraduate-taught/818-theoretical-physics)."
 ],
 "recheck": [
 {
@@ -11870,6 +11892,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "sjtu-mib",
+"name": "Master of International Business (Antai)",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Scholarship deadline",
+"d": "2027-03-31"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & Tuition",
+"u": "https://acem.sjtu.edu.cn/mib/admission/apply.html"
+},
+{
+"t": "Scholarships",
+"u": "https://acem.sjtu.edu.cn/mib/admission/scholarships.html"
+}
+],
+"note": "Taught in English for international students. The page asks for a bachelor's and names no subject. IELTS 6.0 or TOEFL 85; GRE and GMAT are optional. Two years. Several scholarships cover most or all of the tuition, some with a monthly stipend."
 }
 ],
 "fees": {
@@ -11903,7 +11954,8 @@
 "Deadlines depend on funding: Chinese Government Scholarship 15 Dec 2026 (first round) and 15 Feb 2027 (final); Shanghai Government and SJTU scholarships 31 Mar 2027; self-funded 31 May 2027. Entry is September 2027.",
 "English: IELTS 6.0 (5.5 each), TOEFL iBT 85 (old scale) or GRE 320; India is not on SJTU's list of English-speaking countries, so Indian applicants need a test score.",
 "Master's applicants must be non-Chinese citizens holding a bachelor's equivalent to a Chinese bachelor's degree.",
-"Left out: the SJTU Paris Elite Institute programmes (taught in French) and Global College's EE, ICE and control majors."
+"Left out: the SJTU Paris Elite Institute programmes (taught in French) and Global College's EE, ICE and control majors.",
+"Business: the International MBA is left out; it needs two years of work after graduating (https://mba.sjtu.edu.cn/en/admissions/faqs.html)."
 ],
 "recheck": [],
 "pages": [
@@ -11928,6 +11980,23 @@
 "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/818821a41c6a8dd0dea02bb9eaf7269a.pdf"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense",
+"International Business"
+],
+"rows": [
+[
+"Tuition, whole two-year course",
+"RMB 188,000"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -12333,7 +12402,8 @@
 "SNU hasn't published the Fall 2027 international guide yet. The Fall 2026 online application ran 3-5 Mar 2026, so expect a short window in early March 2027; the Spring 2028 round is usually in July.",
 "Language: TOEFL iBT 80, IELTS 6.0 or TEPS 269, or official proof that your whole bachelor's was taught in English (or Korean). The international application is handled centrally by SNU, not the departments.",
 "SNU's pages don't confirm that every course in these master's is taught in English; ask the department before applying.",
-"Left out: Industrial Engineering, Mechanical and other engineering majors, and the Korean-only programmes."
+"Left out: Industrial Engineering, Mechanical and other engineering majors, and the Korean-only programmes.",
+"Business: the full-time MBA accepts people without work experience and takes applications from 25 February to 12 March 2027. It isn't listed because the page doesn't say whether you can finish it entirely in English (https://gsb.snu.ac.kr/en/adminssions/overview)."
 ],
 "recheck": [
 {
@@ -12365,7 +12435,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "utokyo",
@@ -12523,7 +12594,9 @@
 "Admission is by entrance examination. The AY2027 summer exam applications closed 4 Jun 2026; the winter exam (IPC and Creative Informatics only, for October 2027 entry) closed 17 Nov 2026.",
 "Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; entry is April 2028, or October 2027 in some departments.",
 "All applicants must send an official TOEFL score; most IST lectures have been taught in English since April 2026.",
-"Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes."
+"Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes.",
+"Physics: the English-taught physics course (GSGC) closed on 22 December 2026 for October 2027 (https://www.phys.s.u-tokyo.ac.jp/en/%E5%9B%BA%E5%AE%9A%E3%83%9A%E3%83%BC%E3%82%B8/462/).",
+"Business: the English-taught Technology Management for Innovation course closed on 31 October 2026 for October 2027 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/international-admission/III%E3%80%90G30%E3%80%91%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf)."
 ],
 "recheck": [
 {
@@ -12559,7 +12632,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "manchester",
@@ -14578,6 +14652,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "zju-piegl",
+"name": "Master in Innovation, Entrepreneurship & Global Leadership",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-02-28"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "http://en.som.zju.edu.cn/programs/piegl.aspx"
+}
+],
+"note": "A startup-focused course in English for international students. Asks for a bachelor's and names no subject; you should be under 35. IELTS 6.5 or TOEFL 90. Two years in Hangzhou. You can apply for Chinese Government, Zhejiang University and provincial scholarships, which have their own dates."
 }
 ],
 "fees": {
@@ -14610,7 +14705,8 @@
 "notes": [
 "Applications close 28 Feb 2027; for the Chinese Government Scholarship (Chinese University Program) apply by 31 Dec 2026. Entry is early September 2027.",
 "Master's applicants must be under 35. Admission is competitive, with a video interview; contacting a supervisor first is strongly encouraged.",
-"Left out: Data Science (iMDS) at the business school, Electronic Information/Integrated Circuits, Control Science, and the Chinese-taught programmes."
+"Left out: Data Science (iMDS) at the business school, Electronic Information/Integrated Circuits, Control Science, and the Chinese-taught programmes.",
+"Business: a 2.5-year Master in Business Analytics & Innovation also takes applications until 28 February 2027, but its page gives no degree rules, so it isn't listed (http://en.som.zju.edu.cn/programs/baigtam.aspx)."
 ],
 "recheck": [],
 "pages": [
@@ -14622,6 +14718,35 @@
 "u": "https://iczu.zju.edu.cn/admissionsen/95570/list.htm"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense",
+"Innovation, Entrepreneurship & Global Leadership"
+],
+"rows": [
+[
+"Tuition",
+"CNY 79,000 per year"
+],
+[
+"Campus housing",
+"CNY 19,200 per year"
+],
+[
+"Medical insurance",
+"CNY 1,600"
+],
+[
+"Application fee",
+"CNY 800"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -15863,6 +15988,30 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ku-gmba",
+"name": "Global MBA",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details",
+"u": "https://biz.korea.ac.kr/eng/mba/globalMBA/features.html"
+},
+{
+"t": "Admission Schedule",
+"u": "https://biz.korea.ac.kr/eng/mba/globalMBA/admission.html"
+},
+{
+"t": "FAQs",
+"u": "https://biz.korea.ac.kr/eng/mba/globalMBA/faq.html"
+}
+],
+"note": "Taught in English and open to any subject, including people starting their careers. Two years of work is preferred but not required. One year, or longer with an exchange or second degree."
 }
 ],
 "fees": {
@@ -15910,6 +16059,12 @@
 "w": "Next regular international round (2028 entry)",
 "x": "Expected around September 2027",
 "u": "https://graduate2.korea.ac.kr/admission/schedule.html"
+},
+{
+"w": "Korea University Global MBA: 2027 application rounds",
+"x": "Last year's rounds ran from 21 January to 17 April 2026; the 2027 dates aren't out",
+"u": "https://biz.korea.ac.kr/eng/mba/globalMBA/admission.html",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -15939,6 +16094,36 @@
 "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (current rates)",
+"Global MBA"
+],
+"rows": [
+[
+"Tuition per semester",
+"KRW 23,210,000"
+],
+[
+"Total for two semesters",
+"KRW 46,420,000"
+],
+[
+"Application fee",
+"KRW 100,000"
+]
+],
+"links": [
+{
+"t": "FAQs",
+"u": "https://biz.korea.ac.kr/eng/mba/globalMBA/faq.html"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -20205,6 +20390,31 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "uta-btai",
+"name": "MS Business Technology & AI (McCombs)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Final deadline for international applicants",
+"d": "2027-01-12"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & Tuition",
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-technology-and-artificial-intelligence/admissions/"
+},
+{
+"t": "FAQs",
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-technology-and-artificial-intelligence/admissions/faq"
+}
+],
+"note": "Excellent for a CS graduate: programming and database experience is required, and a computer science background is preferred. No work experience needed; GRE and GMAT are optional. Under a year, and it counts as a STEM degree. Remaining documents are due by 19 January."
 }
 ],
 "fees": {
@@ -20271,7 +20481,28 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (non-Texas resident)",
+"Business Technology & AI"
+],
+"rows": [
+[
+"Tuition, whole course",
+"$59,700"
+]
+],
+"links": [
+{
+"t": "Tuition",
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-technology-and-artificial-intelligence/admissions/"
+}
+],
+"foot": ""
+}
+]
 },
 {
 "id": "sorbonne",
@@ -24365,6 +24596,12 @@
 "w": "IGP(C) Fall 2027 application dates",
 "x": "Next call starts January 2027",
 "u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+},
+{
+"w": "Physics master's in English, IGP(C), for autumn 2027",
+"x": "The next call opens in January 2027 and usually runs to early April; check then whether a CS degree qualifies",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -24377,7 +24614,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "nottingham",
@@ -25052,6 +25290,145 @@
 ]
 }
 ]
+},
+{
+"id": "bologna",
+"name": "Alma Mater Studiorum - Università di Bologna",
+"short": "Bologna",
+"city": "Bologna",
+"country": "Italy",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "92",
+"biz": "=126"
+},
+"courses": [
+{
+"id": "bol-phys",
+"name": "Master's in Physics",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Admission Requirements & How to Enrol",
+"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol"
+}
+],
+"note": "A real physics degree a CS graduate can try for. Other degrees may be accepted with 90 Italian credits across computing, maths, chemistry and physics. A committee also checks your knowledge of classical and modern physics (including quantum physics and relativity), maths and lab work, so expect gaps to fill. English at B2 level. Two years."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "Bologna Physics: 2027/28 call for non-EU applicants",
+"x": "The page still shows the last call; non-EU students could apply from 4 February to 31 March 2026",
+"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol",
+"d": "2026-12-23"
+},
+{
+"w": "Bologna Physics tuition for 2027/28",
+"x": "Based on family income and country; no single figure on the course page",
+"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "calgary",
+"name": "University of Calgary",
+"short": "Calgary",
+"city": "Calgary, AB",
+"country": "Canada",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "251-300",
+"biz": "201-250"
+},
+"courses": [
+{
+"id": "cal-qc",
+"name": "Master of Quantum Computing",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "International deadline (Fall 2027)",
+"d": "2027-03-01"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://grad.ucalgary.ca/future-students/explore-programs/quantum-computing-masters"
+},
+{
+"t": "Course Overview",
+"u": "https://science.ucalgary.ca/quantum-computing"
+},
+{
+"t": "Tuition per Course",
+"u": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5"
+}
+],
+"note": "An excellent fit, though outside the QS top 100: any four-year science or engineering bachelor's, a GPA of 3.0 out of 4, and one course each in linear algebra and programming. No physics is asked for. 11 courses in 12 months, with an internship or project."
+}
+],
+"fees": {
+"cols": [
+"Expense (international, rates from spring 2026)",
+"Quantum Computing"
+],
+"rows": [
+[
+"Most courses (per 3 units)",
+"C$5,046.54"
+],
+[
+"Internship or project courses (per 3 units)",
+"C$2,034.42"
+],
+[
+"Course length",
+"33 units (11 courses)"
+]
+],
+"links": [
+{
+"t": "Tuition per Course",
+"u": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5"
+}
+],
+"foot": "General student fees are extra."
+},
+"notes": [],
+"recheck": [],
+"pages": []
 },
 {
 "id": "gatech",
