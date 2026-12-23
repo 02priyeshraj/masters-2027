@@ -21066,8 +21066,7 @@
 "fit": {
 "k": "ask",
 "w": "Needs set credits in business and economics, plus a GMAT"
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -21407,8 +21406,7 @@
 "fit": {
 "k": "ask",
 "w": "Needs research-methods credits, plus a GMAT"
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -21600,8 +21598,7 @@
 "fit": {
 "k": "ask",
 "w": "Needs 20 ECTS of business courses"
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -25650,8 +25647,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "tcd-qst",
@@ -28441,8 +28437,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "polimi-dsab",
@@ -28462,8 +28457,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "polimi-eds",
@@ -31413,8 +31407,7 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -31783,8 +31776,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "ucd-phys",
@@ -32424,8 +32416,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -33227,8 +33218,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "cbs-dsc",
