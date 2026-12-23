@@ -512,7 +512,7 @@
 "=85",
 "Stony Brook University, State University of New York",
 "United States",
-"stonybrook"
+""
 ],
 [
 "=85",
@@ -554,7 +554,7 @@
 "92",
 "Alma Mater Studiorum - Università di Bologna",
 "Italy",
-"bologna"
+""
 ],
 [
 "=93",
@@ -1366,10 +1366,8 @@
 "hku",
 "waterloo",
 "padova",
-"stonybrook",
 "iisc",
 "copenhagen",
-"bologna",
 "rice",
 "birmingham",
 "bu",
@@ -1504,7 +1502,7 @@
 "https://www.uam.es/uam/en/master-universitario-fisica-teorica"
 ],
 "Leiden University": [
-"Physics needs degree-level mechanics, quantum, electrodynamics and statistical physics; its joint quantum information master's is listed under Delft",
+"Physics needs degree-level mechanics, quantum, electrodynamics and statistical physics; its joint quantum information master's with Delft also needs a quantum mechanics course",
 "Entry rules",
 "https://www.universiteitleiden.nl/en/education/study-programmes/master/physics/admission-and-application/admission-requirements"
 ],
@@ -1532,6 +1530,16 @@
 "its MS Physics needs upper-year physics courses",
 "MS Physics admissions",
 "https://physics.gatech.edu/academics/graduate/admissions-info"
+],
+"Stony Brook University, State University of New York": [
+"its quantum master's needs a modern physics course",
+"How to apply",
+"https://www.stonybrook.edu/physics/graduate/apply.html"
+],
+"Alma Mater Studiorum - Università di Bologna": [
+"it checks your knowledge of classical and modern physics, including quantum physics",
+"How to enrol",
+"https://corsi.unibo.it/2cycle/Physics/how-to-enrol"
 ],
 "Humboldt-Universität zu Berlin": [
 "needs 25 credits of quantum theory, electrodynamics, optics and physics lab work",
@@ -4421,10 +4429,10 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/quantum-technologies-msc"
 }
 ],
-"note": "Run by Physics & Astronomy. Names computer science as an accepted degree (2:1), with evidence that you know basic quantum mechanics. A short online quantum course would help.",
+"note": "Names computer science as an accepted degree (2:1), but asks for evidence that you know basic quantum mechanics. UCL doesn't say what counts as evidence, so finish a proper quantum mechanics course and email the department before you pay the fee. A stretch: the course is aimed at students with a strong background in quantum theory.",
 "fit": {
 "k": "ask",
-"w": "Show you know basic quantum mechanics"
+"w": "Finish a quantum mechanics course before you apply"
 }
 },
 {
@@ -16109,27 +16117,39 @@
 },
 {
 "id": "ipp-qmi",
-"name": "QMI: Master's in Quantum Information (Year 2)",
+"name": "QMI: Master's in Quantum, Mathematics & Computer Science",
 "deg": "Master's",
 "fields": [
 "phys"
 ],
 "deadlines": [
 {
-"l": "First wave and PhD track close",
+"l": "Wave 1 closes (and the PhD track)",
 "d": "2027-01-14"
+},
+{
+"l": "Wave 2 closes",
+"d": "2027-03-31"
+},
+{
+"l": "Wave 3 closes",
+"d": "2027-05-31"
 }
 ],
 "links": [
 {
 "t": "Who Can Apply & Deadlines",
 "u": "https://quriosity.telecom-paris.fr/qmi/apply.html"
+},
+{
+"t": "Course Details & Year 1 Requirements",
+"u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-quantum-mathematics-computer-science"
 }
 ],
-"note": "For people who have finished the first year of a master's, or equal, in maths, computer science, physics or a related field. Ask whether your four-year degree counts. One quantum course already done is preferred. The PhD track is the only way to get its living-cost scholarship. Two more waves follow the first.",
+"note": "Quantum computing from the computer science and maths side. Year 1 takes a bachelor's in computer science and teaches the foundations, and you can apply without any quantum course. IP Paris tells people with four-year degrees to apply for Year 1, not Year 2. Two years, all in English. No physics of atoms, light or electrons.",
 "fit": {
-"k": "ask",
-"w": "Joins in Year 2: a four-year degree must count as Year 1"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -16163,7 +16183,7 @@
 "notes": [
 "Three application sessions for 2027 entry: 28 Oct 2026-14 Jan 2027, 15 Jan-31 Mar 2027 and 1 Apr-31 May 2027 (some programmes skip session 3). The PhD Track closes 14 Jan 2027.",
 "English at B2 level or above (IELTS/TOEFL/TOEIC/Cambridge) is required; exempt if your previous programme was taught in English. Use the IP Paris portal unless the platform finder sends you to MonMaster.",
-"Left out: Foundations of CS (MPRI), Operational Research, Parallel & Distributed Systems and Quantum tracks (national-track, research-oriented), and Digital Skills for Health.",
+"Left out: Foundations of CS (MPRI), Operational Research and Parallel & Distributed Systems (national-track, research-oriented), and Digital Skills for Health.",
 "Physics: the Physics programme is left out; it needs a bachelor's in physics (https://www.ip-paris.fr/en/education/graduate-programs/masters-science/physics-program).",
 "Startup: The Innovation, Industry & Society master's is taught partly in French, so it needs working French (https://www.ip-paris.fr/en/education/masters/innovation-industry-and-society-program/master-year-1-innovation-industry-and-society)."
 ],
@@ -16198,7 +16218,23 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (non-EU, 2026-27)",
+"Quantum, Maths & CS (QMI)"
+],
+"rows": [
+[
+"Tuition (national-track rate)",
+"€4,327 a year"
+]
+],
+"links": [],
+"foot": "The 2027-28 rate will be slightly higher."
+}
+]
 },
 {
 "id": "northwestern",
@@ -17072,35 +17108,6 @@
 }
 },
 {
-"id": "tud-qist",
-"name": "MSc Quantum Information Science & Technology (with Leiden)",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Deadline with a non-Dutch degree",
-"d": "2027-04-01"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology"
-},
-{
-"t": "Admission Requirements",
-"u": "https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology/admission-application"
-}
-],
-"note": "Names computer science as an accepted bachelor's. You also need at least 5 EC each of linear algebra, calculus and quantum mechanics or quantum information, and a final-year individual project of at least 12 EC. The page prints the deadline as 1 April without a year.",
-"fit": {
-"k": "ask",
-"w": "Needs a quantum course and a final-year project"
-}
-},
-{
 "id": "tud-mot",
 "name": "MSc Management of Technology",
 "deg": "MSc",
@@ -17162,7 +17169,8 @@
 "India: a 4-year bachelor's with CGPA of at least 75% (or First Class / First Class with Distinction if your university only uses classes). No rounding.",
 "All three ask international applicants for the GRE General Test. English: IELTS 7.0 (6.5 each) or TOEFL iBT 100 (22 each); a degree taught in English in India does not exempt you.",
 "Left out: Robotics (Mechanical Engineering), Electrical Engineering and Applied Mathematics.",
-"Physics: Applied Physics and Sustainable Energy Technology aren't listed; I couldn't find a page that says they accept a CS degree."
+"Physics: Applied Physics and Sustainable Energy Technology aren't listed; I couldn't find a page that says they accept a CS degree.",
+"Physics: Quantum Information Science & Technology is left out; it takes computer science graduates, but only with at least 5 credits of quantum mechanics or quantum information (https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology/admission-application)."
 ],
 "recheck": [],
 "pages": [
@@ -26305,10 +26313,10 @@
 "u": "https://courses.leeds.ac.uk/K147/quantum_technologies_msc"
 }
 ],
-"note": "Names computer science as an accepted degree (2:1), with substantial physics and maths content. You must show you're familiar with quantum physics.",
+"note": "Names computer science as an accepted degree (2:1) if it has substantial physics and maths. You must show evidence that you're familiar with quantum physics, so finish a quantum mechanics course before you apply. Leeds says it's flexible and judges each application on its merits.",
 "fit": {
 "k": "ask",
-"w": "Show you know basic quantum physics"
+"w": "Finish a quantum mechanics course before you apply"
 }
 },
 {
@@ -26857,35 +26865,6 @@
 }
 },
 {
-"id": "gla-qt",
-"name": "MSc Quantum Technology",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Round 3 closes",
-"d": "2027-02-04"
-},
-{
-"l": "Round 4 closes",
-"d": "2027-03-25"
-}
-],
-"links": [
-{
-"t": "Course Details, Requirements & Fees",
-"u": "https://www.gla.ac.uk/postgraduate/taught/quantumtechnology/"
-}
-],
-"note": "Accepts computing science at 2:1, but only with a credit-bearing physics module and a modern physics / quantum mechanics module, so check your transcript.",
-"fit": {
-"k": "ask",
-"w": "Needs a physics and a quantum mechanics module you passed"
-}
-},
-{
 "id": "gla-ss",
 "name": "MSc Space Science",
 "deg": "MSc",
@@ -27028,7 +27007,8 @@
 "Left out: Software Development (conversion), Data Analytics (statistics), Robotics & AI, Computer Systems Engineering, Geospatial Data Science & AI and Urban Analytics.",
 "Physics: MSc Astrophysics and MSc Theoretical Physics are left out; they need a physics or maths degree with specific physics modules.",
 "International Management & Design Innovation is left out: it asks for a business or design background.",
-"Physics: the Graduate Diploma in Physics takes computing science graduates, but it's a diploma and not a master's, so it's left out (https://www.gla.ac.uk/postgraduate/taught/physics-graduate-diploma/)."
+"Physics: the Graduate Diploma in Physics takes computing science graduates, but it's a diploma and not a master's, so it's left out (https://www.gla.ac.uk/postgraduate/taught/physics-graduate-diploma/).",
+"Physics: MSc Quantum Technology is left out; it takes computing science graduates, but only with a passed quantum mechanics module (https://www.gla.ac.uk/postgraduate/taught/quantumtechnology/)."
 ],
 "recheck": [],
 "pages": [
@@ -27047,7 +27027,7 @@
 "title": "Startup and physics courses",
 "cols": [
 "Expense (2027-28, international)",
-"Quantum Tech / Space Science",
+"Space Science",
 "Management with Enterprise & Business Growth"
 ],
 "rows": [
@@ -32108,76 +32088,6 @@
 "pages": []
 },
 {
-"id": "bologna",
-"name": "Alma Mater Studiorum - Università di Bologna",
-"short": "Bologna",
-"city": "Bologna",
-"country": "Italy",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "92",
-"biz": "=126"
-},
-"courses": [
-{
-"id": "bol-phys",
-"name": "Master's in Physics",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [],
-"links": [
-{
-"t": "Admission Requirements & How to Enrol",
-"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol"
-}
-],
-"note": "A real physics degree a CS graduate can try for. Other degrees may be accepted with 90 Italian credits across computing, maths, chemistry and physics. A committee also checks your knowledge of classical and modern physics (including quantum physics and relativity), maths and lab work, so expect gaps to fill. English at B2 level. Two years.",
-"fit": {
-"k": "ask",
-"w": "Needs 90 Italian credits in science, and physics is checked"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense",
-"Amount"
-],
-"rows": [
-[
-"Tuition",
-"Not confirmed yet (see recheck list)"
-]
-],
-"links": [],
-"foot": ""
-},
-"notes": [
-"Physics: Astrophysics & Cosmology needs a physics degree (https://corsi.unibo.it/2cycle/Astrophysics/how-to-enrol); Advanced Methods in Particle Physics looks for exams in classical and modern physics (https://corsi.unibo.it/2cycle/ParticlePhysics/how-to-enrol).",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
-],
-"recheck": [
-{
-"w": "Bologna Physics: 2027/28 call for non-EU applicants",
-"x": "The page still shows the last call; non-EU students could apply from 4 February to 31 March 2026",
-"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol",
-"d": "2026-12-23"
-},
-{
-"w": "Bologna Physics tuition for 2027/28",
-"x": "Based on family income and country; no single figure on the course page",
-"u": "https://corsi.unibo.it/2cycle/Physics/how-to-enrol",
-"d": "2026-12-23"
-}
-],
-"pages": []
-},
-{
 "id": "calgary",
 "name": "University of Calgary",
 "short": "Calgary",
@@ -33998,88 +33908,6 @@
 "w": "Maryland MS Quantum Computing fees",
 "x": "2027-28 rates (2026-27 shown)",
 "u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees",
-"d": "2026-12-23"
-}
-],
-"pages": []
-},
-{
-"id": "stonybrook",
-"name": "Stony Brook University, State University of New York",
-"short": "Stony Brook",
-"city": "Stony Brook, NY",
-"country": "USA",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "=85",
-"biz": "Not ranked"
-},
-"courses": [
-{
-"id": "sbu-qist",
-"name": "MSc Quantum Information Science & Technology",
-"deg": "MS",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Final deadline for international applicants (rolling)",
-"d": "2027-05-01"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.stonybrook.edu/physics/graduate/degrees/msqist.html"
-},
-{
-"t": "Requirements & Deadlines",
-"u": "https://www.stonybrook.edu/physics/graduate/apply.html"
-}
-],
-"note": "Any science or engineering degree, but you need calculus-based introductory physics and a modern physics course or equal. Most successful applicants have gone further than that, so it's a stretch without extra physics.",
-"fit": {
-"k": "ask",
-"w": "Needs introductory physics and a modern physics course"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense (2026-27 estimate, out-of-state)",
-"MS Quantum Information"
-],
-"rows": [
-[
-"Tuition per year",
-"$27,800"
-],
-[
-"Fees per year",
-"$2,912"
-]
-],
-"links": [
-{
-"t": "Graduate Cost of Attendance",
-"u": "https://www.stonybrook.edu/commcms/finaid/students/graduate/grad_coa.php"
-}
-],
-"foot": ""
-},
-"notes": [
-"Physics: the MA in Physics and the MS in Scientific Instrumentation are left out; both need a physics or closely related degree (https://www.stonybrook.edu/physics/graduate/apply.html).",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
-],
-"recheck": [
-{
-"w": "Stony Brook graduate tuition",
-"x": "2027-28 rates (2026-27 estimate shown)",
-"u": "https://www.stonybrook.edu/commcms/finaid/students/graduate/grad_coa.php",
 "d": "2026-12-23"
 }
 ],
