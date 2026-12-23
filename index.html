@@ -269,6 +269,7 @@ ol.details .ext{margin-left:auto;color:var(--ink-3)}
 .notes li{display:flex;gap:10px;align-items:flex-start}
 .notes li span{min-width:0;overflow-wrap:anywhere}
 .notes li .ic{color:var(--accent);margin-top:3px}
+.notes li a{color:var(--link)}
 textarea.mynotes{width:100%;min-height:130px;resize:vertical;font:inherit;font-size:.92rem;line-height:1.55;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--raised);color:var(--ink)}
 .savestate{font-size:.78rem;color:var(--ink-3);margin-top:6px;display:flex;align-items:center;gap:6px}
 .savestate.ok{color:var(--ok)}
@@ -653,6 +654,8 @@ function renderRecheck(){if(!DATA)return;
   <p class="rintro">These dates, fees and details weren't on the official sites, or I couldn't confirm them, on the date shown. Open each page again later to see if they're out.</p>
   ${groups.map(g=>`<div class="rgroup"><h3><a href="#college-${esc(g.col.id)}">${esc(g.col.name)}</a></h3><div class="np">${npList(g.its)}</div></div>`).join("")}</section>`}
 const GICON={"Apply":"i-send","Requirements":"i-shield","Visa & Arrival":"i-plane","Arrival":"i-plane","Fees":"i-coin"};
+/* note text, with each address shown as a short link */
+const noteHtml=n=>esc(n).replace(/https?:\/\/[^\s<]+?(?=[).,;:]*(?:\s|$))/g,u=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0]}</a>`);
 function renderDetail(){
   const col=currentCollege(),el=$("detail");
   if(!col){el.innerHTML="";return}
@@ -660,6 +663,7 @@ function renderDetail(){
   el.innerHTML=`<div class="crumbs"><a href="#courses/colleges">${I("i-back","sm")}Colleges</a><span>/</span><span>${esc(col.country)}</span></div>
   <div class="phead"><div><h2>${esc(col.name)}</h2><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${col.route?` · <b>${esc(col.route)}</b>`:""}</div></div>${ranksHtml(col.rank)}
     <div class="markbar">${cs.length?starBtn("college",col.id,own,{big:true}):""}<span class="hint">${cs.length?(own?"All courses here are shortlisted unless you remove one below.":"Shortlists every course here; you can also pick single courses below."):"No courses to shortlist."}</span></div></div>
+  ${(col.alert||[]).length?`<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Do This First</h3><span class="aside">For Indian graduates applying to ${esc(col.country)}</span></div><div class="panel notes"><ul>${col.alert.map(n=>`<li>${I("i-info","sm")}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
   ${npHtml(col)}
   <section class="sec"><div class="sh"><span class="shi">${I("i-coin")}</span><h3>Fee Structure</h3></div><div class="panel">
     <div class="tablewrap"><table><thead><tr>${col.fees.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${col.fees.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
@@ -668,7 +672,7 @@ function renderDetail(){
   <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${plural(cs.length,"course")}</span></div>${cs.length?`<div class="courses">${cs.map(courseHtml).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in Data Science &amp; AI or CS &amp; Information Systems is open to you here. See the notes below.</span></li></ul></div>`}</section>
   <section class="sec"><div class="sh"><span class="shi">${I("i-gift")}</span><h3>Scholarships</h3><span class="aside">${ss.length?plural(ss.length,"scholarship"):""}</span></div>${ss.length?`<div class="slist">${ss.map(s=>srowHtml(s,col)).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>${SCHOLS.length?"No scholarships on this site apply here yet.":"Scholarship research for this college hasn't been done yet."}</span></li></ul></div>`}${((SCH.checked||{})[col.id]||[]).length?`<div class="panel notes" style="margin-top:10px"><div class="lbl">${I("i-check","sm")}Checked on the official site</div><ul>${SCH.checked[col.id].map(x=>`<li>${I("i-info","sm")}<span>${esc(x.t)} ${EXT("",x.u,"",`Source${I("i-ext","sm")}`)}</span></li>`).join("")}</ul></div>`:""}</section>
   ${col.pages&&col.pages.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-list")}</span><h3>Other Pages to Visit</h3></div><div class="panel"><div class="pages">${col.pages.map(g=>`<div class="pgroup"><h4>${I(GICON[g.cat]||"i-list")}${esc(g.cat)}</h4><ul>${g.items.map(l=>`<li>${EXT(l.t,l.u,"",esc(l.t)+I("i-ext","sm"))}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`:""}
-  ${col.notes.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-info")}</span><h3>Notes</h3><span class="aside">What I found on the official site</span></div><div class="panel notes"><ul>${col.notes.map(n=>`<li>${I("i-info","sm")}<span>${esc(n)}</span></li>`).join("")}</ul></div></section>`:""}
+  ${col.notes.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-info")}</span><h3>Notes</h3><span class="aside">What I found on the official site</span></div><div class="panel notes"><ul>${col.notes.map(n=>`<li>${I("i-info","sm")}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
   <section class="sec"><div class="sh"><span class="shi">${I("i-pen")}</span><h3>My Notes</h3></div><div class="panel"><label class="sr" for="mynotes">My notes for ${esc(col.name)}</label><textarea class="mynotes" id="mynotes" data-college="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references…">${esc(my)}</textarea><div class="savestate" id="savestate">${I("i-info","sm")}Saved in this browser as you type.</div></div></section>`}
 function courseHtml(c){
   const on=courseShort(c),ap=appliedOn(c),n=nextDl(c),main=n||lastDl(c),ss=scholsFor(c);

@@ -596,7 +596,7 @@
 "=98",
 "Humboldt-Universität zu Berlin",
 "Germany",
-""
+"humboldt"
 ],
 [
 "=100",
@@ -1204,7 +1204,7 @@
 "98",
 "INCAE Business School",
 "Costa Rica",
-""
+"incae"
 ],
 [
 "99",
@@ -1318,9 +1318,11 @@
 "lancaster",
 "gatech",
 "tudelft",
-"iisc"
+"iisc",
+"incae"
 ],
 "phys": [
+"humboldt",
 "harvard",
 "epfl",
 "ucla",
@@ -9895,7 +9897,12 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
+]
 },
 {
 "id": "fudan",
@@ -19886,7 +19893,12 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
+]
 },
 {
 "id": "lse",
@@ -25062,7 +25074,12 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
+]
 },
 {
 "id": "polimi",
@@ -27253,6 +27270,11 @@
 }
 ]
 }
+],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
 ]
 },
 {
@@ -27642,6 +27664,178 @@
 ]
 }
 ]
+},
+{
+"id": "humboldt",
+"name": "Humboldt-Universität zu Berlin",
+"short": "Humboldt",
+"city": "Berlin",
+"country": "Germany",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=98",
+"biz": "301-350"
+},
+"courses": [
+{
+"id": "hu-optical",
+"name": "MSc Optical Sciences",
+"deg": "MSc",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "April 2027 start (uni-assist)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.hu-berlin.de/en/study/study-programme/details/optical-sciences-master-of-science-major-field"
+},
+{
+"t": "Admission Rules 2026 (PDF, in German)",
+"u": "https://www.hu-berlin.de/fileadmin/Dokumentenpool/Studium/202504_WiSe2025-26_zzr/2.2.3.26.-2026-Optical_Sciences.pdf"
+},
+{
+"t": "Documents for International Applicants",
+"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/deadlines"
+},
+{
+"t": "Semester Fees",
+"u": "https://www.hu-berlin.de/en/study/during-your-studies/study-organisation/re-registration"
+}
+],
+"note": "Computer science is a named degree, but the credit rules are strict: 10 ECTS of quantum theory, 10 of electrodynamics and optics, 5 of physics lab work and 15 of maths. Most CS degrees don't cover these, so check your transcript first. Taught in English over two years, with no German needed and no limit on places. English: IELTS 5.0 or TOEFL iBT 87. Humboldt wants the APS certificate with the application, so with a B.Tech or B.E. and no APS yet, aim for October 2027 instead: the first dMAT results come out on 8 February."
+}
+],
+"fees": {
+"cols": [
+"Expense (winter 2026/27)",
+"Optical Sciences"
+],
+"rows": [
+[
+"Semester fees and contributions (per semester)",
+"€381.80 (transport ticket included)"
+]
+],
+"links": [
+{
+"t": "Semester Fees",
+"u": "https://www.hu-berlin.de/en/study/during-your-studies/study-organisation/re-registration"
+}
+],
+"foot": ""
+},
+"notes": [
+"Physics: the MSc Physics is left out. It takes related science and engineering degrees, but needs 10 ECTS each of quantum theory and electrodynamics plus 5 of physics lab (https://www.hu-berlin.de/fileadmin/Dokumentenpool/Studium/202504_WiSe2025-26_zzr/2.2.3.17.-2026-Physik.pdf), and German at C1 level (https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes).",
+"Computing: the MSc Informatics isn't listed because it needs German at C1 level (https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes).",
+"Physics: Science of Materials is left out; it needs a chemistry, physics or materials degree, or related engineering with strong chemistry or physics (https://csmb.hu-berlin.de/som/).",
+"Physics: Polymer Science is left out. Its rules only ask for a \"qualified\" Bachelor of Science, but the first year is polymer chemistry, physics and lab work (https://polymerscience.physik.hu-berlin.de/)."
+],
+"recheck": [
+{
+"w": "Humboldt Optical Sciences: deadline for the October 2027 start",
+"x": "Humboldt's 2027-28 calendar still says \"to be announced\"; the October 2026 start closed on 28 June",
+"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/deadlines",
+"d": "2026-12-23"
+}
+],
+"pages": [],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
+]
+},
+{
+"id": "incae",
+"name": "INCAE Business School",
+"short": "INCAE",
+"city": "Alajuela",
+"country": "Costa Rica",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "98"
+},
+"courses": [
+{
+"id": "incae-mimit",
+"name": "Master in Management, Innovation & Technology",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details & Requirements",
+"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/"
+},
+{
+"t": "Admission Exams",
+"u": "https://incae.edu/en/como-aplicar/"
+},
+{
+"t": "Schedule & Tuition",
+"u": "https://incae.edu/en/programacion-academica/"
+}
+],
+"note": "A close fit on paper: engineering is a listed background, no work experience is needed, and it covers strategy, entrepreneurship, AI and analytics. But INCAE's pages are in Spanish and don't say what language it's taught in, so ask before applying. 11 months full-time in Costa Rica from 7 June 2027. You need a GMAT, a GRE or INCAE's own exam, an essay, two references and an interview."
+}
+],
+"fees": {
+"cols": [
+"Expense (June 2027 start)",
+"Innovation & Technology"
+],
+"rows": [
+[
+"Tuition",
+"US$31,500"
+]
+],
+"links": [
+{
+"t": "Schedule & Tuition",
+"u": "https://incae.edu/en/programacion-academica/"
+}
+],
+"foot": ""
+},
+"notes": [
+"Business: the MBA is left out; it's for people aged 25 and over, and students average five years of work. It has an English track (https://incae.edu/en/programs/master-in-business-administration/).",
+"Business: Management, Sustainability & AI is left out because it's mostly online, with three weeks on campus (https://incae.edu/en/programs/master-in-management-sustainability-and-artificial-intelligence/). The online and executive degrees are left out too."
+],
+"recheck": [
+{
+"w": "INCAE Management, Innovation & Technology: teaching language",
+"x": "The course page is in Spanish and doesn't name a teaching language",
+"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/",
+"d": "2026-12-23"
+},
+{
+"w": "INCAE Management, Innovation & Technology: closing date for June 2027",
+"x": "Not on the course, schedule or application pages",
+"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/",
+"d": "2026-12-23"
+}
+],
+"pages": []
 },
 {
 "id": "ustc",
@@ -30311,7 +30505,12 @@
 },
 "notes": [],
 "recheck": [],
-"pages": []
+"pages": [],
+"alert": [
+"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
+"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
+"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
+]
 },
 {
 "id": "colorado",
