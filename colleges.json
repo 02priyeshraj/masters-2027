@@ -1132,7 +1132,7 @@
 "=85",
 "Université de Montréal",
 "Canada",
-""
+"hecm"
 ],
 [
 "87",
@@ -1241,9 +1241,20 @@
 "durham",
 "kcl",
 "glasgow",
-"cityu"
+"cityu",
+"uva",
+"ucla"
 ],
 "phys": [
+"kyoto",
+"umich",
+"uw",
+"cmu",
+"pennstate",
+"tsinghua",
+"osaka",
+"mcgill",
+"utaustin",
 "lmu",
 "psl",
 "melbourne",
@@ -1276,6 +1287,26 @@
 },
 "fieldNone": {
 "phys": {
+"Tohoku University": [
+"its English-taught physics master's closed on 30 November 2026 for October 2027",
+"IGPAS dates",
+"https://www.sci.tohoku.ac.jp/english/igpas/application.html"
+],
+"RWTH Aachen University": [
+"needs degree-level quantum, theoretical and laboratory physics credits",
+"Entrance rules",
+"https://www.physik.rwth-aachen.de/cms/physik/studium/im-studium/master-s-program-physics/~fdqa/zugangsvoraussetzungen/?lidx=1"
+],
+"Universidad Autónoma de Madrid": [
+"Theoretical Physics takes physics, chemistry, maths and named engineering degrees; computer science isn't on the list",
+"Entry rules (in Spanish)",
+"https://www.uam.es/uam/en/master-universitario-fisica-teorica"
+],
+"Leiden University": [
+"Physics needs degree-level mechanics, quantum, electrodynamics and statistical physics; its joint quantum information master's is listed under Delft",
+"Entry rules",
+"https://www.universiteitleiden.nl/en/education/study-programmes/master/physics/admission-and-application/admission-requirements"
+],
 "Technische Universität Dresden": [
 "needs a degree in physics or a closely related subject, plus an aptitude check",
 "Physics master's",
@@ -1298,6 +1329,11 @@
 ]
 },
 "biz": {
+"Universidad de los Andes - Colombia": [
+"its English-taught management master's only takes business, economics and industrial engineering graduates",
+"Master in International Management",
+"https://administracion.uniandes.edu.co/en/programs/graduate-degrees/master-in-international-management/"
+],
 "IMD": [
 "its MBA needs at least two years of full-time work after graduating",
 "Admission criteria",
@@ -6156,7 +6192,8 @@
 "notes": [
 "If you want a Chinese Government Scholarship, apply in Round 1 (by 15 Dec 2026); Shenzhen recommends finishing scholarship applications by December 2026.",
 "Overseas degrees must be authenticated by CSCSE before Tsinghua's 2027 registration date, or the admission is cancelled.",
-"Left out: the English-taught master's in Electronic Information (electrical engineering), and Shenzhen's AI for Science, AI for Material Engineering, Interactive Media, Low-Altitude Information Technology and Smart Logistics programmes."
+"Left out: the English-taught master's in Electronic Information (electrical engineering), and Shenzhen's AI for Science, AI for Material Engineering, Interactive Media, Low-Altitude Information Technology and Smart Logistics programmes.",
+"Physics: the Department of Physics only offers doctorates to international students in 2027 (https://yz.tsinghua.edu.cn/en/info/1014/1150.htm)."
 ],
 "recheck": [],
 "pages": [
@@ -9402,6 +9439,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "fudan-phys",
+"name": "Master's in Physics (English-taught)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-12-10"
+},
+{
+"l": "Round 2",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines (PDF)",
+"u": "https://iso.fudan.edu.cn/_upload/article/files/50/31/d35c9ec34ba4947e598663df37f3/f0b08a5f-5f2f-48ae-8bde-564e281a24f9.pdf"
+},
+{
+"t": "2027 English-taught Master's List",
+"u": "https://iso.fudan.edu.cn/isoenglish/46/cd/c51328a804557/page.htm"
+}
+],
+"note": "A research master's; topics include theoretical, nuclear and atomic physics. The rules ask for a bachelor's and name no subject, but expect to show physics knowledge, so contact the department first. IELTS 6.5 or TOEFL 90. Three years. Round 2 opens on 1 March."
 }
 ],
 "fees": {
@@ -9433,7 +9499,14 @@
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education); this is checked at registration.",
 "Fudan's other English-taught master's are in non-computing fields."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Fudan Physics tuition",
+"x": "Fudan only gives a range for all courses, RMB 50,000 to 458,000 a year; ask the Department of Physics",
+"u": "https://iso.fudan.edu.cn/_upload/article/files/50/31/d35c9ec34ba4947e598663df37f3/f0b08a5f-5f2f-48ae-8bde-564e281a24f9.pdf",
+"d": "2026-12-23"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -9461,7 +9534,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "princeton",
@@ -10209,7 +10283,8 @@
 },
 "notes": [
 "All three courses close on 15 Dec 2026 for Fall 2027 international applicants.",
-"Left out: MSc CS Bioinformatics, the general Electrical Engineering master's, and the Management in Analytics degree."
+"Left out: MSc CS Bioinformatics, the general Electrical Engineering master's, and the Management in Analytics degree.",
+"Physics: the MSc considers graduates of other subjects, sometimes with extra courses first, but closed on 15 December for autumn 2027. International applications for a January start close on 15 July (https://www.physics.mcgill.ca/grads/application.html)."
 ],
 "recheck": [
 {
@@ -11921,6 +11996,35 @@
 }
 ],
 "note": "Taught in English for international students. The page asks for a bachelor's and names no subject. IELTS 6.0 or TOEFL 85; GRE and GMAT are optional. Two years. Several scholarships cover most or all of the tuition, some with a monthly stipend."
+},
+{
+"id": "sjtu-phys",
+"name": "Master's in Physics (English-taught)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Scholarship deadline",
+"d": "2027-03-31"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+},
+{
+"t": "2027 Master's Programmes in English (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+}
+],
+"note": "A research master's in physics or astronomy. The rules ask for a bachelor's and name no subject, but expect to show physics knowledge, so contact a professor first. IELTS 6.0 or TOEFL 85. Three years. Shanghai Government and university scholarships close on 31 March."
 }
 ],
 "fees": {
@@ -11996,6 +12100,26 @@
 ]
 ],
 "links": [],
+"foot": ""
+},
+{
+"title": "Physics courses",
+"cols": [
+"Expense",
+"Physics"
+],
+"rows": [
+[
+"Tuition per year",
+"RMB 80,000"
+]
+],
+"links": [
+{
+"t": "2027 Master's Programmes in English (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+}
+],
 "foot": ""
 }
 ]
@@ -15009,6 +15133,43 @@
 }
 ],
 "note": "Only if you've taken the right courses: needs a college-level course in upper-division quantum mechanics and another in electricity & magnetism, which most CS degrees don't include. GRE not required."
+},
+{
+"id": "ucla-msba",
+"name": "MS Business Analytics (Anderson)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 1",
+"d": "2027-01-08"
+},
+{
+"l": "Round 2",
+"d": "2027-03-05"
+},
+{
+"l": "Round 3",
+"d": "2027-05-07"
+}
+],
+"links": [
+{
+"t": "Deadlines & Class Profile",
+"u": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions"
+},
+{
+"t": "Requirements & FAQs",
+"u": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq"
+},
+{
+"t": "Graduate Division Requirements",
+"u": "https://grad.ucla.edu/requirements/?app=admission&major=00B4"
+}
+],
+"note": "A strong fit for a CS graduate, though competitive: expects linear algebra, multivariable calculus, statistics and some programming. Needs a GMAT or GRE score. Work experience is recommended, not required. TOEFL 100 (5.0 on the new scale) or IELTS 7.5, even if your degree was taught in English in India. 15 months, and it counts as a STEM degree."
 }
 ],
 "fees": {
@@ -15038,7 +15199,8 @@
 "Both MS programmes close on 15 Dec 2026, so this is one of the most urgent deadlines in this batch.",
 "English: TOEFL iBT 87 (4.5 on the scale used from 21 Jan 2026) or IELTS Academic 7.0; exempt only if your degree is from a country where English is the sole language of instruction. Admits below TOEFL 100 (5.0) / IELTS 7.5 must take UCLA's ESL placement exam on arrival.",
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine.",
-"UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course."
+"UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course.",
+"Business: the MBA is left out; UCLA says it needs three to five years of work experience (https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq)."
 ],
 "recheck": [
 {
@@ -15072,7 +15234,32 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense",
+"Business Analytics"
+],
+"rows": [
+[
+"Programme cost (Class of 2027)",
+"$75,445"
+],
+[
+"Application fee",
+"$200"
+]
+],
+"links": [
+{
+"t": "Costs (FAQs)",
+"u": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/admissions/faq"
+}
+],
+"foot": "Campus fees and living costs are extra. The course's main page estimates tuition and fees together at $93,214."
+}
+]
 },
 {
 "id": "polyu",
@@ -15547,7 +15734,8 @@
 "notes": [
 "All four close on 15 Jan 2027 for Fall 2027 (confirmed on the CSE and ECE pages and Michigan Engineering's deadlines page).",
 "Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
-"Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science."
+"Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science.",
+"Physics: PhD only; there's no separate master's (https://lsa.umich.edu/physics/graduate-students/program-details.html)."
 ],
 "recheck": [
 {
@@ -16690,6 +16878,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "cmu-mp",
+"name": "MS Modern Physics",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Application deadline",
+"d": "2027-02-17"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://www.cmu.edu/physics/graduate-program/master/ms-modern-physics.html"
+},
+{
+"t": "Requirements & Deadline",
+"u": "https://www.cmu.edu/physics/graduate-program/admission.html"
+},
+{
+"t": "FAQs",
+"u": "https://www.cmu.edu/physics/graduate-program/faq.html"
+}
+],
+"note": "A stretch for a CS graduate: the page doesn't demand a physics degree, but recommends quantum mechanics, thermal physics, atomic physics, electronics and advanced calculus. TOEFL 86 or IELTS 6.5; GRE is recommended, not required. No funding for master's students. Two years. The page prints the deadline as 17 February without a year."
 }
 ],
 "fees": {
@@ -16768,6 +16985,32 @@
 "u": "https://www.cmu.edu/ini/admissions/howtoapply.html"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2026-27)",
+"Modern Physics"
+],
+"rows": [
+[
+"Tuition per year",
+"$60,900"
+],
+[
+"Application fee",
+"$25"
+]
+],
+"links": [
+{
+"t": "Mellon College of Science Costs",
+"u": "https://www.cmu.edu/sfs/tuition/graduate/mcs.html"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -17944,6 +18187,39 @@
 }
 ],
 "note": "Computer science is a named degree, and it's run by a leading quantum research centre. You must also show mathematical maturity, for example 24 ECTS of courses that teach formal proofs, so check your maths courses first. A GPA of about 3.0 (US) or a 2:1 is advised. Two years."
+},
+{
+"id": "uva-bitm",
+"name": "MSc Business Information Technology Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline if applying for a scholarship",
+"d": "2027-01-15"
+},
+{
+"l": "Non-EU deadline (visa needed)",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Requirements (international degree)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/business-information-technology-management/application-and-admission/international-applicants"
+},
+{
+"t": "Deadlines & How to Apply",
+"u": "https://www.uva.nl/en/masters/masters-programmes/business-information-technology-management/application-and-admission"
+},
+{
+"t": "Course Details",
+"u": "https://www.uva.nl/en/masters/masters-programmes/business-information-technology-management"
+}
+],
+"note": "Built for people with a computing background: needs 6 EC of programming, 6 EC of information systems and 15 EC of research skills, 10 of them quantitative. Check your transcript for the research credits. Business courses are recommended, not required. GMAT Focus 535 or more (565 preferred); a GRE quantitative score of 152 may be accepted. IELTS 6.5. One year."
 }
 ],
 "fees": {
@@ -17980,7 +18256,9 @@
 "notes": [
 "Non-EU/EEA deadline for the six UvA-run programmes: 31 Jan 2027 (23:59 CET); the joint Computer Science master's follows VU's 1 Apr 2027 deadline (VU advised 1 Dec 2026 to be considered for its scholarships). Applying for a UvA scholarship means an earlier deadline.",
 "UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
-"Left out: Logic, Business IT, Behavioural/Cultural data programmes and the business-school data science master's."
+"Left out: Logic, Behavioural/Cultural data programmes and the business-school data science master's.",
+"Business: Data Science & Business Analytics is left out; it needs a business analytics, econometrics or closely related degree with econometrics and operations research (https://www.uva.nl/en/masters/masters-programmes/data-science-and-business-analytics/application-and-admission/international-applicants).",
+"Business: the joint Entrepreneurship master's with VU isn't listed. It's only open to you if you've done 6 credits of entrepreneurship courses, or run a business as founder or owner for six months in the past three years, plus 12 credits of research methods (https://vu.nl/en/education/master/entrepreneurship/admissions)."
 ],
 "recheck": [],
 "pages": [
@@ -18010,6 +18288,26 @@
 "links": [
 {
 "t": "Tuition Fees (open 'Faculty of Science')",
+"u": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+}
+],
+"foot": ""
+},
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027-28, non-EEA)",
+"Business Information Technology Management"
+],
+"rows": [
+[
+"Tuition, one year",
+"€24,500"
+]
+],
+"links": [
+{
+"t": "Tuition Fees (open 'Faculty of Economics and Business')",
 "u": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
 }
 ],
@@ -20461,7 +20759,8 @@
 "UT emails your MyStatus login 2-3 business days after you submit; fees and documents go through MyStatus, so submit at least a week before the deadline.",
 "UT CS's admissions FAQ pages now need a UT login; the public 'How to Apply' page has the dates.",
 "Left out: the online MSCS, MSDS and MSAI (online only), ECE Software Engineering Option II (executive), MS IT & Management (business school), Information Security & Privacy (professional Option III), CSEM (mostly PhD) and Statistics.",
-"Business: MS Technology Commercialization is left out; it asks for at least five years of work experience."
+"Business: MS Technology Commercialization is left out; it asks for at least five years of work experience.",
+"Physics: you can apply for the master's alone, without funding, but it closed on 1 December for autumn 2027 (https://physics.utexas.edu/academics/admissions)."
 ],
 "recheck": [
 {
@@ -23759,7 +24058,8 @@
 "foot": "Penn State has already published its Fall 2027 rates."
 },
 "notes": [
-"Left out: World Campus online degrees, the Harrisburg campus CS master's and Electrical Engineering."
+"Left out: World Campus online degrees, the Harrisburg campus CS master's and Electrical Engineering.",
+"Physics: PhD only; Penn State doesn't admit students for a separate master's (https://science.psu.edu/physics/graduate/frequently-asked-questions)."
 ],
 "recheck": [
 {
@@ -23957,7 +24257,8 @@
 },
 "notes": [
 "UW's Allen School has no stand-alone full-time CS master's for outside applicants; its Professional Master's Program is part-time and evening, for people already working in computing, so it's left out.",
-"Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), the HCDE MS and Statistics."
+"Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), the HCDE MS and Statistics.",
+"Physics: the MS in Physics takes computer science graduates but is part-time, so students who need an F-1 or J-1 visa can't apply (https://www.physicsmasters.uw.edu/admissions)."
 ],
 "recheck": [
 {
@@ -23981,7 +24282,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "bu",
@@ -24372,7 +24674,8 @@
 "notes": [
 "From April 2027 the school merges its six departments (incl. Computer Science, Information Networking and Multimedia Engineering) into one Department of Information Science and Technology.",
 "IST has announced changes to the international selection for April 2028 entry; the new guidelines aren't out yet.",
-"Left out: the general Japanese-language selections and Pure & Applied Mathematics."
+"Left out: the general Japanese-language selections and Pure & Applied Mathematics.",
+"Physics: the English-taught International Physics Course closed on 6 November 2026 for both 2027 intakes (https://www.sci.osaka-u.ac.jp/en/admissions/graduate-admissions/)."
 ],
 "recheck": [
 {
@@ -24391,7 +24694,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "alberta",
@@ -25290,6 +25594,68 @@
 ]
 }
 ]
+},
+{
+"id": "hecm",
+"name": "Université de Montréal (HEC Montréal)",
+"short": "HEC Montréal",
+"city": "Montreal, QC",
+"country": "Canada",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "151-200",
+"biz": "=85"
+},
+"courses": [
+{
+"id": "hecm-ux",
+"name": "MSc User Experience (HEC Montréal)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Deadline for autumn entry",
+"d": "2027-02-01"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+}
+],
+"note": "Business meets product design. Asks for a degree in management or a related field, but information technology is on its list of preferred subjects. Average of 12 out of 20 or equal. In English, with some courses online. 16 to 24 months. The page prints the deadline as 1 February without a year."
+}
+],
+"fees": {
+"cols": [
+"Expense (international)",
+"User Experience"
+],
+"rows": [
+[
+"Whole 45-credit course, full time",
+"C$34,500"
+]
+],
+"links": [
+{
+"t": "Tuition Fees",
+"u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+}
+],
+"foot": ""
+},
+"notes": [
+"Business: International Business is left out; it needs a degree in business or a related field (https://www.hec.ca/en/programs/masters/master-international-business/admission/index.html)."
+],
+"recheck": [],
+"pages": []
 },
 {
 "id": "bologna",
