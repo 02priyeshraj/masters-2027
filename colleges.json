@@ -320,7 +320,7 @@
 "53",
 "Georgia Institute of Technology",
 "United States",
-""
+"gatech"
 ],
 [
 "54",
@@ -994,7 +994,7 @@
 "63",
 "Oxford Brookes University",
 "United Kingdom",
-""
+"brookes"
 ],
 [
 "=64",
@@ -1060,7 +1060,7 @@
 "=73",
 "Stockholm School of Economics",
 "Sweden",
-""
+"sse"
 ],
 [
 "75",
@@ -1108,7 +1108,7 @@
 "=82",
 "Arizona State University",
 "United States",
-""
+"asu"
 ],
 [
 "=82",
@@ -1144,7 +1144,7 @@
 "=88",
 "Fundação Getulio Vargas (FGV)",
 "Brazil",
-""
+"fgv"
 ],
 [
 "=88",
@@ -1198,7 +1198,7 @@
 "97",
 "Georgia Institute of Technology",
 "United States",
-""
+"gatech"
 ],
 [
 "98",
@@ -1244,6 +1244,8 @@
 "cityu"
 ],
 "phys": [
+"gatech",
+"kth",
 "mit",
 "oxford",
 "cambridge",
@@ -1273,11 +1275,6 @@
 "PhD only",
 "Physics FAQs",
 "https://www.physics.ucsb.edu/academics/graduate/faqs"
-],
-"Georgia Institute of Technology": [
-"MS Physics needs upper-year mechanics, electromagnetism, quantum and statistical physics courses",
-"Admissions info",
-"https://physics.gatech.edu/academics/graduate/admissions-info"
 ],
 "Michigan State University": [
 "no physics master's; its Accelerator Science master's closed on 15 December",
@@ -8799,6 +8796,47 @@
 }
 ],
 "note": "STEM graduates welcome. Your bachelor's must finish between September 2025 and August 2027. GMAT or GRE compulsory, plus at least one college-level maths or statistics course."
+},
+{
+"id": "uc-meng-q",
+"name": "Master of Engineering: Quantum Engineering track",
+"deg": "MEng",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-21"
+},
+{
+"l": "Round 3",
+"d": "2027-04-01"
+},
+{
+"l": "Round 4",
+"d": "2027-06-21"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://pme.uchicago.edu/master-engineering/application-requirements-deadlines"
+},
+{
+"t": "Quantum Engineering Track",
+"u": "https://pme.uchicago.edu/academics/masters-program/curriculum/quantum-engineering"
+},
+{
+"t": "FAQs",
+"u": "https://pme.uchicago.edu/admissions/master-engineering-admissions/faqs"
+},
+{
+"t": "Scholarships & Tuition",
+"u": "https://pme.uchicago.edu/admissions/master-engineering-admissions/tuition-funding"
+}
+],
+"note": "Designed for engineering or natural-science graduates, though an engineering degree isn't required. Computer science isn't named, so ask first. No GRE and no application fee. Everyone is considered for a partial scholarship. Three or four quarters; counts as a STEM degree."
 }
 ],
 "fees": {
@@ -8866,6 +8904,12 @@
 "w": "Booth Master in Management tuition for 2027-28",
 "x": "Not on the pages I could read",
 "u": "https://www.chicagobooth.edu/master-in-management",
+"d": "2026-12-23"
+},
+{
+"w": "UChicago Master of Engineering tuition for 2027-28",
+"x": "Its page sends you to the Bursar's office for figures",
+"u": "https://pme.uchicago.edu/admissions/master-engineering-admissions/tuition-funding",
 "d": "2026-12-23"
 }
 ],
@@ -13185,6 +13229,27 @@
 }
 ],
 "note": "One of the best physics fits: computer science and IT are named degrees. You need first-year university maths and calculus-based physics (4 units), and a GPA of 5 out of 7. 1.5 years, starting 26 July 2027."
+},
+{
+"id": "uq-mbus",
+"name": "Master of Business (Innovation & Entrepreneurship)",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://study.uq.edu.au/study-options/programs/master-business-5583?year=2027"
+}
+],
+"note": "Any subject, with a GPA of 4 out of 7. Built for career changers; Innovation and Entrepreneurship is one of nine specialisations. Two years without a business degree, starting 26 July 2027."
 }
 ],
 "fees": {
@@ -13254,6 +13319,21 @@
 "cols": [
 "Expense (2027, international)",
 "Quantum Technology"
+],
+"rows": [
+[
+"Tuition (per year, full-time)",
+"AUD $60,952"
+]
+],
+"links": [],
+"foot": ""
+},
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2027, international)",
+"Master of Business"
 ],
 "rows": [
 [
@@ -17203,6 +17283,27 @@
 }
 ],
 "note": "Names computer science graduates as a target group. 36 credits; GRE and recommendation letters are optional. You can start in London or Shanghai and finish in New York."
+},
+{
+"id": "nyu-qst",
+"name": "MS Quantum Science & Technology (Tandon)",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Final deadline (Fall 2027)",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Deadlines",
+"u": "https://engineering.nyu.edu/academics/programs/quantum-science-and-technology-ms"
+}
+],
+"note": "An excellent fit: computer science is a named degree. You need basic mechanics, electricity and magnetism, and waves and optics, plus vector calculus, linear algebra, differential equations and Python. 30 credits. The priority deadline was 1 December."
 }
 ],
 "fees": {
@@ -17256,7 +17357,8 @@
 "Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
 "Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
 "Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's.",
-"Stern's one-year Tech MBA starts in May 2027; people who aren't US citizens must apply by 5 January 2027. I couldn't confirm how much work experience it expects, so it isn't listed as a course."
+"Stern's one-year Tech MBA starts in May 2027; people who aren't US citizens must apply by 5 January 2027. I couldn't confirm how much work experience it expects, so it isn't listed as a course.",
+"Physics: Tandon's MS Applied Physics isn't listed; its page gives no entry rules for other degrees, and it includes graduate quantum mechanics (https://engineering.nyu.edu/academics/programs/applied-physics-ms)."
 ],
 "recheck": [
 {
@@ -17276,7 +17378,27 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (Fall 2026 Tandon rate)",
+"Quantum Science & Technology"
+],
+"rows": [
+[
+"Tuition per credit",
+"$2,626"
+],
+[
+"Tuition, 30 credits",
+"About $78,780, plus fees"
+]
+],
+"links": [],
+"foot": ""
+}
+]
 },
 {
 "id": "kuleuven",
@@ -17402,7 +17524,8 @@
 "notes": [
 "Deadline for Indian nationals for all three: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
 "All three require a GRE score (Statistics & Data Science also accepts GMAT) from applicants whose degree is from outside the EEA/UK/Switzerland. For Statistics & Data Science, English needs TOEFL 94 or IELTS 7.0 (6.5 reading); an English-taught Indian degree does not exempt you.",
-"Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management and the Dutch-taught programmes."
+"Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management and the Dutch-taught programmes.",
+"Physics: the Master of Space Studies is left out; it's an advanced master's that needs a previous master's degree (https://www.kuleuven.be/programmes/master-space-studies)."
 ],
 "recheck": [],
 "pages": [
@@ -17419,7 +17542,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "uva",
@@ -22048,7 +22172,8 @@
 "Apply on universityadmissions.se between 16 Oct 2026 and 15 Jan 2027; documents and the SEK 900 fee by 1 Feb 2027.",
 "KTH India Scholarship (Indian citizens with an Indian bachelor's) and the general KTH Scholarship: full tuition; apply 1 Dec 2026-15 Jan 2027, results 1 Apr 2027. The KTH programme must be your first priority and the application fee paid.",
 "Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation.",
-"Physics: MSc Engineering Physics is left out; it needs about 45 ECTS of physics, including quantum mechanics."
+"Physics: MSc Engineering Physics is left out; it needs about 45 ECTS of physics, including quantum mechanics.",
+"Physics: Electromagnetics, Fusion & Space Engineering is left out; it needs earlier courses in electrical engineering and electromagnetic field theory or plasma physics (https://www.kth.se/en/studies/master/electromagnetics-fusion-and-space-engineering/entry-requirements-1.13049)."
 ],
 "recheck": [],
 "pages": [
@@ -22642,7 +22767,8 @@
 },
 "notes": [
 "Engineering master's for September 2027: the 1st call (1 Oct-1 Dec 2026) has passed; the 2nd call runs 12 Jan-25 Feb 2027 (11:59 pm CET), results by the end of May 2027. You can apply to at most two programmes, once per semester.",
-"Left out: EIT Digital double degree, Telecommunications Engineering, Mathematical Engineering and Music & Acoustic Engineering."
+"Left out: EIT Digital double degree, Telecommunications Engineering, Mathematical Engineering and Music & Acoustic Engineering.",
+"Business and physics: Management Engineering, Engineering Physics and Space Engineering are taught in English and close on 25 February 2027, but they aren't listed. PoliMi says your bachelor's must have subjects closely related to the course, and the detailed rules (section 6.1 of each course's academic regulations) are behind a login. Ask PoliMi whether a CS degree qualifies before applying (https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/management-engineering)."
 ],
 "recheck": [],
 "pages": [
@@ -22655,7 +22781,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "uts",
@@ -23346,6 +23473,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "psu-edi",
+"name": "MEng Engineering Design & Innovation (Entrepreneurship option)",
+"deg": "MEng",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "International deadline",
+"d": "2027-04-15"
+}
+],
+"links": [
+{
+"t": "Course Options & Deadlines",
+"u": "https://www.sedi.psu.edu/academics/graduate/index.aspx"
+},
+{
+"t": "How to Apply",
+"u": "https://www.sedi.psu.edu/academics/graduate/apply.aspx"
+},
+{
+"t": "Admission Rules",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/engineering-design-innovation/"
+}
+],
+"note": "A one-year course for building products and ventures; other options include innovation management. Asks for a 3.0 GPA and suitable courses, and names no degree subject. You need a short portfolio, and algorithms count as work samples. Counts as a STEM degree."
 }
 ],
 "fees": {
@@ -23390,6 +23546,28 @@
 "u": "https://ist.psu.edu/admissions/master-of-science"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (Fall 2027, non-Pennsylvania resident)",
+"Engineering Design & Innovation"
+],
+"rows": [
+[
+"Tuition (two semesters)",
+"$52,632"
+]
+],
+"links": [
+{
+"t": "Tuition Rates Effective Fall 2027",
+"u": "https://tuition.psu.edu/rates-effective-2027-fall-semester"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -24876,6 +25054,411 @@
 ]
 },
 {
+"id": "gatech",
+"name": "Georgia Institute of Technology",
+"short": "Georgia Tech",
+"city": "Atlanta, GA",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "53",
+"biz": "97"
+},
+"courses": [
+{
+"id": "gt-msm",
+"name": "MS Major in Management (Scheller)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2 (advised for international applicants)",
+"d": "2027-01-08"
+},
+{
+"l": "Round 3",
+"d": "2027-03-10"
+},
+{
+"l": "Round 4",
+"d": "2027-05-14"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/admissions/index.html"
+},
+{
+"t": "Who It's For",
+"u": "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/index.html"
+},
+{
+"t": "Tuition",
+"u": "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/tuition-and-financing/index.html"
+},
+{
+"t": "FAQs",
+"u": "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/faqs/index.html"
+}
+],
+"note": "Any four-year bachelor's; no business courses assumed. For people with less than two years of work experience. GMAT and GRE are optional. Nine months, and it counts as a STEM degree."
+}
+],
+"fees": {
+"cols": [
+"Expense (students from outside the US)",
+"MS Major in Management"
+],
+"rows": [
+[
+"Tuition per semester",
+"$16,540"
+],
+[
+"Fees per semester",
+"$758"
+],
+[
+"Total for both semesters",
+"$34,596, plus a $100 international student fee"
+],
+[
+"Application fee",
+"$105"
+]
+],
+"links": [
+{
+"t": "Tuition",
+"u": "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/tuition-and-financing/index.html"
+}
+],
+"foot": "The page doesn't say which year these rates are for."
+},
+"notes": [
+"Physics: the MS Physics is left out; it needs upper-year mechanics, electromagnetism, quantum and statistical physics courses (https://physics.gatech.edu/academics/graduate/admissions-info)."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "asu",
+"name": "Arizona State University",
+"short": "ASU",
+"city": "Tempe, AZ",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "151-200",
+"biz": "=82"
+},
+"courses": [
+{
+"id": "asu-mim",
+"name": "Master of Science in Management (W. P. Carey)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "International priority deadline",
+"d": "2027-02-01"
+},
+{
+"l": "International final deadline",
+"d": "2027-04-01"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Costs",
+"u": "https://wpcarey.asu.edu/masters-programs/management"
+}
+],
+"note": "Made for recent graduates from any major who want business basics. GMAT and GRE are optional. Nine months, and it counts as a STEM degree."
+}
+],
+"fees": {
+"cols": [
+"Expense (international, estimate)",
+"MS in Management"
+],
+"rows": [
+[
+"Tuition and fees, whole course",
+"$61,000"
+],
+[
+"Application fee",
+"$115"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "sse",
+"name": "Stockholm School of Economics",
+"short": "SSE",
+"city": "Stockholm",
+"country": "Sweden",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "=73"
+},
+"courses": [
+{
+"id": "sse-mbi",
+"name": "MSc Business Innovation",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application deadline (no late applications)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://www.hhs.se/education/master/business-innovation/mbi-application/"
+},
+{
+"t": "Course Details",
+"u": "https://www.hhs.se/en/education/msc/mbi/"
+},
+{
+"t": "Tuition",
+"u": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/"
+}
+],
+"note": "Any subject, but a stretch: without 30 ECTS of business you must show exceptional achievements. Needs a GMAT of 555 (600 on the old version) or a GRE quantitative score of 155, and IELTS 7. Two years, about 75 students."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-EU)",
+"Business Innovation"
+],
+"rows": [
+[
+"Tuition, whole two-year course",
+"SEK 360,000"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [
+"SSE gives several half-fee waivers and a few full-fee waivers to non-EU students. You apply inside the course application, so also by 15 January (https://www.hhs.se/education/information/scholarships/)."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "brookes",
+"name": "Oxford Brookes University",
+"short": "Oxford Brookes",
+"city": "Oxford",
+"country": "UK",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "63"
+},
+"courses": [
+{
+"id": "obu-man",
+"name": "MSc Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.brookes.ac.uk/courses/postgraduate/management"
+}
+],
+"note": "A 2:2 in any subject. One year from September 2027, or two years with a paid work placement."
+},
+{
+"id": "obu-ibm",
+"name": "MSc International Business Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.brookes.ac.uk/courses/postgraduate/international-business-management"
+}
+],
+"note": "A 2:2 in any subject. A longer version with a work placement is available."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027/28, international)",
+"Management",
+"International Business Management"
+],
+"rows": [
+[
+"Tuition, first year",
+"£20,800",
+"£20,800"
+],
+[
+"Placement year",
+"£2,425",
+"£3,275"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "Oxford Brookes business master's: closing date for September 2027",
+"x": "Not given on the course pages",
+"u": "https://www.brookes.ac.uk/courses/postgraduate/management",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "fgv",
+"name": "Fundação Getulio Vargas (FGV)",
+"short": "FGV",
+"city": "Rio de Janeiro and São Paulo",
+"country": "Brazil",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "=88"
+},
+"courses": [
+{
+"id": "fgv-mim-rio",
+"name": "Master in Management, Rio de Janeiro (EBAPE)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications close (August 2027 start)",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://ebape.fgv.br/en/courses/professional-masters/master-management-mim"
+},
+{
+"t": "Admission Notice 2027 (PDF)",
+"u": "https://ebape.fgv.br/sites/default/files/link-arquivos/2026-06/05-28-edital-ebape-mge-mim-2027-en-reg1.pdf"
+},
+{
+"t": "Tuition",
+"u": "https://ebape.fgv.br/en/courses/professional-masters/master-management-mim/tuition"
+}
+],
+"note": "For recent graduates from any subject, taught fully in English. GMAT or GRE is optional but recommended; an English test is needed. 15 months, or 21 with a second degree abroad. A foreign degree must be validated or apostilled."
+},
+{
+"id": "fgv-mim-sp",
+"name": "Master in International Management, São Paulo (EAESP)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications close",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://eaesp.fgv.br/cursos/mestrado/master-international-management"
+}
+],
+"note": "Taught fully in English, for people who graduated within the past five years. Engineering is a listed background; computer science isn't, so ask first if you hold a BSc or BCA. Part of the CEMS alliance, with double degrees."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026 rates)",
+"Master in Management, Rio"
+],
+"rows": [
+[
+"Tuition, paid at once",
+"R$97,000"
+],
+[
+"Tuition, 15 instalments",
+"R$99,612"
+],
+[
+"Double-degree version",
+"R$112,660, plus the partner school's costs"
+],
+[
+"Application fee",
+"R$150"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "FGV São Paulo Master in International Management tuition",
+"x": "Not on its course page",
+"u": "https://eaesp.fgv.br/cursos/mestrado/master-international-management",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
 "id": "luiss",
 "name": "Luiss University",
 "short": "Luiss",
@@ -25658,6 +26241,27 @@
 }
 ],
 "note": "For graduates in engineering or related sciences who want to lead technology teams. 28 units, no GRE. Counts for the longer STEM work permit (OPT). The scholarship deadline was 15 December."
+},
+{
+"id": "usc-qis",
+"name": "MS Quantum Information Science (Viterbi)",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Final deadline (Fall 2027)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Deadlines",
+"u": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/electrical-computer-engineering/ms-in-quantum-information-science/"
+}
+],
+"note": "One of the best physics-side fits: USC names computer science as a typical background. 28 units, and it counts for the longer STEM work permit (OPT). The scholarship deadline was 15 December."
 }
 ],
 "fees": {
