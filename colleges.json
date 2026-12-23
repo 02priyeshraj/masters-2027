@@ -524,7 +524,7 @@
 "=85",
 "University of Chinese Academy of Sciences (UCAS)",
 "China",
-"ucas"
+""
 ],
 [
 "=85",
@@ -596,7 +596,7 @@
 "=98",
 "Humboldt-Universität zu Berlin",
 "Germany",
-"humboldt"
+""
 ],
 [
 "=100",
@@ -760,7 +760,7 @@
 "=24",
 "Erasmus University Rotterdam",
 "Netherlands",
-"rsm"
+""
 ],
 [
 "=24",
@@ -1204,7 +1204,7 @@
 "98",
 "INCAE Business School",
 "Costa Rica",
-"incae"
+""
 ],
 [
 "99",
@@ -1257,7 +1257,6 @@
 "esade",
 "cbs",
 "yale",
-"rsm",
 "uchicago",
 "tsinghua",
 "toronto",
@@ -1303,7 +1302,6 @@
 "lancaster",
 "tudelft",
 "iisc",
-"incae",
 "edinburgh",
 "sheffield",
 "birmingham",
@@ -1346,7 +1344,6 @@
 "uzh"
 ],
 "phys": [
-"humboldt",
 "harvard",
 "epfl",
 "ucla",
@@ -1399,7 +1396,6 @@
 "yonsei",
 "sciencetokyo",
 "ustc",
-"ucas",
 "kyoto",
 "umich",
 "uw",
@@ -1536,6 +1532,21 @@
 "its MS Physics needs upper-year physics courses",
 "MS Physics admissions",
 "https://physics.gatech.edu/academics/graduate/admissions-info"
+],
+"Humboldt-Universität zu Berlin": [
+"needs 25 credits of quantum theory, electrodynamics, optics and physics lab work",
+"Optical Sciences rules",
+"https://www.hu-berlin.de/fileadmin/Dokumentenpool/Studium/202504_WiSe2025-26_zzr/2.2.3.26.-2026-Optical_Sciences.pdf"
+],
+"University of Chinese Academy of Sciences (UCAS)": [
+"it doesn't say which physics subjects are taught in English",
+"2027 call",
+"https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
+],
+"University of Geneva": [
+"needs a bachelor's in physics or an equal degree",
+"Master in Physics",
+"https://www.unige.ch/sciences/physique/en/programs-study/master"
 ]
 },
 "biz": {
@@ -1658,6 +1669,16 @@
 "only a general management master's fits, not a startup one",
 "Scheller MS Management",
 "https://www.scheller.gatech.edu/explore-programs/ms-management/on-campus/admissions/index.html"
+],
+"Erasmus University Rotterdam": [
+"its innovation master's needs 20 credits of business research methods",
+"Admission requirements",
+"https://www.rsm.nl/education/master/msc-programmes/admission-requirements/"
+],
+"INCAE Business School": [
+"INCAE teaches its management master's in Spanish, with some courses in English",
+"Questions and answers (in Spanish)",
+"https://incae.edu/en/programs/bachelor-of-business-administration/"
 ]
 }
 },
@@ -3554,10 +3575,10 @@
 "u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcasmppsl/finance"
 }
 ],
-"note": "Good 2:1. No fixed degree subject on the requirements page, but you need matrix algebra, calculus, statistics and differential equations; coding experience is essential.",
+"note": "Good 2:1, with no fixed degree subject. You need matrix algebra, calculus, statistics and differential equations, which engineering maths usually covers, and at least 40 hours of coding experience.",
 "fit": {
-"k": "ask",
-"w": "Needs differential equations and matrix algebra"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -3591,10 +3612,10 @@
 "u": "https://postgraduate.study.cam.ac.uk/courses/directory/egcempbse/finance"
 }
 ],
-"note": "For people who want to found or lead life-science and health-tech companies. High 2:1; a first degree in life or physical sciences, engineering or medicine is usual. IELTS 7.0. Nine months. Only choose it if biotech interests you.",
+"note": "For people who want to found or lead life-science and health-tech companies. High 2:1, and engineering is one of the usual first degrees. Two years of work is recommended, not essential. IELTS 7.0. Nine months. Only choose it if biotech interests you.",
 "fit": {
-"k": "ask",
-"w": "Built around life sciences; ask if a CS B.Tech counts as engineering"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -4403,7 +4424,7 @@
 "note": "Run by Physics & Astronomy. Names computer science as an accepted degree (2:1), with evidence that you know basic quantum mechanics. A short online quantum course would help.",
 "fit": {
 "k": "ask",
-"w": "You must show basic quantum mechanics"
+"w": "Show you know basic quantum mechanics"
 }
 },
 {
@@ -4450,10 +4471,10 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/engineering-innovation-and-entrepreneurship-msc"
 }
 ],
-"note": "For engineering or allied subjects. CS isn't named, so ask first.",
+"note": "2:1 in \"a suitable engineering subject\". A CS B.Tech is an engineering degree, but UCL makes the decision, so email the department before you pay the fee.",
 "fit": {
 "k": "ask",
-"w": "CS isn't named as an accepted degree"
+"w": "UCL decides if CS is a suitable engineering subject"
 }
 },
 {
@@ -4475,10 +4496,10 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/prosperity-innovation-and-entrepreneurship-msc"
 }
 ],
-"note": "Asks for \"an appropriate subject\", so ask whether CS counts.",
+"note": "UCL welcomes applicants from many backgrounds and names engineering. 2:1, with some skill in quantitative and qualitative research. For aspiring entrepreneurs and recent graduates.",
 "fit": {
-"k": "ask",
-"w": "Ask if CS is an \"appropriate subject\""
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -4525,10 +4546,10 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-technology-msc"
 }
 ],
-"note": "Asks for a relevant discipline; CS isn't named, so ask first.",
+"note": "Second-class degree in \"a relevant discipline\". UCL doesn't list the subjects, so email the department before you pay the fee.",
 "fit": {
 "k": "ask",
-"w": "CS isn't named as an accepted degree"
+"w": "UCL decides if CS is a relevant subject"
 }
 },
 {
@@ -5777,7 +5798,16 @@
 "fields": [
 "biz"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Main round (noon, Hong Kong)",
+"d": "2027-01-15"
+},
+{
+"l": "Clearing round (noon, Hong Kong)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Details & Admissions",
@@ -5792,32 +5822,6 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"tag": "Open now; no closing date given"
-},
-{
-"id": "hku-phys",
-"name": "MSc Physics",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Deadline for non-local applicants",
-"d": "2027-04-30"
-}
-],
-"links": [
-{
-"t": "Course Details, Requirements & Fees",
-"u": "https://www.physics.hku.hk/graduate_studies/for_prospective_students/master_of_science_program/1/"
-}
-],
-"note": "Accepts engineering degrees and includes computational physics and quantum information, but asks for university electromagnetism, quantum mechanics and thermodynamics, and may set you an exam. A stretch unless you add those subjects first.",
-"fit": {
-"k": "ask",
-"w": "Asks for electromagnetism, quantum mechanics and thermodynamics"
 }
 },
 {
@@ -5931,16 +5935,9 @@
 "Every HKU course has a main round and a clearing round. Main-round applicants get priority, so apply in the main round where it is still open.",
 "HKU asks for TOEFL/IELTS only if your degree was not taught and examined in English (see the admission requirements page).",
 "Left out: MSc(Eng) Robotics & Intelligent Systems, a mechanical robotics engineering degree, and Master of Statistics.",
-"HKU's new MSc in Innovation and Technology (I-School, first cohort September 2027) is left out for now: it is an innovation programme rather than a CS or data science degree."
+"Physics: MSc Physics is left out; it asks for university electromagnetism, quantum mechanics and thermodynamics (https://www.physics.hku.hk/graduate_studies/for_prospective_students/master_of_science_program/1/)."
 ],
-"recheck": [
-{
-"w": "HKU MSc Innovation & Technology fee and closing date",
-"x": "Neither is on the course site or HKU's admissions page",
-"u": "https://msc.ischool.hku.hk/#admissions",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -5962,21 +5959,6 @@
 }
 ],
 "feesMore": [
-{
-"title": "Physics courses",
-"cols": [
-"Expense (2027-28)",
-"MSc Physics"
-],
-"rows": [
-[
-"Tuition, whole course",
-"HK$230,000"
-]
-],
-"links": [],
-"foot": ""
-},
 {
 "title": "Business Analytics & AI in Business",
 "cols": [
@@ -6004,6 +5986,21 @@
 }
 ],
 "foot": ""
+},
+{
+"title": "Startup courses",
+"cols": [
+"Expense (September 2027)",
+"Innovation & Technology"
+],
+"rows": [
+[
+"Tuition, whole course",
+"HK$330,000"
+]
+],
+"links": [],
+"foot": "Full-time over 10 months."
 }
 ]
 },
@@ -7195,10 +7192,10 @@
 "u": "https://gradadm.engineering.upenn.edu/how-to-apply/"
 }
 ],
-"note": "Two years across design, engineering and business; graduates go into product and start-up roles. MSE:IPD needs an engineering background; M:IPD takes business, design or engineering. Ask the coordinator whether your CS degree counts as engineering.",
+"note": "Two years across design, engineering and business; graduates go into product and start-up roles. Engineering is one of the three accepted backgrounds. A strong visual portfolio is essential, so start building one now.",
 "fit": {
-"k": "ask",
-"w": "Ask if your CS degree counts as engineering"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -7544,7 +7541,7 @@
 "note": "No particular courses are compulsory, but a strong maths and physics background is preferred, so it's a stretch from CS. GRE not required. This page says 1 April, but Cornell's catalogue may show 15 March, so apply before then.",
 "fit": {
 "k": "ask",
-"w": "Strong physics preferred"
+"w": "Open to you, but strong physics is preferred"
 }
 },
 {
@@ -10057,10 +10054,10 @@
 "u": "https://bursar.uchicago.edu/tuition-and-fees/tuition-and-fees-2026-27/tuition-and-fees-2026-27-pritzker-school-of-molecular-engineering"
 }
 ],
-"note": "Designed for engineering or natural-science graduates, though an engineering degree isn't required. Computer science isn't named, so ask first. No GRE and no application fee. Everyone is considered for a partial scholarship. Three or four quarters; counts as a STEM degree.",
+"note": "UChicago doesn't require an engineering degree, but designed the course for engineering or natural-science graduates. No GRE and no application fee. Everyone is considered for a partial scholarship. Three or four quarters; counts as a STEM degree.",
 "fit": {
-"k": "ask",
-"w": "CS isn't named as an accepted degree"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -10337,13 +10334,13 @@
 "u": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-information-systems/"
 }
 ],
-"note": "TUM says only bachelor's degrees in Information Systems (Wirtschaftsinformatik) equivalent to its own qualify, so a CS/IT degree may not.",
+"note": "TUM asks for a degree equal to its own BSc Information Systems and scores your courses against it. Computer science and maths carry the most weight, so a CS graduate can apply, but missing business courses cost points. Needs GRE Quantitative 164 and Writing 4.0, or a qualifying GATE score in Computer Science.",
 "fields": [
 "it"
 ],
 "fit": {
 "k": "ask",
-"w": "May need an Information Systems degree"
+"w": "Scored against TUM's own Information Systems degree, plus a GRE or GATE"
 }
 },
 {
@@ -10651,7 +10648,7 @@
 "note": "A research master's; topics include theoretical, nuclear and atomic physics. The rules ask for a bachelor's and name no subject, but expect to show physics knowledge, so contact the department first. IELTS 6.5 or TOEFL 90. Three years. Round 2 opens on 1 March.",
 "fit": {
 "k": "ask",
-"w": "Expects physics knowledge"
+"w": "Any degree, but you'll be judged on physics"
 }
 }
 ],
@@ -11252,6 +11249,10 @@
 {
 "t": "Course Details & Requirements",
 "u": "https://cbe.anu.edu.au/study/postgraduate-programs/master-entrepreneurship-and-innovation"
+},
+{
+"t": "2027 Course Rules & Fee",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MEINV"
 }
 ],
 "note": "Two years, starting in either semester. Any bachelor's with a GPA of 5.0 out of 7.0.",
@@ -11303,12 +11304,6 @@
 "w": "ANU Quantum Technology: is there a July 2027 start?",
 "x": "Not on the course page. ANU's closing date for February 2027 was 15 December, so July or 2028 would be next",
 "u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
-"d": "2026-12-23"
-},
-{
-"w": "ANU Entrepreneurship & Innovation: 2027 tuition",
-"x": "ANU's course catalogue wasn't loading; the 2025 rate is shown",
-"u": "https://programsandcourses.anu.edu.au/2027/program/MEINV",
 "d": "2026-12-23"
 }
 ],
@@ -11380,17 +11375,17 @@
 {
 "title": "Startup courses",
 "cols": [
-"Expense (international)",
+"Expense (2027, international)",
 "Entrepreneurship & Innovation"
 ],
 "rows": [
 [
-"Tuition per year (2025 rate)",
-"A$53,700"
+"Tuition per year",
+"A$57,640"
 ]
 ],
 "links": [],
-"foot": "The 2027 rate is on ANU's course catalogue, which wasn't loading when checked."
+"foot": "Two years."
 }
 ]
 },
@@ -11823,15 +11818,10 @@
 "You can apply directly to Monash or through an authorised Monash education agent.",
 "Left out: Health Data Analytics and Bioinformatics.",
 "Physics: the Master of Science in Physics is left out; it needs a related science degree at 65% and some quantum mechanics (https://www.monash.edu/study/courses/find-a-course/science-s6000).",
-"Startup & analytics: the Master of Business Analytics has stopped taking applications for 2027; dates for 2028 come out by 31 March 2027 (https://www.monash.edu/study/courses/find-a-course/business-analytics-b6022)."
+"Startup & analytics: the Master of Business Analytics has stopped taking applications for 2027; dates for 2028 come out by 31 March 2027 (https://www.monash.edu/study/courses/find-a-course/business-analytics-b6022).",
+"Monash doesn't publish closing dates for international applicants, and courses can close early, so apply as soon as you can."
 ],
-"recheck": [
-{
-"w": "International closing dates (Feb and Jul 2027 intakes)",
-"x": "Monash doesn't publish them; courses can close early",
-"u": "https://www.monash.edu/study/how-to-apply/application-process/international-students"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -12746,7 +12736,12 @@
 "id": "psl-cs",
 "name": "Master's in Computer Science (2 years, from Year 1: Computer Science, Decision-Making & Data)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "Course Details (PSL)",
@@ -12759,6 +12754,10 @@
 {
 "t": "Year 1 Admissions",
 "u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
+},
+{
+"t": "Études en France Dates (India)",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
 }
 ],
 "note": "Year 1 is taught in English when any student needs it; Year 2 options are AI, Systems & Data (IASD) or Modelling, Optimisation & Decision (MODO). Needs a 3-year bachelor's in computer science or maths. Year 1 dates for 2027: not published yet.",
@@ -12841,7 +12840,8 @@
 "Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks.",
 "Physics: the Quantum Engineering master's is left out; it needs an excellent physics background.",
-"Startup: Dauphine's Entrepreneurship & Innovative Projects master's needs a four-year degree in management, social science, engineering or similar, but it's a second-year entry and applications for 2027 are not open yet (https://dauphine.psl.eu/en/training/masters-degrees/management-and-organizations/masters-year-2-entrepreneurship-and-innovative-projects-264/admissions). Innovation Management is taught in French."
+"Startup: Dauphine's Entrepreneurship & Innovative Projects master's needs a four-year degree in management, social science, engineering or similar, but it's a second-year entry and applications for 2027 are not open yet (https://dauphine.psl.eu/en/training/masters-degrees/management-and-organizations/masters-year-2-entrepreneurship-and-innovative-projects-264/admissions). Innovation Management is taught in French.",
+"The Études en France platform closes for applicants in India on 15 January 2027 (https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar)."
 ],
 "recheck": [
 {
@@ -13688,7 +13688,7 @@
 "note": "A research master's in physics or astronomy. The rules ask for a bachelor's and name no subject, but expect to show physics knowledge, so contact a professor first. IELTS 6.0 or TOEFL 85. Three years. Shanghai Government and university scholarships close on 31 March.",
 "fit": {
 "k": "ask",
-"w": "Expects physics knowledge"
+"w": "Any degree, but you'll be judged on physics"
 }
 }
 ],
@@ -14926,10 +14926,10 @@
 "u": "https://www.manchester.ac.uk/study/masters/courses/list/02275/msc-nuclear-science-and-technology/"
 }
 ],
-"note": "Run through the physics department. Lower second-class degree in a \"relevant\" science or engineering subject, so ask whether CS counts. IELTS 7.0.",
+"note": "Run through the physics department. Lower second-class degree in \"a relevant science or engineering discipline\", so email Manchester before you apply. IELTS 7.0.",
 "fit": {
 "k": "ask",
-"w": "CS isn't named as an accepted degree"
+"w": "Manchester decides if CS is a relevant subject"
 }
 },
 {
@@ -16129,7 +16129,7 @@
 "note": "For people who have finished the first year of a master's, or equal, in maths, computer science, physics or a related field. Ask whether your four-year degree counts. One quantum course already done is preferred. The PhD track is the only way to get its living-cost scholarship. Two more waves follow the first.",
 "fit": {
 "k": "ask",
-"w": "Ask if a four-year degree is enough"
+"w": "Joins in Year 2: a four-year degree must count as Year 1"
 }
 }
 ],
@@ -16426,15 +16426,10 @@
 "MS CS decisions follow the round you apply in (e.g. by 31 Dec -> decision by 10 Feb). With 1,700+ applications for ~250 offers, apply in an early round.",
 "Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
 "Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes.",
-"Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html)."
+"Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html).",
+"MS Computer Engineering has no fixed deadline and may close once it's full."
 ],
-"recheck": [
-{
-"w": "MS Computer Engineering deadline",
-"x": "No fixed deadline; the portal may close when full",
-"u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/computer-engineering/index.html"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -17102,7 +17097,7 @@
 "note": "Names computer science as an accepted bachelor's. You also need at least 5 EC each of linear algebra, calculus and quantum mechanics or quantum information, and a final-year individual project of at least 12 EC. The page prints the deadline as 1 April without a year.",
 "fit": {
 "k": "ask",
-"w": "Needs quantum mechanics and a final-year project"
+"w": "Needs a quantum course and a final-year project"
 }
 },
 {
@@ -17282,43 +17277,6 @@
 }
 },
 {
-"id": "ucla-mqst",
-"name": "Master of Quantum Science & Technology",
-"deg": "MQST",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Early decision",
-"d": "2027-01-01"
-},
-{
-"l": "Regular deadline",
-"d": "2027-03-01"
-}
-],
-"links": [
-{
-"t": "Course Details & Dates",
-"u": "https://qst.ucla.edu/"
-},
-{
-"t": "Admission Requirements",
-"u": "https://grad.ucla.edu/requirements/?app=admission&major=00HP"
-},
-{
-"t": "FAQ",
-"u": "https://qst.ucla.edu/faq.html"
-}
-],
-"note": "Only if you've taken the right courses: needs a college-level course in upper-division quantum mechanics and another in electricity & magnetism, which most CS degrees don't include. GRE not required.",
-"fit": {
-"k": "ask",
-"w": "Needs quantum mechanics and electromagnetism courses"
-}
-},
-{
 "id": "ucla-msba",
 "name": "MS Business Analytics (Anderson)",
 "deg": "MS",
@@ -17390,16 +17348,10 @@
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine.",
 "UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course.",
 "Physics: Physics & Biology in Medicine closed on 1 December and needs the equivalent of a physics minor (https://pbm.ucla.edu/faq.jsp).",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
+"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site.",
+"Physics: the Master of Quantum Science & Technology is left out; it needs upper-division courses in both quantum mechanics and electromagnetism (https://qst.ucla.edu/faq.html)."
 ],
-"recheck": [
-{
-"w": "UCLA MQST fee per unit for 2027-28",
-"x": "Set each year",
-"u": "https://registrar.ucla.edu/fees-residence/self-supporting-degrees",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -18068,11 +18020,20 @@
 "id": "um-aieng",
 "name": "MEng Artificial Intelligence Engineering - Electrical & Computer Engineering (new)",
 "deg": "MEng",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Fall 2027 deadline, international on-campus MEng",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "Announcement (Michigan Engineering)",
 "u": "https://news.engin.umich.edu/2026/07/new-ai-engineering-masters-programs-and-certificate-launches-on-campus-and-online/"
+},
+{
+"t": "MEng Application Deadlines",
+"u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/"
 }
 ],
 "note": "New 30-credit professional MEng; on-campus programmes launch Fall 2027 (the ECE concentration is on-campus only). Covers AI and ML fundamentals, AI applied in the discipline and electives. Applications go through the College of Engineering; no deadline is listed yet.",
@@ -18121,13 +18082,15 @@
 "Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science.",
 "Physics: PhD only; there's no separate master's (https://lsa.umich.edu/physics/graduate-students/program-details.html).",
-"Startup: Michigan's Master of Entrepreneurship no longer takes students."
+"Startup: Michigan's Master of Entrepreneurship no longer takes students.",
+"AI Engineering's 15 January date comes from the deadlines page Industrial & Operations Engineering keeps for its MEng and AI courses. The electrical and computer engineering page couldn't be opened, so check it there too."
 ],
 "recheck": [
 {
-"w": "MEng AI Engineering (ECE): application deadline and tuition",
-"x": "Programme launches Fall 2027; not yet on the deadlines page",
-"u": "https://www.engin.umich.edu/admissions/graduate-professional/deadlines/"
+"w": "MEng AI Engineering (ECE) tuition",
+"x": "New course for Fall 2027; its rate isn't out",
+"u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -18321,10 +18284,10 @@
 "u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-science/department-of-physics/p50"
 }
 ],
-"note": "One of the strongest physics options for you: asks for a degree in a relevant science or engineering discipline, and the course itself is physics plus data modelling and quantum technology. Computer science isn't named, so confirm with the department. IELTS 6.0. One year full-time.",
+"note": "Takes a degree in a relevant science or engineering discipline. The course is physics plus data modelling and quantum technology, so it suits a CS engineering graduate. IELTS 6.0. One year full-time.",
 "fit": {
-"k": "ask",
-"w": "CS isn't named as an accepted degree"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -19580,7 +19543,7 @@
 "note": "A stretch for a CS graduate: the page doesn't demand a physics degree, but recommends quantum mechanics, thermal physics, atomic physics, electronics and advanced calculus. TOEFL 86 or IELTS 6.5; GRE is recommended, not required. No funding for master's students. Two years. The page prints the deadline as 17 February without a year.",
 "fit": {
 "k": "ask",
-"w": "Recommends several physics courses"
+"w": "Open to you, but it recommends several physics courses"
 }
 },
 {
@@ -20822,35 +20785,6 @@
 }
 },
 {
-"id": "nyu-phys",
-"name": "MS Physics (Graduate School of Arts & Science)",
-"deg": "MS",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Fall 2027 deadline",
-"d": "2026-12-30"
-}
-],
-"links": [
-{
-"t": "Admissions Questions & Answers",
-"u": "https://as.nyu.edu/departments/physics/programs/graduate/physics-graduate-admissions-faq.html"
-},
-{
-"t": "Degree Requirements",
-"u": "https://bulletins.nyu.edu/graduate/arts-science/programs/physics-ms/"
-}
-],
-"note": "NYU says you don't need a physics degree. It decides case by case whether you're ready for its core courses in electromagnetism, classical and quantum mechanics and statistical physics, so show any physics you've studied. The deadline is very close.",
-"fit": {
-"k": "ask",
-"w": "Decided case by case on your physics"
-}
-},
-{
 "id": "nyu-entm",
 "name": "MS Entrepreneurship & Management (School of Professional Studies)",
 "deg": "MS",
@@ -20944,7 +20878,8 @@
 "Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
 "Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's.",
 "Physics: Tandon's MS Applied Physics isn't listed; its page gives no entry rules for other degrees, and it includes graduate quantum mechanics (https://engineering.nyu.edu/academics/programs/applied-physics-ms).",
-"Physics: Tandon's Applied Physics MS asks for a degree in physics or a closely related subject, though people from other fields may be let in with extra courses (https://engineering.nyu.edu/academics/programs/applied-physics-ms)."
+"Physics: Tandon's Applied Physics MS asks for a degree in physics or a closely related subject, though people from other fields may be let in with extra courses (https://engineering.nyu.edu/academics/programs/applied-physics-ms).",
+"Physics: the MS Physics is left out; you must show you know electromagnetism, classical and quantum mechanics and statistical physics (https://as.nyu.edu/departments/physics/programs/graduate/physics-graduate-admissions-faq.html)."
 ],
 "recheck": [],
 "pages": [
@@ -21811,10 +21746,10 @@
 "u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-social-innovation-and-entrepreneurship"
 }
 ],
-"note": "2:1 in any academic background. Most students have two or more years of work experience, but people with less can apply. Rolling admission.",
+"note": "2:1 in any academic background. Most students have two or more years of work, but people with less can apply. Rolling admission, so apply early.",
 "fit": {
-"k": "ask",
-"w": "Most students have two or more years of work"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -22120,43 +22055,32 @@
 }
 },
 {
-"id": "kf-qic",
-"name": "Professional Master in Quantum Information & Computing (Physics)",
-"deg": "Master's",
-"fields": [
-"phys"
-],
-"deadlines": [],
-"links": [
-{
-"t": "Programme & Admission Requirements",
-"u": "https://physics.kfupm.edu.sa/academic-programs/professional-master-(mx)/quantum-information-and-computing-(mx)"
-}
-],
-"note": "Run by the physics department, and it names computer science and computer engineering among the accepted four-year degrees. Needs a GPA of 2.5 out of 4 and two letters. IELTS 6.0.",
-"fit": {
-"k": "ask",
-"w": "Next intake isn't confirmed"
-}
-},
-{
 "id": "kf-mxqc",
 "name": "MS in Quantum Computing (project-based, Computer Engineering)",
 "deg": "MS",
 "fields": [
 "phys"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "First round closes, if this course is open",
+"d": "2027-02-07"
+}
+],
 "links": [
 {
 "t": "Programme & Admission Requirements",
 "u": "https://coe.kfupm.edu.sa/academics/graduate-programs/mx-programs/mx-in-quantum-computing"
+},
+{
+"t": "2027-28 Application Dates",
+"u": "https://ms.kfupm.edu.sa/"
 }
 ],
-"note": "Names computer science and software engineering among the accepted four-year degrees. An interview is part of selection.",
+"note": "Names computer science and software engineering among the accepted four-year degrees. An interview is part of selection. Two years; classes can be taken in person or online. KFUPM takes applications from 3 January to 7 February, and only for the courses it opens then.",
 "fit": {
 "k": "ask",
-"w": "Next intake isn't confirmed"
+"w": "Check on 3 January that this course is open"
 }
 }
 ],
@@ -22205,7 +22129,8 @@
 "KFUPM also offers a direct PhD from a bachelor's (GPA 3.0, TOEFL 80 / IELTS 6.5) with a full scholarship for the first four of five years.",
 "The ICS department also lists thesis MS programmes in Software Engineering and Security & Information Assurance, but KFUPM's graduate bulletin lists only CS and Computer Engineering; check before applying.",
 "Left out: Business Analytics, Robotics & Autonomous Intelligent Systems, Applied Statistics and the business-school MIS.",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
+"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site.",
+"Physics: the Professional Master in Quantum Information & Computing is left out; it isn't on KFUPM's 2027-28 list of paid master's (https://ms.kfupm.edu.sa/)."
 ],
 "recheck": [
 {
@@ -22214,8 +22139,8 @@
 "u": "https://ms.kfupm.edu.sa/"
 },
 {
-"w": "Quantum master's intake",
-"x": "KFUPM's list of project-based master's showed the quantum programme as closed when checked. Look again for the next intake and the fee.",
+"w": "KFUPM MS in Quantum Computing: open for 2027-28?",
+"x": "KFUPM marks which courses are open when applications start on 3 January",
 "u": "https://ms.kfupm.edu.sa/",
 "d": "2026-12-23"
 }
@@ -22246,6 +22171,27 @@
 "u": "https://bulletin.kfupm.edu.sa/programs/graduate-programs/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (project-based, whole course)",
+"Quantum Computing"
+],
+"rows": [
+[
+"Standard fee",
+"SAR 50,000"
+],
+[
+"Lowest fee after discounts",
+"SAR 11,250"
+]
+],
+"links": [],
+"foot": "Use the calculator on the application site to see your discount."
 }
 ]
 },
@@ -22706,10 +22652,10 @@
 "u": "https://quantum.kaist.ac.kr/english/faq"
 }
 ],
-"note": "Quantum computing, algorithms, cryptography and machine learning. It takes degrees in science and engineering fields such as physics, electrical engineering and mathematics; computer science isn't named, so ask the school first.",
+"note": "Quantum computing, algorithms, cryptography and machine learning. Takes science and engineering degrees; its list of examples doesn't include computer science, but the research covers it. A document check, then an interview.",
 "fit": {
-"k": "ask",
-"w": "CS isn't named as an accepted degree"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -23962,10 +23908,10 @@
 "u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
-"note": "2:1 in a relevant subject: physics, engineering, maths or a physical science. CS isn't named, so ask first, especially if your degree is a BTech/BE.",
+"note": "2:1 in a relevant subject, and engineering and maths are named. IELTS 6.0 with 5.5 in each part.",
 "fit": {
-"k": "ask",
-"w": "CS isn't named as an accepted degree"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -23987,10 +23933,10 @@
 "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/aerospace-engineering-courses/space-engineering-msc"
 }
 ],
-"note": "A 2:1 in a physical science or engineering. If your degree is a BTech in CS, ask whether it counts as engineering. IELTS 6.5. You may need ATAS clearance, a UK security check for some science courses.",
+"note": "2:1 in a physical science or an engineering subject. IELTS 6.5. You may need ATAS clearance, a UK security check for some science courses.",
 "fit": {
-"k": "ask",
-"w": "Ask if a CS B.Tech counts as engineering"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -25137,7 +25083,12 @@
 "id": "sor-digit",
 "name": "Master of Computer Science - DIGIT International Program",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "DIGIT Programme & How to Apply",
@@ -25146,6 +25097,10 @@
 {
 "t": "Courses Taught in English",
 "u": "https://sciences.sorbonne-universite.fr/en/courses-taught-english/engineering-and-computer-science/m-computerscience"
+},
+{
+"t": "Études en France Dates (India)",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
 }
 ],
 "note": "Taught in English and only for non-French speakers: build your own curriculum from English-taught courses or follow the Networks or Image Processing specialisation (with French-as-a-foreign-language classes). Needs a CS, computer engineering or IS bachelor's with honours. Applicants in Études en France countries (incl. India) apply on Études en France from October to December.",
@@ -25161,11 +25116,20 @@
 "id": "sor-hpc",
 "name": "Master in High Performance Computing (HPC)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "Programme Page",
 "u": "https://sciences.sorbonne-universite.fr/en/Masters/masters-degree-mathematics-and-applications/masters-high-performance-computing-hpc"
+},
+{
+"t": "Études en France Dates (India)",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
 }
 ],
 "note": "2 years in English, run by the CS and Maths departments, with an EUMaster4HPC option (partner university). Bachelor's in maths and/or CS; English B2 / TOEFL 85 / IELTS 5+. You apply on two websites (Sorbonne and EUMaster4HPC).",
@@ -25206,37 +25170,26 @@
 "it",
 "phys"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "Course Details, Requirements & How to Apply",
 "u": "https://sciences.sorbonne-universite.fr/en/study/masters-quantum-information-qi"
+},
+{
+"t": "Études en France Dates (India)",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
 }
 ],
 "note": "Made for computer science, computer engineering and maths graduates. Quantum physics isn't required for Year 1, because it's taught there. Two years, in English.",
 "fit": {
 "k": "yes",
 "w": ""
-}
-},
-{
-"id": "sor-mtih",
-"name": "Master in Technological Innovation in Health (MTiH)",
-"deg": "Master's",
-"fields": [
-"biz"
-],
-"deadlines": [],
-"links": [
-{
-"t": "Course Page & Requirements",
-"u": "https://sciences.sorbonne-universite.fr/en/masters-degree-technological-innovation-health-mtih"
-}
-],
-"note": "Health technology with innovation and entrepreneurship, taught in English. Names computer science among the accepted degrees. Two years, with one semester in Barcelona, Madrid or Lisbon and an interview for entry.",
-"fit": {
-"k": "ask",
-"w": "2027 intake isn't confirmed"
 }
 }
 ],
@@ -25272,34 +25225,18 @@
 "foot": "France charges non-EU students higher 'differentiated' fees, but Sorbonne's board voted on 7 Jul 2026 that all non-EU students pay the standard fee in 2026-27. The 2027-28 policy isn't published yet."
 },
 "notes": [
-"Indian applicants go through Campus France's Études en France platform (October-December); the exact closing date is set by Campus France India.",
+"Applicants living in India must apply through Campus France's Études en France platform by 15 January 2027 (https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar). Sorbonne's quantum page still shows 15 December, so don't wait.",
 "Sorbonne's Master of Computer Science has 12 tracks; only DIGIT, HPC and Quantum Information are fully in English.",
-"Left out: Quantum Information, Bio-Informatics (BIM), Electronic Systems (SESI), AI2D (French B2, overlaps MIND) and the other French-taught tracks.",
+"Left out: Bio-Informatics (BIM), Electronic Systems (SESI), AI2D (French B2, overlaps MIND) and the other French-taught tracks.",
 "Physics: the Master of Fundamental Physics & Applications isn't listed; each track sets its own physics prerequisites (https://sciences.sorbonne-universite.fr/en/study/courses-taught-english/physics).",
-"Startup: the Master Management de l'innovation is left out because it's taught in French (https://sciences.sorbonne-universite.fr/en/Masters/master-management-de-linnovation)."
+"Startup: the Master Management de l'innovation is left out because it's taught in French (https://sciences.sorbonne-universite.fr/en/Masters/master-management-de-linnovation).",
+"Startup: the Technological Innovation in Health master's is left out; no intake for 2027 has been announced (https://sciences.sorbonne-universite.fr/en/masters-degree-technological-innovation-health-mtih)."
 ],
 "recheck": [
-{
-"w": "Études en France closing date for India (DIGIT / HPC, 2027 entry)",
-"x": "Window runs October-December; date set by Campus France India",
-"u": "https://sciences.sorbonne-universite.fr/en/apply/master"
-},
 {
 "w": "2027-28 fee exemption policy for non-EU students",
 "x": "2026-27 policy charged everyone €255",
 "u": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees"
-},
-{
-"w": "Sorbonne Quantum Information application dates for 2027",
-"x": "The page still shows an older year's dates. Applicants from India normally go through Études en France, so check there early",
-"u": "https://sciences.sorbonne-universite.fr/en/study/masters-quantum-information-qi",
-"d": "2026-12-23"
-},
-{
-"w": "Technological Innovation in Health: 2027 intake",
-"x": "The course page was last updated in 2021 and gives no 2027 dates or fee. Ask the programme office if it's taking students for 2027.",
-"u": "https://sciences.sorbonne-universite.fr/en/masters-degree-technological-innovation-health-mtih",
-"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -26371,7 +26308,7 @@
 "note": "Names computer science as an accepted degree (2:1), with substantial physics and maths content. You must show you're familiar with quantum physics.",
 "fit": {
 "k": "ask",
-"w": "Needs physics content and some quantum physics"
+"w": "Show you know basic quantum physics"
 }
 },
 {
@@ -26676,7 +26613,7 @@
 "k": "yes",
 "w": ""
 },
-"tag": "No closing date given; apply early"
+"tag": "No closing date; apply 3 months before the start"
 },
 {
 "id": "adl-ba",
@@ -26732,15 +26669,10 @@
 "Automatic tuition scholarships for international coursework students: 15% (credit average) or 25% (distinction average); a competitive 50% Academic Excellence award needs a high-distinction average.",
 "English: IELTS 6.5 overall with 6.0 in each band.",
 "Left out: Master of IT (Applied AI) and Master of IT (Computing and Innovation) (open to any bachelor's, conversion-style), Master of Information Management and the Master of Mathematical Sciences (AI).",
-"Physics: only Medical Radiation Physics was found. It needs an aligned physics or engineering degree (https://adelaide.edu.au/study/degrees/master-of-science-medical-radiation-physics/)."
+"Physics: only Medical Radiation Physics was found. It needs an aligned physics or engineering degree (https://adelaide.edu.au/study/degrees/master-of-science-medical-radiation-physics/).",
+"There's no closing date for most international applicants. Adelaide says to apply at least three months before the start, so by about late April for July 2027 (https://ask.adelaideuni.edu.au/app/answers/detail/a_id/4179/~/when-is-the-last-date-to-apply)."
 ],
-"recheck": [
-{
-"w": "International closing dates for February and July 2027 starts",
-"x": "Not shown on the course pages",
-"u": "https://international.adelaide.edu.au/admissions/apply"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -26950,32 +26882,7 @@
 "note": "Accepts computing science at 2:1, but only with a credit-bearing physics module and a modern physics / quantum mechanics module, so check your transcript.",
 "fit": {
 "k": "ask",
-"w": "Needs a physics and a quantum mechanics module"
-}
-},
-{
-"id": "gla-pgd",
-"name": "Graduate Diploma in Physics (bridge to a physics master's)",
-"deg": "GradDip",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Application deadline",
-"d": "2027-06-30"
-}
-],
-"links": [
-{
-"t": "Course Details, Requirements & Fees",
-"u": "https://www.gla.ac.uk/postgraduate/taught/physics-graduate-diploma/"
-}
-],
-"note": "The clearest bridge into physics I've found: it names computing science as an accepted first degree (2:1), as long as you studied calculus and linear algebra. It's a diploma, not a master's, so you'd still apply for a physics MSc afterwards, and master's scholarships may not cover it.",
-"fit": {
-"k": "yes",
-"w": ""
+"w": "Needs a physics and a quantum mechanics module you passed"
 }
 },
 {
@@ -27005,10 +26912,10 @@
 "u": "https://www.gla.ac.uk/postgraduate/taught/space-science/"
 }
 ],
-"note": "2:1 in any engineering, maths, science or technology subject, with at least one credit-bearing physics module you passed. Many Indian engineering degrees include first-year physics, so check your transcript.",
+"note": "2:1 in any engineering, maths, science or technology subject, with at least one physics module you passed. First-year engineering physics is normally enough of a module; check it's on your transcript.",
 "fit": {
-"k": "ask",
-"w": "Needs one passed physics module"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -27120,7 +27027,8 @@
 "English: IELTS 6.5 overall with writing 6.5 and others at least 6.0 (or writing 6.0 and others at least 6.5).",
 "Left out: Software Development (conversion), Data Analytics (statistics), Robotics & AI, Computer Systems Engineering, Geospatial Data Science & AI and Urban Analytics.",
 "Physics: MSc Astrophysics and MSc Theoretical Physics are left out; they need a physics or maths degree with specific physics modules.",
-"International Management & Design Innovation is left out: it asks for a business or design background."
+"International Management & Design Innovation is left out: it asks for a business or design background.",
+"Physics: the Graduate Diploma in Physics takes computing science graduates, but it's a diploma and not a master's, so it's left out (https://www.gla.ac.uk/postgraduate/taught/physics-graduate-diploma/)."
 ],
 "recheck": [],
 "pages": [
@@ -27140,20 +27048,17 @@
 "cols": [
 "Expense (2027-28, international)",
 "Quantum Tech / Space Science",
-"Physics GradDip",
 "Management with Enterprise & Business Growth"
 ],
 "rows": [
 [
 "Tuition",
 "£31,515",
-"£21,010",
 "£37,089"
 ],
 [
 "Deposit",
 "£2,000",
-"See course page",
 "£2,000"
 ]
 ],
@@ -28243,10 +28148,10 @@
 "u": "https://www.durham.ac.uk/study/courses/computational-astrophysics-g6t209/"
 }
 ],
-"note": "A good bridge from CS to physics: algorithms, HPC and machine learning applied to astrophysics. Needs a 2:1 with strong quantitative and computational content, introductory physics modules, and good programming (C or C++ preferred).",
+"note": "A good bridge from CS to physics: algorithms, HPC and machine learning applied to astrophysics. Needs a 2:1 in a quantitative and computational subject, and strong programming in C or C++. The ideal applicant has some introductory physics.",
 "fit": {
-"k": "ask",
-"w": "Needs introductory physics modules"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -28309,14 +28214,7 @@
 "Left out: Applied AI & Data Science (for any degree subject), the domain data-science MScs, Computational FinTech, Computational Astrophysics, and AI for Engineering.",
 "MSc Engineering Management asks for engineering or a relevant subject, without naming computer science, so ask Durham before applying."
 ],
-"recheck": [
-{
-"w": "Durham closing dates for 2027",
-"x": "Course pages give none. Durham's policy says international applications must arrive at least 8 weeks before the start date",
-"u": "https://www.durham.ac.uk/study/postgraduate/taught-degrees/application-guidance/",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -28622,11 +28520,11 @@
 "u": "https://www.gsom.polimi.it/en/course/master-entrepreneurship-design-sustainability"
 }
 ],
-"note": "September 2027, in Milan and Sophia Antipolis, taught in English. For recent graduates with no more than three years of work. Prefers business, engineering or design; other degrees need some sustainability or design background.",
+"note": "September 2027, in Milan and Sophia Antipolis, taught in English. Engineering is a named background. For recent graduates with no more than three years of work.",
 "tag": "Rolling: closes when full",
 "fit": {
-"k": "ask",
-"w": "Check that a CS degree counts, as it wants some design or sustainability background"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -28665,14 +28563,7 @@
 "Startup & analytics: also open to science or engineering graduates but not listed: FinTech, Financial Risk Management, Digital Supply Chain, International Business & Digital Transformation, and Cybersecurity Management, which is taught in Bhopal and Milan (https://www.gsom.polimi.it/en/course/master-cybersecurity-management).",
 "Startup & analytics: Strategic Management takes engineers but starts on 22 February 2027, too soon for a student visa (https://www.gsom.polimi.it/en/course/master-strategic-management)."
 ],
-"recheck": [
-{
-"w": "PoliMi business school closing dates for autumn 2027",
-"x": "The course pages show no closing dates and say applications may close early",
-"u": "https://www.gsom.polimi.it/en/course/master-ai-entrepreneurship",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -28753,7 +28644,12 @@
 "id": "uts-mai",
 "name": "Master of Artificial Intelligence",
 "deg": "MAI",
-"deadlines": [],
+"deadlines": [
+{
+"l": "July 2027 start closes (applying from outside Australia)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -28773,7 +28669,12 @@
 "id": "uts-cyber",
 "name": "Master of Cybersecurity",
 "deg": "MCyber",
-"deadlines": [],
+"deadlines": [
+{
+"l": "July 2027 start closes (applying from outside Australia)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -28793,7 +28694,12 @@
 "id": "uts-mdsi",
 "name": "Master of Data Science and Innovation",
 "deg": "MDSI",
-"deadlines": [],
+"deadlines": [
+{
+"l": "July 2027 start closes (applying from outside Australia)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -28813,7 +28719,12 @@
 "id": "uts-ixd",
 "name": "Master of Interaction Design",
 "deg": "MIxD",
-"deadlines": [],
+"deadlines": [
+{
+"l": "July 2027 start closes (applying from outside Australia)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -28836,7 +28747,12 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "July 2027 start closes (applying from outside Australia)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -28899,15 +28815,10 @@
 "Intakes in February and July.",
 "Left out: Master of IT (open to any degree, conversion-style), Master of Engineering, and the Executive Data Science master's.",
 "Physics: no coursework master's in physics is on the 2027 international course list.",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
+"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site.",
+"For a July 2027 start, applicants outside Australia must apply by 30 April. The February round closed on 30 November (https://www.uts.edu.au/for-students/admissions-entry/application-dates)."
 ],
-"recheck": [
-{
-"w": "Application closing dates for February and July 2027",
-"x": "Not shown in the course table",
-"u": "https://www.uts.edu.au/for-students/admissions-entry/fees-costs/international-fees"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -29748,7 +29659,12 @@
 "id": "uw-msds",
 "name": "MS Data Science",
 "deg": "MS",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Deadline A: compulsory if you need a student visa",
+"d": "2027-01-19"
+}
+],
 "links": [
 {
 "t": "Admissions Overview",
@@ -30042,13 +29958,7 @@
 "Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), the HCDE MS and Statistics.",
 "Physics: the MS in Physics takes computer science graduates but is part-time, so students who need an F-1 or J-1 visa can't apply (https://www.physicsmasters.uw.edu/admissions)."
 ],
-"recheck": [
-{
-"w": "MS Data Science Autumn 2027 deadline ('Deadline A' for F-1 applicants)",
-"x": "Usually posted in autumn for the following year",
-"u": "https://www.washington.edu/datasciencemasters/admission-requirements/"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -31587,14 +31497,7 @@
 "Most master's courses are in English, some in German.",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [
-{
-"w": "Zurich Informatics: is the GRE compulsory for an Indian degree?",
-"x": "The faculty's website has been down. Search copies of its pages disagree: one says compulsory, another says recommended. Ask the faculty before you book a test",
-"u": "https://www.oec.uzh.ch/en/studies/admission/master/it.html",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -31844,7 +31747,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: closes when full"
 },
 {
 "id": "ucd-aai",
@@ -31862,9 +31766,10 @@
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
-}
+"k": "no",
+"w": "Closed to non-EU applicants since 18 December 2026"
+},
+"tag": "Closed to non-EU applicants"
 },
 {
 "id": "ucd-diai",
@@ -31958,10 +31863,10 @@
 "u": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=PROG&MAJR=F060"
 }
 ],
-"note": "Takes an upper second-class degree in physics, engineering or a closely related subject. Ask whether a computer science engineering degree counts before you apply.",
+"note": "For graduates of physics, engineering and closely related subjects, with an upper second-class degree. Includes an internship.",
 "fit": {
-"k": "ask",
-"w": "Ask if a CS B.Tech counts as engineering"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -31993,20 +31898,10 @@
 },
 "notes": [
 "Left out: MSc Data Science (online, part-time), Data & Computational Science (applied maths), the Computer Science conversion MSc, and Forensic Computing & Cybercrime Investigation (for law enforcement only).",
-"Physics: Applied Mathematics & Theoretical Physics is left out because it wants a degree with strong physics content."
+"Physics: Applied Mathematics & Theoretical Physics is left out because it wants a degree with strong physics content.",
+"UCD shuts a course to non-EU applicants once it's full, without notice: Advanced AI closed on 18 December 2026. Apply early."
 ],
-"recheck": [
-{
-"w": "MSc Computer Science (Negotiated Learning) non-EU deadline",
-"x": "Not on the course page",
-"u": "https://www.ucd.ie/courses/msc-computer-science-negotiated-learning"
-},
-{
-"w": "MSc Advanced AI application deadline (non-EU)",
-"x": "Not on the course page",
-"u": "https://www.ucd.ie/courses/advancedai"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -32064,184 +31959,6 @@
 ]
 },
 {
-"id": "humboldt",
-"name": "Humboldt-Universität zu Berlin",
-"short": "Humboldt",
-"city": "Berlin",
-"country": "Germany",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "=98",
-"biz": "301-350"
-},
-"courses": [
-{
-"id": "hu-optical",
-"name": "MSc Optical Sciences",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "April 2027 start (uni-assist)",
-"d": "2027-01-15"
-}
-],
-"links": [
-{
-"t": "Course Details",
-"u": "https://www.hu-berlin.de/en/study/study-programme/details/optical-sciences-master-of-science-major-field"
-},
-{
-"t": "Admission Rules 2026 (PDF, in German)",
-"u": "https://www.hu-berlin.de/fileadmin/Dokumentenpool/Studium/202504_WiSe2025-26_zzr/2.2.3.26.-2026-Optical_Sciences.pdf"
-},
-{
-"t": "Documents for International Applicants",
-"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes"
-},
-{
-"t": "Application Deadlines",
-"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/deadlines"
-},
-{
-"t": "Semester Fees",
-"u": "https://www.hu-berlin.de/en/study/during-your-studies/study-organisation/re-registration"
-}
-],
-"note": "Computer science is a named degree, but the credit rules are strict: 10 ECTS of quantum theory, 10 of electrodynamics and optics, 5 of physics lab work and 15 of maths. Most CS degrees don't cover these, so check your transcript first. Taught in English over two years, with no German needed and no limit on places. English: IELTS 5.0 or TOEFL iBT 87. Humboldt wants the APS certificate with the application, so with a B.Tech or B.E. and no APS yet, aim for October 2027 instead: the first dMAT results come out on 8 February.",
-"fit": {
-"k": "ask",
-"w": "Needs credits in quantum theory, optics and lab work"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense (winter 2026/27)",
-"Optical Sciences"
-],
-"rows": [
-[
-"Semester fees and contributions (per semester)",
-"€381.80 (transport ticket included)"
-]
-],
-"links": [
-{
-"t": "Semester Fees",
-"u": "https://www.hu-berlin.de/en/study/during-your-studies/study-organisation/re-registration"
-}
-],
-"foot": ""
-},
-"notes": [
-"Physics: the MSc Physics is left out. It takes related science and engineering degrees, but needs 10 ECTS each of quantum theory and electrodynamics plus 5 of physics lab (https://www.hu-berlin.de/fileadmin/Dokumentenpool/Studium/202504_WiSe2025-26_zzr/2.2.3.17.-2026-Physik.pdf), and German at C1 level (https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes).",
-"Computing: the MSc Informatics isn't listed because it needs German at C1 level (https://www.hu-berlin.de/en/study/before-your-studies/apply/international-students/further-study-programmes).",
-"Physics: Science of Materials is left out; it needs a chemistry, physics or materials degree, or related engineering with strong chemistry or physics (https://csmb.hu-berlin.de/som/).",
-"Physics: Polymer Science is left out. Its rules only ask for a \"qualified\" Bachelor of Science, but the first year is polymer chemistry, physics and lab work (https://polymerscience.physik.hu-berlin.de/).",
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
-],
-"recheck": [
-{
-"w": "Humboldt Optical Sciences: deadline for the October 2027 start",
-"x": "Humboldt's 2027-28 calendar still says \"to be announced\"; the October 2026 start closed on 28 June",
-"u": "https://www.hu-berlin.de/en/study/before-your-studies/apply/deadlines",
-"d": "2026-12-23"
-}
-],
-"pages": [],
-"alert": [
-"You generally need an APS certificate for the German student visa (https://aps-india.de/), and many universities want it with your application, so start early.",
-"If your degree is a B.Tech or B.E., you now need the dMAT test before APS will issue that certificate (https://aps-india.de/dmat/). A BCA or plain BSc in computer science isn't on the list. You're exempt if you already hold an APS certificate or passed both JEE Main and JEE Advanced.",
-"dMAT dates. Register by 4 January 2027 for the 16 January test (results 8 February), or by 1 March for the 13 March test (results 12 April). You need a valid passport to register (https://www.d-mat.de/en/dmat-in-india/)."
-]
-},
-{
-"id": "incae",
-"name": "INCAE Business School",
-"short": "INCAE",
-"city": "Alajuela",
-"country": "Costa Rica",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "Not ranked",
-"biz": "98"
-},
-"courses": [
-{
-"id": "incae-mimit",
-"name": "Master in Management, Innovation & Technology",
-"deg": "MiM",
-"fields": [
-"biz"
-],
-"deadlines": [],
-"links": [
-{
-"t": "Course Details & Requirements",
-"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/"
-},
-{
-"t": "Admission Exams",
-"u": "https://incae.edu/en/como-aplicar/"
-},
-{
-"t": "Schedule & Tuition",
-"u": "https://incae.edu/en/programacion-academica/"
-}
-],
-"note": "A close fit on paper: engineering is a listed background, no work experience is needed, and it covers strategy, entrepreneurship, AI and analytics. But INCAE's pages are in Spanish and don't say what language it's taught in, so ask before applying. 11 months full-time in Costa Rica from 7 June 2027. You need a GMAT, a GRE or INCAE's own exam, an essay, two references and an interview.",
-"fit": {
-"k": "ask",
-"w": "Teaching language isn't stated"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense (June 2027 start)",
-"Innovation & Technology"
-],
-"rows": [
-[
-"Tuition",
-"US$31,500"
-]
-],
-"links": [
-{
-"t": "Schedule & Tuition",
-"u": "https://incae.edu/en/programacion-academica/"
-}
-],
-"foot": ""
-},
-"notes": [],
-"recheck": [
-{
-"w": "INCAE Management, Innovation & Technology: teaching language",
-"x": "The course page is in Spanish and doesn't name a teaching language",
-"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/",
-"d": "2026-12-23"
-},
-{
-"w": "INCAE Management, Innovation & Technology: closing date for June 2027",
-"x": "Not on the course, schedule or application pages",
-"u": "https://incae.edu/en/programs/master-in-management-innovation-technology/",
-"d": "2026-12-23"
-}
-],
-"pages": []
-},
-{
 "id": "ustc",
 "name": "University of Science and Technology of China",
 "short": "USTC",
@@ -32294,7 +32011,7 @@
 "note": "Theoretical, condensed matter, atomic, particle, plasma physics or optics. The rules ask for a bachelor's and name no subject, but expect an online interview and possibly a test. IELTS or TOEFL needed, with no minimum printed. You don't need a supervisor first. A 1,000-word research plan is required.",
 "fit": {
 "k": "ask",
-"w": "Expects physics knowledge"
+"w": "Any degree, but you may be tested on physics"
 }
 }
 ],
@@ -32321,95 +32038,6 @@
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
 "recheck": [],
-"pages": []
-},
-{
-"id": "ucas",
-"name": "University of Chinese Academy of Sciences (UCAS)",
-"short": "UCAS",
-"city": "Beijing",
-"country": "China",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "=85",
-"biz": "Not ranked"
-},
-"courses": [
-{
-"id": "ucas-phys",
-"name": "Master's in Physics",
-"deg": "Master's",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Scholarship deadline",
-"d": "2027-02-28"
-},
-{
-"l": "Self-funded deadline",
-"d": "2027-04-15"
-}
-],
-"links": [
-{
-"t": "Requirements, Deadlines & Fees",
-"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
-},
-{
-"t": "Physics Subjects",
-"u": "https://physics.ucas.ac.cn/index.php/en/education/program"
-},
-{
-"t": "Scholarship Call",
-"u": "https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications"
-}
-],
-"note": "Theoretical, particle, atomic or condensed matter physics. The general rules ask for a bachelor's and name no subject, but each school can add its own. Check with the School of Physical Sciences that your subject is taught in English. Proof of English needed. Usually three years.",
-"fit": {
-"k": "ask",
-"w": "Each school can add its own subject rule"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense",
-"Physics"
-],
-"rows": [
-[
-"Tuition per year",
-"RMB 30,000"
-],
-[
-"Application fee",
-"RMB 600"
-]
-],
-"links": [
-{
-"t": "Fees (section 8)",
-"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
-}
-],
-"foot": "Scholarship students pay neither tuition nor the application fee."
-},
-"notes": [
-"Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
-],
-"recheck": [
-{
-"w": "UCAS Physics teaching language",
-"x": "The 2027 call has English-taught programmes but doesn't say which physics subjects are included",
-"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students",
-"d": "2026-12-23"
-}
-],
 "pages": []
 },
 {
@@ -32754,8 +32382,8 @@
 ],
 "note": "Any subject, but a stretch: without 30 ECTS of business you must show exceptional achievements. Needs a GMAT of 555 (600 on the old version) or a GRE quantitative score of 155, and IELTS 7. Two years, about 75 students.",
 "fit": {
-"k": "ask",
-"w": "Hard to enter without 30 ECTS of business, and needs a GMAT or GRE"
+"k": "test",
+"w": "GMAT or GRE score needed, plus standout achievements"
 }
 }
 ],
@@ -33127,10 +32755,10 @@
 "u": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28"
 }
 ],
-"note": "2:2 or above in engineering, management or another relevant subject; CS isn't named, so ask. You should have no more than three years of relevant work experience.",
+"note": "2:2 or above in engineering, management or a related subject, and Bath says its students include computer science graduates. You should have no more than three years of relevant work.",
 "fit": {
-"k": "ask",
-"w": "CS isn't named as an accepted degree"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -33630,10 +33258,10 @@
 "u": "https://profms.rice.edu/tuition"
 }
 ],
-"note": "Space science and engineering mixed with management, in Houston, with a required internship. You can focus on engineering or on management and entrepreneurship. No degree subject is stated, so ask how they see a CS degree. As few as 16 months. It's closer to the space industry than to pure physics.",
+"note": "Space science and engineering mixed with management, in Houston, with a required internship. It's made for scientists and engineers, and you can focus on management and entrepreneurship. No degree subject or GRE is asked for. As few as 16 months.",
 "fit": {
-"k": "ask",
-"w": "No degree subject is stated"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -34177,17 +33805,26 @@
 ],
 "fees": {
 "cols": [
-"Expense",
+"Expense (2026-27, non-resident)",
 "Amount"
 ],
 "rows": [
 [
-"Tuition",
-"Not confirmed yet (see recheck list)"
+"Tuition and fees, university estimate",
+"$36,000 a year"
+],
+[
+"Living costs, university estimate",
+"$17,300 a year"
 ]
 ],
-"links": [],
-"foot": ""
+"links": [
+{
+"t": "Graduate Cost of Attendance",
+"u": "https://financialaid.arizona.edu/cost/graduate-professional"
+}
+],
+"foot": "The College of Optical Sciences may charge its own rate, so ask before you accept."
 },
 "notes": [
 "The Quantum Information emphasis inside this MS also needs quantum mechanics.",
@@ -34196,9 +33833,9 @@
 ],
 "recheck": [
 {
-"w": "Arizona MS Optical Sciences tuition for 2027-28",
-"x": "The college's tuition page didn't show a figure; the university's calculator gives it for the options you choose",
-"u": "https://tuitioncalculator.fso.arizona.edu/#!/selections",
+"w": "Arizona graduate tuition for 2027-28",
+"x": "2026-27 estimate shown",
+"u": "https://financialaid.arizona.edu/cost/graduate-professional",
 "d": "2026-12-23"
 }
 ],
@@ -34407,7 +34044,7 @@
 "note": "Any science or engineering degree, but you need calculus-based introductory physics and a modern physics course or equal. Most successful applicants have gone further than that, so it's a stretch without extra physics.",
 "fit": {
 "k": "ask",
-"w": "Needs introductory and modern physics"
+"w": "Needs introductory physics and a modern physics course"
 }
 }
 ],
@@ -34544,35 +34181,6 @@
 },
 "courses": [
 {
-"id": "wat-qt",
-"name": "MSc Physics: Quantum Technology (course-based)",
-"deg": "MSc",
-"fields": [
-"phys"
-],
-"deadlines": [
-{
-"l": "Application deadline",
-"d": "2027-01-09"
-}
-],
-"links": [
-{
-"t": "Course Details & Deadline",
-"u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/programs/msc-physics-quantum-technology-specialization-course-based"
-},
-{
-"t": "Requirements",
-"u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/programs/msc-phys-coursework/requirements"
-}
-],
-"note": "12 months, lab-heavy. Asks for an honours bachelor's in Science with 75%, and the course includes graduate quantum mechanics, so ask whether an engineering or CS degree counts before paying the fee.",
-"fit": {
-"k": "ask",
-"w": "Asks for a science degree"
-}
-},
-{
 "id": "wat-amqi",
 "name": "MMath Applied Mathematics (Quantum Information)",
 "deg": "MMath",
@@ -34606,11 +34214,11 @@
 ],
 "deadlines": [
 {
-"l": "Programme page deadline (the safe one)",
+"l": "Date on Waterloo's central page (the safe one)",
 "d": "2027-02-01"
 },
 {
-"l": "Date on the Conrad School page",
+"l": "Conrad School deadline",
 "d": "2027-06-01"
 }
 ],
@@ -34628,10 +34236,10 @@
 "u": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/master-business-entrepreneurship-and-technology/tuition-scholarships-and-financial-aid/tuition-and-other-fees"
 }
 ],
-"note": "A startup degree, not an MBA. Four-year degree with a 75% average and at least one year of full-time work. The class averages about five years, so show what you've built. No GMAT or GRE. IELTS 7.0. Waterloo's own pages disagree on the deadline, so aim for 1 February.",
+"note": "A startup degree, not an MBA. Four-year degree with a 75% average and at least one year of full-time work; co-op terms and jobs after graduation both count. The class averages about five years, so show what you've built. No GMAT or GRE. IELTS 7.0. The Conrad School, which runs it, takes applications until 1 June. Waterloo's central page says 1 February, so apply by then to be safe.",
 "fit": {
-"k": "ask",
-"w": "Needs one full year of work, and most students have more"
+"k": "yes",
+"w": ""
 }
 }
 ],
@@ -34668,19 +34276,14 @@
 },
 "notes": [
 "The Computer Science (Quantum Information) MMath, the closest match to a CS degree, closed on 1 December for September 2027.",
-"Physics (Quantum Information) MSc closes 9 January but asks for a science degree; Combinatorics & Optimization (Quantum Information) closes 15 January and asks for maths or a closely related field."
+"Physics (Quantum Information) MSc closes 9 January but asks for a science degree; Combinatorics & Optimization (Quantum Information) closes 15 January and asks for maths or a closely related field.",
+"Physics: MSc Physics (Quantum Technology) is left out; it asks for an honours bachelor's in Science (https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/programs/msc-phys-coursework/requirements)."
 ],
 "recheck": [
 {
 "w": "Waterloo international master's tuition",
 "x": "Rates from fall 2027 (winter 2027 shown)",
 "u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international",
-"d": "2026-12-23"
-},
-{
-"w": "Waterloo MBET: which deadline is right, 1 February or 1 June 2027",
-"x": "Two official pages disagree. Ask the Conrad School; until then use 1 February",
-"u": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/master-business-entrepreneurship-and-technology/admissions",
 "d": "2026-12-23"
 }
 ],
@@ -34813,8 +34416,8 @@
 ],
 "note": "Built for people from many STEM backgrounds, and finished in one calendar year. But international students can't be admitted until the US student-visa programme approves this course, so check that first.",
 "fit": {
-"k": "yes",
-"w": ""
+"k": "ask",
+"w": "International students need the visa programme's approval first"
 }
 }
 ],
@@ -34931,72 +34534,6 @@
 "foot": ""
 },
 "notes": [],
-"recheck": [],
-"pages": []
-},
-{
-"id": "rsm",
-"name": "Erasmus University Rotterdam (RSM)",
-"short": "RSM Erasmus",
-"city": "Rotterdam",
-"country": "Netherlands",
-"route": "",
-"rank": {
-"overall": "Not ranked",
-"dsai": "Not ranked",
-"cs": "Not ranked",
-"phys": "Not ranked",
-"biz": "=24"
-},
-"courses": [
-{
-"id": "rsm-mi",
-"name": "MSc Management of Innovation",
-"deg": "MSc",
-"fields": [
-"biz"
-],
-"deadlines": [
-{
-"l": "Application deadline",
-"d": "2027-05-15"
-}
-],
-"links": [
-{
-"t": "Course Details, Fees & Deadline",
-"u": "https://www.rsm.nl/education/master/msc-programmes/msc-management-of-innovation/"
-},
-{
-"t": "Entry Requirements by Country & Course (choose India)",
-"u": "https://www.rsm.nl/education/master/msc-programmes/admission-requirements/"
-}
-],
-"note": "Needs at least 20 EC (about a third of a year) of research methods and statistics, both quantitative and qualitative, and a GMAT of 565 or more. Many CS degrees have the statistics but not the qualitative part, so check your transcript first. No business credits are asked for, and there's no limit on the number of applications.",
-"fit": {
-"k": "ask",
-"w": "Needs research-methods credits, plus a GMAT"
-}
-}
-],
-"fees": {
-"cols": [
-"Expense (2027-28, non-EEA)",
-"Management of Innovation"
-],
-"rows": [
-[
-"Tuition",
-"€28,000"
-]
-],
-"links": [],
-"foot": ""
-},
-"notes": [
-"MSc Strategic Entrepreneurship is left out: for applicants from India it asks for 20 EC of advanced business courses as well as 20 EC of research methods.",
-"RSM decides whether your bachelor's counts as a research-university degree only after you apply. Its own example says a 3-year Indian BCom doesn't, so a 3-year degree is a risk."
-],
 "recheck": [],
 "pages": []
 },
