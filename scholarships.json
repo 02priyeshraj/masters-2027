@@ -4566,7 +4566,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -4578,7 +4577,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -4636,7 +4634,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -4648,7 +4645,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -4703,7 +4699,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -4715,7 +4710,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -4765,7 +4759,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -4777,7 +4770,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -5040,7 +5032,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -5052,7 +5043,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -5068,7 +5058,7 @@
    },
    "apply": "separate",
    "value": "Government of India scholarship for a master's or PhD abroad",
-   "coverNote": "Not for OBC - listed for completeness",
+   "coverNote": "Only for the groups named below",
    "deadlines": [
     {
      "l": "2026-27 round 2 closed",
@@ -5077,7 +5067,7 @@
    ],
    "elig": [
     "For low-income students who are Scheduled Castes, Denotified/Nomadic/Semi-Nomadic Tribes, Landless Agricultural Labourers or Traditional Artisans (ST students have a separate Tribal Affairs scheme).",
-    "Not open to OBC candidates - see the OBC interest subsidy and the Jharkhand MGOS scholarship instead."
+    "Open only to those groups; other categories should look at the interest subsidy and state scholarships instead."
    ],
    "links": [
     {
@@ -5093,7 +5083,7 @@
    "cover": [],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "See the NOS guidelines (this scheme isn't open to OBC)."
+   "paid": "See the NOS guidelines."
   },
   {
    "id": "cn-cgs",
@@ -7955,7 +7945,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -7967,7 +7956,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -8022,7 +8010,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -8034,7 +8021,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -8080,7 +8066,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -8092,7 +8077,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -8179,7 +8163,6 @@
      "Argentina",
      "Australia",
      "Belgium",
-     "Brazil",
      "Canada",
      "China",
      "Costa Rica",
@@ -8191,7 +8174,6 @@
      "Italy",
      "Japan",
      "Malaysia",
-     "Mexico",
      "Netherlands",
      "New Zealand",
      "Saudi Arabia",
@@ -8225,7 +8207,7 @@
    "recheck": [
     {
      "w": "Your district's dates and amount",
-     "x": "Each district sets its own; contact a Rotary club in your area (e.g. in Jharkhand).",
+     "x": "Each district sets its own; contact a Rotary club in your area.",
      "u": "https://my.rotary.org/en/search/club-finder"
     }
    ],
@@ -8650,7 +8632,7 @@
   },
   {
    "n": "National Overseas Scholarship (GoI)",
-   "x": "For SC, denotified tribes, landless agricultural labourers and traditional artisans (ST via the Tribal ministry), not OBC.",
+   "x": "For SC, denotified tribes, landless agricultural labourers and traditional artisans (ST via the Tribal ministry).",
    "u": "https://www.dosje.gov.in/organisation/national-overseas-scholarship/"
   },
   {

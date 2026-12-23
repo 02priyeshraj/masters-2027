@@ -390,7 +390,7 @@ a.chip:hover{color:var(--link)}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS &amp; Data · Business &amp; Startup · Physics</small></span></a>
+    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS &amp; Data · Startup · Physics</small></span></a>
     <div class="bar-right">
       <nav class="views" aria-label="Sections">
         <a href="#short/colleges" data-view="short"><svg class="ic sm"><use href="#i-star"/></svg>Shortlisted</a>
@@ -534,7 +534,7 @@ const APPLY={auto:"Automatic with course application",optin:"Tick a box on cours
 const APPLYS={auto:"Automatic",optin:"Tick-box",separate:"Separate application"};
 const APPLYC={auto:"a-auto",optin:"a-optin",separate:"a-sep"};
 /* a scholarship covers the CS & data courses in its scope unless its "fields" list adds others */
-const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f));
+const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f))&&!c.schTodo;
 const scopeCourses=s=>{const sc=s.scope||{};
   if(sc.courses&&sc.courses.length)return COURSES.filter(c=>sc.courses.includes(c.id));
   if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id)&&inField(s,c));
@@ -556,9 +556,9 @@ const scholsFor=c=>SCHOLS.filter(s=>scopeCourses(s).includes(c));
 const scholsForCollege=col=>SCHOLS.filter(s=>scopeColleges(s).includes(col));
 
 /* ---------- fields ---------- */
-const FIELD={it:"CS & Data",biz:"Business & startup",phys:"Physics"};
+const FIELD={it:"CS & Data",biz:"Startup",phys:"Physics"};
 let FLD="",RFLD="biz";try{FLD=localStorage.getItem("ms27-field")||"";if(FLD&&!FIELD[FLD])FLD=""}catch(e){}
-const FIELDL={it:"Computer Science & Data",biz:"Startup, Business & Entrepreneurship",phys:"Physics & Applied Physics"};
+const FIELDL={it:"Computer Science & Data",biz:"Startup & Entrepreneurship",phys:"Physics & Applied Physics"};
 /* how a course fits a CS B.Tech graduate with about one year of work */
 const FIT={yes:"Good match",test:"Test needed",ask:"Check first",no:"Not suitable"},FITORD=["yes","test","ask","no"];
 let FT="";try{FT=localStorage.getItem("ms27-fit")||"";if(FT&&!FIT[FT])FT=""}catch(e){}
@@ -574,7 +574,7 @@ function renderFbars(){
 function renderRankings(){
   const top=(DATA.rankings||{})[RFLD]||[];
   const src=RFLD==="biz"?["Business & Management Studies","https://www.topuniversities.com/university-subject-rankings/business-management-studies"]:["Physics & Astronomy","https://www.topuniversities.com/university-subject-rankings/physics-astronomy"];
-  $("rankView").innerHTML=`<div class="intro">${I("i-info")}<span>Top 100 in ${EXT(src[0],src[1])}, QS Rankings by Subject 2026. Colleges are being researched from the top down; "To be researched" means I haven't checked its courses for this field yet. "So far" means I've added some courses but haven't been through its full course list.</span></div>
+  $("rankView").innerHTML=`<div class="intro">${I("i-info")}<span>Top 100 in ${EXT(src[0],src[1])}, QS Rankings by Subject 2026. ${RFLD==="biz"?"QS has no startup ranking, so this is its closest one. Only startup, entrepreneurship and innovation courses are counted here; MBAs and general management degrees are left out.":"The count is the physics courses a CS graduate can apply to."}</span></div>
   <div class="panel" style="margin-top:14px"><div class="tablewrap"><table class="rankt"><thead><tr><th>Rank</th><th>College</th><th>Country</th><th>Courses open to a CS graduate</th></tr></thead><tbody>${top.map(([rk,t,ct,id])=>{const c=id&&DATA.colleges.find(x=>x.id===id),k=c?COURSES.filter(x=>x.college===c&&x.fields.includes(RFLD)):[];const done=c&&(DATA.fieldDone||{})[RFLD]&&DATA.fieldDone[RFLD].includes(c.id),nf=((DATA.fieldNone||{})[RFLD]||{})[t];
     return `<tr><td>${esc(rk)}</td><td>${c?`<a href="#college-${esc(c.id)}">${esc(t)}</a>`:esc(t)}</td><td>${esc(ct)}</td><td>${k.length?`<b>${plural(k.length,"course")}</b>${done?"":` <span class="hint">so far</span>`}`:done?"None found (see college notes)":nf?`None found: ${esc(nf[0])} (${EXT(nf[1],nf[2])})`:`<span class="hint">To be researched</span>`}</td></tr>`}).join("")}</tbody></table></div></div>`}
 document.addEventListener("click",e=>{const j=e.target.closest("[data-jump]");if(j){const t=$(j.dataset.jump);if(t)t.scrollIntoView({block:"start"});return}
@@ -868,7 +868,7 @@ Promise.all([
 ]).then(([d,sd])=>{
   DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({fields:["it"]},c,{college:col})));
   if(sd&&Array.isArray(sd.scholarships)){SCH=sd;SCHOLS=sd.scholarships}
-  $("meta").textContent=`CS & Data · Business & Startup · Physics`;
+  $("meta").textContent=`CS & Data · Startup · Physics`;
   $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships checked ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
   const fc=$("fCollege"),gc=$("gCollege");d.colleges.forEach(c=>{const o=`<option value="${esc(c.id)}">${esc(c.name)}</option>`;fc.insertAdjacentHTML("beforeend",o);gc.insertAdjacentHTML("beforeend",o)});
   [...new Set(d.colleges.map(c=>c.country))].forEach(c=>$("fCountry").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
