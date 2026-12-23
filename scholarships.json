@@ -3956,6 +3956,11 @@
    ],
    "note": "The 2027-28 window (17 Aug - 17 Sep 2026) has closed. UIUC isn't in the % table because it doesn't publish a fee.",
    "tag": "Women only",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -4001,6 +4006,11 @@
     }
    ],
    "note": "Closed for 2027; the next round usually opens in June and closes in early October.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -4089,14 +4099,15 @@
    "scope": {
     "courses": [
      "corn-meng",
-     "corn-tech-meng"
+     "corn-tech-meng",
+     "corn-ep"
     ]
    },
    "apply": "separate",
    "value": "$15,000 a semester for 2 MEng semesters ($30,000), and the same again if you later do a Cornell MBA",
    "cover": [
     {
-     "for": "Cornell: MEng Computer Science (Ithaca); MEng Computer Science (Cornell Tech, NYC)",
+     "for": "Cornell: MEng Computer Science (Ithaca); MEng Computer Science (Cornell Tech, NYC); MEng Engineering Physics (Ithaca)",
      "college": "cornell",
      "fee": "$73,946 a year",
      "amount": "$30,000",
@@ -4210,7 +4221,11 @@
     "courses": [
      "duke-aipi",
      "duke-cyber",
-     "duke-mengece"
+     "duke-mengece",
+     "duke-mem",
+     "duke-dti",
+     "duke-pos",
+     "duke-ft"
     ]
    },
    "apply": "separate",
@@ -4218,6 +4233,7 @@
    "coverNote": "Amount varies by programme (not published)",
    "deadlines": [],
    "elig": [
+    "Eligibility and amounts differ by course, so ask Pratt about yours.",
     "Apply through the extra essays in the Pratt application; based on experiences, accomplishments and potential impact."
    ],
    "links": [
@@ -4444,7 +4460,8 @@
     "courses": [
      "nyu-tcs",
      "nyu-tcyber",
-     "nyu-tce"
+     "nyu-tce",
+     "nyu-qst"
     ]
    },
    "apply": "auto",
@@ -4909,18 +4926,28 @@
     "courses": [
      "col-cs",
      "col-ai",
-     "col-ce"
+     "col-ce",
+     "col-mse",
+     "col-qst",
+     "col-msba"
     ]
    },
    "apply": "separate",
    "value": "Up to $50,000 for one year, applied to tuition and fees",
    "cover": [
     {
-     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering",
+     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering; MS Quantum Science & Technology",
      "college": "columbia",
      "fee": "about $84,660 (30-credit MS)",
      "amount": "up to $50,000",
      "pct": 59
+    },
+    {
+     "for": "Columbia: MS Management Science & Engineering; MS Business Analytics (Engineering)",
+     "college": "columbia",
+     "fee": "about $101,592 (36-credit MS)",
+     "amount": "up to $50,000",
+     "pct": 49
     }
    ],
    "deadlines": [],
@@ -4949,18 +4976,28 @@
     "courses": [
      "col-cs",
      "col-ai",
-     "col-ce"
+     "col-ce",
+     "col-mse",
+     "col-qst",
+     "col-msba"
     ]
    },
    "apply": "separate",
    "value": "$50,000",
    "cover": [
     {
-     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering",
+     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering; MS Quantum Science & Technology",
      "college": "columbia",
      "fee": "about $84,660 (30-credit MS)",
      "amount": "$50,000",
      "pct": 59
+    },
+    {
+     "for": "Columbia: MS Management Science & Engineering; MS Business Analytics (Engineering)",
+     "college": "columbia",
+     "fee": "about $101,592 (36-credit MS)",
+     "amount": "$50,000",
+     "pct": 49
     }
    ],
    "deadlines": [],
@@ -5340,7 +5377,10 @@
     "courses": [
      "col-cs",
      "col-ai",
-     "col-ce"
+     "col-ce",
+     "col-mse",
+     "col-qst",
+     "col-msba"
     ]
    },
    "apply": "separate",
@@ -5843,6 +5883,11 @@
     }
    ],
    "tag": "Women only",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -8522,21 +8567,22 @@
    "kind": "uni",
    "scope": {
     "courses": [
-     "ucb-meng"
+     "ucb-meng",
+     "ucb-ieor-meng"
     ]
    },
    "apply": "optin",
    "value": "Fung Excellence Scholarship: about 25-50% of MEng tuition and fees; Opportunity Grant: need-based, amount varies",
    "cover": [
     {
-     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences (25% award)",
+     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences; MEng Industrial Engineering & Operations Research (25% award)",
      "college": "berkeley",
      "fee": "Tuition",
      "amount": "25% of tuition",
      "pct": 25
     },
     {
-     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences (50% award)",
+     "for": "UC Berkeley: MEng Electrical Engineering & Computer Sciences; MEng Industrial Engineering & Operations Research (50% award)",
      "college": "berkeley",
      "fee": "Tuition",
      "amount": "50% of tuition",
@@ -8595,8 +8641,10 @@
    "provider": "Johns Hopkins University",
    "kind": "uni",
    "scope": {
-    "colleges": [
-     "jhu"
+    "courses": [
+     "jhu-cs",
+     "jhu-mssi",
+     "jhu-ds"
     ]
    },
    "apply": "auto",
@@ -10464,14 +10512,22 @@
      "dur-ca",
      "nott-qst",
      "leeds-qt",
-     "gla-ss"
+     "gla-ss",
+     "ku-qis",
+     "tcd-qst",
+     "ucd-phys",
+     "ucd-space",
+     "pad-pod",
+     "cmu-mp",
+     "col-qst",
+     "wisc-qc"
     ]
    },
    "apply": "separate",
    "value": "Tuition, living costs, one-way travel, visa and health costs, up to $120,000",
    "cover": [
     {
-     "for": "UK physics and astronomy master's at a top-rated university",
+     "for": "Physics and astronomy master's at a top-rated university (UK, Europe or USA)",
      "fee": "Full tuition",
      "amount": "Full tuition + living costs",
      "pct": 100
@@ -11710,6 +11766,1954 @@
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Paid monthly for one year."
+  },
+  {
+   "id": "us-quad",
+   "region": "USA",
+   "name": "Quad Fellowship",
+   "provider": "Governments of Australia, India, Japan and the USA (run by IIE)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "mit-eecs",
+     "mit-cse",
+     "stan-cs",
+     "stan-stats",
+     "stan-icme",
+     "harv-ds",
+     "harv-cse-sm",
+     "harv-cse-me",
+     "penn-cis",
+     "penn-dsai",
+     "penn-robo",
+     "penn-cggt",
+     "penn-ssc",
+     "penn-scmp",
+     "corn-meng",
+     "corn-mscs",
+     "corn-mps-is",
+     "corn-mps-ds",
+     "corn-tech-meng",
+     "corn-tech-cm",
+     "corn-ep",
+     "yale-cs",
+     "yale-sds",
+     "jhu-cs",
+     "jhu-mssi",
+     "jhu-ds",
+     "ucb-meng",
+     "ucb-ms",
+     "ucb-msphd",
+     "ucb-maiml",
+     "uc-mpcs9",
+     "uc-mpcs12",
+     "uc-msds",
+     "uc-msads",
+     "uc-msaai",
+     "uc-meng-q",
+     "prin-cs-mse",
+     "prin-ece-meng",
+     "col-cs",
+     "col-ai",
+     "col-ds",
+     "col-ce",
+     "col-qst",
+     "nu-cs",
+     "nu-msai",
+     "nu-ce",
+     "nu-mlds",
+     "ucla-cs",
+     "ucla-ece",
+     "um-cse",
+     "um-ece",
+     "um-ds",
+     "um-msi",
+     "um-aieng",
+     "cmu-mscs",
+     "cmu-msml",
+     "cmu-mcds",
+     "cmu-msaii",
+     "cmu-miis",
+     "cmu-mlt",
+     "cmu-mscv",
+     "cmu-msr",
+     "cmu-mrsd",
+     "cmu-mse",
+     "cmu-privacy",
+     "cmu-msece",
+     "cmu-msaie",
+     "cmu-msis",
+     "cmu-msin",
+     "cmu-mp",
+     "nyu-mscs",
+     "nyu-msis",
+     "nyu-mscei",
+     "nyu-mssc",
+     "nyu-msds",
+     "nyu-tcs",
+     "nyu-tcyber",
+     "nyu-tce",
+     "nyu-qst",
+     "brown-cs",
+     "brown-aiml",
+     "brown-ds",
+     "brown-cyber",
+     "brown-deces",
+     "duke-mscs",
+     "duke-mids",
+     "duke-aipi",
+     "duke-cyber",
+     "duke-msece",
+     "duke-mengece",
+     "duke-pos",
+     "uta-mscs",
+     "uta-ece",
+     "uta-msis",
+     "uiuc-mscs",
+     "uiuc-mcs",
+     "uiuc-mcs-chi",
+     "uiuc-meng-ece",
+     "uiuc-msim",
+     "ucsd-cse",
+     "ucsd-ece",
+     "ucsd-hdsi",
+     "psu-cse",
+     "psu-meng",
+     "psu-inf",
+     "psu-cyber",
+     "psu-gv-ai",
+     "uw-msds",
+     "uw-msim",
+     "uw-clms",
+     "bu-cs",
+     "bu-ai",
+     "bu-cyber",
+     "bu-dcc",
+     "bu-msds",
+     "bu-ece",
+     "bu-qse",
+     "pur-cs",
+     "pur-ece",
+     "pur-swe",
+     "usc-qis",
+     "cub-qe",
+     "ari-opt",
+     "umd-qc",
+     "wisc-qc"
+    ]
+   },
+   "apply": "separate",
+   "value": "$40,000, paid once, for study costs (25 fellows in the USA in 2025)",
+   "cover": [
+    {
+     "for": "MIT",
+     "college": "mit",
+     "fee": "$66,720 a year (2 terms)",
+     "amount": "$40,000",
+     "pct": 60
+    },
+    {
+     "for": "Stanford",
+     "college": "stanford",
+     "fee": "$69,717 a year (3 quarters, Engineering)",
+     "amount": "$40,000",
+     "pct": 57
+    },
+    {
+     "for": "Harvard",
+     "college": "harvard",
+     "fee": "$67,504 (year 1)",
+     "amount": "$40,000",
+     "pct": 59
+    },
+    {
+     "for": "UPenn",
+     "college": "upenn",
+     "fee": "$88,250 (10 course units)",
+     "amount": "$40,000",
+     "pct": 45
+    },
+    {
+     "for": "Cornell",
+     "college": "cornell",
+     "fee": "$73,946 a year",
+     "amount": "$40,000",
+     "pct": 54
+    },
+    {
+     "for": "Yale",
+     "college": "yale",
+     "fee": "$52,400 a year",
+     "amount": "$40,000",
+     "pct": 76
+    },
+    {
+     "for": "JHU",
+     "college": "jhu",
+     "fee": "$68,670 a year",
+     "amount": "$40,000",
+     "pct": 58
+    },
+    {
+     "for": "UC Berkeley",
+     "college": "berkeley",
+     "fee": "$74,005 a year (MEng)",
+     "amount": "$40,000",
+     "pct": 54
+    },
+    {
+     "for": "UChicago",
+     "college": "uchicago",
+     "fee": "about $61,700 (MPCS 9-course, whole programme)",
+     "amount": "$40,000",
+     "pct": 65
+    },
+    {
+     "for": "Princeton",
+     "college": "princeton",
+     "fee": "$65,210 a year",
+     "amount": "$40,000",
+     "pct": 61
+    },
+    {
+     "for": "Columbia",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "$40,000",
+     "pct": 47
+    },
+    {
+     "for": "Northwestern",
+     "college": "northwestern",
+     "fee": "$70,986 (3 quarters)",
+     "amount": "$40,000",
+     "pct": 56
+    },
+    {
+     "for": "UCLA",
+     "college": "ucla",
+     "fee": "$36,891 a year",
+     "amount": "$40,000",
+     "pct": 100
+    },
+    {
+     "for": "Michigan",
+     "college": "umich",
+     "fee": "$66,934 a year (CSE/ECE)",
+     "amount": "$40,000",
+     "pct": 60
+    },
+    {
+     "for": "CMU",
+     "college": "cmu",
+     "fee": "$62,200 a year (SCS)",
+     "amount": "$40,000",
+     "pct": 64
+    },
+    {
+     "for": "NYU",
+     "college": "nyu",
+     "fee": "$61,174 a year (Courant, 24 credits + fees)",
+     "amount": "$40,000",
+     "pct": 65
+    },
+    {
+     "for": "Brown",
+     "college": "brown",
+     "fee": "$87,816 (CS, 8 courses)",
+     "amount": "$40,000",
+     "pct": 46
+    },
+    {
+     "for": "Duke",
+     "college": "duke",
+     "fee": "$69,880 a year (Graduate School)",
+     "amount": "$40,000",
+     "pct": 57
+    },
+    {
+     "for": "UT Austin",
+     "college": "utaustin",
+     "fee": "$21,940 a year (MS CS)",
+     "amount": "$40,000",
+     "pct": 100
+    },
+    {
+     "for": "UCSD",
+     "college": "ucsd",
+     "fee": "$38,087 a year",
+     "amount": "$40,000",
+     "pct": 100
+    },
+    {
+     "for": "Penn State",
+     "college": "pennstate",
+     "fee": "$52,632 a year (Fall 2027 rate)",
+     "amount": "$40,000",
+     "pct": 76
+    },
+    {
+     "for": "UW",
+     "college": "uw",
+     "fee": "about $55,980 (MS Data Science, whole programme)",
+     "amount": "$40,000",
+     "pct": 71
+    },
+    {
+     "for": "BU",
+     "college": "bu",
+     "fee": "$73,024 a year",
+     "amount": "$40,000",
+     "pct": 55
+    },
+    {
+     "for": "Purdue",
+     "college": "purdue",
+     "fee": "$30,318 a year",
+     "amount": "$40,000",
+     "pct": 100
+    },
+    {
+     "for": "Maryland: MS Quantum Computing",
+     "college": "umd",
+     "fee": "$44,840",
+     "amount": "$40,000",
+     "pct": 89
+    },
+    {
+     "for": "Wisconsin: MS Quantum Computing",
+     "college": "wisc",
+     "fee": "$51,000",
+     "amount": "$40,000",
+     "pct": 78
+    },
+    {
+     "for": "Arizona: MS Optical Sciences",
+     "college": "arizona",
+     "fee": "$36,000 a year",
+     "amount": "$40,000",
+     "pct": 100
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Citizens of India (or another Quad or listed Southeast Asian country) with a bachelor's in a STEM field and strong results.",
+    "You must already have applied to an eligible full-time STEM master's in the USA. Computer science, data science, engineering, maths, statistics, astronomy and physics are on the list.",
+    "Business degrees, MBAs and business analytics are ruled out.",
+    "Needs a statement of purpose, two short essays, a two-page resume and three recommendations, at least two from professors. There's an interview."
+   ],
+   "links": [
+    {
+     "t": "How to apply and who can apply",
+     "u": "https://www.quadfellowship.org/apply"
+    },
+    {
+     "t": "Quad Fellowship FAQ",
+     "u": "https://www.quadfellowship.org/faq"
+    },
+    {
+     "t": "Quad Fellowship at IIE",
+     "u": "https://www.iie.org/programs/quad-fellowship/"
+    }
+   ],
+   "note": "The FAQ speaks of MS and MSc degrees, so ask before relying on it for an MEng. You can combine it with other scholarships.",
+   "tag": "Open to Indians",
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "The timeline still says \"To be announced\". The 2025 round ran from 15 January to 3 March, so look again in mid-January.",
+     "u": "https://www.quadfellowship.org/apply",
+     "d": "2026-12-24"
+    }
+   ],
+   "when": "The 2025 fellows were announced on 4 August 2025, so expect to hear shortly before the course starts.",
+   "paid": "One payment for study costs. The site doesn't say when it arrives, so plan to pay the first bill yourself."
+  },
+  {
+   "id": "ww-spie",
+   "region": "India (study anywhere)",
+   "name": "SPIE Optics and Photonics Scholarships",
+   "provider": "SPIE, the international society for optics and photonics",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "duke-pos",
+     "ari-opt",
+     "kit-ksop"
+    ]
+   },
+   "apply": "separate",
+   "value": "$3,000 to $11,000 for tuition, fees, books and equipment (about 80 awards a year)",
+   "cover": [
+    {
+     "for": "Duke: MEng Photonics & Optical Sciences (smallest award)",
+     "college": "duke",
+     "fee": "$107,040",
+     "amount": "$3,000",
+     "pct": 3
+    },
+    {
+     "for": "Duke: MEng Photonics & Optical Sciences (largest award)",
+     "college": "duke",
+     "fee": "$107,040",
+     "amount": "$11,000",
+     "pct": 10
+    },
+    {
+     "for": "Arizona: MS Optical Sciences (smallest award)",
+     "college": "arizona",
+     "fee": "$36,000 a year",
+     "amount": "$3,000",
+     "pct": 8
+    },
+    {
+     "for": "Arizona: MS Optical Sciences (largest award)",
+     "college": "arizona",
+     "fee": "$36,000 a year",
+     "amount": "$11,000",
+     "pct": 31
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2027 application due",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "Students anywhere in the world on an optics or photonics course, for the full academic year of the award.",
+    "You must be an SPIE Student Member (US $20) from 15 February to 30 June.",
+    "One form covers all the awards. Two recommendations must arrive before you can submit it.",
+    "Judged on your likely long-term contribution to the field, not on need."
+   ],
+   "links": [
+    {
+     "t": "SPIE scholarships",
+     "u": "https://spie.org/membership/student-hub/scholarships/optics-and-photonics-education-scholarships"
+    }
+   ],
+   "note": "The rules say you must be enrolled on the course. If you only have an offer by February, ask scholarships@spie.org whether that counts; otherwise apply once you've started.",
+   "recheck": [],
+   "when": "Told by email in May or June 2027.",
+   "paid": "To be used for tuition, fees, books and equipment in that academic year."
+  },
+  {
+   "id": "mit-mban-fellow",
+   "region": "USA",
+   "name": "MIT Sloan Business Analytics Fellowships",
+   "provider": "MIT Sloan",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mit-mban"
+    ]
+   },
+   "apply": "auto",
+   "value": "A limited number of merit fellowships, on top of a tuition offset of $22,000 or more that every student gets",
+   "cover": [
+    {
+     "for": "MIT: Master of Business Analytics (Sloan) (tuition offset for every student)",
+     "college": "mit",
+     "fee": "$96,884",
+     "amount": "$22,000 or more",
+     "pct": 23
+    }
+   ],
+   "coverNote": "The fellowship amount isn't published",
+   "deadlines": [
+    {
+     "l": "Course application by (3 pm ET)",
+     "d": "2027-01-05"
+    }
+   ],
+   "elig": [
+    "Every admitted student of any nationality is considered; no extra form.",
+    "The offset comes from taking part in the Analytics Capstone Project."
+   ],
+   "links": [
+    {
+     "t": "Financing the MBAn",
+     "u": "https://mitsloan.mit.edu/master-of-business-analytics/admissions/tuition-and-financial-aid"
+    },
+    {
+     "t": "MBAn FAQ",
+     "u": "https://mitsloan.mit.edu/master-of-business-analytics/admissions/frequently-asked-questions"
+    }
+   ],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "The offset and any fellowship come off your tuition."
+  },
+  {
+   "id": "asst-mit-mban",
+   "region": "USA",
+   "name": "MIT Sloan Business Analytics research / teaching assistant posts",
+   "provider": "MIT Sloan",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mit-mban"
+    ]
+   },
+   "apply": "separate",
+   "value": "Salary plus some tuition for up to 10 hours a week",
+   "coverNote": "Depends on the hours",
+   "deadlines": [],
+   "elig": [
+    "The programme office helps a number of students find research posts with Sloan faculty.",
+    "You find teaching posts yourself; the office must approve every paid post."
+   ],
+   "links": [
+    {
+     "t": "Financing the MBAn",
+     "u": "https://mitsloan.mit.edu/master-of-business-analytics/admissions/tuition-and-financial-aid"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "asst-stanford-mse",
+   "region": "USA",
+   "name": "Stanford MS&E Course / Research Assistantship",
+   "provider": "Stanford University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "stan-mse"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid course or research assistant posts, one quarter at a time",
+   "coverNote": "Not guaranteed; fewer than 10% of master's students get one",
+   "deadlines": [],
+   "elig": [
+    "Apply each quarter once you're a student. Most posts go to returning students, not new ones."
+   ],
+   "links": [
+    {
+     "t": "MS&E admission FAQ",
+     "u": "https://msande.stanford.edu/academics-admissions/graduate/admission/admission-faqs"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "penn-khan",
+   "region": "USA",
+   "name": "Khan Fellowship (Penn Engineering)",
+   "provider": "University of Pennsylvania",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "upenn"
+    ]
+   },
+   "apply": "auto",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "value": "$8,500 off first-year tuition",
+   "cover": [
+    {
+     "for": "UPenn",
+     "college": "upenn",
+     "fee": "$88,250 (10 course units)",
+     "amount": "$8,500",
+     "pct": 10
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "For Penn Engineering master's students. No form: you're considered when you apply for the course.",
+    "First priority goes to students from places in humanitarian crisis (Pakistan, Afghanistan and Bangladesh are among those named).",
+    "If there are none, preference goes to people who studied or worked in South or Central Asia, North Africa or East Africa. India is in South Asia."
+   ],
+   "links": [
+    {
+     "t": "Funding your education, Penn Engineering",
+     "u": "https://gradadm.engineering.upenn.edu/funding-your-education/"
+    }
+   ],
+   "note": "Penn Engineering generally doesn't fund master's students, and its main merit scholarship is only for US citizens and permanent residents.",
+   "tag": "South Asia preference",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "corn-meng-deans",
+   "region": "USA",
+   "name": "Cornell MEng Dean's Fellowship",
+   "provider": "Cornell Duffield Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-ep"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full tuition for two semesters",
+   "cover": [
+    {
+     "for": "Cornell: MEng Engineering Physics (Ithaca)",
+     "college": "cornell",
+     "fee": "$73,946 a year",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Full MEng application by",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Merit only, very selective, and no extra form.",
+    "Preference goes to US applicants, so don't count on it."
+   ],
+   "links": [
+    {
+     "t": "Paying for your MEng",
+     "u": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/"
+    }
+   ],
+   "note": "The Computer Science MEng isn't eligible for this award.",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "corn-mec",
+   "region": "USA",
+   "name": "Cornell Master of Engineering Committee (MEC) Fellowship",
+   "provider": "Cornell Duffield Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "corn-ep"
+    ]
+   },
+   "apply": "auto",
+   "value": "Part of tuition (the amount changes each year)",
+   "coverNote": "Amount set each year (not published)",
+   "deadlines": [
+    {
+     "l": "Full MEng application by",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Merit only, and no extra form.",
+    "Later applications may not be fully considered."
+   ],
+   "links": [
+    {
+     "t": "Paying for your MEng",
+     "u": "https://www.duffield.cornell.edu/meng/paying-for-your-meng-degree/"
+    }
+   ],
+   "note": "Cornell also has paid teaching or research support posts (about 7.5 hours a week, with a stipend but no tuition waiver), usually offered with admission. The Computer Science MEng isn't eligible for this fellowship.",
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "corn-msba-merit",
+   "region": "USA",
+   "name": "Cornell Business Analytics Merit Scholarship",
+   "provider": "Cornell SC Johnson College of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cor-msba"
+    ]
+   },
+   "apply": "auto",
+   "value": "Limited merit scholarships",
+   "coverNote": "Amount set at admission (not published); tuition is $89,864 for 2026-27",
+   "deadlines": [
+    {
+     "l": "Deadline 2",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Deadline 3",
+     "d": "2027-03-01"
+    },
+    {
+     "l": "Deadline 4",
+     "d": "2027-04-15"
+    }
+   ],
+   "elig": [
+    "All applicants, US or international, are considered; no separate form.",
+    "Money is limited, so apply in an early round."
+   ],
+   "links": [
+    {
+     "t": "MSBA tuition and funding",
+     "u": "https://business.cornell.edu/admissions/graduate/msba/tuition/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "jhu-carey-merit",
+   "region": "USA",
+   "name": "Johns Hopkins Carey Merit Scholarship",
+   "provider": "Johns Hopkins Carey Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "jhu-isai",
+     "jhu-baai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarships; the number varies by course",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-13"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-02-10"
+    },
+    {
+     "l": "Round 4",
+     "d": "2027-03-10"
+    },
+    {
+     "l": "Round 5",
+     "d": "2027-04-14"
+    }
+   ],
+   "elig": [
+    "International students are considered for the merit scholarships of their course; most need no separate form.",
+    "Limited and competitive."
+   ],
+   "links": [
+    {
+     "t": "Financial aid for international students",
+     "u": "https://carey.jhu.edu/admissions/financial-aid/prospective-international-students"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "jhu-carey-endowed",
+   "region": "USA",
+   "name": "Johns Hopkins Carey Endowed Scholarships",
+   "provider": "Johns Hopkins Carey Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "jhu-isai",
+     "jhu-baai"
+    ]
+   },
+   "apply": "separate",
+   "value": "About $3,800 on average, off tuition",
+   "cover": [
+    {
+     "for": "JHU: MS in Information Systems & AI for Business (Carey); MS in Business Analytics & AI (Carey)",
+     "college": "jhu",
+     "fee": "$78,500",
+     "amount": "about $3,800",
+     "pct": 5
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Current students and anyone with an offer can apply.",
+    "Mostly on merit; returning students may be funded first. Half is paid in autumn and half in spring."
+   ],
+   "links": [
+    {
+     "t": "Carey endowed scholarships",
+     "u": "https://carey.jhu.edu/admissions/financial-aid/institutional-aid"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027-28 application window",
+     "x": "The 2026-27 round has closed. Applications generally open in March or April.",
+     "u": "https://carey.jhu.edu/admissions/financial-aid/institutional-aid",
+     "d": "2026-12-24"
+    }
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Half off the autumn bill and half off the spring bill."
+  },
+  {
+   "id": "ucb-man-schol",
+   "region": "USA",
+   "name": "Berkeley Master of Analytics Excellence Scholarship / Opportunity Grant",
+   "provider": "UC Berkeley IEOR",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucb-man"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarship and a need-based grant",
+   "coverNote": "Amounts not published; the programme fee is $79,600 for 2026-27",
+   "deadlines": [
+    {
+     "l": "Course application by (8:59 pm Pacific)",
+     "d": "2027-01-06"
+    }
+   ],
+   "elig": [
+    "Every full-time applicant is considered for both; no separate form.",
+    "The grant looks at financial need, limited access to resources and geographic diversity.",
+    "The course also has a KONE Fellowship for analytics in city transport and sustainability."
+   ],
+   "links": [
+    {
+     "t": "Costs and financing",
+     "u": "https://analytics.berkeley.edu/costs-and-financing/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uc-meng-schol",
+   "region": "USA",
+   "name": "UChicago Master of Engineering Partial Scholarship",
+   "provider": "UChicago Pritzker School of Molecular Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uc-meng-q"
+    ]
+   },
+   "apply": "auto",
+   "value": "Part of tuition",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-21"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-04-01"
+    },
+    {
+     "l": "Round 4",
+     "d": "2027-06-21"
+    }
+   ],
+   "elig": [
+    "All applicants are considered; no separate form. Usually awarded with the offer."
+   ],
+   "links": [
+    {
+     "t": "MEng tuition and funding",
+     "u": "https://pme.uchicago.edu/admissions/master-engineering-admissions/tuition-funding"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "col-deans-ms",
+   "region": "USA",
+   "name": "Dean's MS Academic Excellence Fellowship (Columbia Engineering)",
+   "provider": "Columbia Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-cs",
+     "col-ai",
+     "col-ce",
+     "col-mse",
+     "col-qst",
+     "col-msba"
+    ]
+   },
+   "apply": "auto",
+   "value": "Part of tuition, awarded by each department on merit",
+   "coverNote": "Amount set by the department (not published)",
+   "deadlines": [
+    {
+     "l": "Date in the catalogue for departmental funding (passed)",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "No separate form: departments pick from the applications they receive."
+   ],
+   "links": [
+    {
+     "t": "Columbia Engineering graduate funding",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
+    },
+    {
+     "t": "Financial aid for graduate study",
+     "u": "https://bulletin.columbia.edu/columbia-engineering/graduate-studies/financial-aid-graduate-study/"
+    }
+   ],
+   "note": "Columbia's catalogue asks for the application by 15 December to be considered for departmental funding. If you apply later, ask the department whether you can still be considered.",
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "col-e4c",
+   "region": "USA",
+   "name": "Graduate Fellowship in Engineering for Change (Columbia)",
+   "provider": "Columbia Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-cs",
+     "col-ai",
+     "col-ce",
+     "col-mse",
+     "col-qst",
+     "col-msba"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to $25,000 for one year, off tuition and fees",
+   "cover": [
+    {
+     "for": "Columbia: MS Computer Science; MS Artificial Intelligence; MS Computer Engineering; MS Quantum Science & Technology",
+     "college": "columbia",
+     "fee": "about $84,660 (30-credit MS)",
+     "amount": "up to $25,000",
+     "pct": 30
+    },
+    {
+     "for": "Columbia: MS Management Science & Engineering; MS Business Analytics (Engineering)",
+     "college": "columbia",
+     "fee": "about $101,592 (36-credit MS)",
+     "amount": "up to $25,000",
+     "pct": 25
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "MS students who have faced extraordinary challenges on the way into engineering and can show financial need.",
+    "Apply after you've submitted your Columbia Engineering application; decided after admission."
+   ],
+   "links": [
+    {
+     "t": "Engineering for Change fellowship",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-funding-opportunities/graduate-fellowships/graduate-fellowship-engineering"
+    },
+    {
+     "t": "Columbia Engineering graduate funding",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
+    }
+   ],
+   "tag": "Need-based",
+   "recheck": [],
+   "when": "Decided after you've been admitted.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "col-sps-deans",
+   "region": "USA",
+   "name": "Columbia SPS Dean's Fellowship",
+   "provider": "Columbia School of Professional Studies",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "col-tm"
+    ]
+   },
+   "apply": "optin",
+   "value": "An award towards tuition",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Priority deadline",
+     "d": "2027-02-15"
+    },
+    {
+     "l": "Suggested for international students",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "For admitted students starting an MS in autumn 2027 who show academic preparation, professional potential and financial need.",
+    "Confirm your eligibility inside the course application. You're told in the admission letter.",
+    "Money is limited, so apply early."
+   ],
+   "links": [
+    {
+     "t": "SPS financial aid and scholarships",
+     "u": "https://sps.columbia.edu/students/student-advising/tuition-finance/financial-aid-and-scholarships"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "ucla-msba-merit",
+   "region": "USA",
+   "name": "UCLA Anderson Business Analytics Scholarship",
+   "provider": "UCLA Anderson School of Management",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucla-msba"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarships of varied amounts",
+   "coverNote": "Amount set at admission (not published); tuition and fees are about $93,214 for the whole course",
+   "deadlines": [
+    {
+     "l": "Round 1",
+     "d": "2027-01-08"
+    },
+    {
+     "l": "Round 2",
+     "d": "2027-03-05"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-05-07"
+    }
+   ],
+   "elig": [
+    "Every complete application is considered; no extra form.",
+    "Based on grades, work experience and how you compare with others in the pool."
+   ],
+   "links": [
+    {
+     "t": "MSBA fees and financing",
+     "u": "https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics/financing"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "cmu-heinz-mism",
+   "region": "USA",
+   "name": "Heinz College Scholarships and Fellowships (Information Systems Management)",
+   "provider": "Carnegie Mellon Heinz College",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cmu-mism"
+    ]
+   },
+   "apply": "optin",
+   "value": "10% to 75% of tuition; a few half-tuition and full-tuition fellowships",
+   "cover": [
+    {
+     "for": "CMU: Information Systems Management (smallest merit award)",
+     "college": "cmu",
+     "fee": "Tuition",
+     "amount": "10% of tuition",
+     "pct": 10
+    },
+    {
+     "for": "CMU: Information Systems Management (largest merit award)",
+     "college": "cmu",
+     "fee": "Tuition",
+     "amount": "75% of tuition",
+     "pct": 75
+    },
+    {
+     "for": "CMU: Information Systems Management (Excellence in Technology Fellowship)",
+     "college": "cmu",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "CMU: Information Systems Management (Heinz College Fellowship)",
+     "college": "cmu",
+     "fee": "Tuition",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-10"
+    }
+   ],
+   "elig": [
+    "Say in the course application that you want to be considered for merit support. No other form.",
+    "The Excellence in Technology Fellowship looks for potential in IT and leadership.",
+    "The American Technology Fellowship is for US citizens only."
+   ],
+   "links": [
+    {
+     "t": "Scholarships for this course",
+     "u": "https://www.heinz.cmu.edu/programs/information-systems-management-master/financial-aid-and-scholarships-mism"
+    },
+    {
+     "t": "How to apply",
+     "u": "https://www.heinz.cmu.edu/programs/information-systems-management-master/admissions-how-to-apply"
+    }
+   ],
+   "note": "Scholarship holders can also apply for research or other part-time work worth $5,000 to $6,000 a year.",
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "nyu-sps-scholars",
+   "region": "USA",
+   "name": "NYU SPS Distinguished Scholars Award",
+   "provider": "NYU School of Professional Studies",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nyu-entm"
+    ]
+   },
+   "apply": "auto",
+   "value": "$7,000 to $11,000 over two years",
+   "cover": [
+    {
+     "for": "NYU: MS Entrepreneurship & Management (School of Professional Studies) (smallest award)",
+     "college": "nyu",
+     "fee": "about $86,880 (30 credits)",
+     "amount": "$7,000",
+     "pct": 8
+    },
+    {
+     "for": "NYU: MS Entrepreneurship & Management (School of Professional Studies) (largest award)",
+     "college": "nyu",
+     "fee": "about $86,880 (30 credits)",
+     "amount": "$11,000",
+     "pct": 13
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Priority 2 deadline",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "All applicants, US or international, are considered from the course application.",
+    "Apply by a priority deadline to be eligible."
+   ],
+   "links": [
+    {
+     "t": "SPS graduate tuition and financial aid",
+     "u": "https://www.sps.nyu.edu/join/graduate-admissions/tuition-and-financial-aid.html"
+    },
+    {
+     "t": "Application deadlines",
+     "u": "https://www.sps.nyu.edu/join/graduate-admissions.html"
+    }
+   ],
+   "note": "After a semester at NYU you can also apply to the Dean's Scholars Program (up to $10,000).",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "brown-prime-merit",
+   "region": "USA",
+   "name": "Brown PRIME Scholarship",
+   "provider": "Brown University School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "brown-prime"
+    ]
+   },
+   "apply": "optin",
+   "value": "Limited scholarships based on merit and need",
+   "coverNote": "Amount set at admission (not published); tuition is about $76,200",
+   "deadlines": [
+    {
+     "l": "Final course deadline",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "All applicants, US or international, are considered.",
+    "Your degree subject and any technology innovation or startup work count.",
+    "Send the CSS Profile (Brown code 3189) to be considered for the fullest award."
+   ],
+   "links": [
+    {
+     "t": "PRIME tuition and financial aid",
+     "u": "https://prime.brown.edu/apply/tuitionfinancial-aid"
+    },
+    {
+     "t": "PRIME FAQs",
+     "u": "https://prime.brown.edu/faqs"
+    }
+   ],
+   "note": "Many PRIME students also work as paid teaching assistants on two large undergraduate courses.",
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "duke-mem-fellow",
+   "region": "USA",
+   "name": "Duke MEM Wilkinson & Garda Fellowships",
+   "provider": "Duke Pratt School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "duke-mem"
+    ]
+   },
+   "apply": "auto",
+   "value": "$10,000 each (two awards)",
+   "cover": [
+    {
+     "for": "Duke: Master of Engineering Management",
+     "college": "duke",
+     "fee": "$72,450",
+     "amount": "$10,000",
+     "pct": 14
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-19"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-03-17"
+    }
+   ],
+   "elig": [
+    "For applicants with outstanding undergraduate records, chosen on leadership, GPA and GRE scores in the application."
+   ],
+   "links": [
+    {
+     "t": "Pratt master's tuition & financial aid",
+     "u": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+    }
+   ],
+   "note": "The page doesn't say whether international students qualify, so ask Duke before counting on it.",
+   "tag": "2 awards",
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uta-mccombs-merit",
+   "region": "USA",
+   "name": "Texas McCombs MS Merit Scholarships",
+   "provider": "UT Austin McCombs School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uta-btai",
+     "uta-baai"
+    ]
+   },
+   "apply": "auto",
+   "value": "A limited number of merit scholarships",
+   "coverNote": "Amount set at admission (not published); tuition is $59,700",
+   "deadlines": [
+    {
+     "l": "Round 2, last for international applicants",
+     "d": "2027-01-12"
+    }
+   ],
+   "elig": [
+    "All MS applicants are considered; no separate form.",
+    "Applying early gives you the best chance."
+   ],
+   "links": [
+    {
+     "t": "Business Analytics & AI tuition and aid",
+     "u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/on-campus/admissions/tuition-financial-aid/"
+    },
+    {
+     "t": "Business Technology & AI FAQ",
+     "u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-technology-and-artificial-intelligence/admissions/faq"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uiuc-msba-merit",
+   "region": "USA",
+   "name": "Illinois Gies Business Analytics Scholarship",
+   "provider": "Gies College of Business, University of Illinois",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uiuc-msba"
+    ]
+   },
+   "apply": "optin",
+   "value": "Part of tuition",
+   "coverNote": "Amount set at admission (not published); tuition and campus fees are $58,052 (two semesters) or $77,786 (three)",
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-13"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-03-31"
+    },
+    {
+     "l": "Round 4, last for international applicants",
+     "d": "2027-05-05"
+    }
+   ],
+   "elig": [
+    "Choose \"Yes\" in the Financial Aid section of the application and complete the scholarship acknowledgement.",
+    "Only partial scholarships; there are no assistant jobs that cover full tuition."
+   ],
+   "links": [
+    {
+     "t": "MSBA tuition and scholarships",
+     "u": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/tuition-fees"
+    },
+    {
+     "t": "MSBA common questions",
+     "u": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/common-questions"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "ucsd-rady-merit",
+   "region": "USA",
+   "name": "UC San Diego Rady Scholarships and Fellowships",
+   "provider": "Rady School of Management, UC San Diego",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucsd-msba"
+    ]
+   },
+   "apply": "optin",
+   "value": "Limited merit scholarships, plus donor fellowships",
+   "coverNote": "Amounts not published",
+   "deadlines": [
+    {
+     "l": "Round 3",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "All admitted students, US or international, are considered for the merit scholarship with no extra form.",
+    "For the donor fellowships, fill in the \"Financial Assistance\" section and its short answer in the application."
+   ],
+   "links": [
+    {
+     "t": "MSBA tuition and aid",
+     "u": "https://rady.ucsd.edu/programs/ms-business-analytics/tuition-aid.html"
+    },
+    {
+     "t": "Rady fellowships",
+     "u": "https://rady.ucsd.edu/programs/fellowships/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uw-ent-awards",
+   "region": "USA",
+   "name": "Foster MS Entrepreneurship Awards",
+   "provider": "University of Washington Foster School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uw-ent"
+    ]
+   },
+   "apply": "separate",
+   "value": "$5,000 each (two awards)",
+   "cover": [
+    {
+     "for": "UW: MS in Entrepreneurship (Foster)",
+     "college": "uw",
+     "fee": "$50,591",
+     "amount": "$5,000",
+     "pct": 10
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "For students on this course, chosen on entrepreneurial spirit and academic merit.",
+    "You apply after you start: details are shared in the first quarter."
+   ],
+   "links": [
+    {
+     "t": "Fees and financing",
+     "u": "https://foster.uw.edu/academics/degree-programs/master-of-science-in-entrepreneurship/program-fees-financing/"
+    }
+   ],
+   "tag": "2 awards",
+   "recheck": [],
+   "when": "After you've started; details come in the first quarter.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uw-msba-schol",
+   "region": "USA",
+   "name": "Foster Business Analytics Scholarship",
+   "provider": "University of Washington Foster School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uw-msba"
+    ]
+   },
+   "apply": "auto",
+   "value": "A limited pool of funding",
+   "coverNote": "Amount set at admission (not published); the course costs $62,955",
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-05"
+    }
+   ],
+   "elig": [
+    "Everyone is considered when they apply."
+   ],
+   "links": [
+    {
+     "t": "MSBA fees and financing",
+     "u": "https://foster.uw.edu/academics/degree-programs/master-science-business-analytics/program-fees-financing-msba/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "uw-gix-schol",
+   "region": "USA",
+   "name": "GIX Technology Innovation Partial Scholarship",
+   "provider": "University of Washington Global Innovation Exchange",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uw-msti"
+    ]
+   },
+   "apply": "auto",
+   "value": "Part of tuition",
+   "coverNote": "Amount set at admission (not published); the course costs about $70,428",
+   "deadlines": [
+    {
+     "l": "Round 2",
+     "d": "2027-01-14"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-03-25"
+    }
+   ],
+   "elig": [
+    "All applicants are considered during admission; no separate form.",
+    "It never covers full tuition or living costs."
+   ],
+   "links": [
+    {
+     "t": "MSTI tuition and scholarships",
+     "u": "https://gix.uw.edu/graduate/msti/tuition"
+    }
+   ],
+   "note": "F-1 students can also take campus jobs at GIX (grader, prototyping lab, IT) for up to 19.5 hours a week in term.",
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "bu-qse-merit",
+   "region": "USA",
+   "name": "BU Quantum Science & Engineering Merit Scholarship",
+   "provider": "Boston University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-qse"
+    ]
+   },
+   "apply": "auto",
+   "value": "Part of tuition",
+   "coverNote": "Amount set at admission (not published); tuition is $73,024 for two semesters",
+   "deadlines": [
+    {
+     "l": "Priority deadline",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Final deadline",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "All students are considered."
+   ],
+   "links": [
+    {
+     "t": "MS in QSE: the FAQs",
+     "u": "https://www.bu.edu/physics/graduate-program/ms-quantum/faqs/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "bu-met-merit",
+   "region": "USA",
+   "name": "BU Metropolitan College Merit Scholarship",
+   "provider": "Boston University Metropolitan College",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-iet"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarship",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "International course deadline",
+     "d": "2027-06-01"
+    }
+   ],
+   "elig": [
+    "All master's applicants, US or international, are considered; no separate form.",
+    "Based on grades and work experience. You're told with your admission decision."
+   ],
+   "links": [
+    {
+     "t": "MET merit scholarships",
+     "u": "https://www.bu.edu/met/admissions/financial-aid/scholarships/merit-scholarships/"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "bu-met-bridge",
+   "region": "USA",
+   "name": "Bridge to Boston Scholarship",
+   "provider": "Boston University Metropolitan College",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bu-iet"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to $5,000 ($2,500 a semester)",
+   "cover": [
+    {
+     "for": "BU: MS Innovation & Entrepreneurship: Technology (Metropolitan College)",
+     "college": "bu",
+     "fee": "$74,072 (total cost, two semesters)",
+     "amount": "up to $5,000",
+     "pct": 7
+    }
+   ],
+   "deadlines": [],
+   "elig": [
+    "Admitted to a BU MET master's, studying full-time on campus, and not yet started classes.",
+    "Send a short statement on how the money would let you enrol."
+   ],
+   "links": [
+    {
+     "t": "Bridge to Boston Scholarship",
+     "u": "https://www.bu.edu/met/admissions/financial-aid/scholarships/bridge-to-boston-scholarship/"
+    }
+   ],
+   "note": "The page doesn't mention nationality or a closing date, so ask MET Admissions when you get your offer.",
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "$2,500 off each semester's bill."
+  },
+  {
+   "id": "purdue-baim-merit",
+   "region": "USA",
+   "name": "Purdue Daniels Business Analytics Scholarships and Assistantships",
+   "provider": "Purdue University Mitch Daniels School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "purdue-baim"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarships and assistantships",
+   "coverNote": "Amount set at admission (not published)",
+   "deadlines": [
+    {
+     "l": "Final deadline for international applicants",
+     "d": "2027-04-01"
+    }
+   ],
+   "elig": [
+    "All applicants are considered during the admission review; no separate form.",
+    "There may also be hourly paid research and consulting work at the school's centres."
+   ],
+   "links": [
+    {
+     "t": "Tuition and financial aid",
+     "u": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/tuition.php"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "asu-wpc-schol",
+   "region": "USA",
+   "name": "W. P. Carey Scholarship",
+   "provider": "Arizona State University W. P. Carey School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "asu-ei"
+    ]
+   },
+   "apply": "separate",
+   "value": "A limited number of scholarships",
+   "coverNote": "Amount not published; the course costs about $63,000",
+   "deadlines": [
+    {
+     "l": "International priority deadline for the course",
+     "d": "2027-02-01"
+    },
+    {
+     "l": "International final deadline for the course",
+     "d": "2027-04-01"
+    }
+   ],
+   "elig": [
+    "A short form that you fill in after you've been admitted.",
+    "Based on grades, leadership, community involvement and goals. ASU calls it extremely competitive."
+   ],
+   "links": [
+    {
+     "t": "Cost and financial aid",
+     "u": "https://wpcarey.asu.edu/masters-programs/entrepreneurship/cost-financial-aid"
+    }
+   ],
+   "note": "If your employer signs up as an ASU academic partner, its staff can get scholarships of $2,000 to $25,000.",
+   "cover": [],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "usc-marshall-merit",
+   "region": "USA",
+   "name": "USC Marshall MS Scholarship",
+   "provider": "USC Marshall School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "usc-msei",
+     "usc-mse",
+     "usc-ba"
+    ]
+   },
+   "apply": "auto",
+   "value": "A limited number of scholarships",
+   "coverNote": "Amount set at admission (not published); tuition is about $68,607 for the two entrepreneurship courses and $83,853 for Business Analytics at 2025-26 rates",
+   "deadlines": [
+    {
+     "l": "Round 2 (last round with priority)",
+     "d": "2027-01-15"
+    },
+    {
+     "l": "Round 3",
+     "d": "2027-04-15"
+    }
+   ],
+   "elig": [
+    "US and international students are eligible; no separate form.",
+    "Rounds 1 and 2 get priority."
+   ],
+   "links": [
+    {
+     "t": "Entrepreneurship & Innovation admissions",
+     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/admissions"
+    },
+    {
+     "t": "Social Entrepreneurship admissions",
+     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-social-entrepreneurship/admissions"
+    },
+    {
+     "t": "Business Analytics tuition and aid",
+     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/tuition-and-fees"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Within 10 days of your admission. If you aren't picked, you won't hear anything.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "usc-viterbi-deans",
+   "region": "USA",
+   "name": "USC Viterbi Dean's Scholarship",
+   "provider": "USC Viterbi School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "usc-qis"
+    ]
+   },
+   "apply": "auto",
+   "value": "$10,000 to $30,000",
+   "coverNote": "USC's engineering tuition for 2027-28 isn't out, so there's no percentage yet",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline for autumn 2027 (passed)",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "Open to all international and US students on a full-time, on-campus Viterbi master's.",
+    "No separate form, but the whole application had to be in by 15 December."
+   ],
+   "links": [
+    {
+     "t": "Viterbi master's scholarships",
+     "u": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/"
+    }
+   ],
+   "note": "Closed for autumn 2027. You can still apply for the course itself until 15 January.",
+   "cover": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "rice-psm-merit",
+   "region": "USA",
+   "name": "Rice Professional Science Master's Scholarships",
+   "provider": "Rice University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "rice-space"
+    ]
+   },
+   "apply": "auto",
+   "value": "About 15% off tuition at admission; corporate scholarships of $7,000 to $9,000 later",
+   "cover": [
+    {
+     "for": "Rice: MS Space Studies (at admission)",
+     "college": "rice",
+     "fee": "$60,900 (three semesters)",
+     "amount": "about 15% of tuition",
+     "pct": 15
+    },
+    {
+     "for": "Rice: MS Space Studies (corporate, lowest)",
+     "college": "rice",
+     "fee": "$60,900 (three semesters)",
+     "amount": "$7,000",
+     "pct": 11
+    },
+    {
+     "for": "Rice: MS Space Studies (corporate, highest)",
+     "college": "rice",
+     "fee": "$60,900 (three semesters)",
+     "amount": "$9,000",
+     "pct": 15
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Course application by",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "The 15% reduction goes to a few exceptionally qualified applicants, picked during admission.",
+    "Corporate scholarships are open to all enrolled students: apply in your first autumn, and it's paid towards the spring term."
+   ],
+   "links": [
+    {
+     "t": "Financial assistance",
+     "u": "https://profms.rice.edu/financial-assistance"
+    },
+    {
+     "t": "FAQs",
+     "u": "https://profms.rice.edu/faqs"
+    }
+   ],
+   "note": "There are no teaching or graduate assistant posts for this degree.",
+   "recheck": [],
+   "when": "The 15% reduction comes with your offer. Corporate scholarships are decided in your first autumn.",
+   "paid": "The 15% comes off your tuition; a corporate scholarship is credited to the spring term."
+  },
+  {
+   "id": "ari-opt-schol",
+   "region": "USA",
+   "name": "Wyant College First-Year Scholarships (Wyant and Goodman)",
+   "provider": "University of Arizona Wyant College of Optical Sciences",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ari-opt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Usually one award a year each",
+   "coverNote": "Amounts not published",
+   "deadlines": [],
+   "elig": [
+    "Open to first-year graduate students from anywhere in the world, on academic excellence.",
+    "Goodman names computer science as a suitable degree and looks for a GPA of 3.7 out of 4 or better.",
+    "The college says its internal scholarships are applied for each spring, for the next academic year, in Arizona's Scholarship Universe."
+   ],
+   "links": [
+    {
+     "t": "James C. Wyant scholarship",
+     "u": "https://optics.arizona.edu/james-c-wyant-graduate-student-scholarship-optical-sciences"
+    },
+    {
+     "t": "Joseph W. Goodman scholarship",
+     "u": "https://optics.arizona.edu/joseph-w-goodman-graduate-student-endowed-scholarship-optical-sciences"
+    },
+    {
+     "t": "Graduate FAQs",
+     "u": "https://optics.arizona.edu/prospective-students/grad-faqs"
+    }
+   ],
+   "cover": [],
+   "recheck": [],
+   "when": "Applied for each spring for the next academic year.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "asst-arizona-opt",
+   "region": "USA",
+   "name": "Arizona Optical Sciences Research / Teaching Assistantship",
+   "provider": "University of Arizona Wyant College of Optical Sciences",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ari-opt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Part or all of tuition, health cover and a small stipend",
+   "coverNote": "Part or all of tuition while you hold the post",
+   "deadlines": [],
+   "elig": [
+    "Master's students are funded case by case, with no guarantee.",
+    "Research posts: write to professors yourself once you've accepted your place. Teaching posts need direct experience of the course's material."
+   ],
+   "links": [
+    {
+     "t": "Scholarships & funding",
+     "u": "https://optics.arizona.edu/osc-students/scholarships-funding"
+    },
+    {
+     "t": "Graduate FAQs",
+     "u": "https://optics.arizona.edu/prospective-students/grad-faqs"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "psu-sedi-fund",
+   "region": "USA",
+   "name": "Penn State SEDI Scholarships and Assistantships",
+   "provider": "Penn State School of Engineering Design and Innovation",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psu-edi"
+    ]
+   },
+   "apply": "auto",
+   "value": "Scholarships, fellowships and research or teaching assistantships",
+   "coverNote": "Depends on the award (not published)",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline (passed)",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "All applicants are considered for assistantships and fellowships; no separate form.",
+    "For scholarships, the complete application had to be in by 15 December."
+   ],
+   "links": [
+    {
+     "t": "How to apply",
+     "u": "https://www.sedi.psu.edu/academics/graduate/apply.aspx"
+    }
+   ],
+   "note": "Funding offers usually come in February or March, separately from the admission decision.",
+   "cover": [],
+   "recheck": [],
+   "when": "Usually February or March, separately from the admission decision.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   }
  ],
  "fieldsDone": [
@@ -11723,9 +13727,58 @@
   "Denmark",
   "Ireland",
   "Italy",
-  "Spain"
+  "Spain",
+  "USA"
  ],
  "checked": {
+  "stanford": [
+   {
+    "t": "Stanford MS&E gives fellowships only to PhD students; master's students can only apply for paid assistant posts.",
+    "u": "https://msande.stanford.edu/academics-admissions/graduate/admission/admission-faqs"
+   }
+  ],
+  "northwestern": [
+   {
+    "t": "Northwestern Engineering says it generally doesn't fund master's students. On the Design Innovation course you can apply for hourly paid Design Coach and workshop jobs.",
+    "u": "https://www.mccormick.northwestern.edu/academics/graduate/prospective-student-resources/financial-aid.html"
+   }
+  ],
+  "colorado": [
+   {
+    "t": "Colorado's department says it very rarely funds master's students, and applicants are considered automatically if it can.",
+    "u": "https://www.colorado.edu/ecee/admissions/graduate-admissions/funding-opportunities"
+   }
+  ],
+  "umd": [
+   {
+    "t": "Maryland's Science Academy doesn't offer or guarantee assistantships or fellowships, but you can apply for posts in other departments.",
+    "u": "https://cmns.umd.edu/graduate/science-academy/about/faqs"
+   }
+  ],
+  "wisc": [
+   {
+    "t": "Wisconsin's Quantum Computing students may work as teaching, research or project assistants, but can't take the tuition waiver that comes with those posts.",
+    "u": "https://www.physics.wisc.edu/graduate/msqc-program/"
+   }
+  ],
+  "tamu": [
+   {
+    "t": "Texas A&M's Entrepreneurial Leadership page names no scholarship of its own; it sends you to the university's aid office.",
+    "u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/"
+   }
+  ],
+  "duke": [
+   {
+    "t": "Duke Fuqua's scholarship page for the Quantitative Management course wouldn't open on 24 December 2026, so its awards aren't confirmed here. Check the page before you apply.",
+    "u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/financing-your-degree"
+   }
+  ],
+  "cmu": [
+   {
+    "t": "Technology Innovation Management offers a full scholarship only through the CMU RALES Fellows Program, for dual-degree students who start in the autumn.",
+    "u": "https://engineering.cmu.edu/etim/admissions/index.html"
+   }
+  ],
   "ucla": [
    {
     "t": "UCLA CS: MS applicants aren't eligible for departmental funding, and TA/GSR/reader posts aren't guaranteed (you can't apply for them during admission).",
@@ -11793,6 +13846,10 @@
    }
   ],
   "uw": [
+   {
+    "t": "Foster's Information Systems page mentions scholarship money only for the Bridge route (spring start).",
+    "u": "https://foster.uw.edu/academics/degree-programs/master-of-science-in-information-systems/tuition-and-fees/"
+   },
    {
     "t": "UW: only some assistantships include a tuition waiver; the MS Data Science, MSIM and MHCI+D are fee-based programmes.",
     "u": "https://grad.uw.edu/graduate-student-funding/assistantships/"

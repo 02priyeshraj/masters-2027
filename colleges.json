@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "batch": "QS 2027 ranks 1-100",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "rankings": {
@@ -1783,8 +1783,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -7585,8 +7584,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -8574,8 +8572,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "jhu-baai",
@@ -8616,8 +8613,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -8936,8 +8932,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -15897,8 +15892,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -17316,8 +17310,7 @@
 "fit": {
 "k": "test",
 "w": "GMAT or GRE score needed"
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -19673,8 +19666,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -24437,8 +24429,7 @@
 "fit": {
 "k": "test",
 "w": "GMAT or GRE needed unless you get a waiver"
-},
-"schTodo": 1
+}
 },
 {
 "id": "duke-ft",
@@ -24475,8 +24466,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -24917,8 +24907,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "uta-baai",
@@ -24943,8 +24932,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -25408,19 +25396,39 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-13"
+},
+{
+"l": "Round 3",
+"d": "2027-03-31"
+},
+{
+"l": "Final deadline for international applicants",
+"d": "2027-05-05"
+}
+],
 "links": [
 {
 "t": "Programme Page",
 "u": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics"
+},
+{
+"t": "Admission Requirements & Deadlines",
+"u": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/admissions"
+},
+{
+"t": "Tuition & Fees",
+"u": "https://giesbusiness.illinois.edu/academics/graduate/business-analytics/tuition-fees"
 }
 ],
-"note": "The on-campus business analytics master's.",
+"note": "On campus, STEM-listed. Pick the two-semester Traditional track or the three-semester Foundational track when you apply; you can't change it after an offer. Needs a form listing your maths and coding courses, a two-page résumé, two reference letters and short essays.",
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -27161,8 +27169,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -29796,8 +29803,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "uw-msba",
@@ -29826,8 +29832,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 },
 {
 "id": "uw-msti",
@@ -31597,8 +31602,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
@@ -32860,8 +32864,7 @@
 "fit": {
 "k": "yes",
 "w": ""
-},
-"schTodo": 1
+}
 }
 ],
 "fees": {
