@@ -578,7 +578,7 @@
 "=96",
 "Rice University",
 "United States",
-""
+"rice"
 ],
 [
 "=96",
@@ -970,7 +970,7 @@
 "59",
 "Luiss University",
 "Italy",
-""
+"luiss"
 ],
 [
 "60",
@@ -1006,7 +1006,7 @@
 "=64",
 "emlyon business school",
 "France",
-""
+"emlyon"
 ],
 [
 "=66",
@@ -1042,7 +1042,7 @@
 "71",
 "Indian Institute of Technology Delhi (IITD)",
 "India",
-""
+"iitd"
 ],
 [
 "72",
@@ -1066,13 +1066,13 @@
 "75",
 "Indian Institute of Management (IIM) - Lucknow",
 "India",
-""
+"iiml"
 ],
 [
 "76",
 "Western University",
 "Canada",
-""
+"western"
 ],
 [
 "77",
@@ -1084,7 +1084,7 @@
 "78",
 "Indian Institute of Management (IIM) - Kozhikode",
 "India",
-""
+"iimk"
 ],
 [
 "=79",
@@ -1114,13 +1114,13 @@
 "=82",
 "University of Bath",
 "United Kingdom",
-""
+"bath"
 ],
 [
 "84",
 "Indian Institute of Technology Bombay (IITB)",
 "India",
-""
+"iitb"
 ],
 [
 "=85",
@@ -1138,7 +1138,7 @@
 "87",
 "Texas A&M University",
 "United States",
-""
+"tamu"
 ],
 [
 "=88",
@@ -1150,13 +1150,13 @@
 "=88",
 "University of Southern California",
 "United States",
-""
+"usc"
 ],
 [
 "90",
 "EDHEC Business School",
 "France",
-""
+"edhec"
 ],
 [
 "=91",
@@ -1192,7 +1192,7 @@
 "96",
 "Lancaster University",
 "United Kingdom",
-""
+"lancaster"
 ],
 [
 "97",
@@ -9139,6 +9139,35 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "tum-mim",
+"name": "Master in Management (Munich or Heilbronn)",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Application window opens",
+"d": "2027-04-01"
+},
+{
+"l": "Application window closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Munich: How to Apply",
+"u": "https://www.mgt.tum.de/programs/master-in-management/munich/how-to-apply"
+},
+{
+"t": "Heilbronn: How to Apply",
+"u": "https://www.mgt.tum.de/programs/master-in-management/heilbronn/how-to-apply"
+}
+],
+"note": "An excellent fit: made for engineering and natural-science graduates, and computer science is named. With an Indian degree you must send a GMAT at or above the 65th percentile; this can't be waived. Two years, in English."
 }
 ],
 "fees": {
@@ -9175,13 +9204,20 @@
 "notes": [
 "Indian applicants need three extra things: an APS certificate (APS New Delhi), a uni-assist preliminary documentation (VPD), and a GRE or GATE score (GATE CS for the computing courses). Start APS early.",
 "Winter 2027/28 applications run 1 Feb-31 May 2027. The summer 2027 window (1 Oct-30 Nov 2026) has closed.",
-"Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg, AI in Society (AI with social science) and the elite AI in Biomedicine programme."
+"Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg, AI in Society (AI with social science) and the elite AI in Biomedicine programme.",
+"Physics: Quantum Science & Technology is left out; it needs a completed quantum mechanics course (https://academics.nat.tum.de/en/msc/qst/apply)."
 ],
 "recheck": [
 {
 "w": "MSc Information Engineering (Heilbronn) tuition",
 "x": "Not on its course page",
 "u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc"
+},
+{
+"w": "TUM Master in Management tuition for winter 2027/28",
+"x": "TUM charges non-EU master's students €4,600 or €6,800 a semester from winter 2027/28; the course page doesn't say which applies",
+"u": "https://www.tum.de/en/studies/fees/tuition",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -9228,7 +9264,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "fudan",
@@ -13127,6 +13164,27 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "uq-qt",
+"name": "Master of Quantum Technology",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Semester 2 2027 closes",
+"d": "2027-05-31"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://study.uq.edu.au/study-options/programs/master-quantum-technology-5711?year=2027"
+}
+],
+"note": "One of the best physics fits: computer science and IT are named degrees. You need first-year university maths and calculus-based physics (4 units), and a GPA of 5 out of 7. 1.5 years, starting 26 July 2027."
 }
 ],
 "fees": {
@@ -13163,7 +13221,7 @@
 "notes": [
 "International closing dates: Semester 1 2027 closed 30 Nov 2026; Semester 2 (starts 26 Jul 2027) closes 31 May 2027.",
 "English: IELTS 6.5 with 6.0 in each band (UQ lists other accepted tests). Apply directly to UQ or through an approved agent.",
-"Left out: Master of Information Technology (only for non-IT graduates), Master of Computer Science (Management), Business Analytics and Quantum Technology."
+"Left out: Master of Information Technology (only for non-IT graduates), Master of Computer Science (Management) and Business Analytics."
 ],
 "recheck": [],
 "pages": [
@@ -13188,6 +13246,23 @@
 "u": "https://study.uq.edu.au/university-life/getting-prepared-to-come-to-australia/student-visas"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2027, international)",
+"Quantum Technology"
+],
+"rows": [
+[
+"Tuition (per year, full-time)",
+"AUD $60,952"
+]
+],
+"links": [],
+"foot": ""
 }
 ]
 },
@@ -15056,7 +15131,8 @@
 "All seven: Early Round closed 20 Oct 2026; the Main Round closes 25 Feb 2027 (Generative AI has a single 25 Feb deadline). Quotas are limited, so apply early.",
 "If your bachelor's wasn't taught in English you must meet PolyU's minimum English requirement (see each programme's Admission Requirements).",
 "Left out: MSc Metaverse Technology, AI for Architectural & Habitat Design, Intelligent Construction, and the business/finance analytics programmes.",
-"Business: Engineering Business Management (with Warwick) is left out because it asks for an employer's recommendation."
+"Business: Engineering Business Management (with Warwick) is left out because it asks for an employer's recommendation.",
+"Physics: Microelectronics & Quantum Systems Engineering is left out; it asks for an electrical or electronic engineering degree, or two years of related work."
 ],
 "recheck": [],
 "pages": [
@@ -20050,7 +20126,8 @@
 "notes": [
 "UT emails your MyStatus login 2-3 business days after you submit; fees and documents go through MyStatus, so submit at least a week before the deadline.",
 "UT CS's admissions FAQ pages now need a UT login; the public 'How to Apply' page has the dates.",
-"Left out: the online MSCS, MSDS and MSAI (online only), ECE Software Engineering Option II (executive), MS IT & Management (business school), Information Security & Privacy (professional Option III), CSEM (mostly PhD) and Statistics."
+"Left out: the online MSCS, MSDS and MSAI (online only), ECE Software Engineering Option II (executive), MS IT & Management (business school), Information Security & Privacy (professional Option III), CSEM (mostly PhD) and Statistics.",
+"Business: MS Technology Commercialization is left out; it asks for at least five years of work experience."
 ],
 "recheck": [
 {
@@ -20069,7 +20146,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "sorbonne",
@@ -20681,7 +20759,8 @@
 "Non-EU applicants apply on Paris-Saclay's Inception platform. Last year the window was 15 Jan-16 Mar 2026; the 2027 dates aren't published yet.",
 "International Master's Scholarship: you must be admitted before its deadline and be under 30. Last year the programme coordinators had to select candidates by 25 Mar 2026 and the candidate deadline was 31 Mar 2026.",
 "These are first-year (M1) entries; M2 follows on.",
-"Left out: Computer & Network Systems and Data Management in Large-scale Distributed Systems (French-taught), the apprenticeship tracks, the security track and AMIS."
+"Left out: Computer & Network Systems and Data Management in Large-scale Distributed Systems (French-taught), the apprenticeship tracks, the security track and AMIS.",
+"Physics: the QUARMEN quantum master's is left out. The Paris-Saclay page names computer science, but QUARMEN's own rules say you're not eligible without core physics courses, including quantum mechanics (https://master-quarmen.eu/apply/admission-criteria). General Physics (M1) also needs that background."
 ],
 "recheck": [
 {
@@ -20710,7 +20789,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "uwa",
@@ -23684,6 +23764,35 @@
 }
 ],
 "note": "One of the best fits: computer science is a named degree and the FAQ says you don't need a physics background. Linear algebra and multivariable calculus help. About one year on campus. Everyone is considered for a merit-based part-tuition scholarship."
+},
+{
+"id": "bu-mim",
+"name": "Master in Management (Questrom)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3",
+"d": "2027-01-13"
+},
+{
+"l": "Round 4",
+"d": "2027-02-23"
+},
+{
+"l": "Round 5",
+"d": "2027-03-19"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & Tuition",
+"u": "https://www.bu.edu/questrom/graduate-programs/specialty-masters-programs/ms-in-management/admissions/"
+}
+],
+"note": "Only for non-business graduates who finished within the past two years, or final-year students. GMAT and GRE are optional. Nine months."
 }
 ],
 "fees": {
@@ -23767,6 +23876,29 @@
 }
 ],
 "foot": "Usually takes one year. 2027-28 rates aren't out yet."
+},
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2026-27)",
+"Master in Management"
+],
+"rows": [
+[
+"Tuition",
+"$73,024"
+],
+[
+"University fees",
+"$1,248"
+],
+[
+"Total",
+"$74,272"
+]
+],
+"links": [],
+"foot": "2027-28 figures are due in late spring 2027."
 }
 ]
 },
@@ -24742,6 +24874,1095 @@
 ]
 }
 ]
+},
+{
+"id": "luiss",
+"name": "Luiss University",
+"short": "Luiss",
+"city": "Rome",
+"country": "Italy",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "59"
+},
+"courses": [
+{
+"id": "luiss-man",
+"name": "Master's in Management (Innovation & Entrepreneurship major)",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Luiss Test applications close (non-EU)",
+"d": "2027-04-08"
+}
+],
+"links": [
+{
+"t": "Course Details & Fees",
+"u": "https://www.luiss.it/en/courses-and-masters-programmes/graduate-school/management"
+},
+{
+"t": "Minimum Course Credits",
+"u": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/masters-degree-admissions/minimum-curricular-requirements"
+},
+{
+"t": "Non-EU Admission Test",
+"u": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/masters-degree-admissions/admission-masters-degrees-20262027-extra-eu/admission-masters-degree-programmes-examination-non-eunon-schengen-students"
+}
+],
+"note": "Open to non-business degrees with 48 credits in at least two listed areas (maths/statistics, IT and engineering are listed), 24 of them in named subjects that include computer science. The online test is on 19-22 April. Two years, in English."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027/28)",
+"Management"
+],
+"rows": [
+[
+"Tuition (first year)",
+"€16,000 plus regional tax"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "emlyon",
+"name": "emlyon business school",
+"short": "emlyon",
+"city": "Lyon",
+"country": "France",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "=64"
+},
+"courses": [
+{
+"id": "eml-gie",
+"name": "MSc Global Innovation & Entrepreneurship",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications close (rolling)",
+"d": "2027-07-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://em-lyon.com/en/student/master/msc-global-innovation-entrepreneurship"
+}
+],
+"note": "A direct startup route: any three- or four-year bachelor's. 18 months across Lyon, Finland and Vietnam. Places go as people apply, so don't wait for the closing date."
+},
+{
+"id": "eml-mim",
+"name": "Master in Management (Grande École)",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "5% early scholarship deadline",
+"d": "2027-01-04"
+},
+{
+"l": "Applications close (rolling)",
+"d": "2027-06-28"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://em-lyon.com/en/master-in-management"
+}
+],
+"note": "Any three- or four-year bachelor's earned outside France. Needs a management test and an English test; a CAT score less than a year old counts. Usually 2 to 3 years."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027-28)",
+"Global Innovation & Entrepreneurship",
+"Master in Management"
+],
+"rows": [
+[
+"Tuition",
+"€29,300 total",
+"€22,600 per year"
+],
+[
+"Application fee",
+"€120",
+"€140"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "iitd",
+"name": "Indian Institute of Technology Delhi (IITD)",
+"short": "IIT Delhi",
+"city": "New Delhi",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "139",
+"biz": "71"
+},
+"courses": [
+{
+"id": "iitd-mba",
+"name": "MBA 2027-29",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "CAT 2026 registration (needed for 2027 entry)",
+"d": "2026-09-15"
+},
+{
+"l": "Application deadline",
+"d": "2027-01-25"
+}
+],
+"links": [
+{
+"t": "Eligibility, Dates & Fees",
+"u": "https://dms.iitd.ac.in/admission-mba/1000/"
+},
+{
+"t": "How to Apply",
+"u": "https://app4.iitd.ac.in/MBAFT2027/registration-steps.html"
+},
+{
+"t": "CAT 2026 Bulletin: Eligibility, Reservation & Dates (PDF)",
+"u": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf"
+}
+],
+"note": "Only if you sat CAT 2026: registration closed on 15 September 2026, so otherwise this is for the next round. Any bachelor's with 60% marks or a 6.0 CGPA (OBC too). This one has its own form: apply separately by 25 January. Interviews are 22-26 February.",
+"tag": "Needs CAT score"
+}
+],
+"fees": {
+"cols": [
+"Expense (Indian citizens)",
+"MBA"
+],
+"rows": [
+[
+"Tuition, whole course",
+"₹12 lakh, in four instalments"
+],
+[
+"Tuition per semester (2026-28 batch, General/OBC/EWS)",
+"₹3,00,000"
+],
+[
+"Other charges (2026-28 batch)",
+"₹22,400 plus ₹8,600 residence fee"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "iiml",
+"name": "Indian Institute of Management (IIM) - Lucknow",
+"short": "IIM Lucknow",
+"city": "Lucknow",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "75"
+},
+"courses": [
+{
+"id": "iiml-mba",
+"name": "MBA 2027-29",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "CAT 2026 registration (needed for 2027 entry)",
+"d": "2026-09-15"
+}
+],
+"links": [
+{
+"t": "Admission Policy 2027-29 (PDF)",
+"u": "https://www.iiml.ac.in/sites/default/files/upload/news/573921088IIML%20Admission%20Policy%20Batch%202027-2029.pdf"
+},
+{
+"t": "CAT 2026 Bulletin: Eligibility, Reservation & Dates (PDF)",
+"u": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf"
+}
+],
+"note": "Only if you sat CAT 2026: registration closed on 15 September 2026, so otherwise this is for the next round. Any bachelor's with 50% marks; NC-OBC candidates also need 50%, but 27% of seats are reserved for the non-creamy-layer OBC category. Minimum percentiles to be considered: 82 overall and 77 in each section for NC-OBC; 90 and 85 for general.",
+"tag": "Needs CAT score"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "IIM Lucknow MBA fee for 2027-29",
+"x": "Not in the admission policy",
+"u": "https://www.iiml.ac.in/",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "western",
+"name": "Western University",
+"short": "Western (Ivey)",
+"city": "London, ON",
+"country": "Canada",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "351-400",
+"biz": "76"
+},
+"courses": [
+{
+"id": "ivey-dm",
+"name": "Ivey MSc in Management: Digital Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3",
+"d": "2027-01-19"
+},
+{
+"l": "Round 4 (last one advised for international students)",
+"d": "2027-03-16"
+}
+],
+"links": [
+{
+"t": "Deadlines",
+"u": "https://www.ivey.uwo.ca/msc/admission/"
+},
+{
+"t": "Requirements",
+"u": "https://www.ivey.uwo.ca/msc/admission/requirements/"
+},
+{
+"t": "Tuition",
+"u": "https://www.ivey.uwo.ca/msc/admission/cost/"
+}
+],
+"note": "16 months on technology, business and society. Your degree must have been finished within the past two years (final-year students can apply). Without analytical or business courses you may be asked for a GMAT or GRE."
+},
+{
+"id": "ivey-ba",
+"name": "Ivey MSc in Management: Business Analytics",
+"deg": "MSc",
+"fields": [
+"it",
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3",
+"d": "2027-01-19"
+},
+{
+"l": "Round 4 (last one advised for international students)",
+"d": "2027-03-16"
+}
+],
+"links": [
+{
+"t": "Deadlines",
+"u": "https://www.ivey.uwo.ca/msc/admission/"
+},
+{
+"t": "Requirements",
+"u": "https://www.ivey.uwo.ca/msc/admission/requirements/"
+},
+{
+"t": "Tuition",
+"u": "https://www.ivey.uwo.ca/msc/admission/cost/"
+}
+],
+"note": "Prefers engineering, science and computer science degrees finished within the past four years, with strong calculus, linear algebra, statistics and programming. 16 months."
+}
+],
+"fees": {
+"cols": [
+"Expense (September 2027, international)",
+"Both courses"
+],
+"rows": [
+[
+"Tuition, whole course",
+"C$93,770"
+],
+[
+"Deposit (part of tuition)",
+"C$5,000"
+],
+[
+"Health insurance",
+"C$1,010"
+],
+[
+"Course materials",
+"About C$2,600"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "iimk",
+"name": "Indian Institute of Management (IIM) - Kozhikode",
+"short": "IIM Kozhikode",
+"city": "Kozhikode",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "78"
+},
+"courses": [
+{
+"id": "iimk-pgp",
+"name": "MBA (PGP) 2027-29",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "CAT 2026 registration (needed for 2027 entry)",
+"d": "2026-09-15"
+}
+],
+"links": [
+{
+"t": "Admission Policy 2027-29 (PDF)",
+"u": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf"
+},
+{
+"t": "Admission Page",
+"u": "https://iimk.ac.in/academic-programmes/pgp/admission"
+},
+{
+"t": "CAT 2026 Bulletin: Eligibility, Reservation & Dates (PDF)",
+"u": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf"
+}
+],
+"note": "Only if you sat CAT 2026: registration closed on 15 September 2026, so otherwise this is for the next round. Any bachelor's with 50% marks; NC-OBC candidates also need 50%, but 27% of seats are reserved for the non-creamy-layer OBC category. Minimums for OBC-NCL: 75 percentile overall and 65 in each section, 60% in Class 10 and 55% in Class 12. If you qualify, IIMK emails you a link and you must register.",
+"tag": "Needs CAT score"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "IIM Kozhikode MBA fee for 2027-29",
+"x": "Only the 2026-28 fee PDF is out, and its text can't be read by my tools; open it to see last year's figures",
+"u": "https://iimk.ac.in/uploads/programsmenu/PGP%20Fee%20Structure%202026-28_20260507095700.pdf",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "bath",
+"name": "University of Bath",
+"short": "Bath",
+"city": "Bath",
+"country": "UK",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "251-300",
+"biz": "=82"
+},
+"courses": [
+{
+"id": "bath-em",
+"name": "MSc Entrepreneurship & Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Overseas deadline",
+"d": "2027-06-30"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-entrepreneurship-and-management/"
+},
+{
+"t": "Tuition 2027/28",
+"u": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28"
+}
+],
+"note": "An excellent fit: any subject is accepted, and Bath says it suits science and engineering graduates more than business ones. Grade needed is between a 2:2 and a 2:1, depending on your university. IELTS 6.5 with 6.0 in each part. It may close early if full."
+},
+{
+"id": "bath-man",
+"name": "MSc Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Overseas deadline",
+"d": "2027-06-30"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-management/"
+},
+{
+"t": "Tuition 2027/28",
+"u": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28"
+}
+],
+"note": "Only for people whose first degree is not in business, so a CS degree qualifies. Grade needed is between a 2:2 and a 2:1, depending on your university. IELTS 6.5 with 6.0 in each part."
+},
+{
+"id": "bath-itm",
+"name": "MSc Innovation & Technology Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Overseas deadline",
+"d": "2027-06-30"
+}
+],
+"links": [
+{
+"t": "Course Details & Entry Requirements",
+"u": "https://www.bath.ac.uk/courses/postgraduate-2027/taught-postgraduate-courses/msc-innovation-and-technology-management/"
+},
+{
+"t": "Tuition 2027/28",
+"u": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28"
+}
+],
+"note": "2:2 or above in engineering, management or another relevant subject; CS isn't named, so ask. You should have no more than three years of relevant work experience."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027/28, overseas)",
+"Entrepreneurship & Management",
+"Management",
+"Innovation & Technology Management"
+],
+"rows": [
+[
+"Tuition",
+"£32,300",
+"£30,100",
+"£32,300"
+]
+],
+"links": [
+{
+"t": "Tuition 2027/28",
+"u": "https://www.bath.ac.uk/corporate-information/school-of-management-taught-postgraduate-tuition-fees-2027-28"
+}
+],
+"foot": ""
+},
+"notes": [
+"Bath may close any of these before 30 June if the course is full, so apply early."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "iitb",
+"name": "Indian Institute of Technology Bombay (IITB)",
+"short": "IIT Bombay",
+"city": "Mumbai",
+"country": "India",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=111",
+"biz": "84"
+},
+"courses": [
+{
+"id": "iitb-mba",
+"name": "MBA 2027-29 (SJMSOM)",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "CAT 2026 registration (needed for 2027 entry)",
+"d": "2026-09-15"
+}
+],
+"links": [
+{
+"t": "Admission Criteria 2027-29",
+"u": "https://www.som.iitb.ac.in/mba-admission-criteria/"
+},
+{
+"t": "CAT 2026 Bulletin: Eligibility, Reservation & Dates (PDF)",
+"u": "https://iimcat.ac.in/per/g06/pub/32842/EForms/image/CAT2026/CAT2026InformationBulletin_26-07-2026_V2.pdf"
+}
+],
+"note": "Only if you sat CAT 2026: registration closed on 15 September 2026, so otherwise this is for the next round. Any bachelor's with 60% marks or a 6.5 CPI (OBC too). It has its own application form, so watch the page.",
+"tag": "Needs CAT score"
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Amount"
+],
+"rows": [
+[
+"Tuition",
+"Not confirmed yet (see recheck list)"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [
+{
+"w": "IIT Bombay MBA application window and fee for 2027-29",
+"x": "The window is shown as \"TBD\"",
+"u": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+"d": "2026-12-23"
+}
+],
+"pages": []
+},
+{
+"id": "tamu",
+"name": "Texas A&M University",
+"short": "Texas A&M",
+"city": "College Station, TX",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=124",
+"biz": "87"
+},
+"courses": [
+{
+"id": "tamu-mel",
+"name": "MS Entrepreneurial Leadership (Mays)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 3",
+"d": "2027-02-01"
+},
+{
+"l": "Final deadline for international applicants",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Deadlines & Tuition",
+"u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/"
+}
+],
+"note": "For starting or growing ventures. The page asks for a completed or nearly completed bachelor's and names no subject. 36 credits, in person."
+}
+],
+"fees": {
+"cols": [
+"Expense (non-Texas resident)",
+"Entrepreneurial Leadership"
+],
+"rows": [
+[
+"Tuition, as listed on the course page",
+"$54,158.40"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "usc",
+"name": "University of Southern California",
+"short": "USC",
+"city": "Los Angeles, CA",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "201-250",
+"biz": "=88"
+},
+"courses": [
+{
+"id": "usc-msei",
+"name": "MS Entrepreneurship & Innovation (Marshall)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Round 2",
+"d": "2027-01-15"
+},
+{
+"l": "Round 3 (no guaranteed answer for international applicants)",
+"d": "2027-04-15"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & FAQs",
+"u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/admissions"
+}
+],
+"note": "Built for people starting something. Any bachelor's; 1-3 years of work is recommended, not required. No GMAT or GRE. Everyone is considered for a scholarship, with priority in rounds 1 and 2."
+},
+{
+"id": "usc-em",
+"name": "MS Engineering Management (Viterbi)",
+"deg": "MS",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Final deadline (Fall 2027)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Deadlines",
+"u": "https://viterbigradadmission.usc.edu/programs/masters/msprograms/industrial-systems-engineering/ms-engineering-management/"
+}
+],
+"note": "For graduates in engineering or related sciences who want to lead technology teams. 28 units, no GRE. Counts for the longer STEM work permit (OPT). The scholarship deadline was 15 December."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Entrepreneurship & Innovation (2025-26 rates)",
+"Engineering Management (2026-27 rates)"
+],
+"rows": [
+[
+"Tuition per unit",
+"$2,541",
+"$2,742"
+],
+[
+"Units",
+"27",
+"28"
+],
+[
+"Tuition, whole course",
+"$68,607",
+"About $76,776"
+],
+[
+"Total with required fees",
+"$71,156 (one-year plan)",
+"Fees are extra"
+]
+],
+"links": [
+{
+"t": "Marshall Tuition",
+"u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/tuition"
+},
+{
+"t": "Viterbi Tuition",
+"u": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/tuition-funding-masters/"
+}
+],
+"foot": "Marshall says tuition usually rises 3-5% a year."
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "edhec",
+"name": "EDHEC Business School",
+"short": "EDHEC",
+"city": "Lille",
+"country": "France",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "Not ranked",
+"biz": "90"
+},
+"courses": [
+{
+"id": "edh-mim",
+"name": "Master in Management: Business Management",
+"deg": "MiM",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "€3,000 off if you apply by",
+"d": "2027-01-15"
+},
+{
+"l": "Final deadline",
+"d": "2027-06-22"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.edhec.edu/en/programmes/masters-in-management/business-management"
+}
+],
+"note": "Three-year bachelor's or longer, with any type of engineering named. Needs a GMAT, GRE, TAGE MAGE or EDHEC's own test, and Indian students can use a CAT score. IELTS 6.5 or TOEFL 92."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 intake, non-EU)",
+"Master in Management"
+],
+"rows": [
+[
+"Tuition, whole course",
+"€53,050"
+],
+[
+"Application fee",
+"€100"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [],
+"recheck": [],
+"pages": []
+},
+{
+"id": "lancaster",
+"name": "Lancaster University",
+"short": "Lancaster",
+"city": "Lancaster",
+"country": "UK",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "251-300",
+"biz": "96"
+},
+"courses": [
+{
+"id": "lan-biem",
+"name": "MSc Business Innovation & Entrepreneurial Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications for October 2027 close",
+"d": "2027-07-28"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/business-innovation-and-entrepreneurial-management-msc/2027/"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/how-to-apply/"
+}
+],
+"note": "One of the most open startup courses here: a 2:2 in any subject, with computing named. Work experience helps but isn't essential. IELTS 6.5 with 6.0 in each part. One year."
+},
+{
+"id": "lan-mai",
+"name": "MSc Management & Artificial Intelligence",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications for October 2027 close",
+"d": "2027-07-28"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-and-artificial-intelligence-msc/2027/"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/how-to-apply/"
+}
+],
+"note": "A 2:2 in any subject. A natural bridge from CS into management. IELTS 6.5 with 6.0 in each part. One year."
+},
+{
+"id": "lan-man",
+"name": "MSc Management",
+"deg": "MSc",
+"fields": [
+"biz"
+],
+"deadlines": [
+{
+"l": "Applications for October 2027 close",
+"d": "2027-07-28"
+}
+],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-msc/2027/"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/how-to-apply/"
+}
+],
+"note": "A 2:2 in any subject, for people with no more than two years of managerial work experience."
+}
+],
+"fees": {
+"cols": [
+"Expense (2027 entry, international)",
+"All three courses"
+],
+"rows": [
+[
+"Tuition",
+"£30,900"
+],
+[
+"Application fee",
+"None"
+]
+],
+"links": [],
+"foot": ""
+},
+"notes": [
+"Accept your place by 7 April 2027 for a £2,000 Early Acceptance Scholarship (https://www.lancaster.ac.uk/lums/postgraduate/scholarships-and-funding/)."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "rice",
+"name": "Rice University",
+"short": "Rice",
+"city": "Houston, TX",
+"country": "USA",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=96",
+"biz": "201-250"
+},
+"courses": [
+{
+"id": "rice-space",
+"name": "MS Space Studies",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-15"
+}
+],
+"links": [
+{
+"t": "Course Details",
+"u": "https://profms.rice.edu/programs/space-studies"
+},
+{
+"t": "Application Requirements",
+"u": "https://profms.rice.edu/application-requirements"
+},
+{
+"t": "Deadlines",
+"u": "https://profms.rice.edu/application-deadlines"
+},
+{
+"t": "Tuition",
+"u": "https://profms.rice.edu/tuition"
+}
+],
+"note": "Space science and engineering mixed with management, in Houston, with a required internship. You can focus on engineering or on management and entrepreneurship. No degree subject is stated, so ask how they see a CS degree. As few as 16 months. It's closer to the space industry than to pure physics."
+}
+],
+"fees": {
+"cols": [
+"Expense (2026-27)",
+"Space Studies"
+],
+"rows": [
+[
+"Tuition per semester (full-time)",
+"$20,300"
+],
+[
+"Health & wellness and student fees per semester",
+"$386.50"
+],
+[
+"Usual length",
+"At least 3 semesters"
+]
+],
+"links": [
+{
+"t": "Tuition",
+"u": "https://profms.rice.edu/tuition"
+}
+],
+"foot": ""
+},
+"notes": [
+"Physics: the Physics & Astronomy application page covers its PhD programme (closed 15 December), and Applied Physics has no separate master's (https://appliedphysics.rice.edu/prospective-students/overview)."
+],
+"recheck": [],
+"pages": []
 },
 {
 "id": "cbs",
