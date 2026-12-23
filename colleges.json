@@ -260,7 +260,7 @@
 "=43",
 "University of Science and Technology of China",
 "China",
-""
+"ustc"
 ],
 [
 "=43",
@@ -524,7 +524,7 @@
 "=85",
 "University of Chinese Academy of Sciences (UCAS)",
 "China",
-""
+"ucas"
 ],
 [
 "=85",
@@ -1243,9 +1243,38 @@
 "glasgow",
 "cityu",
 "uva",
-"ucla"
+"ucla",
+"polimi",
+"princeton",
+"anu",
+"snu",
+"utokyo",
+"fudan",
+"yonsei"
 ],
 "phys": [
+"polimi",
+"ntu-tw",
+"zju",
+"nanjing",
+"pku",
+"edinburgh",
+"tum",
+"saclay",
+"kuleuven",
+"heidelberg",
+"yale",
+"purdue",
+"ubc",
+"jhu",
+"sydney",
+"unsw",
+"monash",
+"snu",
+"yonsei",
+"sciencetokyo",
+"ustc",
+"ucas",
 "kyoto",
 "umich",
 "uw",
@@ -1287,6 +1316,26 @@
 },
 "fieldNone": {
 "phys": {
+"Sapienza University of Rome": [
+"needs 65 credits of physics",
+"Physics admission rules",
+"https://corsidilaurea.uniroma1.it/sites/default/files/offertaformativa/documenti_ufficiali/187/33602_e_0.pdf"
+],
+"Universidad Nacional Autónoma de México  (UNAM)": [
+"needs Spanish at B1 level and a physics entrance exam",
+"Admission guide (in Spanish)",
+"https://www.posgrado.fisica.unam.mx/files/Instructivo2027-2MF.pdf"
+],
+"Universidade de São Paulo": [
+"needs a score in the GRE Physics test or Brazil's physics entrance exam",
+"International applicants",
+"https://portal.if.usp.br/pg/en/regular-international-student"
+],
+"Pohang University of Science And Technology (POSTECH)": [
+"its 2027-28 admission guide comes out in late January 2027",
+"International admissions",
+"https://adm-g.postech.ac.kr/ENG/"
+],
 "Tohoku University": [
 "its English-taught physics master's closed on 30 November 2026 for October 2027",
 "IGPAS dates",
@@ -1329,6 +1378,26 @@
 ]
 },
 "biz": {
+"WU (Vienna University of Economics and Business)": [
+"Digital Economy welcomes CS graduates but needs 24 credits of business or economics",
+"Digital Economy requirements",
+"https://www.wu.ac.at/en/programs/application-and-admission/your-journey-starts-here/0/101/222/2/1?cHash=4025bebb525471718173374df2ee3e76"
+],
+"Universidade de São Paulo": [
+"needs a Portuguese certificate",
+"International applicants",
+"https://www.fea.usp.br/en/administracao/pos-graduacao/alunos/foreign-students"
+],
+"Universidad de Chile": [
+"its full-time MBA is taught in Spanish",
+"Full-time MBA (in Spanish)",
+"https://www.mbauchile.cl/mba-full-time/"
+],
+"Pontificia Universidad Católica de Chile (UC)": [
+"its MBA needs at least three years of work",
+"MBA questions and answers",
+"https://escueladeadministracion.uc.cl/en/faq/"
+],
 "Universidad de los Andes - Colombia": [
 "its English-taught management master's only takes business, economics and industrial engineering graduates",
 "Master in International Management",
@@ -5933,7 +6002,8 @@
 "notes": [
 "PKU has one English-taught master's in our fields; its data science and big-data master's are taught in Chinese.",
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education) and uploaded with the application. Final-year students upload a letter confirming the expected graduation date.",
-"You can apply to at most two programmes or majors."
+"You can apply to at most two programmes or majors.",
+"Physics: not on Peking's 2027 list of programmes taught in English (https://isd.pku.edu.cn/en/detail.php?id=729)."
 ],
 "recheck": [
 {
@@ -7027,7 +7097,8 @@
 "notes": [
 "Yale's master's degrees are generally not funded; you pay tuition or find outside funding.",
 "Yale waives TOEFL/IELTS if your undergraduate college taught mainly in English and you studied there for at least three years, which usually covers an English-medium Indian bachelor's.",
-"The Master's in Technology Management is left out: it's only for Yale College students and recent graduates."
+"The Master's in Technology Management is left out: it's only for Yale College students and recent graduates.",
+"Physics: Applied Physics has a one-year master's, but applications closed on 15 December for autumn 2027 (https://engineering.yale.edu/apply)."
 ],
 "recheck": [],
 "pages": [
@@ -7449,7 +7520,8 @@
 "notes": [
 "Applying from India counts as 'offshore', and offshore deadlines are about two months earlier than onshore ones. Term 1 2027 has closed; Term 2 (25 Feb 2027) and Term 3 (10 Jun 2027) are open.",
 "UNSW moves to a new flex-semester calendar from 2028, so the length of study may change depending on when you start.",
-"Left out: UNSW's Master of Data Science and Master of Cyber Security, which are now online only."
+"Left out: UNSW's Master of Data Science and Master of Cyber Security, which are now online only.",
+"Physics: the only taught course is a certificate for school teachers (https://www.unsw.edu.au/science/study-with-us/study-areas/physics)."
 ],
 "recheck": [
 {
@@ -7644,7 +7716,8 @@
 "notes": [
 "All three courses take Fall and Spring starts; the Spring 2027 deadlines have passed.",
 "No GRE is required for any of the three courses.",
-"JHU Engineering for Professionals also runs a full-time, in-person AI master's in Washington DC, its only programme that sponsors F-1 visas (see its admission requirements). No programme page with 2027 dates or fees was found, so it isn't listed as a course yet."
+"JHU Engineering for Professionals also runs a full-time, in-person AI master's in Washington DC, its only programme that sponsors F-1 visas (see its admission requirements). No programme page with 2027 dates or fees was found, so it isn't listed as a course yet.",
+"Physics: the department only admits PhD students (https://krieger.jhu.edu/graduate-admissions/programs-and-deadlines/). The separate Applied Physics master's is online (https://ep.jhu.edu/programs/applied-physics/)."
 ],
 "recheck": [
 {
@@ -7681,7 +7754,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "berkeley",
@@ -9306,7 +9380,8 @@
 "Indian applicants need three extra things: an APS certificate (APS New Delhi), a uni-assist preliminary documentation (VPD), and a GRE or GATE score (GATE CS for the computing courses). Start APS early.",
 "Winter 2027/28 applications run 1 Feb-31 May 2027. The summer 2027 window (1 Oct-30 Nov 2026) has closed.",
 "Left out: Bioinformatics, Electrical & Computer Engineering, Finance & Information Management, and the Software Engineering elite programme run from Augsburg, AI in Society (AI with social science) and the elite AI in Biomedicine programme.",
-"Physics: Quantum Science & Technology is left out; it needs a completed quantum mechanics course (https://academics.nat.tum.de/en/msc/qst/apply)."
+"Physics: Quantum Science & Technology is left out; it needs a completed quantum mechanics course (https://academics.nat.tum.de/en/msc/qst/apply).",
+"Physics: the three physics master's are left out; they need a physics bachelor's or one covering the same core modules (https://academics.nat.tum.de/en/msc/ph/apply)."
 ],
 "recheck": [
 {
@@ -9497,7 +9572,8 @@
 "Round 1 closes 10 Dec 2026 and is the only round for the Chinese Government and Shanghai Government scholarships. Round 2 runs 1-31 Mar 2027.",
 "Both courses ask for IELTS 6.5 (each band 6.0+); Fudan waives English tests if your degree was taught and assessed entirely in English.",
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education); this is checked at registration.",
-"Fudan's other English-taught master's are in non-computing fields."
+"Fudan's other English-taught master's are in non-computing fields.",
+"Business: the Global MBA needs three years of work (https://www.fdsm.fudan.edu.cn/globalmba/). The Master of AI for Business is taught in Chinese. The Master of Finance is taught in English and takes any degree, but it's a finance course, so it isn't listed; it closes in April 2027 (https://www.fdsm.fudan.edu.cn/upec/2026/0904/c2107a37229/page.htm)."
 ],
 "recheck": [
 {
@@ -9620,7 +9696,8 @@
 "notes": [
 "Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, so the ECE MEng (deadline 21 Dec 2026) is the only computing master's open.",
 "Left out: the ORFE master's (operations research & financial engineering).",
-"Physics: PhD only; there's no separate master's (https://phy.princeton.edu/academics/graduate-program/graduate-admissions)."
+"Physics: PhD only; there's no separate master's (https://phy.princeton.edu/academics/graduate-program/graduate-admissions).",
+"Business: the Master in Finance closed on 15 December for autumn 2027 (https://bcf.princeton.edu/academic-programs/master-in-finance/apply-for-the-master-in-finance-program/)."
 ],
 "recheck": [],
 "pages": [
@@ -9848,7 +9925,8 @@
 },
 "notes": [
 "Semester 1 2027 closed on 1 Dec 2026. Semester 2 (August 2027) closes 29 May 2027, and courses can close earlier if they fill.",
-"Left out: the standard Master of Computer Science (for people with no computing background), Digital Health & Data Science, and the Technology & Digital Strategy MBA."
+"Left out: the standard Master of Computer Science (for people with no computing background), Digital Health & Data Science, and the Technology & Digital Strategy MBA.",
+"Physics: Medical Physics is left out; it needs a degree with a physics major (https://www.sydney.edu.au/content/dam/corporate/documents/faculty-of-science/study/science-pg-coursework-guide.pdf)."
 ],
 "recheck": [],
 "pages": [
@@ -10516,7 +10594,8 @@
 "Monash publishes no single closing date for international applications. It says some courses close months before the start date, so apply early; intakes are February and July.",
 "English (all four courses): IELTS Academic 6.5 with no band below 6.0, TOEFL iBT 79, or PTE 58.",
 "You can apply directly to Monash or through an authorised Monash education agent.",
-"Left out: Business Information Systems, Health Data Analytics and Bioinformatics."
+"Left out: Business Information Systems, Health Data Analytics and Bioinformatics.",
+"Physics: the Master of Science in Physics is left out; it needs a related science degree at 65% and some quantum mechanics (https://www.monash.edu/study/courses/find-a-course/science-s6000)."
 ],
 "recheck": [
 {
@@ -11833,7 +11912,8 @@
 "Informatics courses use selection rounds (31 Mar, then 31 May 2027); Statistics courses had a 15 Dec round too. Edinburgh considers at most 3 applications per person and there is no application fee.",
 "Most Informatics courses ask for IELTS 7.0 (6.5 in three bands, 6.0 in the fourth); a degree taught in English counts only from Edinburgh's approved list of non-majority-English-country universities.",
 "Left out: online-only degrees, Bioinformatics, Data Science for Biology, Data & AI Ethics, AI for Business, Business Analytics, Operational Research, Cognitive Science, and Imaging, Vision & HPC (applications go through Heriot-Watt).",
-"Physics: Theoretical Physics is left out; it needs a physics or maths degree with a lot of theoretical physics (https://study.ed.ac.uk/programmes/postgraduate-taught/818-theoretical-physics)."
+"Physics: Theoretical Physics is left out; it needs a physics or maths degree with a lot of theoretical physics (https://study.ed.ac.uk/programmes/postgraduate-taught/818-theoretical-physics).",
+"Physics: Particle & Nuclear Physics is left out; it needs a physics-heavy degree with a quantum mechanics course (https://study.ed.ac.uk/programmes/postgraduate-taught/946-particle-and-nuclear-physics)."
 ],
 "recheck": [
 {
@@ -12527,13 +12607,20 @@
 "Language: TOEFL iBT 80, IELTS 6.0 or TEPS 269, or official proof that your whole bachelor's was taught in English (or Korean). The international application is handled centrally by SNU, not the departments.",
 "SNU's pages don't confirm that every course in these master's is taught in English; ask the department before applying.",
 "Left out: Industrial Engineering, Mechanical and other engineering majors, and the Korean-only programmes.",
-"Business: the full-time MBA accepts people without work experience and takes applications from 25 February to 12 March 2027. It isn't listed because the page doesn't say whether you can finish it entirely in English (https://gsb.snu.ac.kr/en/adminssions/overview)."
+"Business: the full-time MBA accepts people without work experience and takes applications from 25 February to 12 March 2027. It isn't listed because the page doesn't say whether you can finish it entirely in English (https://gsb.snu.ac.kr/en/adminssions/overview).",
+"Physics: not listed yet; the autumn 2027 guide isn't out, and the physics pages don't say whether you can study entirely in English (https://physics.snu.ac.kr/en/academics/graduate/curriculum)."
 ],
 "recheck": [
 {
 "w": "Fall 2027 international graduate guide and dates",
 "x": "Expected early March 2027 window",
 "u": "https://en.snu.ac.kr/admission/graduate/application"
+},
+{
+"w": "Seoul National University autumn 2027 graduate guide",
+"x": "Only the spring 2027 guide is out; check then for Physics",
+"u": "https://en.snu.ac.kr/admission/graduate/application",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -12720,7 +12807,8 @@
 "All applicants must send an official TOEFL score; most IST lectures have been taught in English since April 2026.",
 "Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes.",
 "Physics: the English-taught physics course (GSGC) closed on 22 December 2026 for October 2027 (https://www.phys.s.u-tokyo.ac.jp/en/%E5%9B%BA%E5%AE%9A%E3%83%9A%E3%83%BC%E3%82%B8/462/).",
-"Business: the English-taught Technology Management for Innovation course closed on 31 October 2026 for October 2027 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/international-admission/III%E3%80%90G30%E3%80%91%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf)."
+"Business: the English-taught Technology Management for Innovation course closed on 31 October 2026 for October 2027 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/international-admission/III%E3%80%90G30%E3%80%91%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf).",
+"Business: the closest course, Technology Management for Innovation, held its 2027 entrance exam in summer 2026 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/0403/tm_guide_e.pdf)."
 ],
 "recheck": [
 {
@@ -13620,6 +13708,26 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "yonsei-gmba",
+"name": "Global MBA",
+"deg": "MBA",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Admission Guidelines (2026 guide; 2027 not out yet)",
+"u": "https://mba.yonsei.ac.kr/applygmba/admission/notice.do?mode=view&articleNo=55352"
+},
+{
+"t": "Questions & Answers",
+"u": "https://mba.yonsei.ac.kr/applygmba/admission/gmba-faq.do"
+}
+],
+"note": "The 2026 guide sets no minimum work experience; proof of work is only needed if you have any. Needs an English test score. A GMAT isn't required but helps, especially for scholarships. Three semesters. Last year's window was 17 March to 21 April."
 }
 ],
 "fees": {
@@ -13657,13 +13765,20 @@
 "The Fall 2027 window is 6-13 Apr (Yonsei's page prints the year as 2026, but the weekdays match 2027); interviews mid-May, results 4 Jun 2027. The detailed Fall 2027 guideline comes out in March 2027.",
 "Language for these departments: TOEFL iBT 71, IELTS 5.5, TOEIC 750 or TEPS 285, or Korean TOPIK level 3 (substitutions allowed per the guideline). The guide doesn't say courses are fully English-taught; check with the department.",
 "Applicants for the international track must show funds of at least KRW 22 million.",
-"Left out: Electrical and Electronic Engineering (EE-focused) and other departments."
+"Left out: Electrical and Electronic Engineering (EE-focused) and other departments.",
+"Physics: left out; the department's oral exam covers mechanics, electromagnetism, quantum mechanics and statistical mechanics (https://physics.yonsei.ac.kr/en/graduate_school/entrance)."
 ],
 "recheck": [
 {
 "w": "Detailed Fall 2027 admission guideline",
 "x": "Comes out in March 2027 (window 6-13 Apr)",
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do"
+},
+{
+"w": "Yonsei Global MBA 2027 dates and fees",
+"x": "Yonsei says its 2027 admission guide isn't final yet",
+"u": "https://mba.yonsei.ac.kr/applygmba/admission/notice.do?mode=view&articleNo=55352",
+"d": "2026-12-23"
 }
 ],
 "pages": [
@@ -13679,6 +13794,36 @@
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense (2025-26)",
+"Global MBA"
+],
+"rows": [
+[
+"Tuition, three semesters",
+"KRW 49,841,000 (about US$35,000)"
+],
+[
+"Admission deposit",
+"KRW 1,211,000 (about US$1,100)"
+],
+[
+"Application fee",
+"KRW 120,000 (US$100)"
+]
+],
+"links": [
+{
+"t": "Tuition (Questions & Answers)",
+"u": "https://mba.yonsei.ac.kr/applygmba/admission/gmba-faq.do"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -14599,7 +14744,8 @@
 "notes": [
 "Deadlines: MEng ECE 12 Dec 2026, MSc CS 15 Dec 2026 (transcripts 16 Dec, references 15 Jan), Master of Data Science 31 Jan 2027.",
 "UBC's minimum is usually a B+ average (76% at UBC); check the international credentials list for India.",
-"Left out: MASc ECE (research), Master of Engineering Leadership and the Statistics MSc."
+"Left out: MASc ECE (research), Master of Engineering Leadership and the Statistics MSc.",
+"Physics: the MSc only takes physics, astronomy, maths, engineering physics and electrical engineering graduates (https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-graduate-and-postdoctoral-studies/degree-programs/physics)."
 ],
 "recheck": [],
 "pages": [
@@ -14830,7 +14976,8 @@
 "Applications close 28 Feb 2027; for the Chinese Government Scholarship (Chinese University Program) apply by 31 Dec 2026. Entry is early September 2027.",
 "Master's applicants must be under 35. Admission is competitive, with a video interview; contacting a supervisor first is strongly encouraged.",
 "Left out: Data Science (iMDS) at the business school, Electronic Information/Integrated Circuits, Control Science, and the Chinese-taught programmes.",
-"Business: a 2.5-year Master in Business Analytics & Innovation also takes applications until 28 February 2027, but its page gives no degree rules, so it isn't listed (http://en.som.zju.edu.cn/programs/baigtam.aspx)."
+"Business: a 2.5-year Master in Business Analytics & Innovation also takes applications until 28 February 2027, but its page gives no degree rules, so it isn't listed (http://en.som.zju.edu.cn/programs/baigtam.aspx).",
+"Physics: the master's is only on Zhejiang's Chinese-taught list for 2027 (https://iczu.zju.edu.cn/admissionsen/95467/list.htm)."
 ],
 "recheck": [],
 "pages": [
@@ -16404,6 +16551,93 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "ntutw-aphys",
+"name": "MS Applied Physics",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Requirements",
+"u": "https://oiasystem.ntu.edu.tw/globaladmission/foreign/requirement/dept.detail/id/MCF9BXADkkHV/degree_key/M/sn/9919"
+},
+{
+"t": "Dates & How to Apply",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
+}
+],
+"note": "The gentlest of the three for a CS graduate: semiconductors, optics and nanotechnology, with one quantum mechanics and one solid state course. No physics degree is asked for, and there's no exam or interview. English proof is waived if your degree was taught entirely in English; otherwise IELTS 5.5 or TOEFL 72. The department advises finding a thesis supervisor before you apply."
+},
+{
+"id": "ntutw-phys",
+"name": "MS Physics",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Requirements",
+"u": "https://oiasystem.ntu.edu.tw/globaladmission/foreign/requirement/dept.detail/id/MCF9BXADkkHV/degree_key/M/sn/9859"
+},
+{
+"t": "Dates & How to Apply",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
+}
+],
+"note": "Heavier theory: two quantum mechanics courses, electrodynamics and statistical physics. No physics degree is asked for, and there's no exam or interview. English proof is waived if your degree was taught entirely in English; otherwise IELTS 5.5 or TOEFL 72. The department advises finding a thesis supervisor before you apply."
+},
+{
+"id": "ntutw-astro",
+"name": "MS Astrophysics",
+"deg": "MS",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Round 1 (passed)",
+"d": "2026-11-19"
+},
+{
+"l": "Round 2 (final)",
+"d": "2027-01-28"
+}
+],
+"links": [
+{
+"t": "Requirements",
+"u": "https://oiasystem.ntu.edu.tw/globaladmission/foreign/requirement/dept.detail/id/MCF9BXADkkHV/degree_key/M/sn/9915"
+},
+{
+"t": "Dates & How to Apply",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
+}
+],
+"note": "Strong in cosmology and particle astrophysics, with required courses on stars and galaxies. No physics degree is asked for, and there's no exam or interview. English proof is waived if your degree was taught entirely in English; otherwise IELTS 5.5 or TOEFL 72. The department advises finding a thesis supervisor before you apply."
 }
 ],
 "fees": {
@@ -16432,7 +16666,8 @@
 "notes": [
 "September 2027 entry: Round 1 closed 19 Nov 2026; Round 2 (the last) runs 1 Dec 2026-28 Jan 2027 (4 pm Taiwan time).",
 "Tuition is very low by international standards, but check each department's language and document requirements in NTU's application system.",
-"Left out: TIGP AI of Things (PhD only) and electrical engineering institutes."
+"Left out: TIGP AI of Things (PhD only) and electrical engineering institutes.",
+"Business: the Global MBA and the master's in Leadership & Management are both taught in English but need two years of work (https://oiasystem.ntu.edu.tw/globaladmission/foreign/requirement/dept.detail/id/MCF9BXADkkHV/degree_key/M/sn/10453)."
 ],
 "recheck": [],
 "pages": [
@@ -16457,6 +16692,32 @@
 "u": "https://admissions.ntu.edu.tw/colleges/college-of-electrical-engineering-computer-science/"
 }
 ]
+}
+],
+"feesMore": [
+{
+"title": "Physics courses",
+"cols": [
+"Expense (2026-27, international)",
+"Physics, Applied Physics, Astrophysics"
+],
+"rows": [
+[
+"Tuition per semester, first two years",
+"TWD 57,780 (about US$1,926)"
+],
+[
+"Tuition per semester from year three",
+"TWD 29,040 (about US$968)"
+]
+],
+"links": [
+{
+"t": "Tuition Fees",
+"u": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/"
+}
+],
+"foot": ""
 }
 ]
 },
@@ -17953,7 +18214,8 @@
 "Deadline for Indian nationals for all three: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
 "All three require a GRE score (Statistics & Data Science also accepts GMAT) from applicants whose degree is from outside the EEA/UK/Switzerland. For Statistics & Data Science, English needs TOEFL 94 or IELTS 7.0 (6.5 reading); an English-taught Indian degree does not exempt you.",
 "Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management and the Dutch-taught programmes.",
-"Physics: the Master of Space Studies is left out; it's an advanced master's that needs a previous master's degree (https://www.kuleuven.be/programmes/master-space-studies)."
+"Physics: the Master of Space Studies is left out; it's an advanced master's that needs a previous master's degree (https://www.kuleuven.be/programmes/master-space-studies).",
+"Physics: the Master of Physics is left out. Engineering graduates from Flanders must first take 54 to 66 credits of physics; other degrees are judged one by one (https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53281871/toelatingsvoorwaarden)."
 ],
 "recheck": [],
 "pages": [
@@ -21414,7 +21676,8 @@
 "International Master's Scholarship: you must be admitted before its deadline and be under 30. Last year the programme coordinators had to select candidates by 25 Mar 2026 and the candidate deadline was 31 Mar 2026.",
 "These are first-year (M1) entries; M2 follows on.",
 "Left out: Computer & Network Systems and Data Management in Large-scale Distributed Systems (French-taught), the apprenticeship tracks, the security track and AMIS.",
-"Physics: the QUARMEN quantum master's is left out. The Paris-Saclay page names computer science, but QUARMEN's own rules say you're not eligible without core physics courses, including quantum mechanics (https://master-quarmen.eu/apply/admission-criteria). General Physics (M1) also needs that background."
+"Physics: the QUARMEN quantum master's is left out. The Paris-Saclay page names computer science, but QUARMEN's own rules say you're not eligible without core physics courses, including quantum mechanics (https://master-quarmen.eu/apply/admission-criteria). General Physics (M1) also needs that background.",
+"Physics: M1 General Physics is taught in English but is left out; it expects strong physics, including quantum mechanics and electrodynamics (https://www.universite-paris-saclay.fr/en/education/masters-degree/physique-fondamentale-et-applications/m1-general-physics)."
 ],
 "recheck": [
 {
@@ -23217,7 +23480,8 @@
 },
 "notes": [
 "Deadlines are on Heidelberg's master's deadlines table; the Data and Computer Science page itself only shows them inside the study-programme finder.",
-"Left out: Mathematics of Machine Learning and Data Science (a maths master's)."
+"Left out: Mathematics of Machine Learning and Data Science (a maths master's).",
+"Physics: left out; the admission rules need a degree that is at least half physics (https://www.uni-heidelberg.de/md/studium/download/physik_msc_zula.pdf)."
 ],
 "recheck": [],
 "pages": [
@@ -23230,7 +23494,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "polimi",
@@ -23266,6 +23531,102 @@
 "fields": [
 "it"
 ]
+},
+{
+"id": "polimi-aie",
+"name": "Master in AI & Entrepreneurship",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/master-ai-entrepreneurship"
+}
+],
+"note": "The closest match for a CS graduate who wants a startup. Takes a three-year bachelor's in any subject, plus working Python and solid applied maths. Run with Albert School. Two years from September 2027. Applications are rolling, with no closing date printed."
+},
+{
+"id": "polimi-ie",
+"name": "International Master in Innovation & Entrepreneurship",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/international-master-innovation-entrepreneurship"
+}
+],
+"note": "For business, engineering or science graduates; startup experience is preferred, not required. An online interview is part of selection. One year from October 2027. Applications are rolling, with no closing date printed."
+},
+{
+"id": "polimi-aidt",
+"name": "International Master in Management of AI for Digital Business Transformation",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/international-master-management-ai-digital-business-transformation"
+}
+],
+"note": "Takes a bachelor's in any subject with at least three years of study. Covers generative AI, Lean Startup and digital products. One year from October 2027. Applications are rolling, with no closing date printed."
+},
+{
+"id": "polimi-dsab",
+"name": "Master in Data Science & AI for Business",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/master-data-science-and-ai-for-business"
+}
+],
+"note": "Names computer science first in its list of backgrounds. IELTS 6.5 with at least 6.0 in each part. One year from October 2027, partly online. Applications are rolling, with no closing date printed."
+},
+{
+"id": "polimi-pm",
+"name": "International Master in Project Management",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/international-master-project-management"
+}
+],
+"note": "Takes a background in any subject and prepares you for the PMP certificate. 18 months from October 2027. Applications are rolling, with no closing date printed."
+},
+{
+"id": "polimi-mft",
+"name": "Master in Management, Finance & Tech",
+"deg": "Master's",
+"fields": [
+"biz"
+],
+"deadlines": [],
+"links": [
+{
+"t": "Course Details, Requirements & Fees",
+"u": "https://www.gsom.polimi.it/en/course/master-management-finance-tech"
+}
+],
+"note": "Prefers management or finance graduates but also welcomes engineering, maths and other science degrees. IELTS 6.5. Two years across emlyon, PoliMi and Bayes in London, from September 2027. Applications are rolling, with no closing date printed."
 }
 ],
 "fees": {
@@ -23298,9 +23659,19 @@
 "notes": [
 "Engineering master's for September 2027: the 1st call (1 Oct-1 Dec 2026) has passed; the 2nd call runs 12 Jan-25 Feb 2027 (11:59 pm CET), results by the end of May 2027. You can apply to at most two programmes, once per semester.",
 "Left out: EIT Digital double degree, Telecommunications Engineering, Mathematical Engineering and Music & Acoustic Engineering.",
-"Business and physics: Management Engineering, Engineering Physics and Space Engineering are taught in English and close on 25 February 2027, but they aren't listed. PoliMi says your bachelor's must have subjects closely related to the course, and the detailed rules (section 6.1 of each course's academic regulations) are behind a login. Ask PoliMi whether a CS degree qualifies before applying (https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/management-engineering)."
+"Business and physics: Management Engineering, Engineering Physics and Space Engineering are taught in English and close on 25 February 2027, but they aren't listed. PoliMi says your bachelor's must have subjects closely related to the course, and the detailed rules (section 6.1 of each course's academic regulations) are behind a login. Ask PoliMi whether a CS degree qualifies before applying (https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/management-engineering).",
+"Business: the business school's courses are run separately from PoliMi's two-year degrees. It calls them specialising master's, so ask first if you may want a PhD later. It advises non-EU students to apply at least three months before the start.",
+"Business: also open to science or engineering graduates but not listed: FinTech, Financial Risk Management, Digital Supply Chain, International Business & Digital Transformation, and Cybersecurity Management, which is taught in Bhopal and Milan (https://www.gsom.polimi.it/en/course/master-cybersecurity-management).",
+"Business: Strategic Management takes engineers but starts on 22 February 2027, too soon for a student visa (https://www.gsom.polimi.it/en/course/master-strategic-management)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "PoliMi business school closing dates for autumn 2027",
+"x": "The course pages show no closing dates and say applications may close early",
+"u": "https://www.gsom.polimi.it/en/course/master-ai-entrepreneurship",
+"d": "2026-12-23"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -23312,7 +23683,67 @@
 ]
 }
 ],
-"feesMore": []
+"feesMore": [
+{
+"title": "Business & startup courses",
+"cols": [
+"Expense",
+"AI & Entrepreneurship",
+"Innovation & Entrepreneurship",
+"Management of AI",
+"Data Science & AI for Business",
+"Project Management",
+"Management, Finance & Tech"
+],
+"rows": [
+[
+"Whole course",
+"€36,000",
+"€26,000",
+"€24,500",
+"€26,000",
+"€26,000",
+"€50,000"
+],
+[
+"Application fee",
+"Not stated",
+"€100",
+"€100",
+"€100",
+"€100",
+"€100"
+]
+],
+"links": [
+{
+"t": "AI & Entrepreneurship",
+"u": "https://www.gsom.polimi.it/en/course/master-ai-entrepreneurship"
+},
+{
+"t": "Innovation & Entrepreneurship",
+"u": "https://www.gsom.polimi.it/en/course/international-master-innovation-entrepreneurship"
+},
+{
+"t": "Management of AI",
+"u": "https://www.gsom.polimi.it/en/course/international-master-management-ai-digital-business-transformation"
+},
+{
+"t": "Data Science & AI for Business",
+"u": "https://www.gsom.polimi.it/en/course/master-data-science-and-ai-for-business"
+},
+{
+"t": "Project Management",
+"u": "https://www.gsom.polimi.it/en/course/international-master-project-management"
+},
+{
+"t": "Management, Finance & Tech",
+"u": "https://www.gsom.polimi.it/en/course/master-management-finance-tech"
+}
+],
+"foot": "Innovation & Entrepreneurship shows €26,000 at the top of its page and €25,000 lower down. The school offers fee reductions, not full scholarships, first come, first served. Italian government and PoliMi scholarships can't be used here."
+}
+]
 },
 {
 "id": "uts",
@@ -23705,7 +24136,8 @@
 },
 "notes": [
 "Chinese Government Scholarship (Type B) for 2027: apply 1 Nov 2026-20 Jan 2027 on NJU's international student system (choose 'CSC Scholarship Type B'); master's applicants must be 35 or younger.",
-"Left out: NJU's Chinese-taught master's."
+"Left out: NJU's Chinese-taught master's.",
+"Physics: not on Nanjing's list of degrees taught in English (https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/index.html)."
 ],
 "recheck": [
 {
@@ -23729,7 +24161,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "copenhagen",
@@ -24893,7 +25326,8 @@
 "notes": [
 "Science Tokyo is the 2024 merger of Tokyo Tech and Tokyo Medical and Dental University.",
 "IGP(A) for Fall 2027 closed on 22 Nov 2026; the spring 2027 IGP(C) call closed on 11 Oct 2026.",
-"Left out: engineering departments outside the School of Computing and the Japanese-language general admissions."
+"Left out: engineering departments outside the School of Computing and the Japanese-language general admissions.",
+"Physics: not listed yet; the next English-taught call opens in January 2027 (https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c)."
 ],
 "recheck": [
 {
@@ -25474,7 +25908,8 @@
 "foot": "Includes nonresident tuition $9,401, general service $4,859, international fee $200 and differential fee $562 per semester. 2027-28 rates not published yet."
 },
 "notes": [
-"Left out: the online MS Data Science and online MSECE, the Polytechnic MS in Computer & Information Technology, and Statistics."
+"Left out: the online MS Data Science and online MSECE, the Polytechnic MS in Computer & Information Technology, and Statistics.",
+"Physics: applications closed on 15 December for autumn 2027, and the department expects mechanics, electromagnetism, statistical physics and quantum mechanics (https://www.physics.purdue.edu/academic-programs/future_students/admissions.html)."
 ],
 "recheck": [
 {
@@ -25493,7 +25928,8 @@
 }
 ]
 }
-]
+],
+"feesMore": []
 },
 {
 "id": "ucd",
@@ -25594,6 +26030,167 @@
 ]
 }
 ]
+},
+{
+"id": "ustc",
+"name": "University of Science and Technology of China",
+"short": "USTC",
+"city": "Hefei",
+"country": "China",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=43",
+"biz": "251-300"
+},
+"courses": [
+{
+"id": "ustc-phys",
+"name": "Master's in Physics (English-taught)",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Chinese Government Scholarship",
+"d": "2027-01-20"
+},
+{
+"l": "USTC and CAS-ANSO scholarships",
+"d": "2027-02-28"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-03-31"
+}
+],
+"links": [
+{
+"t": "Requirements & Deadlines",
+"u": "https://ic.ustc.edu.cn/?abroad=75"
+},
+{
+"t": "2027 Master's Programmes in English (PDF)",
+"u": "https://ic.ustc.edu.cn/wp-content/uploads/2025/04/2027%E5%B9%B4%E4%B8%AD%E5%9B%BD%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%A4%A7%E5%AD%A6%E5%9B%BD%E9%99%85%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E4%B8%93%E4%B8%9A%E7%9B%AE%E5%BD%95%EF%BC%88%E8%8B%B1%E6%96%87%E6%8E%88%E8%AF%BE%EF%BC%89.pdf"
+},
+{
+"t": "Scholarship Dates",
+"u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
+}
+],
+"note": "Theoretical, condensed matter, atomic, particle, plasma physics or optics. The rules ask for a bachelor's and name no subject, but expect an online interview and possibly a test. IELTS or TOEFL needed, with no minimum printed. You don't need a supervisor first. A 1,000-word research plan is required."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Physics"
+],
+"rows": [
+[
+"Tuition per year",
+"RMB 30,000"
+]
+],
+"links": [
+{
+"t": "Fees (section VI)",
+"u": "https://ic.ustc.edu.cn/?abroad=75"
+}
+],
+"foot": "The USTC, CAS-ANSO and Chinese Government scholarships can cover all tuition and pay a monthly living allowance."
+},
+"notes": [
+"Business: the English-taught MBA is left out; you must have finished your bachelor's before 31 August 2024. The rule is in the 2027 programme list linked under Physics."
+],
+"recheck": [],
+"pages": []
+},
+{
+"id": "ucas",
+"name": "University of Chinese Academy of Sciences (UCAS)",
+"short": "UCAS",
+"city": "Beijing",
+"country": "China",
+"route": "",
+"rank": {
+"overall": "Not ranked",
+"dsai": "Not ranked",
+"cs": "Not ranked",
+"phys": "=85",
+"biz": "Not ranked"
+},
+"courses": [
+{
+"id": "ucas-phys",
+"name": "Master's in Physics",
+"deg": "Master's",
+"fields": [
+"phys"
+],
+"deadlines": [
+{
+"l": "Scholarship deadline",
+"d": "2027-02-28"
+},
+{
+"l": "Self-funded deadline",
+"d": "2027-04-15"
+}
+],
+"links": [
+{
+"t": "Requirements, Deadlines & Fees",
+"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
+},
+{
+"t": "Physics Subjects",
+"u": "https://physics.ucas.ac.cn/index.php/en/education/program"
+},
+{
+"t": "Scholarship Call",
+"u": "https://english.ucas.ac.cn/index.php/admission/international-students/financial-aid/6827-ucas-scholarship-for-international-students-2027-call-for-applications"
+}
+],
+"note": "Theoretical, particle, atomic or condensed matter physics. The general rules ask for a bachelor's and name no subject, but each school can add its own. Check with the School of Physical Sciences that your subject is taught in English. Proof of English needed. Usually three years."
+}
+],
+"fees": {
+"cols": [
+"Expense",
+"Physics"
+],
+"rows": [
+[
+"Tuition per year",
+"RMB 30,000"
+],
+[
+"Application fee",
+"RMB 600"
+]
+],
+"links": [
+{
+"t": "Fees (section 8)",
+"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students"
+}
+],
+"foot": "Scholarship students pay neither tuition nor the application fee."
+},
+"notes": [],
+"recheck": [
+{
+"w": "UCAS Physics teaching language",
+"x": "The 2027 call has English-taught programmes but doesn't say which physics subjects are included",
+"u": "https://english.ucas.ac.cn/index.php/admission/international-students/notice/6821-call-for-2027-master-s-doctoral-degree-programs-for-international-students",
+"d": "2026-12-23"
+}
+],
+"pages": []
 },
 {
 "id": "hecm",
