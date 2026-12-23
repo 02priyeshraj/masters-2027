@@ -24,6 +24,7 @@
   "Taiwan",
   "Malaysia",
   "Saudi Arabia",
+  "India",
   "India (study anywhere)"
  ],
  "scholarships": [
@@ -5967,20 +5968,35 @@
    "provider": "China Scholarship Council (Ministry of Education)",
    "kind": "gov",
    "scope": {
-    "colleges": [
-     "pku",
-     "tsinghua",
-     "fudan",
-     "sjtu",
-     "zju",
-     "nanjing"
+    "courses": [
+     "pku-cs",
+     "thu-ac",
+     "thu-sigs-ai",
+     "thu-sigs-dsit",
+     "thu-sigs-bdte",
+     "thu-sigs-llm",
+     "thu-sigs-ct",
+     "fudan-ct",
+     "fudan-ai",
+     "fudan-phys",
+     "sjtu-cs",
+     "sjtu-gc",
+     "sjtu-phys",
+     "zju-cst",
+     "zju-se",
+     "zju-cyber",
+     "zju-ai",
+     "zju-piegl",
+     "nju-mct",
+     "nju-ai",
+     "ustc-phys"
     ]
    },
    "apply": "separate",
    "value": "Tuition, free dorm (or housing subsidy), CNY 3,000 a month and medical insurance (CNY 800 a year)",
    "cover": [
     {
-     "for": "All Chinese courses on this site",
+     "for": "Chinese courses on this site except Tsinghua GIX",
      "fee": "Full tuition",
      "amount": "Full tuition + stipend",
      "pct": 100
@@ -6008,6 +6024,10 @@
      "d": "2027-01-20"
     },
     {
+     "l": "USTC",
+     "d": "2027-01-20"
+    },
+    {
      "l": "SJTU (final)",
      "d": "2027-02-15"
     }
@@ -6031,6 +6051,10 @@
      "u": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
     },
     {
+     "t": "USTC Fellowship, Type B (Chinese Government Scholarship)",
+     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
+    },
+    {
      "t": "PKU 2027 application information",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
     }
@@ -6041,7 +6065,7 @@
      "w": "PKU scholarship dates for 2027",
      "x": "PKU lists the scholarships but not 2027 dates (2026: PKU form 9 Mar, CSC 17 Mar).",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "when": "Usually announced in summer (ZJU: late July/early August 2027).",
@@ -6086,6 +6110,11 @@
      "d": "2026-12-08"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -6121,6 +6150,11 @@
      "d": "2026-12-08"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6132,15 +6166,20 @@
    "provider": "Tsinghua University & Bai Xian Asia Institute",
    "kind": "ext",
    "scope": {
-    "colleges": [
-     "tsinghua"
+    "courses": [
+     "thu-ac",
+     "thu-sigs-ai",
+     "thu-sigs-dsit",
+     "thu-sigs-bdte",
+     "thu-sigs-llm",
+     "thu-sigs-ct"
     ]
    },
    "apply": "separate",
    "value": "Tuition plus a living allowance (housing, books etc.) for 1-2 years",
    "cover": [
     {
-     "for": "All Tsinghua courses on this site",
+     "for": "Tsinghua courses on this site except GIX",
      "fee": "Full tuition",
      "amount": "Tuition + living allowance",
      "pct": 100
@@ -6154,7 +6193,7 @@
    ],
    "elig": [
     "Non-Chinese citizens from Asia applying for a full-time Tsinghua master's.",
-    "Apply for the programme first (Nov 2026 - Feb 2027), then email the scholarship form to the target department."
+    "Apply for the programme first (by February 2027), then email the scholarship form to the target department."
    ],
    "links": [
     {
@@ -6205,6 +6244,11 @@
      "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
@@ -6238,6 +6282,11 @@
      "t": "Zhejiang University application guide (scholarship table)",
      "u": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "recheck": [],
@@ -6292,6 +6341,41 @@
      "fee": "HK$286,000",
      "amount": "~HK$194,380",
      "pct": 68
+    },
+    {
+     "for": "HKUST: MSc Technology Leadership & Entrepreneurship",
+     "college": "hkust",
+     "fee": "HK$300,000",
+     "amount": "~HK$194,380",
+     "pct": 65
+    },
+    {
+     "for": "HKUST: MSc Physics",
+     "college": "hkust",
+     "fee": "HK$190,000",
+     "amount": "~HK$194,380",
+     "pct": 100
+    },
+    {
+     "for": "HKUST: MSc Information Systems Management",
+     "college": "hkust",
+     "fee": "HK$360,000",
+     "amount": "~HK$194,380",
+     "pct": 54
+    },
+    {
+     "for": "HKUST: MSc Financial Technology",
+     "college": "hkust",
+     "fee": "HK$405,000",
+     "amount": "~HK$194,380",
+     "pct": 48
+    },
+    {
+     "for": "HKUST: MSc Business Analytics",
+     "college": "hkust",
+     "fee": "HK$415,000",
+     "amount": "~HK$194,380",
+     "pct": 47
     }
    ],
    "deadlines": [
@@ -6301,16 +6385,21 @@
     }
    ],
    "elig": [
-    "Non-local student from Asia (past scholars include Indians) admitted to a full-time master's in a participating programme.",
+    "Non-local student from Asia (past scholars include Indians) admitted to a full-time HKUST master's (MSc or MEng included).",
     "Tick AFLSP in the online application and upload the form; results by late April 2027."
    ],
    "links": [
     {
      "t": "Asian Future Leaders Scholarship Program",
-     "u": "https://fytgs.hkust.edu.hk/asian-future-leaders-scholarship-program"
+     "u": "https://fytgs.hkust.edu.hk/scholarships/asian-future-leaders-scholarship-program"
     }
    ],
-   "note": "Check that your programme is on HKUST's list of participating programmes.",
+   "note": "You pay whatever part of the fee the award doesn't cover.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Notified by late April 2027.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6326,7 +6415,8 @@
      "hkust-ai",
      "hkust-bdt",
      "hkust-it",
-     "hkust-aie"
+     "hkust-aie",
+     "hkust-tle"
     ]
    },
    "apply": "separate",
@@ -6359,6 +6449,13 @@
      "fee": "HK$540,000",
      "amount": "up to HK$100,000",
      "pct": 19
+    },
+    {
+     "for": "HKUST: MSc Technology Leadership & Entrepreneurship",
+     "college": "hkust",
+     "fee": "HK$300,000",
+     "amount": "up to HK$100,000",
+     "pct": 33
     }
    ],
    "deadlines": [
@@ -6391,7 +6488,8 @@
      "hkust-ai",
      "hkust-bdt",
      "hkust-it",
-     "hkust-aie"
+     "hkust-aie",
+     "hkust-tle"
     ]
    },
    "apply": "separate",
@@ -6449,7 +6547,7 @@
      "w": "2027-28 fellowship terms",
      "x": "Only the 2026-27 package is published.",
      "u": "https://master.cds.hku.hk/delta-x-26-27/",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "cover": [],
@@ -6465,7 +6563,8 @@
    "scope": {
     "courses": [
      "nus-mcs",
-     "nus-mis"
+     "nus-mis",
+     "nus-dft"
     ]
    },
    "apply": "separate",
@@ -6477,17 +6576,28 @@
      "fee": "S$69,215",
      "amount": "S$45,000",
      "pct": 65
+    },
+    {
+     "for": "NUS: MSc Digital FinTech",
+     "college": "nus",
+     "fee": "S$76,409",
+     "amount": "S$45,000",
+     "pct": 59
     }
    ],
    "deadlines": [],
    "elig": [
-    "Merit scholarship for the MComp Computer Science and Information Systems specialisations.",
+    "Merit scholarship for the MComp Computer Science and Information Systems specialisations and MSc Digital FinTech.",
     "You must work in Huangpu District (Guangzhou, China) for at least 2 years after graduating."
    ],
    "links": [
     {
      "t": "MComp (CS) fees and scholarships",
      "u": "https://www.comp.nus.edu.sg/programmes/pg/mcs/scholarships/"
+    },
+    {
+     "t": "MSc Digital FinTech fees and scholarships",
+     "u": "https://www.comp.nus.edu.sg/programmes/pg/mdft/scholarships/"
     }
    ],
    "tag": "Work bond",
@@ -6637,7 +6747,8 @@
      "utokyo",
      "kyoto",
      "osaka",
-     "sciencetokyo"
+     "sciencetokyo",
+     "nagoya"
     ]
    },
    "apply": "separate",
@@ -6658,6 +6769,7 @@
    ],
    "elig": [
     "Under 35; bachelor's in a relevant field with at least 70%; Computer Science / IT is an eligible field.",
+    "Physics is an eligible field too, but the bachelor's has to be in the relevant field, so ask the Embassy before choosing physics after a computing degree.",
     "India: preliminary form by email, then written test and interview at the Embassy."
    ],
    "links": [
@@ -6667,6 +6779,11 @@
     }
    ],
    "note": "Closed for 2027; the next India round usually takes preliminary forms in April-May. Tokyo, Kyoto and Osaka have ended the university-recommended MEXT route from 2027.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6682,7 +6799,8 @@
      "utokyo",
      "kyoto",
      "osaka",
-     "sciencetokyo"
+     "sciencetokyo",
+     "nagoya"
     ]
    },
    "apply": "separate",
@@ -6715,6 +6833,13 @@
      "fee": "¥1,552,800 (2 years incl. admission fee)",
      "amount": "¥576,000 (12 months)",
      "pct": 37
+    },
+    {
+     "for": "Nagoya",
+     "college": "nagoya",
+     "fee": "¥1,353,600 (2 years incl. admission fee)",
+     "amount": "¥576,000 (12 months)",
+     "pct": 43
     }
    ],
    "deadlines": [],
@@ -6726,6 +6851,11 @@
      "t": "JASSO scholarships",
      "u": "https://www.studyinjapan.go.jp/en/planning/scholarships/jasso-scholarships/"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -6758,12 +6888,17 @@
    "deadlines": [],
    "elig": [
     "Citizen of an invited country; bachelor's by 31 July of the inviting year; age limit applies.",
+    "CGPA of 80% or more; no Korean high school or university degree.",
     "Apply via the Korean Embassy (embassy track) or a GKS-designated university (university track)."
    ],
    "links": [
     {
      "t": "NIIED: GKS degree programmes",
      "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
+    },
+    {
+     "t": "GKS at KAIST",
+     "u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS"
     }
    ],
    "recheck": [
@@ -6771,8 +6906,13 @@
      "w": "2027 GKS graduate guidelines",
      "x": "Not published yet (usually around February-March).",
      "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6784,15 +6924,22 @@
    "provider": "KAIST",
    "kind": "uni",
    "scope": {
-    "colleges": [
-     "kaist"
+    "courses": [
+     "kaist-cs",
+     "kaist-gsai",
+     "kaist-gsds",
+     "kaist-gsis",
+     "kaist-aic",
+     "kaist-ais",
+     "kaist-btm",
+     "kaist-qst"
     ]
    },
    "apply": "optin",
    "value": "KAIST Scholarship: full tuition, health insurance and a stipend (94% of international students); Presidential: full tuition + KRW 1,000,000 a month",
    "cover": [
     {
-     "for": "All KAIST courses on this site",
+     "for": "KAIST courses on this site except the Technology Innovation Program (GTIP)",
      "fee": "Full tuition",
      "amount": "Full tuition + stipend",
      "pct": 100
@@ -6800,7 +6947,8 @@
    ],
    "deadlines": [],
    "elig": [
-    "Choose 'KAIST Scholarship' as your funding source in the application; you're considered automatically."
+    "Choose 'KAIST Scholarship' as your funding source in the application; you're considered automatically.",
+    "KAIST says the Global Technology Innovation Program (GTIP) is the one course these scholarships leave out."
    ],
    "links": [
     {
@@ -6848,8 +6996,13 @@
      "w": "2027 guide and dates",
      "x": "Not published yet.",
      "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6886,6 +7039,11 @@
      "u": "https://en.snu.ac.kr/admission/graduate/scholarships/before_application"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -6913,6 +7071,11 @@
      "t": "SNU scholarships after admission",
      "u": "https://en.snu.ac.kr/admission/graduate/scholarships/after_admission"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "recheck": [],
@@ -6958,6 +7121,11 @@
      "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Paid each semester while you're enrolled."
@@ -6992,6 +7160,11 @@
      "t": "Yonsei graduate scholarships for international students",
      "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -7037,8 +7210,13 @@
      "w": "2027 application dates for India",
      "x": "The MOE site shows no 2027 dates for TECC India yet.",
      "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -7082,6 +7260,11 @@
      "t": "2027/28 admission guidelines (PDF)",
      "u": "https://admissions.ntu.edu.tw/wp-content/uploads/116-1Admission-Guidelines-for-Intl-Degree-Students_ENG-1.pdf"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Results with admission (22 Apr 2027 for round 2).",
@@ -7154,6 +7337,11 @@
     }
    ],
    "tag": "Assistantship (job)",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
@@ -7189,6 +7377,11 @@
     }
    ],
    "tag": "Assistantship (job)",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
@@ -7224,6 +7417,11 @@
     }
    ],
    "tag": "Assistantship (job)",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
@@ -7263,6 +7461,11 @@
     }
    ],
    "tag": "Assistantship (job)",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
@@ -8437,6 +8640,11 @@
      "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
@@ -8479,8 +8687,13 @@
      "w": "2027 application dates",
      "x": "NJU's page gives the period (1 Mar - 15 Jun) without a year.",
      "u": "https://stuex.nju.edu.cn/en_/23291/list.htm",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -8524,6 +8737,11 @@
      "t": "KU scholarships",
      "u": "https://graduate2.korea.ac.kr/scholarship/scholarships.html"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
@@ -9346,14 +9564,15 @@
    "scope": {
     "courses": [
      "st-cs",
-     "st-mcs"
+     "st-mcs",
+     "st-phys"
     ]
    },
    "apply": "separate",
    "value": "Application, enrolment and tuition fees, ¥147,000 a month, ¥100,000 book and ¥116,250 thesis allowances a year, medical insurance and return airfare (1 year, extendable to 2)",
    "cover": [
     {
-     "for": "Science Tokyo: Computer Science; Mathematical and Computing Science",
+     "for": "Science Tokyo: Computer Science; Mathematical and Computing Science; Physics",
      "fee": "Full tuition",
      "amount": "Full tuition + living allowance",
      "pct": 100
@@ -9385,7 +9604,7 @@
      "w": "Exact 2027 application dates",
      "x": "Science Tokyo gives the window as mid-January to mid-April; the 2027 call (expected January 2027) isn't out yet.",
      "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "deadlines": [],
@@ -13714,6 +13933,1487 @@
    "recheck": [],
    "when": "Usually February or March, separately from the admission decision.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "sg-nus-bac",
+   "region": "Singapore",
+   "name": "NUS Business Analytics Merit and Excellence Scholarships",
+   "provider": "NUS Business Analytics Centre",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nus-ba"
+    ]
+   },
+   "apply": "optin",
+   "value": "Merit award S$30,000; Excellence award S$40,000",
+   "cover": [
+    {
+     "for": "NUS: MSc Business Analytics (Merit)",
+     "college": "nus",
+     "fee": "S$87,550",
+     "amount": "S$30,000",
+     "pct": 34
+    },
+    {
+     "for": "NUS: MSc Business Analytics (Excellence)",
+     "college": "nus",
+     "fee": "S$87,550",
+     "amount": "S$40,000",
+     "pct": 46
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Scholarship deadline for August 2027 (passed)",
+     "d": "2026-12-15"
+    }
+   ],
+   "elig": [
+    "Open to all MSc Business Analytics candidates; you apply in NUS's application system after sending your course application.",
+    "You can't hold it together with another scholarship."
+   ],
+   "links": [
+    {
+     "t": "NUS MSc Business Analytics",
+     "u": "https://msba.nus.edu.sg/programme/"
+    }
+   ],
+   "note": "The course itself is still open, but the scholarship round for August 2027 has closed.",
+   "recheck": [],
+   "when": "Told with your admission offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "sg-nus-moti",
+   "region": "Singapore",
+   "name": "NUS Tech & Innovation Management merit fee rebate",
+   "provider": "NUS College of Design and Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nus-moti"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to 30% off the programme fee for international students",
+   "cover": [
+    {
+     "for": "NUS: MSc Management of Technology & Innovation (up to)",
+     "college": "nus",
+     "fee": "Tuition",
+     "amount": "30% of tuition",
+     "pct": 30
+    }
+   ],
+   "elig": [
+    "Based on merit, for students who pay their own fees (not company-billed).",
+    "No separate form; selected students are told after the offer letter."
+   ],
+   "links": [
+    {
+     "t": "NUS Management of Technology & Innovation",
+     "u": "https://cde.nus.edu.sg/isem/masters-of-science-management-of-technology-and-innovation-programme/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Told after your offer letter.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "sg-nus-scale",
+   "region": "Singapore",
+   "name": "NUS SCALE Global Graduate Fellowship (Venture Creation)",
+   "provider": "NUS School of Continuing and Lifelong Education",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "nus-vc"
+    ]
+   },
+   "apply": "optin",
+   "value": "Up to 40% off tuition for the first 40 units, over at most three semesters",
+   "cover": [
+    {
+     "for": "NUS: MSc Venture Creation (up to)",
+     "college": "nus",
+     "fee": "Tuition",
+     "amount": "40% of tuition",
+     "pct": 40
+    }
+   ],
+   "elig": [
+    "Outstanding international students on the full-time course.",
+    "Say you're interested in the scholarship inside your course application. Places are limited, so apply early."
+   ],
+   "links": [
+    {
+     "t": "NUS SCALE awards and scholarships",
+     "u": "https://scale.nus.edu.sg/programmes/graduate/awards-and-scholarships"
+    }
+   ],
+   "note": "The separate Venture Creation Scholarship is only for Singapore citizens, permanent residents and ASEAN nationals.",
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "sg-ntu-tip",
+   "region": "Singapore",
+   "name": "NTU Technopreneurship & Innovation study awards",
+   "provider": "NTUpreneur, Nanyang Technological University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ntu-tip"
+    ]
+   },
+   "apply": "separate",
+   "value": "Entrepreneurship Study Award up to S$30,000; ASEAN Innovation Study Grant up to S$15,000; Merit Award up to S$5,000",
+   "cover": [
+    {
+     "for": "NTU: MSc Technopreneurship & Innovation (Merit Award)",
+     "college": "ntu",
+     "fee": "S$63,481.60",
+     "amount": "up to S$5,000",
+     "pct": 8
+    },
+    {
+     "for": "NTU: MSc Technopreneurship & Innovation (ASEAN Innovation Study Grant)",
+     "college": "ntu",
+     "fee": "S$63,481.60",
+     "amount": "up to S$15,000",
+     "pct": 24
+    },
+    {
+     "for": "NTU: MSc Technopreneurship & Innovation (Entrepreneurship Study Award)",
+     "college": "ntu",
+     "fee": "S$63,481.60",
+     "amount": "up to S$30,000",
+     "pct": 47
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Email the award forms by",
+     "d": "2027-02-26"
+    }
+   ],
+   "elig": [
+    "NTU's table marks all three as open to students who aren't Singapore citizens.",
+    "For the two larger awards, email the award form with your course application form; shortlisted applicants are interviewed.",
+    "The Merit Award needs no form: enrolled students are considered on their results."
+   ],
+   "links": [
+    {
+     "t": "Fees, funding and study awards",
+     "u": "https://www.ntu.edu.sg/ntupreneur/programmes/postgraduate-programmes/msctip-en/tuition-fees-funding-grants-and-financial-aid"
+    }
+   ],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "sg-ntu-psi",
+   "region": "Singapore",
+   "name": "NTU Precision Instrumentation studentship and teaching assistant scheme",
+   "provider": "NTU School of Physical and Mathematical Sciences",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ntu-psi"
+    ]
+   },
+   "apply": "auto",
+   "value": "Partial scholarships; paid teaching assistant posts may also be approved",
+   "coverNote": "Partial (amount not published)",
+   "elig": [
+    "All nationalities; every applicant is considered and shortlisted applicants are interviewed.",
+    "Teaching assistant posts depend on approval."
+   ],
+   "links": [
+    {
+     "t": "Tuition fees and funding",
+     "u": "https://www.ntu.edu.sg/science/admissions/graduate/msc-programmes-by-coursework/msc-in-precision-scientific-instrumentation/tuition-fees"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "The scholarship letter comes with your offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "sg-smu-mei",
+   "region": "Singapore",
+   "name": "SMU Entrepreneurship & Innovation scholarships",
+   "provider": "Singapore Management University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "smu-mei"
+    ]
+   },
+   "apply": "optin",
+   "value": "Up to 30% of tuition, with no work bond",
+   "cover": [
+    {
+     "for": "SMU: MSc Entrepreneurship & Innovation (up to)",
+     "college": "smu",
+     "fee": "Tuition",
+     "amount": "30% of tuition",
+     "pct": 30
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Last scholarship applications (rolling)",
+     "d": "2027-05-31"
+    }
+   ],
+   "elig": [
+    "Awards include Academic Excellence, Global Awareness, Leadership, Impact on Asia and Community Impact.",
+    "The Leadership, Impact on Asia and Community Impact awards need a 500-word essay after admission."
+   ],
+   "links": [
+    {
+     "t": "SMU MSc Entrepreneurship & Innovation",
+     "u": "https://masters.smu.edu.sg/programme/master-entrepreneurship-innovation"
+    }
+   ],
+   "note": "SMU also has awards only for women and only for ASEAN nationals.",
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-hku-cs-intl",
+   "region": "Hong Kong",
+   "name": "HKU International Postgraduate Scholarship for Computer Science",
+   "provider": "HKU School of Computing and Data Science",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hku-msccs",
+     "hku-msccs-ai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full or partial support for overseas students",
+   "coverNote": "Full or partial (amount not published)",
+   "elig": [
+    "Full-time students who aren't Hong Kong residents and hold a bachelor's degree from an overseas university.",
+    "Consistently good academic results."
+   ],
+   "links": [
+    {
+     "t": "HKU MSc Computer Science scholarships",
+     "u": "https://master.cds.hku.hk/?p=6729"
+    }
+   ],
+   "note": "The page doesn't describe a form or a date, so ask the programme office how it picks students.",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "hk-hku-business",
+   "region": "Hong Kong",
+   "name": "HKU Business School Entrance Scholarship and Dean's Master Fellowship",
+   "provider": "HKU Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hku-ba",
+     "hku-aib"
+    ]
+   },
+   "apply": "auto",
+   "value": "Usually 5% to 50% of tuition; a full waiver in outstanding cases",
+   "cover": [
+    {
+     "for": "HKU: MSc Business Analytics; Master of Artificial Intelligence in Business (5% award)",
+     "college": "hku",
+     "fee": "Tuition",
+     "amount": "5% of tuition",
+     "pct": 5
+    },
+    {
+     "for": "HKU: MSc Business Analytics; Master of Artificial Intelligence in Business (50% award)",
+     "college": "hku",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "HKU: MSc Business Analytics; Master of Artificial Intelligence in Business (100% award)",
+     "college": "hku",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Based on your academic record at admission; everyone eligible is considered automatically.",
+    "You can get the Entrance Scholarship or the Dean's Master Fellowship, not both.",
+    "After you start: a 10% merit scholarship based on your first modules, and up to ten Fargo Wealth awards of HK$20,000."
+   ],
+   "links": [
+    {
+     "t": "Admissions, fees and scholarships",
+     "u": "https://masters.hkubs.hku.hk/admissions/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided at admission.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-cuhk-business",
+   "region": "Hong Kong",
+   "name": "CUHK Business School admission scholarships",
+   "provider": "CUHK Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cuhk-ba",
+     "cuhk-istm"
+    ]
+   },
+   "apply": "auto",
+   "value": "Business Analytics: up to full tuition; Information Science & Technology Management: up to HK$100,000",
+   "cover": [
+    {
+     "for": "CUHK: MSc Information Science & Technology Management",
+     "college": "cuhk",
+     "fee": "HK$340,000",
+     "amount": "up to HK$100,000",
+     "pct": 29
+    },
+    {
+     "for": "CUHK: MSc Business Analytics (up to)",
+     "college": "cuhk",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Based on your admission record; no separate form, so apply early.",
+    "Information Science & Technology Management also has merit awards up to HK$50,000 and engagement awards up to HK$30,000 during the course."
+   ],
+   "links": [
+    {
+     "t": "Business Analytics",
+     "u": "https://masters.bschool.cuhk.edu.hk/programmes/mscba/"
+    },
+    {
+     "t": "Information Science & Technology Management",
+     "u": "https://masters.bschool.cuhk.edu.hk/programmes/mscistm/"
+    },
+    {
+     "t": "Fees, aid and scholarships",
+     "u": "https://masters.bschool.cuhk.edu.hk/tuitionfee-financialaid-scholarships/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-hkust-business",
+   "region": "Hong Kong",
+   "name": "HKUST Business School MSc scholarships",
+   "provider": "HKUST Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hkust-ba",
+     "hkust-ism"
+    ]
+   },
+   "apply": "auto",
+   "value": "Admissions, Diversity Excellence and Academic Achievement awards up to half of tuition; the Distinguished award covers full tuition",
+   "cover": [
+    {
+     "for": "HKUST: MSc Business Analytics; MSc Information Systems Management (50% award)",
+     "college": "hkust",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "HKUST: MSc Business Analytics; MSc Information Systems Management (100% award)",
+     "college": "hkust",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Chosen on merit after your admission interview; no separate form.",
+    "The Diversity Excellence award is for international students."
+   ],
+   "links": [
+    {
+     "t": "Business Analytics scholarships",
+     "u": "https://msba.hkust.edu.hk/admission/scholarship-financial-aids"
+    },
+    {
+     "t": "Information Systems Management scholarships",
+     "u": "https://mscism.hkust.edu.hk/admissions/scholarships-financial-assistance"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided after your admission interview.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-hkust-ft",
+   "region": "Hong Kong",
+   "name": "HKUST FinTech Admission Scholarships",
+   "provider": "HKUST School of Engineering",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hkust-ft"
+    ]
+   },
+   "apply": "auto",
+   "value": "Admission scholarships for outstanding applicants",
+   "coverNote": "Amount not published",
+   "elig": [
+    "B+ average (CGA 3.15) or upper second-class, or a strong professional, work or activities record.",
+    "Considered after you send the online course application."
+   ],
+   "links": [
+    {
+     "t": "SENG taught postgraduate scholarships",
+     "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/scholarships-and-financial-aids"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "hk-poly-ap",
+   "region": "Hong Kong",
+   "name": "PolyU Physics and Materials entry scholarships",
+   "provider": "PolyU Department of Physics and Materials",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "poly-phot",
+     "poly-micro"
+    ]
+   },
+   "apply": "auto",
+   "value": "HK$10,000 entry scholarship",
+   "cover": [
+    {
+     "for": "PolyU: MSc Advanced Photonic Technology & Materials",
+     "college": "polyu",
+     "fee": "HK$270,000 (30 credits)",
+     "amount": "HK$10,000",
+     "pct": 4
+    },
+    {
+     "for": "PolyU: MSc Microelectronics Technology & Materials",
+     "college": "polyu",
+     "fee": "HK$252,000 (30 credits)",
+     "amount": "HK$10,000",
+     "pct": 4
+    }
+   ],
+   "elig": [
+    "Applicants with excellent academic results. The course pages don't mention a form."
+   ],
+   "links": [
+    {
+     "t": "Advanced Photonic Technology & Materials",
+     "u": "https://www.polyu.edu.hk/pm/study/taught-postgraduate-programme/master-of-science-in-advanced-photonic-technology-and-materials/"
+    },
+    {
+     "t": "Microelectronics Technology & Materials",
+     "u": "https://www.polyu.edu.hk/pm/study/taught-postgraduate-programme/master-of-science-in-microelectronics-technology-and-materials/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "hk-poly-mm",
+   "region": "Hong Kong",
+   "name": "PolyU Business Analytics Entry Scholarship",
+   "provider": "PolyU Department of Management and Marketing",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "poly-ba"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to a full tuition waiver, plus a living allowance of up to HK$50,000 for non-local students",
+   "cover": [
+    {
+     "for": "PolyU: MSc Business Analytics (up to)",
+     "college": "polyu",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Outstanding academic and other achievements.",
+    "You apply when the department invites you, in May 2027."
+   ],
+   "links": [
+    {
+     "t": "PolyU MSc Business Analytics",
+     "u": "https://www.polyu.edu.hk/mm/study/tpg/ba/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "After May 2027, when invited applicants apply.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "hk-poly-lms",
+   "region": "Hong Kong",
+   "name": "PolyU Global Business & Decision Analysis scholarships",
+   "provider": "PolyU Department of Logistics and Maritime Studies",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "poly-gbda"
+    ]
+   },
+   "apply": "auto",
+   "value": "Admission scholarship: full tuition; merit scholarship: HK$50,000 (terms for the 2026/27 intake)",
+   "cover": [
+    {
+     "for": "PolyU: MSc Global Business & Decision Analysis (merit)",
+     "college": "polyu",
+     "fee": "HK$423,000",
+     "amount": "HK$50,000",
+     "pct": 12
+    },
+    {
+     "for": "PolyU: MSc Global Business & Decision Analysis (admission scholarship)",
+     "college": "polyu",
+     "fee": "HK$423,000",
+     "amount": "HK$423,000",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Based on academic and other achievements. The page doesn't mention a form."
+   ],
+   "links": [
+    {
+     "t": "Admissions, fee and scholarships",
+     "u": "https://www.polyu.edu.hk/lms/study/tpg/gbda/admissions/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Scholarships for the 2027/28 intake",
+     "x": "The page still shows the 2026/27 awards.",
+     "u": "https://www.polyu.edu.hk/lms/study/tpg/gbda/admissions/",
+     "d": "2026-12-24"
+    }
+   ],
+   "deadlines": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-cityu-vc",
+   "region": "Hong Kong",
+   "name": "CityU Venture Creation tuition scholarships",
+   "provider": "CityU College of AI (Venture Creation programme)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cityu-vc"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full or partial tuition scholarships",
+   "coverNote": "Full or partial tuition",
+   "elig": [
+    "Applicants with excellent academic results."
+   ],
+   "links": [
+    {
+     "t": "Admission and tuition",
+     "u": "https://www.cityu.edu.hk/en/cai/programmes/msvc/admission-and-tuition"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hk-cityu-aib",
+   "region": "Hong Kong",
+   "name": "CityU AI in Business admission scholarship",
+   "provider": "CityU College of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cityu-aib"
+    ]
+   },
+   "apply": "auto",
+   "value": "HK$50,000",
+   "cover": [
+    {
+     "for": "CityUHK: MSc Artificial Intelligence in Business",
+     "college": "cityu",
+     "fee": "HK$393,000",
+     "amount": "HK$50,000",
+     "pct": 13
+    }
+   ],
+   "elig": [
+    "Outstanding applicants."
+   ],
+   "links": [
+    {
+     "t": "College of Business fees and scholarships",
+     "u": "https://www.cb.cityu.edu.hk/en/masters/admissions/tuition-fees-scholarship"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "hk-cityu-iam",
+   "region": "Hong Kong",
+   "name": "CityU Business & Data Analytics admission scholarships",
+   "provider": "CityU College of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cityu-bda"
+    ]
+   },
+   "apply": "auto",
+   "value": "One Gold award of HK$100,000 and one Silver award of HK$50,000",
+   "cover": [
+    {
+     "for": "CityUHK: MSc Business & Data Analytics (Information Analytics Management) (Silver)",
+     "college": "cityu",
+     "fee": "HK$360,000",
+     "amount": "HK$50,000",
+     "pct": 14
+    },
+    {
+     "for": "CityUHK: MSc Business & Data Analytics (Information Analytics Management) (Gold)",
+     "college": "cityu",
+     "fee": "HK$360,000",
+     "amount": "HK$100,000",
+     "pct": 28
+    }
+   ],
+   "elig": [
+    "For the Information Analytics & Management stream; only two admission awards, so they're very competitive.",
+    "Five merit awards worth HK$50,000 in total are given during the course."
+   ],
+   "links": [
+    {
+     "t": "College of Business fees and scholarships",
+     "u": "https://www.cb.cityu.edu.hk/en/masters/admissions/tuition-fees-scholarship"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "hk-cityu-mi",
+   "region": "Hong Kong",
+   "name": "CityU Entrance Scholarships for International Postgraduate Students (Management)",
+   "provider": "CityU Department of Management",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cityu-mi"
+    ]
+   },
+   "apply": "auto",
+   "value": "Entrance scholarship for international students",
+   "coverNote": "Amount not published",
+   "elig": [
+    "International students on the Department of Management's master's courses."
+   ],
+   "links": [
+    {
+     "t": "College of Business fees and scholarships",
+     "u": "https://www.cb.cityu.edu.hk/en/masters/admissions/tuition-fees-scholarship"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "cn-cas-anso",
+   "region": "China",
+   "name": "CAS-ANSO Scholarship (USTC Fellowship, Type A)",
+   "provider": "Chinese Academy of Sciences",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "ustc"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition waiver, CNY 3,000 a month for up to 36 months, health insurance, one trip to China, visa allowance and a dorm place or housing subsidy",
+   "cover": [
+    {
+     "for": "USTC: Physics",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by",
+     "d": "2027-02-28"
+    }
+   ],
+   "elig": [
+    "Not a Chinese citizen, born on or after 1 January 1997, and not already on a master's course in China.",
+    "Apply in USTC's own system and choose Type A. You don't need to find a supervisor first.",
+    "You can also apply for USTC's other two scholarships but can hold only one, and you can't apply for CAS-ANSO at UCAS as well."
+   ],
+   "links": [
+    {
+     "t": "USTC Fellowship for master's programmes 2027",
+     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
+    },
+    {
+     "t": "CAS-ANSO Scholarship 2027 call",
+     "u": "https://www.anso.org.cn/programmes/talent/scholarship/"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "cn-ustc-c",
+   "region": "China",
+   "name": "USTC Scholarship (Type C)",
+   "provider": "University of Science and Technology of China",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "ustc"
+    ]
+   },
+   "apply": "separate",
+   "value": "Level A: tuition waiver, stipend, medical insurance and dorm; Level B: tuition waiver only",
+   "cover": [
+    {
+     "for": "USTC: Physics",
+     "fee": "Full tuition",
+     "amount": "Full tuition (+ stipend at Level A)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply by",
+     "d": "2027-02-28"
+    }
+   ],
+   "elig": [
+    "Under 35 on 1 September 2027.",
+    "Apply in USTC's own system and choose Type C."
+   ],
+   "links": [
+    {
+     "t": "USTC Fellowship for master's programmes 2027",
+     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "cn-gix-tuition",
+   "region": "China",
+   "name": "Tsinghua Tuition Scholarship (GIX dual master's)",
+   "provider": "Tsinghua University Global Innovation Exchange",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "thu-gix"
+    ]
+   },
+   "apply": "separate",
+   "value": "Covers the Tsinghua part of tuition for a year at a time",
+   "coverNote": "Tsinghua's share only (RMB 16,500 a semester); Washington's tuition isn't covered",
+   "elig": [
+    "Very competitive, and only for students with no other funding; you reapply every year."
+   ],
+   "links": [
+    {
+     "t": "GIX cost and scholarships",
+     "u": "https://gix.tsinghua.edu.cn/en/Admissions/cost_scholarship.htm"
+    }
+   ],
+   "note": "GIX students can't get the Chinese Government Scholarship through Tsinghua, only through the embassy route in their home country. GIX's page doesn't mention the Asian Future Leaders Scholarship, so ask before counting on it.",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "cn-zju-aflsp",
+   "region": "China",
+   "name": "Asian Future Leaders Scholarship (Zhejiang University)",
+   "provider": "Zhejiang University & Bai Xian Asia Institute",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "zju"
+    ]
+   },
+   "apply": "separate",
+   "value": "Two years of support for about 10 master's students a year, with guaranteed housing at the Asian Youth Center",
+   "coverNote": "Amount not published",
+   "elig": [
+    "Asian students starting a full-time master's; all Zhejiang master's courses are eligible.",
+    "Zhejiang University picks the scholars itself, so contact its International College to apply."
+   ],
+   "links": [
+    {
+     "t": "Bai Xian: Zhejiang University",
+     "u": "https://www.bxai.org/partner-universities/zhejiang-university/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "Neither Bai Xian's page nor Zhejiang's 2027 application guide gives a date.",
+     "u": "https://www.bxai.org/partner-universities/zhejiang-university/",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "jp-kyoto-aflsp",
+   "region": "Japan",
+   "name": "Asian Future Leaders Scholarship (Kyoto University)",
+   "provider": "Kyoto University & Bai Xian Asia Institute",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "kyoto"
+    ]
+   },
+   "apply": "separate",
+   "value": "Bai Xian scholarship for master's students from Asia",
+   "coverNote": "Amount in the application guidelines",
+   "deadlines": [
+    {
+     "l": "April 2027 round (closed)",
+     "d": "2026-11-13"
+    }
+   ],
+   "elig": [
+    "All Kyoto master's courses are eligible; you also need admission to a Kyoto graduate school.",
+    "Needs a research plan, an essay, a recommendation letter and proof of English, followed by an interview."
+   ],
+   "links": [
+    {
+     "t": "Kyoto AFLSP: eligibility and application",
+     "u": "https://www.aflsp.kyoto-u.ac.jp/eligibility/"
+    }
+   ],
+   "note": "Kyoto expects the guidelines for October 2027 entry around January 2027 and applications around April.",
+   "recheck": [
+    {
+     "w": "Guidelines for October 2027 entry",
+     "x": "Expected around January 2027.",
+     "u": "https://www.aflsp.kyoto-u.ac.jp/eligibility/",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "when": "For the April 2027 round, interview results were due in mid-January. The October 2027 timetable isn't out.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "jp-nagoya-waiver",
+   "region": "Japan",
+   "name": "Nagoya University registration and tuition fee waiver",
+   "provider": "Nagoya University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "nagoya"
+    ]
+   },
+   "apply": "separate",
+   "value": "50% to 100% off registration and tuition fees",
+   "cover": [
+    {
+     "for": "Nagoya: both courses (50% award)",
+     "college": "nagoya",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "Nagoya: both courses (100% award)",
+     "college": "nagoya",
+     "fee": "Tuition",
+     "amount": "100% of tuition",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Students who need financial help.",
+    "The registration fee you paid is refunded after you enrol if you're chosen."
+   ],
+   "links": [
+    {
+     "t": "Nagoya scholarships and financial aid",
+     "u": "https://admissions.g30.nagoya-u.ac.jp/studentlife/scholarships/"
+    }
+   ],
+   "note": "Nagoya says about 10-15% of its students get a full scholarship. It also has paid teaching and research assistant work; ask your graduate school.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "After you enrol.",
+   "paid": "Taken off your fees; the registration fee you already paid is refunded after you enrol."
+  },
+  {
+   "id": "jp-honjo",
+   "region": "Japan",
+   "name": "Honjo International Scholarship",
+   "provider": "Honjo International Scholarship Foundation (private)",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "utokyo",
+     "kyoto",
+     "osaka",
+     "sciencetokyo",
+     "nagoya"
+    ]
+   },
+   "apply": "separate",
+   "value": "¥230,000 a month for a one- or two-year degree",
+   "cover": [
+    {
+     "for": "All Japanese courses on this site",
+     "fee": "Full tuition",
+     "amount": "¥230,000 a month (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2027 round closed",
+     "d": "2026-10-31"
+    }
+   ],
+   "elig": [
+    "Not a Japanese citizen, and starting the master's by age 30. Autumn 2027 starters could apply in the 2026 round.",
+    "Interviews are in Japanese, with no exceptions, so you need basic conversation.",
+    "About 10 scholars a year. It can be held with the MEXT and Honors scholarships but not most others."
+   ],
+   "links": [
+    {
+     "t": "Honjo scholarship for foreign students",
+     "u": "https://hisf.or.jp/en/scholarship/foreign/"
+    }
+   ],
+   "tag": "Needs Japanese",
+   "note": "The next round should run from September to October 2027, for people starting in April 2028 or already studying in Japan.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "recheck": [],
+   "when": "For the 2027 round, final results come on 31 March 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "jp-sisf",
+   "region": "Japan",
+   "name": "Sato Yo International Scholarship",
+   "provider": "Sato Yo International Scholarship Foundation (private)",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "utokyo",
+     "kyoto",
+     "osaka",
+     "sciencetokyo",
+     "nagoya"
+    ]
+   },
+   "apply": "separate",
+   "value": "¥200,000 a month for two years, plus help with tuition and conference costs",
+   "cover": [
+    {
+     "for": "All Japanese courses on this site",
+     "fee": "Full tuition",
+     "amount": "¥200,000 a month (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Self-supporting students from 18 countries, including India, enrolled in or accepted to a course in Japan.",
+    "Apply through your university's student office. The form and the interview are in Japanese.",
+    "About 10 scholars in each of the two yearly rounds."
+   ],
+   "links": [
+    {
+     "t": "Sato Yo scholarship for self-supporting students",
+     "u": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/"
+    }
+   ],
+   "tag": "Needs Japanese",
+   "recheck": [
+    {
+     "w": "Dates for 2027",
+     "x": "The page still shows 2025 dates (June for autumn, December for spring).",
+     "u": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "jp-yoneyama",
+   "region": "Japan",
+   "name": "Rotary Yoneyama Memorial Scholarship (overseas applicants)",
+   "provider": "Rotary Yoneyama Memorial Foundation (private)",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "utokyo",
+     "kyoto",
+     "osaka",
+     "sciencetokyo",
+     "nagoya"
+    ]
+   },
+   "apply": "separate",
+   "value": "¥140,000 a month (the foundation's rate for master's students)",
+   "cover": [
+    {
+     "for": "All Japanese courses on this site",
+     "fee": "Full tuition",
+     "amount": "¥140,000 a month (more than the fees)",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2027 round closed",
+     "d": "2026-10-31"
+    }
+   ],
+   "elig": [
+    "You must have applied to a Japanese graduate school first and have a recommendation letter from a supervisor there.",
+    "Japanese test JLPT N3 or higher, already passed when you apply."
+   ],
+   "links": [
+    {
+     "t": "Scholarship types and amounts",
+     "u": "https://www.rotary-yoneyama.or.jp/english/scholarships/detail_101.html"
+    },
+    {
+     "t": "2027 guidelines notice",
+     "u": "https://www.rotary-yoneyama.or.jp/english/news/detail_745.html"
+    }
+   ],
+   "tag": "Needs Japanese (JLPT N3)",
+   "note": "The round opens every year on 1 October. Once you're studying in Japan, you can also be nominated by your university if it's one of the foundation's designated schools.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "my-mis",
+   "region": "Malaysia",
+   "name": "Malaysia International Scholarship (MIS)",
+   "provider": "Malaysian Government (Ministry of Higher Education)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "malaya"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition plus RM 1,500 a month",
+   "cover": [
+    {
+     "for": "Universiti Malaya: all courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + RM 1,500 a month",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Citizens of the listed countries; the Commonwealth list includes India.",
+    "CGPA of 3.00 or upper second-class, aged 40 or under, and IELTS 6.0 or a degree taught in English.",
+    "Full-time study only. Coursework master's applicants don't need a research proposal."
+   ],
+   "links": [
+    {
+     "t": "MIS application site",
+     "u": "https://biasiswa.mohe.gov.my/INTER/index.php"
+    },
+    {
+     "t": "MIS 2026 guidelines (PDF)",
+     "u": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf"
+    }
+   ],
+   "note": "The 2026/27 round is closed. No paid work without the university's written approval.",
+   "recheck": [
+    {
+     "w": "2027/28 application dates",
+     "x": "The site only says the 2026/27 round is closed.",
+     "u": "https://biasiswa.mohe.gov.my/INTER/index.php",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "when": "Check your status on the application site; the 2026/27 results went up from 8 October 2026.",
+   "paid": "Tuition goes straight to the university. The living allowance is paid every four months, after your progress report."
+  },
+  {
+   "id": "my-mtcp",
+   "region": "Malaysia",
+   "name": "Malaysian Technical Cooperation Programme (MTCP) Scholarship",
+   "provider": "Malaysian Government (Ministry of Foreign Affairs)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "malaya"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition fees, allowances and a return economy air ticket, for 24 to 36 months",
+   "cover": [
+    {
+     "for": "Universiti Malaya: all courses on this site",
+     "fee": "Full tuition",
+     "amount": "Full tuition + allowances",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Citizens of the listed developing countries, which include India; first master's degree is preferred.",
+    "CGPA of 3.00 or upper second-class, aged 45 or under, and IELTS 6.0 or a degree taught in English.",
+    "You need a university offer letter, or proof you've applied, before the deadline. You may apply for MIS too but can hold only one."
+   ],
+   "links": [
+    {
+     "t": "MTCP Scholarship",
+     "u": "https://mtcp.kln.gov.my/scholarship"
+    },
+    {
+     "t": "Eligible countries (PDF)",
+     "u": "https://mtcp.kln.gov.my/storage/scholarship/admin/1737024376_LIST%20OF%20COUNTRIES%20ELIGIBLE%20TO%20APPLY%20FOR%20THE%20MTCP%20SCHOLARSHIP.pdf"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027/28 application dates",
+     "x": "No dates for 2027/28 yet; the FAQ on the site is for 2026/27.",
+     "u": "https://mtcp.kln.gov.my/scholarship",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "sa-kfupm-discounts",
+   "region": "Saudi Arabia",
+   "name": "KFUPM project-based MS tuition discounts",
+   "provider": "King Fahd University of Petroleum & Minerals",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kfupm-ai",
+     "kfupm-dsa",
+     "kfupm-cyber",
+     "kfupm-net",
+     "kfupm-hpc",
+     "kfupm-iot",
+     "kf-mxqc"
+    ]
+   },
+   "apply": "auto",
+   "value": "25% off for international students applying from outside Saudi Arabia, plus 25% off for early registration",
+   "cover": [
+    {
+     "for": "KFUPM: MS Artificial Intelligence (project-based); MS Data Science & Analytics (project-based); MS Cybersecurity (project-based); MS Computer Networks (project-based); MS High Performance and Cloud Computing (project-based); MS Internet of Things and Embedded Systems (project-based); MS in Quantum Computing (project-based, Computer Engineering) (25% award)",
+     "college": "kfupm",
+     "fee": "Tuition",
+     "amount": "25% of tuition",
+     "pct": 25
+    },
+    {
+     "for": "KFUPM: MS Artificial Intelligence (project-based); MS Data Science & Analytics (project-based); MS Cybersecurity (project-based); MS Computer Networks (project-based); MS High Performance and Cloud Computing (project-based); MS Internet of Things and Embedded Systems (project-based); MS in Quantum Computing (project-based, Computer Engineering) (50% award)",
+     "college": "kfupm",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    }
+   ],
+   "elig": [
+    "You can use more than one discount if you qualify for each.",
+    "The early discount is for people who register in the first cycle."
+   ],
+   "links": [
+    {
+     "t": "KFUPM tuition discounts",
+     "u": "https://ms.kfupm.edu.sa/tuition-discounts/"
+    }
+   ],
+   "note": "The first-cycle fees shown on this site for the AI, cybersecurity, data and network courses already include both discounts.",
+   "recheck": [
+    {
+     "w": "Early discount dates for 2027",
+     "x": "The discounts page still shows the 2026 dates (4 January to 8 February).",
+     "u": "https://ms.kfupm.edu.sa/tuition-discounts/",
+     "d": "2026-12-24"
+    }
+   ],
+   "deadlines": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "in-iisc-stipend",
+   "region": "India",
+   "name": "IISc M.Tech monthly scholarship",
+   "provider": "Indian Institute of Science (Government of India funding)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "iisc-qt"
+    ]
+   },
+   "apply": "auto",
+   "value": "₹12,400 a month for up to two years",
+   "cover": [
+    {
+     "for": "IISc: MTech Quantum Technology",
+     "college": "iisc",
+     "fee": "₹35,800 (first year)",
+     "amount": "₹1,48,800 a year",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "M.Tech. students who join through the normal route (GATE), depending on how they were admitted.",
+    "Not for students who still get a salary from an employer.",
+    "If you leave the course midway you must pay it back."
+   ],
+   "links": [
+    {
+     "t": "IISc fees and scholarships",
+     "u": "https://www.iisc.ac.in/admissions/fees-and-scholarships/"
+    }
+   ],
+   "note": "The stipend is far more than the fees. IISc also lists company scholarships for deserving students.",
+   "deadlines": [],
+   "recheck": [],
+   "when": "It starts when you join and send in your joining report.",
+   "paid": "Paid monthly from the date you join."
+  },
+  {
+   "id": "in-pmvidyalaxmi",
+   "region": "India",
+   "name": "PM-Vidyalaxmi education loan and interest support",
+   "provider": "Government of India (Ministry of Education)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "iisc-qt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Loan with no collateral or guarantor, and 3% interest support on up to ₹10 lakh during the course plus one year",
+   "coverNote": "A loan, not a grant",
+   "elig": [
+    "Admitted on merit to one of the listed institutions in India; not for study abroad.",
+    "The interest support is for family income up to ₹8 lakh and only if you hold no other government scholarship, which could rule it out if you get IISc's stipend."
+   ],
+   "links": [
+    {
+     "t": "Government explainer, July 2026 (PDF)",
+     "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
+    },
+    {
+     "t": "Scheme page on myScheme",
+     "u": "https://www.myscheme.gov.in/schemes/pmvs"
+    }
+   ],
+   "tag": "Loan",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided by the bank after you have your admission letter.",
+   "paid": "The bank pays the loan; the interest support is credited to your loan account through the scheme's app."
+  },
+  {
+   "id": "in-gscc",
+   "region": "India",
+   "name": "Guruji Student Credit Card (Jharkhand)",
+   "provider": "Government of Jharkhand",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "iisc-qt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Education loan of up to ₹15 lakh at 4% simple interest",
+   "coverNote": "A loan, not a grant",
+   "elig": [
+    "Class 10 and Class 12 both completed at a recognised school in Jharkhand; aged 40 or under.",
+    "Admitted to a well-ranked institution in India (IISc is named in the rules); not for study abroad.",
+    "No other bank education loan for the same course."
+   ],
+   "links": [
+    {
+     "t": "Scheme guidelines (PDF)",
+     "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
+    }
+   ],
+   "tag": "Loan",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided by the bank after you have your admission letter.",
+   "paid": "The bank pays your course fees to the college."
+  },
+  {
+   "id": "in-jh-postmatric",
+   "region": "India",
+   "name": "Jharkhand Backward Classes Post-Matric Scholarship",
+   "provider": "Government of Jharkhand (e-Kalyan)",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "iisc-qt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Yearly help with study costs",
+   "coverNote": "Set by course group",
+   "elig": [
+    "Jharkhand students in the backward classes with family income of ₹2.5 lakh a year or less.",
+    "The institution must be registered on Jharkhand's scholarship portal, so ask IISc first."
+   ],
+   "links": [
+    {
+     "t": "Scheme rules, 2022 (PDF, Hindi)",
+     "u": "https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf"
+    },
+    {
+     "t": "Scheme page on myScheme",
+     "u": "https://www.myscheme.gov.in/schemes/jsbcpmss"
+    }
+   ],
+   "tag": "Income limit ₹2.5 lakh",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   }
  ],
  "fieldsDone": [
@@ -13728,9 +15428,52 @@
   "Ireland",
   "Italy",
   "Spain",
-  "USA"
+  "USA",
+  "China",
+  "Hong Kong",
+  "Singapore",
+  "Japan",
+  "South Korea",
+  "Taiwan",
+  "Malaysia",
+  "Saudi Arabia",
+  "India"
  ],
  "checked": {
+  "hku": [
+   {
+    "t": "HKU's Innovation & Technology course page mentions no scholarship.",
+    "u": "https://msc.ischool.hku.hk/"
+   }
+  ],
+  "ntu": [
+   {
+    "t": "NTU Business School's scholarships for this year are only for Indonesian and Vietnamese students, so there's none for Business Analytics.",
+    "u": "https://www.ntu.edu.sg/business/admissions/graduate-studies/scholarships"
+   }
+  ],
+  "polyu": [
+   {
+    "t": "PolyU's Technology Entrepreneurship and Knowledge & Technology Management pages name no scholarship. Technology Entrepreneurship students can compete for startup money from the PolyU Micro Fund (up to HK$1.4 million).",
+    "u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/financial-assistance-and-scholarships-tpg"
+   }
+  ],
+  "cityu": [
+   {
+    "t": "CityU lists no entrance award for non-local students on Digital Transformation, Business Information Systems or AI-Driven Innovation.",
+    "u": "https://www.cb.cityu.edu.hk/en/masters/admissions/tuition-fees-scholarship"
+   },
+   {
+    "t": "The Physics with Data Modelling & Quantum course only has awards you can win during the course, for top results.",
+    "u": "https://www.cityu.edu.hk/phy/taught-postgraduate/msc-physics"
+   }
+  ],
+  "kaist": [
+   {
+    "t": "The Global Technology Innovation Program (GTIP) isn't covered by KAIST's own scholarships, and its sister programme's scholarship (ITTP) is for government officials, public-institution staff and faculty members.",
+    "u": "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship"
+   }
+  ],
   "stanford": [
    {
     "t": "Stanford MS&E gives fellowships only to PhD students; master's students can only apply for paid assistant posts.",
@@ -13825,11 +15568,15 @@
    {
     "t": "HKUST: MSc students can't take graduate teaching or research assistant posts.",
     "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/faq"
+   },
+   {
+    "t": "HKUST's MSc Physics page lists no scholarship of its own; the Asian Future Leaders Scholarship is the one to try.",
+    "u": "https://msphy.hkust.edu.hk/admission-and-fees"
    }
   ],
   "cuhk": [
    {
-    "t": "CUHK: the Future Talents Scholarship is for local students only; no non-local award found for these MSc courses.",
+    "t": "CUHK: the Future Talents Scholarship is for local students only. We found no award for non-local students on the engineering, statistics, FinTech or physics courses; the two Business School courses do have scholarships.",
     "u": "https://www.gs.cuhk.edu.hk/admissions/scholarships-fees/ftss"
    }
   ],
@@ -13986,9 +15733,19 @@
    "u": "https://www.dosje.gov.in/organisation/national-overseas-scholarship/"
   },
   {
-   "n": "Guruji Student Credit Card (Jharkhand)",
-   "x": "Only for study in India: the guidelines cover institutions 'within the country' ranked by NIRF/NAAC.",
-   "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
+   "n": "Hong Kong Future Talents Scholarship",
+   "x": "Only for local Hong Kong students.",
+   "u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/hong-kong-future-talents-scholarship-scheme-advanced-studies-tpg"
+  },
+  {
+   "n": "KAIST ITTP scholarship",
+   "x": "For government officials, public-institution staff and faculty members from partner countries.",
+   "u": "https://gdi.kaist.ac.kr/pages/sub/sub_020101"
+  },
+  {
+   "n": "Asian Future Leaders Scholarship at Shanghai Jiao Tong",
+   "x": "SJTU's 2026 notice opens it only to East and Southeast Asian students. The scholarship is open to Indians at HKUST, Tsinghua, Zhejiang and Kyoto.",
+   "u": "https://www.shsmu.edu.cn/iso/info/1031/1438.htm"
   },
   {
    "n": "Prathiba M Singh Cambridge Scholarship",
