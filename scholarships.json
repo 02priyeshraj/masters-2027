@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-24",
  "regions": [
   "United Kingdom",
   "Switzerland",
@@ -78,6 +78,11 @@
    "note": "The 2027-28 India window ran 4 Aug - 6 Oct 2026 and is closed. The next window (for 2028-29) usually opens in August.",
    "tag": "Needs 2 yrs work experience",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -119,10 +124,65 @@
      "u": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/"
     }
    ],
-   "note": "Closed at 16:00 BST on 20 Oct 2026 for 2027-28. The related Commonwealth Shared Scholarships (closing 8 Dec 2026) don't cover any course on this site.",
+   "note": "Closed at 16:00 BST on 20 Oct 2026 for 2027-28. The related Commonwealth Shared Scholarship has its own entry.",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "uk-csc-shared",
+   "name": "Commonwealth Shared Scholarship",
+   "provider": "Commonwealth Scholarship Commission (UK Government) with the university",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "ucl-pie",
+     "nott-eim",
+     "nott-qst",
+     "war-ie"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, return airfare and a stipend of £1,712/month (£2,000 in London)",
+   "cover": [
+    {
+     "for": "Only the four courses named on the Commission's 2027/28 list",
+     "fee": "Full tuition",
+     "amount": "Full tuition + stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Applications closed (2027/28)",
+     "d": "2026-12-10"
+    }
+   ],
+   "elig": [
+    "Citizen and resident of an eligible Commonwealth country (India is eligible), with at least a 2:1 degree.",
+    "Unable to afford UK study otherwise, and not studied or worked for a year or more in a high-income country.",
+    "Apply through the university for a course on that year's list."
+   ],
+   "links": [
+    {
+     "t": "Commonwealth Shared Scholarships",
+     "u": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+    },
+    {
+     "t": "Eligible courses",
+     "u": "https://cscuk.fcdo.gov.uk/commonwealth-shared-scholarships-eligible-courses/"
+    }
+   ],
+   "note": "Closed for 2027/28 on 10 Dec 2026. The course list changes every year.",
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Closed for 2027/28.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
@@ -164,6 +224,11 @@
    ],
    "tag": "1 award",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
      "for": "Bristol: MSc Artificial Intelligence",
@@ -187,11 +252,32 @@
      "pct": 34
     },
     {
-     "for": "Bristol: MSc Internet of Things with AI",
+     "for": "Bristol: MSc Internet of Things with AI; MSc Optoelectronic & Quantum Technologies",
      "college": "bristol",
      "fee": "£38,300",
      "amount": "£13,000",
      "pct": 34
+    },
+    {
+     "for": "Bristol: MSc Innovation & Entrepreneurship; MSc Social Innovation & Entrepreneurship; MA Digital Business Innovation; MSc Technology Innovation & Entrepreneurship",
+     "college": "bristol",
+     "fee": "£37,700",
+     "amount": "£13,000",
+     "pct": 34
+    },
+    {
+     "for": "Bristol: MSc Nuclear Science & Engineering",
+     "college": "bristol",
+     "fee": "£37,300",
+     "amount": "£13,000",
+     "pct": 35
+    },
+    {
+     "for": "Bristol: MSc Business Analytics; MSc Management (Entrepreneurship & Innovation)",
+     "college": "bristol",
+     "fee": "£34,500",
+     "amount": "£13,000",
+     "pct": 38
     }
    ],
    "recheck": [],
@@ -302,7 +388,8 @@
     {
      "w": "2027-28 partner universities and deadlines",
      "x": "Pages still show 2026-27; Edinburgh says 2027/28 funding isn't confirmed yet.",
-     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
+     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships",
+     "d": "2026-12-08"
     }
    ],
    "region": "United Kingdom",
@@ -324,7 +411,9 @@
      "imp-applications-innovation",
      "imp-applied-machine-learning",
      "imp-applied-computational-science",
-     "imp-statistics-data-science"
+     "imp-statistics-data-science",
+     "imp-iem",
+     "imp-baai"
     ]
    },
    "apply": "separate",
@@ -339,7 +428,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Computing courses, AI Apps & Innovation: course application by",
+     "l": "Computing courses, AI Apps & Innovation, Business School: course application by",
      "d": "2027-04-28"
     }
    ],
@@ -378,6 +467,20 @@
      "fee": "£44,800",
      "amount": "£15,000",
      "pct": 33
+    },
+    {
+     "for": "Imperial: MSc Innovation, Entrepreneurship & Management",
+     "college": "imperial",
+     "fee": "£48,000",
+     "amount": "£15,000",
+     "pct": 31
+    },
+    {
+     "for": "Imperial: MSc Business Analytics & AI",
+     "college": "imperial",
+     "fee": "£51,000",
+     "amount": "£15,000",
+     "pct": 29
     }
    ],
    "recheck": [],
@@ -410,7 +513,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Apply to MFoCS / MMSC by",
+     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
      "d": "2027-01-27"
     }
    ],
@@ -425,6 +528,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -440,7 +548,7 @@
     ]
    },
    "apply": "auto",
-   "value": "100% of course fees, about £19,000 for living costs and one return flight (up to 7 awards)",
+   "value": "100% of course fees, about £19,500 for living costs and one return flight (up to 7 awards)",
    "cover": [
     {
      "for": "All Oxford courses on this site",
@@ -455,7 +563,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Apply to MFoCS / MMSC by",
+     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
      "d": "2027-01-27"
     }
    ],
@@ -471,15 +579,14 @@
     }
    ],
    "tag": "India only",
-   "recheck": [
-    {
-     "w": "2027-28 decision date",
-     "x": "The page still gives the 2026 cycle's date (end of May 2026).",
-     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships"
-    }
-   ],
    "region": "United Kingdom",
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "recheck": [],
+   "when": "Decisions by the end of May 2027.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
@@ -529,6 +636,11 @@
    "note": "Closed for 2027 entry. The next India round usually opens in June and closes in late July.",
    "tag": "Age limit",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -559,7 +671,7 @@
      "d": "2026-12-08"
     },
     {
-     "l": "Scientific Computing: funding deadline",
+     "l": "Scientific Computing, Planetary Science, Bioscience Enterprise: funding deadline",
      "d": "2027-01-06"
     }
    ],
@@ -583,6 +695,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Shortlist outcomes by 8 Mar 2027; interviews 22-23 Mar; offers in early April - before you have to pay fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -608,10 +725,17 @@
      "pct": 100
     },
     {
-     "for": "Cambridge: MPhil Data Intensive Science; MPhil Scientific Computing",
+     "for": "Cambridge: MPhil Data Intensive Science; MPhil Scientific Computing; MPhil Planetary Science & Life in the Universe",
      "college": "cambridge",
      "fee": "£43,530",
      "amount": "£43,530",
+     "pct": 100
+    },
+    {
+     "for": "Cambridge: MPhil Bioscience Enterprise",
+     "college": "cambridge",
+     "fee": "£49,714",
+     "amount": "£49,714",
      "pct": 100
     }
    ],
@@ -621,7 +745,7 @@
      "d": "2026-12-08"
     },
     {
-     "l": "Scientific Computing: funding deadline",
+     "l": "Scientific Computing, Planetary Science, Bioscience Enterprise: funding deadline",
      "d": "2027-01-06"
     }
    ],
@@ -642,6 +766,11 @@
    ],
    "note": "Covers tuition only, not living costs.",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -652,15 +781,20 @@
    "provider": "Cambridge Trust",
    "kind": "uni",
    "scope": {
-    "colleges": [
-     "cambridge"
+    "courses": [
+     "cam-acs",
+     "cam-mlmi",
+     "cam-hiai",
+     "cam-dis",
+     "cam-sc",
+     "cam-planet"
     ]
    },
    "apply": "auto",
    "value": "International tuition, maintenance and the Immigration Health Surcharge",
    "cover": [
     {
-     "for": "All Cambridge courses on this site",
+     "for": "Cambridge: the computing, data and planetary science courses",
      "fee": "Full tuition",
      "amount": "Full fees + maintenance",
      "pct": 100
@@ -672,7 +806,7 @@
      "d": "2026-12-08"
     },
     {
-     "l": "Scientific Computing: funding deadline",
+     "l": "Scientific Computing, Planetary Science, Bioscience Enterprise: funding deadline",
      "d": "2027-01-06"
     }
    ],
@@ -704,8 +838,17 @@
     ]
    },
    "apply": "separate",
-   "value": "£15,000 for one year (2026-27: up to 85 awards, 5 kept for India)",
-   "deadlines": [],
+   "value": "£15,000 for one year (up to 85 awards, 5 kept for India)",
+   "deadlines": [
+    {
+     "l": "Apply by (5 pm UK)",
+     "d": "2027-05-06"
+    },
+    {
+     "l": "Hold a UCL offer by",
+     "d": "2027-05-22"
+    }
+   ],
    "elig": [
     "Overseas fee status and a lower-income background (assessed on financial need).",
     "A complete UCL admission application, including references, before applying.",
@@ -724,43 +867,49 @@
    "tag": "Need-based",
    "recheck": [
     {
-     "w": "2027-28 deadline and number of awards",
-     "x": "The page still shows the 2026-27 round (closed 7 May 2026).",
-     "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship"
+     "w": "Application form",
+     "x": "UCL says how to apply will be updated in January 2027.",
+     "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
+     "d": "2026-12-24"
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "UCL: Machine Learning; Computational Statistics & Machine Learning; Data Science & Machine Learning; AI & Data Engineering; Software Systems Engineering; Information Security; Robotics & AI; Computer Graphics, Vision & Imaging; Scientific & Data Intensive Computing; Integrated Machine Learning Systems; Human-Computer Interaction; Internet Engineering; Systems Engineering for the Internet of Things",
+     "for": "UCL: Machine Learning; Computational Statistics & Machine Learning; Data Science & Machine Learning; AI & Data Engineering; Software Systems Engineering; Information Security; Robotics & AI; Computer Graphics, Vision & Imaging; Scientific & Data Intensive Computing; Integrated Machine Learning Systems; Human-Computer Interaction; Internet Engineering; Systems Engineering for the Internet of Things; MSc Entrepreneurship; MSc Quantum Technologies; MSc Digital Innovation; MSc Engineering, Innovation & Entrepreneurship",
      "college": "ucl",
      "fee": "£44,400",
      "amount": "£15,000",
      "pct": 34
     },
     {
-     "for": "UCL: Data Science",
+     "for": "UCL: Data Science; MSc Space Science & Engineering: Space Technology; MSc Business Analytics",
      "college": "ucl",
      "fee": "£48,600",
      "amount": "£15,000",
      "pct": 31
     },
     {
-     "for": "UCL: Knowledge, Information & Data Science",
+     "for": "UCL: Knowledge, Information & Data Science; MSc Prosperity, Innovation & Entrepreneurship",
      "college": "ucl",
      "fee": "£36,800",
      "amount": "£15,000",
      "pct": 41
     },
     {
-     "for": "UCL: Emerging Digital Technologies",
+     "for": "UCL: Emerging Digital Technologies; MSc Physics & Engineering in Medicine",
      "college": "ucl",
      "fee": "£40,800",
      "amount": "£15,000",
      "pct": 37
     }
    ],
-   "when": "Shortlist contacted mid-May, results by late June (2026 timing).",
+   "when": "Shortlist contacted in mid-May 2027 for proof of income; results by late June.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
@@ -792,6 +941,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
      "for": "Edinburgh: MSc Artificial Intelligence; MSc Computer Science; MSc Data Science; MSc Cyber Security, Privacy and Trust; MSc Design Informatics; MSc Speech and Language Processing",
@@ -811,6 +965,27 @@
      "for": "Edinburgh: MSc Statistics with Data Science; MSc Statistics with Artificial Intelligence",
      "college": "edinburgh",
      "fee": "£34,860",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Edinburgh: MSc Entrepreneurship & Innovation",
+     "college": "edinburgh",
+     "fee": "£28,460",
+     "amount": "£5,000",
+     "pct": 18
+    },
+    {
+     "for": "Edinburgh: MSc AI for Business",
+     "college": "edinburgh",
+     "fee": "£33,600",
+     "amount": "£5,000",
+     "pct": 15
+    },
+    {
+     "for": "Edinburgh: MSc Business Analytics",
+     "college": "edinburgh",
+     "fee": "£36,540",
      "amount": "£5,000",
      "pct": 14
     }
@@ -847,7 +1022,8 @@
     {
      "w": "2027-28 funding and deadline",
      "x": "Edinburgh says funding for 2027/28 is not confirmed yet.",
-     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20"
+     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20",
+     "d": "2026-12-08"
     }
    ],
    "region": "United Kingdom",
@@ -874,10 +1050,10 @@
     ]
    },
    "apply": "separate",
-   "value": "£5,000 fee reduction (2026 entry: up to 40 awards)",
+   "value": "Up to £5,000 fee reduction (2026 entry: up to 40 awards)",
    "deadlines": [],
    "elig": [
-    "India-domiciled offer holder starting a first on-campus postgraduate degree at King's (Informatics is in an eligible faculty).",
+    "India-domiciled offer holder starting a first on-campus postgraduate degree at King's (all the courses here are in eligible faculties).",
     "Details above are from the 2026 round; King's says 2027/28 is to be confirmed."
    ],
    "links": [
@@ -888,23 +1064,47 @@
     {
      "t": "King's funding database",
      "u": "https://www.kcl.ac.uk/study/funding"
+    },
+    {
+     "t": "King's Business School scholarships",
+     "u": "https://www.kcl.ac.uk/business/postgraduate/postgraduate-scholarships"
     }
    ],
    "recheck": [
     {
      "w": "2027-28 round",
      "x": "Not in King's funding database yet; amount to be confirmed.",
-     "u": "https://www.kcl.ac.uk/study/funding"
+     "u": "https://www.kcl.ac.uk/study/funding",
+     "d": "2026-12-24"
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "KCL: all 5 courses",
+     "for": "KCL: MSc Advanced Computing; MSc Artificial Intelligence; MSc Advanced Software Engineering; MSc Cyber Security; MSc Data Science",
      "college": "kcl",
      "fee": "£42,900",
      "amount": "£5,000",
      "pct": 12
+    },
+    {
+     "for": "KCL: MSc Strategic Entrepreneurship & Innovation",
+     "college": "kcl",
+     "fee": "£40,600",
+     "amount": "£5,000",
+     "pct": 12
+    },
+    {
+     "for": "KCL: MSc MedTech Innovation & Entrepreneurship",
+     "college": "kcl",
+     "fee": "£35,900",
+     "amount": "£5,000",
+     "pct": 14
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -945,6 +1145,11 @@
    ],
    "note": "Apply early: half the awards are decided by 15 Mar 2027.",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
      "for": "Manchester: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Machine Learning; MSc Cyber Security; MSc Software Engineering",
@@ -954,9 +1159,30 @@
      "pct": 29
     },
     {
-     "for": "Manchester: MSc Data Science & AI (Computer Science Data Informatics); MSc Data Science & AI (Mathematics)",
+     "for": "Manchester: MSc Data Science & AI (Computer Science Data Informatics); MSc Data Science & AI (Mathematics); MSc Nuclear Science & Technology; MSc Data Science & AI (Business & Management)",
      "college": "manchester",
      "fee": "£37,000",
+     "amount": "£12,000",
+     "pct": 32
+    },
+    {
+     "for": "Manchester: MSc Innovation Management & Entrepreneurship",
+     "college": "manchester",
+     "fee": "£33,600",
+     "amount": "£12,000",
+     "pct": 36
+    },
+    {
+     "for": "Manchester: MSc Digital Transformation",
+     "college": "manchester",
+     "fee": "£34,800",
+     "amount": "£12,000",
+     "pct": 34
+    },
+    {
+     "for": "Manchester: MSc Business Analytics & AI",
+     "college": "manchester",
+     "fee": "£37,500",
      "amount": "£12,000",
      "pct": 32
     }
@@ -999,6 +1225,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
      "for": "Bristol: MSc Artificial Intelligence (smallest award)",
@@ -1043,18 +1274,60 @@
      "pct": 68
     },
     {
-     "for": "Bristol: MSc Internet of Things with AI (smallest award)",
+     "for": "Bristol: MSc Internet of Things with AI; MSc Optoelectronic & Quantum Technologies (smallest award)",
      "college": "bristol",
      "fee": "£38,300",
      "amount": "£3,000",
      "pct": 8
     },
     {
-     "for": "Bristol: MSc Internet of Things with AI (largest award)",
+     "for": "Bristol: MSc Internet of Things with AI; MSc Optoelectronic & Quantum Technologies (largest award)",
      "college": "bristol",
      "fee": "£38,300",
      "amount": "£26,000",
      "pct": 68
+    },
+    {
+     "for": "Bristol: MSc Innovation & Entrepreneurship; MSc Social Innovation & Entrepreneurship; MA Digital Business Innovation; MSc Technology Innovation & Entrepreneurship (smallest award)",
+     "college": "bristol",
+     "fee": "£37,700",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Innovation & Entrepreneurship; MSc Social Innovation & Entrepreneurship; MA Digital Business Innovation; MSc Technology Innovation & Entrepreneurship (largest award)",
+     "college": "bristol",
+     "fee": "£37,700",
+     "amount": "£26,000",
+     "pct": 69
+    },
+    {
+     "for": "Bristol: MSc Nuclear Science & Engineering (smallest award)",
+     "college": "bristol",
+     "fee": "£37,300",
+     "amount": "£3,000",
+     "pct": 8
+    },
+    {
+     "for": "Bristol: MSc Nuclear Science & Engineering (largest award)",
+     "college": "bristol",
+     "fee": "£37,300",
+     "amount": "£26,000",
+     "pct": 70
+    },
+    {
+     "for": "Bristol: MSc Business Analytics; MSc Management (Entrepreneurship & Innovation) (smallest award)",
+     "college": "bristol",
+     "fee": "£34,500",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Bristol: MSc Business Analytics; MSc Management (Entrepreneurship & Innovation) (largest award)",
+     "college": "bristol",
+     "fee": "£34,500",
+     "amount": "£26,000",
+     "pct": 75
     }
    ],
    "recheck": [],
@@ -1070,7 +1343,11 @@
     "courses": [
      "bham-acs",
      "bham-ai",
-     "bham-cyber"
+     "bham-cyber",
+     "bham-ptnr",
+     "bham-space",
+     "bham-sie",
+     "bham-ba"
     ]
    },
    "apply": "auto",
@@ -1111,6 +1388,34 @@
      "fee": "£36,000",
      "amount": "£7,500",
      "pct": 21
+    },
+    {
+     "for": "Birmingham: MSc Physics & Technology of Nuclear Reactors (smallest award)",
+     "college": "birmingham",
+     "fee": "£32,580",
+     "amount": "£5,000",
+     "pct": 15
+    },
+    {
+     "for": "Birmingham: MSc Physics & Technology of Nuclear Reactors (largest award)",
+     "college": "birmingham",
+     "fee": "£32,580",
+     "amount": "£7,500",
+     "pct": 23
+    },
+    {
+     "for": "Birmingham: MSc Space Engineering; MSc Sustainable Innovation & Entrepreneurship; MSc Business Analytics (smallest award)",
+     "college": "birmingham",
+     "fee": "£34,830",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Birmingham: MSc Space Engineering; MSc Sustainable Innovation & Entrepreneurship; MSc Business Analytics (largest award)",
+     "college": "birmingham",
+     "fee": "£34,830",
+     "amount": "£7,500",
+     "pct": 22
     }
    ],
    "recheck": [],
@@ -1124,11 +1429,12 @@
    "kind": "uni",
    "scope": {
     "courses": [
-     "bham-ai"
+     "bham-ai",
+     "bham-ba"
     ]
    },
    "apply": "auto",
-   "value": "£12,500 off tuition for MSc Artificial Intelligence",
+   "value": "£12,500 off tuition for MSc Artificial Intelligence and MSc Business Analytics",
    "deadlines": [
     {
      "l": "Pay £3,000 deposit by",
@@ -1136,7 +1442,7 @@
     }
    ],
    "elig": [
-    "Domiciled in India, overseas fee payer, offer for an eligible course starting Sep 2027 (MSc AI here).",
+    "Domiciled in India, overseas fee payer, offer for an eligible course starting Sep 2027 (MSc AI and MSc Business Analytics here).",
     "No separate application: automatic once you pay the deposit by the deadline."
    ],
    "links": [
@@ -1154,6 +1460,13 @@
      "fee": "£36,000",
      "amount": "£12,500",
      "pct": 35
+    },
+    {
+     "for": "Birmingham: MSc Business Analytics",
+     "college": "birmingham",
+     "fee": "£34,830",
+     "amount": "£12,500",
+     "pct": 36
     }
    ],
    "recheck": [],
@@ -1169,25 +1482,29 @@
     "courses": [
      "bham-acs",
      "bham-ai",
-     "bham-cyber"
+     "bham-cyber",
+     "bham-ptnr",
+     "bham-space",
+     "bham-sie",
+     "bham-ba"
     ]
    },
    "apply": "separate",
-   "value": "£10,000 off first-year tuition (2026 round)",
-   "deadlines": [],
+   "value": "£10,000 off first-year tuition",
+   "deadlines": [
+    {
+     "l": "Scholarship form by",
+     "d": "2027-05-31"
+    }
+   ],
    "elig": [
-    "2026 round: India-domiciled, firm offer and deposit paid, selected on merit and a statement of purpose."
+    "Domiciled in India, overseas fee payer, with Birmingham as your firm choice for a full-time master's starting Sep 2027.",
+    "£3,000 deposit paid by the date in your offer letter; send the form straight after accepting the offer.",
+    "Chosen on your application, academic merit and statement of purpose; can't be deferred."
    ],
    "links": [
     {
-     "t": "Chancellor's Scholarship for India (2026 page)",
-     "u": "https://www.birmingham.ac.uk/study/scholarships-funding/india-postgraduate-chancellors-scholarship"
-    }
-   ],
-   "recheck": [
-    {
-     "w": "2027 entry round",
-     "x": "The page only covers Sep 2026 entry (closed).",
+     "t": "Chancellor's Scholarship for India",
      "u": "https://www.birmingham.ac.uk/study/scholarships-funding/india-postgraduate-chancellors-scholarship"
     }
    ],
@@ -1199,9 +1516,24 @@
      "fee": "£36,000",
      "amount": "£10,000",
      "pct": 28
+    },
+    {
+     "for": "Birmingham: MSc Physics & Technology of Nuclear Reactors",
+     "college": "birmingham",
+     "fee": "£32,580",
+     "amount": "£10,000",
+     "pct": 31
+    },
+    {
+     "for": "Birmingham: MSc Space Engineering; MSc Sustainable Innovation & Entrepreneurship; MSc Business Analytics",
+     "college": "birmingham",
+     "fee": "£34,830",
+     "amount": "£10,000",
+     "pct": 29
     }
    ],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "recheck": [],
+   "when": "After the form closes on 31 May 2027; no result date is published.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -1229,13 +1561,46 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Leeds: all 6 courses",
+     "for": "Leeds: MSc Advanced Computer Science; MSc Advanced Computer Science (Artificial Intelligence); MSc Advanced Computer Science (Cloud Computing); MSc Advanced Computer Science (Data Analytics); MSc Data Science and Analytics; MSc High-Performance Graphics and Games Engineering",
      "college": "leeds",
      "fee": "£34,600",
      "amount": "£6,000",
      "pct": 17
+    },
+    {
+     "for": "Leeds: MSc Quantum Technologies",
+     "college": "leeds",
+     "fee": "£33,800",
+     "amount": "£6,000",
+     "pct": 18
+    },
+    {
+     "for": "Leeds: MSc Enterprise & Entrepreneurship; MSc Management of Information Systems & Digital Innovation; MSc Global Strategy & Innovation Management",
+     "college": "leeds",
+     "fee": "£32,600",
+     "amount": "£6,000",
+     "pct": 18
+    },
+    {
+     "for": "Leeds: MSc Business Analytics & Decision Sciences",
+     "college": "leeds",
+     "fee": "£34,400",
+     "amount": "£6,000",
+     "pct": 17
+    },
+    {
+     "for": "Leeds: MSc AI for Business",
+     "college": "leeds",
+     "fee": "£34,000",
+     "amount": "£6,000",
+     "pct": 18
     }
    ],
    "recheck": [],
@@ -1276,20 +1641,81 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Leeds: all 6 courses (smallest award)",
+     "for": "Leeds: MSc Advanced Computer Science; MSc Advanced Computer Science (Artificial Intelligence); MSc Advanced Computer Science (Cloud Computing); MSc Advanced Computer Science (Data Analytics); MSc Data Science and Analytics; MSc High-Performance Graphics and Games Engineering (smallest award)",
      "college": "leeds",
      "fee": "£34,600",
      "amount": "£3,000",
      "pct": 9
     },
     {
-     "for": "Leeds: all 6 courses (largest award)",
+     "for": "Leeds: MSc Advanced Computer Science; MSc Advanced Computer Science (Artificial Intelligence); MSc Advanced Computer Science (Cloud Computing); MSc Advanced Computer Science (Data Analytics); MSc Data Science and Analytics; MSc High-Performance Graphics and Games Engineering (largest award)",
      "college": "leeds",
      "fee": "£34,600",
      "amount": "£16,000",
      "pct": 46
+    },
+    {
+     "for": "Leeds: MSc Quantum Technologies (smallest award)",
+     "college": "leeds",
+     "fee": "£33,800",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Leeds: MSc Quantum Technologies (largest award)",
+     "college": "leeds",
+     "fee": "£33,800",
+     "amount": "£16,000",
+     "pct": 47
+    },
+    {
+     "for": "Leeds: MSc Enterprise & Entrepreneurship; MSc Management of Information Systems & Digital Innovation; MSc Global Strategy & Innovation Management (smallest award)",
+     "college": "leeds",
+     "fee": "£32,600",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Leeds: MSc Enterprise & Entrepreneurship; MSc Management of Information Systems & Digital Innovation; MSc Global Strategy & Innovation Management (largest award)",
+     "college": "leeds",
+     "fee": "£32,600",
+     "amount": "£16,000",
+     "pct": 49
+    },
+    {
+     "for": "Leeds: MSc Business Analytics & Decision Sciences (smallest award)",
+     "college": "leeds",
+     "fee": "£34,400",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Leeds: MSc Business Analytics & Decision Sciences (largest award)",
+     "college": "leeds",
+     "fee": "£34,400",
+     "amount": "£16,000",
+     "pct": 47
+    },
+    {
+     "for": "Leeds: MSc AI for Business (smallest award)",
+     "college": "leeds",
+     "fee": "£34,000",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Leeds: MSc AI for Business (largest award)",
+     "college": "leeds",
+     "fee": "£34,000",
+     "amount": "£16,000",
+     "pct": 47
     }
    ],
    "recheck": [],
@@ -1326,13 +1752,46 @@
    ],
    "note": "The form isn't open yet ('will open shortly').",
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Glasgow: all 4 courses",
+     "for": "Glasgow: MSc Computing Science; MSc Data Science & Artificial Intelligence; MSc Cybersecurity; MSc Human Computer Interaction",
      "college": "glasgow",
      "fee": "£34,815",
      "amount": "£12,500",
      "pct": 36
+    },
+    {
+     "for": "Glasgow: MSc Space Science",
+     "college": "glasgow",
+     "fee": "£31,515",
+     "amount": "£12,500",
+     "pct": 40
+    },
+    {
+     "for": "Glasgow: MSc Management with Enterprise & Business Growth",
+     "college": "glasgow",
+     "fee": "£37,089",
+     "amount": "£12,500",
+     "pct": 34
+    },
+    {
+     "for": "Glasgow: MSc Data Analytics for Economics & Finance",
+     "college": "glasgow",
+     "fee": "£33,708",
+     "amount": "£12,500",
+     "pct": 37
+    },
+    {
+     "for": "Glasgow: MSc Financial Technology",
+     "college": "glasgow",
+     "fee": "£38,670",
+     "amount": "£12,500",
+     "pct": 32
     }
    ],
    "recheck": [],
@@ -1363,13 +1822,46 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Glasgow: all 4 courses",
+     "for": "Glasgow: MSc Computing Science; MSc Data Science & Artificial Intelligence; MSc Cybersecurity; MSc Human Computer Interaction",
      "college": "glasgow",
      "fee": "£34,815",
      "amount": "£5,000",
      "pct": 14
+    },
+    {
+     "for": "Glasgow: MSc Space Science",
+     "college": "glasgow",
+     "fee": "£31,515",
+     "amount": "£5,000",
+     "pct": 16
+    },
+    {
+     "for": "Glasgow: MSc Management with Enterprise & Business Growth",
+     "college": "glasgow",
+     "fee": "£37,089",
+     "amount": "£5,000",
+     "pct": 13
+    },
+    {
+     "for": "Glasgow: MSc Data Analytics for Economics & Finance",
+     "college": "glasgow",
+     "fee": "£33,708",
+     "amount": "£5,000",
+     "pct": 15
+    },
+    {
+     "for": "Glasgow: MSc Financial Technology",
+     "college": "glasgow",
+     "fee": "£38,670",
+     "amount": "£5,000",
+     "pct": 13
     }
    ],
    "recheck": [],
@@ -1405,18 +1897,30 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Sheffield: MSc Advanced Computer Science",
+     "for": "Sheffield: MSc Advanced Computer Science; MSc Information Systems Management",
      "college": "sheffield",
      "fee": "£34,550",
      "amount": "£7,000",
      "pct": 20
     },
     {
-     "for": "Sheffield: MSc Artificial Intelligence; MSc Cybersecurity and Artificial Intelligence; MSc Data Science",
+     "for": "Sheffield: MSc Artificial Intelligence; MSc Cybersecurity and Artificial Intelligence; MSc Data Science; MSc Business Analytics",
      "college": "sheffield",
      "fee": "£36,055",
+     "amount": "£7,000",
+     "pct": 19
+    },
+    {
+     "for": "Sheffield: MSc Financial Technology & Innovation",
+     "college": "sheffield",
+     "fee": "£37,630",
      "amount": "£7,000",
      "pct": 19
     }
@@ -1462,20 +1966,53 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
-     "for": "Durham: all 4 courses (smallest award)",
+     "for": "Durham: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Artificial Intelligence for Robotics and Computer Vision; MSc Artificial Intelligence Infrastructure Platforms; MSc Computational Astrophysics (smallest award)",
      "college": "durham",
      "fee": "£35,000",
      "amount": "£5,000",
      "pct": 14
     },
     {
-     "for": "Durham: all 4 courses (largest award)",
+     "for": "Durham: MSc Advanced Computer Science; MSc Artificial Intelligence; MSc Artificial Intelligence for Robotics and Computer Vision; MSc Artificial Intelligence Infrastructure Platforms; MSc Computational Astrophysics (largest award)",
      "college": "durham",
      "fee": "£35,000",
      "amount": "£10,000",
      "pct": 29
+    },
+    {
+     "for": "Durham: MSc Management (Entrepreneurship) (smallest award)",
+     "college": "durham",
+     "fee": "£34,500",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Durham: MSc Management (Entrepreneurship) (largest award)",
+     "college": "durham",
+     "fee": "£34,500",
+     "amount": "£10,000",
+     "pct": 29
+    },
+    {
+     "for": "Durham: MSc Business Analytics (smallest award)",
+     "college": "durham",
+     "fee": "£36,000",
+     "amount": "£5,000",
+     "pct": 14
+    },
+    {
+     "for": "Durham: MSc Business Analytics (largest award)",
+     "college": "durham",
+     "fee": "£36,000",
+     "amount": "£10,000",
+     "pct": 28
     }
    ],
    "recheck": [],
@@ -1506,6 +2043,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [
     {
      "for": "Nottingham: MSc Advanced Computer Science / Advanced Computer Science (Artificial Intelligence); MSc Data Science; MSc Human Computer Interaction; MSc Cyber Security; MSc Cyber Physical Systems",
@@ -1522,11 +2064,25 @@
      "pct": 10
     },
     {
-     "for": "Nottingham: MSc Machine Learning in Science",
+     "for": "Nottingham: MSc Machine Learning in Science; MSc Business, Analytics & AI; MSc Industrial Management & Information Systems; MSc Sustainable Energy & Entrepreneurship",
      "college": "nottingham",
      "fee": "£34,000",
      "amount": "£3,000",
      "pct": 9
+    },
+    {
+     "for": "Nottingham: MSc Entrepreneurship, Innovation & Management",
+     "college": "nottingham",
+     "fee": "£31,700",
+     "amount": "£3,000",
+     "pct": 9
+    },
+    {
+     "for": "Nottingham: MSc Quantum Science & Technology",
+     "college": "nottingham",
+     "fee": "£26,900",
+     "amount": "£3,000",
+     "pct": 11
     }
    ],
    "recheck": [],
@@ -1547,14 +2103,14 @@
    "value": "50% or 100% of tuition",
    "cover": [
     {
-     "for": "Nottingham: all 7 courses (50% award)",
+     "for": "Nottingham: all 12 courses (50% award)",
      "college": "nottingham",
      "fee": "Tuition",
      "amount": "50% of tuition",
      "pct": 50
     },
     {
-     "for": "Nottingham: all 7 courses (100% award)",
+     "for": "Nottingham: all 12 courses (100% award)",
      "college": "nottingham",
      "fee": "Tuition",
      "amount": "Full tuition",
@@ -1579,6 +2135,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Results by the end of May 2027.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -1628,12 +2189,13 @@
    "kind": "uni",
    "scope": {
     "courses": [
-     "lse-ds"
+     "lse-ds",
+     "lse-misdi",
+     "lse-sie"
     ]
    },
    "apply": "separate",
-   "value": "Need-assessed award towards fees (about £3 million shared each year)",
-   "coverNote": "Need-based: the amount comes from your financial support application",
+   "value": "£5,000 to £20,000 towards fees, depending on financial need",
    "deadlines": [
     {
      "l": "Graduate Financial Support Application by",
@@ -1657,7 +2219,36 @@
    ],
    "tag": "Need-based",
    "region": "United Kingdom",
-   "cover": [],
+   "cover": [
+    {
+     "for": "LSE: MSc Data Science; MSc Management of Information Systems & Digital Innovation (smallest award)",
+     "college": "lse",
+     "fee": "£41,900",
+     "amount": "£5,000",
+     "pct": 12
+    },
+    {
+     "for": "LSE: MSc Data Science; MSc Management of Information Systems & Digital Innovation (largest award)",
+     "college": "lse",
+     "fee": "£41,900",
+     "amount": "£20,000",
+     "pct": 48
+    },
+    {
+     "for": "LSE: MSc Social Innovation & Entrepreneurship (smallest award)",
+     "college": "lse",
+     "fee": "£39,400",
+     "amount": "£5,000",
+     "pct": 13
+    },
+    {
+     "for": "LSE: MSc Social Innovation & Entrepreneurship (largest award)",
+     "college": "lse",
+     "fee": "£39,400",
+     "amount": "£20,000",
+     "pct": 51
+    }
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -1670,7 +2261,10 @@
    "scope": {
     "courses": [
      "war-aai",
-     "war-cse"
+     "war-cse",
+     "war-csm",
+     "war-ie",
+     "war-ebiz"
     ]
    },
    "apply": "auto",
@@ -1693,18 +2287,32 @@
    "region": "United Kingdom",
    "cover": [
     {
-     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG) (smallest award)",
+     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG); MSc Cyber Security Management (WMG); MSc e-Business Management (WMG) (smallest award)",
      "college": "warwick",
      "fee": "£39,330",
      "amount": "£5,000",
      "pct": 13
     },
     {
-     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG) (largest award)",
+     "for": "Warwick: MSc Applied Artificial Intelligence (WMG); MSc Cyber Security Engineering (WMG); MSc Cyber Security Management (WMG); MSc e-Business Management (WMG) (largest award)",
      "college": "warwick",
      "fee": "£39,330",
      "amount": "£15,000",
      "pct": 38
+    },
+    {
+     "for": "Warwick: MSc Innovation & Entrepreneurship (WMG) (smallest award)",
+     "college": "warwick",
+     "fee": "£42,780",
+     "amount": "£5,000",
+     "pct": 12
+    },
+    {
+     "for": "Warwick: MSc Innovation & Entrepreneurship (WMG) (largest award)",
+     "college": "warwick",
+     "fee": "£42,780",
+     "amount": "£15,000",
+     "pct": 35
     }
    ],
    "recheck": [],
@@ -1830,21 +2438,21 @@
      "pct": 26
     },
     {
-     "for": "LMU: all 2 courses",
+     "for": "LMU: both courses",
      "college": "lmu",
      "fee": "€388 (semester fees only)",
      "amount": "€7,200",
      "pct": 100
     },
     {
-     "for": "FU Berlin: all 2 courses",
+     "for": "FU Berlin: both courses",
      "college": "fuberlin",
      "fee": "€1,507.20 (semester fees only)",
      "amount": "€7,200",
      "pct": 100
     },
     {
-     "for": "Heidelberg: all 2 courses",
+     "for": "Heidelberg: both courses",
      "college": "heidelberg",
      "fee": "€6,759.20 (tuition + semester fees)",
      "amount": "€7,200",
@@ -1871,7 +2479,8 @@
     {
      "w": "2027-28 application dates",
      "x": "TUM says its next round is in summer 2027, with dates from spring 2027.",
-     "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
+     "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -1900,7 +2509,7 @@
      "pct": 82
     },
     {
-     "for": "LMU: all 2 courses",
+     "for": "LMU: both courses",
      "college": "lmu",
      "fee": "€388 (semester fees only)",
      "amount": "€22,416",
@@ -1926,7 +2535,8 @@
     {
      "w": "2027 MSc call",
      "x": "The 2026 call is closed; relAI opens MSc calls in spring/summer.",
-     "u": "https://zuseschoolrelai.de/application/"
+     "u": "https://zuseschoolrelai.de/application/",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -1996,7 +2606,7 @@
    "value": "€1,500 a semester tuition waived (limited quota set by the state ministry)",
    "cover": [
     {
-     "for": "Heidelberg: all 2 courses",
+     "for": "Heidelberg: both courses",
      "college": "heidelberg",
      "fee": "€6,759.20 (tuition + semester fees)",
      "amount": "€6,000",
@@ -2121,7 +2731,8 @@
     {
      "w": "2027 call, amount and deadline",
      "x": "The Charpak Master page is currently closed to the public (access denied).",
-     "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship"
+     "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -2250,7 +2861,8 @@
     {
      "w": "2027-28 call and deadlines",
      "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
-     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships"
+     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -2665,7 +3277,8 @@
     {
      "w": "2027 application window",
      "x": "Usually opens in early February; last deadline was 16 Feb 2026.",
-     "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
+     "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -2799,7 +3412,8 @@
     {
      "w": "2027 call and deadline",
      "x": "Only the 2026 call is published.",
-     "u": "https://hea.ie/policy/internationalisation/goi-ies/"
+     "u": "https://hea.ie/policy/internationalisation/goi-ies/",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -2820,14 +3434,14 @@
    "value": "50% or 100% of tuition, renewed yearly",
    "cover": [
     {
-     "for": "UCD: all 2 courses (50% award)",
+     "for": "UCD: both courses (50% award)",
      "college": "ucd",
      "fee": "€33,055",
      "amount": "€16,527.50",
      "pct": 50
     },
     {
-     "for": "UCD: all 2 courses (100% award)",
+     "for": "UCD: both courses (100% award)",
      "college": "ucd",
      "fee": "€33,055",
      "amount": "€33,055",
@@ -2858,7 +3472,8 @@
     {
      "w": "Eligible programmes list 2027/28",
      "x": "UCD's 'Eligible Programmes 2027' PDF link gives a 404, so it isn't confirmed that both courses are eligible.",
-     "u": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/"
+     "u": "https://www.ucd.ie/global/study-at-ucd/scholarshipsfinances/scholarships/globalexcellencescholarships/",
+     "d": "2026-12-08"
     }
    ],
    "when": "Results about seven weeks after the regional deadline.",
@@ -2955,7 +3570,8 @@
     {
      "w": "2027-28 call, participating courses and deadline",
      "x": "The site says 2027-2028 applications aren't open yet.",
-     "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call"
+     "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -3693,6 +4309,7 @@
      "imp-computing-security-reliability-msc",
      "imp-computing-visual-computing-robotics-msc",
      "imp-computing-software-engineering-msc",
+     "ucl-di",
      "cam-acs",
      "cam-mlmi",
      "cam-hiai",
@@ -3759,7 +4376,8 @@
     {
      "w": "2027-28 courses and deadlines",
      "x": "Only the 2026-27 round is published; Oxford lists 2027-28 details as 'to be confirmed'.",
-     "u": "https://www.gov.uk/guidance/sparck-masters-scholarship"
+     "u": "https://www.gov.uk/guidance/sparck-masters-scholarship",
+     "d": "2026-12-24"
     }
    ],
    "region": "United Kingdom",
@@ -3802,10 +4420,16 @@
     {
      "w": "Eligible master's courses for 2027-28",
      "x": "Oxford says eligible courses will be confirmed in due course.",
-     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing"
+     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing",
+     "d": "2026-12-24"
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -4046,7 +4670,8 @@
     {
      "w": "2027 application window",
      "x": "The page shows the 2026 round (1-15 Apr 2026).",
-     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-joint-programme-scholarship-1.611327"
+     "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-joint-programme-scholarship-1.611327",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -4085,7 +4710,8 @@
     {
      "w": "2027-28 DSU call",
      "x": "Not published yet; it usually opens in summer.",
-     "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
+     "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -4590,7 +5216,7 @@
     ]
    },
    "apply": "separate",
-   "value": "Interest-free, repayable assistance plus mentoring",
+   "value": "Interest-free, repayable help towards tuition, plus mentoring (about 15 to 20 awards a year, any subject)",
    "coverNote": "Interest-free loan; repay from one year after the course",
    "deadlines": [
     {
@@ -4617,6 +5243,11 @@
     }
    ],
    "tag": "Loan scholarship",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "Selected before the course starts (interviews and offers come before you travel).",
@@ -4679,8 +5310,14 @@
     {
      "w": "Form dates for Fall 2027",
      "x": "Last cycle's form was open 5 Jan - 29 Mar 2026; 2027 dates not published.",
-     "u": "https://jntataendowment.org/"
+     "u": "https://jntataendowment.org/",
+     "d": "2026-12-08"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "when": "Selected before the course starts (interviews and offers come before you travel).",
@@ -4738,8 +5375,14 @@
     {
      "w": "Cycle for courses starting in 2027",
      "x": "The current cycle is for courses starting Aug 2026 - Feb 2027.",
-     "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx"
+     "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx",
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "when": "Selected before the course starts (interviews and offers come before you travel).",
@@ -4790,15 +5433,21 @@
    "links": [
     {
      "t": "AKF International Scholarship Programme",
-     "u": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
+     "u": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships"
     }
    ],
    "recheck": [
     {
      "w": "2027-28 cycle",
      "x": "The 2026-27 cycle is closed; the next opens in early 2027.",
-     "u": "https://www.akdn.org/our-agencies/aga-khan-foundation/international-scholarship-programme"
+     "u": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships",
+     "d": "2026-12-08"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "when": "Selected before the course starts (interviews and offers come before you travel).",
@@ -5075,6 +5724,11 @@
     }
    ],
    "tag": "SC/ST categories only",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -5160,7 +5814,8 @@
     {
      "w": "PKU scholarship dates for 2027",
      "x": "PKU lists the scholarships but not 2027 dates (2026: PKU form 9 Mar, CSC 17 Mar).",
-     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
+     "d": "2026-12-08"
     }
    ],
    "when": "Usually announced in summer (ZJU: late July/early August 2027).",
@@ -5201,7 +5856,8 @@
     {
      "w": "2027 application dates",
      "x": "PKU hasn't posted the 2027 scholarship dates.",
-     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -5235,7 +5891,8 @@
     {
      "w": "2027 application dates",
      "x": "PKU hasn't posted the 2027 scholarship dates.",
-     "u": "https://isd.pku.edu.cn/en/detail.php?id=839"
+     "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -5565,7 +6222,8 @@
     {
      "w": "2027-28 fellowship terms",
      "x": "Only the 2026-27 package is published.",
-     "u": "https://master.cds.hku.hk/delta-x-26-27/"
+     "u": "https://master.cds.hku.hk/delta-x-26-27/",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -5886,7 +6544,8 @@
     {
      "w": "2027 GKS graduate guidelines",
      "x": "Not published yet (usually around February-March).",
-     "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree"
+     "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -5962,7 +6621,8 @@
     {
      "w": "2027 guide and dates",
      "x": "Not published yet.",
-     "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
+     "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -6150,7 +6810,8 @@
     {
      "w": "2027 application dates for India",
      "x": "The MOE site shows no 2027 dates for TECC India yet.",
-     "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus"
+     "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -6410,7 +7071,8 @@
     {
      "w": "Which universities offer it for 2027 and how to apply",
      "x": "Only the 2023 launch announcement is published.",
-     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program"
+     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program",
+     "d": "2026-12-08"
     }
    ],
    "cover": [],
@@ -6432,7 +7094,7 @@
    "value": "20% off tuition every year of the programme",
    "cover": [
     {
-     "for": "UNSW: all 2 courses",
+     "for": "UNSW: both courses",
      "college": "unsw",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -6482,7 +7144,7 @@
      "pct": 31
     },
     {
-     "for": "UNSW: all 2 courses (full award)",
+     "for": "UNSW: both courses (full award)",
      "college": "unsw",
      "fee": "Tuition",
      "amount": "100% of tuition",
@@ -6509,7 +7171,8 @@
     {
      "w": "Term 3 2027 round",
      "x": "Not published yet.",
-     "u": "https://www.scholarships.unsw.edu.au/scholarships/search"
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
+     "d": "2026-12-08"
     }
    ],
    "when": "Offers from late November for Term 1.",
@@ -6807,7 +7470,8 @@
     {
      "w": "Next application window",
      "x": "The last round ran 1 Apr - 24 May 2026.",
-     "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html"
+     "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -6936,14 +7600,14 @@
    "value": "10% off tuition (WAM 65+) or 20% (WAM 75+) for the whole course",
    "cover": [
     {
-     "for": "UWA: all 2 courses (10% award)",
+     "for": "UWA: both courses (10% award)",
      "college": "uwa",
      "fee": "Tuition",
      "amount": "10% of tuition",
      "pct": 10
     },
     {
-     "for": "UWA: all 2 courses (20% award)",
+     "for": "UWA: both courses (20% award)",
      "college": "uwa",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -7120,7 +7784,8 @@
     {
      "w": "Spring 2027 round dates",
      "x": "UTS says it opens mid-March 2027.",
-     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship",
+     "d": "2026-12-08"
     }
    ],
    "when": "Outcome early December for the February intake.",
@@ -7462,7 +8127,8 @@
     {
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
-     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html"
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html",
+     "d": "2026-12-08"
     }
    ],
    "when": "Notified from 30 Nov 2026 (Semester One round).",
@@ -7509,7 +8175,8 @@
     {
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
-     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html"
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
+     "d": "2026-12-08"
     }
    ],
    "when": "Notified from 30 Nov 2026 (Semester One round).",
@@ -7564,7 +8231,7 @@
    "value": "RMB 20,000 a year for postgraduate students",
    "cover": [
     {
-     "for": "Nanjing: all 2 courses",
+     "for": "Nanjing: both courses",
      "college": "nanjing",
      "fee": "RMB 76,000 (2 years' tuition)",
      "amount": "RMB 20,000 (one year)",
@@ -7585,7 +8252,8 @@
     {
      "w": "2027 application dates",
      "x": "NJU's page gives the period (1 Mar - 15 Jun) without a year.",
-     "u": "https://stuex.nju.edu.cn/en_/23291/list.htm"
+     "u": "https://stuex.nju.edu.cn/en_/23291/list.htm",
+     "d": "2026-12-08"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -7606,14 +8274,14 @@
    "value": "Type A: 100% of entrance and tuition fees + living support; Type C (science & engineering): 65% of tuition (first semester)",
    "cover": [
     {
-     "for": "Korea U: all 2 courses (Type C, first semester)",
+     "for": "Korea U: both courses (Type C, first semester)",
      "college": "korea",
      "fee": "KRW 30,710,000 (4 semesters + entrance fee)",
      "amount": "KRW 4,804,800",
      "pct": 16
     },
     {
-     "for": "Korea U: all 2 courses (Type A, first semester)",
+     "for": "Korea U: both courses (Type A, first semester)",
      "college": "korea",
      "fee": "KRW 30,710,000 (4 semesters + entrance fee)",
      "amount": "KRW 8,534,000",
@@ -7892,7 +8560,7 @@
     "Up to 50 awards a year: 14 reserved for OBC/BC candidates (20 ST, 10 SC, 6 minority); 30% of seats reserved for girls.",
     "Jharkhand domicile with a caste certificate; family income up to ₹12 lakh a year (ITR needed); age 35 or under on 1 April.",
     "Bachelor's with at least 55% and at least 2 years' relevant teaching or professional work experience (mandatory).",
-    "One-year Master's/MRes/MPhil in the UK; Data Science & ML, Data Science & AI and Engineering & Technology are listed subjects. Applicants who already hold an offer letter get priority; interview.",
+    "One-year Master's/MRes/MPhil in the UK; listed subjects include Data Science & ML, Data Science & AI, Engineering & Technology, Management Studies, Innovation/Entrepreneurship, Science & Innovation and nuclear energy. Astronomy isn't named, so ask first for astrophysics or planetary science. Applicants who already hold an offer letter get priority; interview.",
     "Not combined with another government overseas scholarship; bond to return, with repayment at 12% compound interest if broken."
    ],
    "links": [
@@ -7923,8 +8591,14 @@
     {
      "w": "2027-28 application window",
      "x": "The 2026-27 window ran 14 May - 20 Jun 2026; the next one is expected around May-June 2027.",
-     "u": "https://mgos.jharkhand.gov.in/"
+     "u": "https://mgos.jharkhand.gov.in/",
+     "d": "2026-12-08"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Late: in 2026 the window closed 20 Jun, interviews were 11-17 Aug and the final list came on 11 Sep - so apply to courses and hold your offer first.",
    "paid": "Tuition is paid straight to the university; maintenance, contingency and allowances are paid by DBT to your AD Category II bank account."
@@ -7969,7 +8643,7 @@
    "elig": [
     "OBC below the creamy layer: family income up to ₹8 lakh a year (your own income if you're employed); EBC also ₹8 lakh.",
     "Admission to a Master's, MPhil or PhD abroad and a loan from a scheduled bank under the IBA education-loan scheme; subsidy counted on loans up to ₹20 lakh, available once only.",
-    "Subjects include Engineering and IT/Computer Engineering/Software, and Automation & Robotics including AI.",
+    "Listed subjects include Engineering, IT/Computer Engineering/Software, AI, Pure Sciences, Nuclear Engineering, Commerce and MBA. A startup or management MSc isn't named; the list ends with 'any other subject', so check with the bank.",
     "Claimed through your bank; funds are limited and given first-come first-served, with at least 50% earmarked for girls."
    ],
    "links": [
@@ -7987,6 +8661,11 @@
     }
    ],
    "tag": "Loan support",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "deadlines": [],
    "recheck": [],
@@ -8042,6 +8721,11 @@
     }
    ],
    "tag": "Loan",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "deadlines": [],
    "recheck": [],
@@ -8096,6 +8780,11 @@
     }
    ],
    "tag": "Loan",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "cover": [],
    "deadlines": [],
    "recheck": [],
@@ -8136,8 +8825,14 @@
     {
      "w": "2027 loans and scholarships",
      "x": "Currently paused (funding capacity reached for 2026).",
-     "u": "https://www.mpowerfinancing.com/scholarships"
+     "u": "https://www.mpowerfinancing.com/scholarships",
+     "d": "2026-12-08"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "deadlines": [],
@@ -8199,8 +8894,14 @@
     {
      "w": "Your district's dates and amount",
      "x": "Each district sets its own; contact a Rotary club in your area.",
-     "u": "https://my.rotary.org/en/search/club-finder"
+     "u": "https://my.rotary.org/en/search/club-finder",
+     "d": "2026-12-08"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "cover": [],
    "deadlines": [],
@@ -8216,14 +8917,15 @@
     "courses": [
      "ox-acs",
      "ox-mfocs",
-     "ox-mmsc"
+     "ox-mmsc",
+     "ox-qt"
     ]
    },
    "apply": "optin",
    "value": "Full course fees + a grant for living costs (up to 6 awards)",
    "cover": [
     {
-     "for": "Oxford: MSc ACS, MFoCS and MMSC",
+     "for": "Oxford: MSc ACS, MFoCS, MMSC and Quantum Technologies",
      "fee": "Full tuition",
      "amount": "Full fees + living grant",
      "pct": 100
@@ -8235,7 +8937,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Apply to MFoCS / MMSC by",
+     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
      "d": "2027-01-27"
     }
    ],
@@ -8332,7 +9034,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Apply to MFoCS / MMSC by",
+     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
      "d": "2027-01-27"
     }
    ],
@@ -8347,6 +9049,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -8377,7 +9084,7 @@
      "d": "2027-01-06"
     },
     {
-     "l": "Apply to MFoCS / MMSC by",
+     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
      "d": "2027-01-27"
     }
    ],
@@ -8392,6 +9099,11 @@
     }
    ],
    "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -8443,7 +9155,8 @@
     {
      "w": "Exact 2027 application dates",
      "x": "Science Tokyo gives the window as mid-January to mid-April; the 2027 call (expected January 2027) isn't out yet.",
-     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
+     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp",
+     "d": "2026-12-08"
     }
    ],
    "deadlines": [],
@@ -8501,7 +9214,1115 @@
    "recheck": [],
    "when": "Results May-July for the 1 March round.",
    "paid": "Paid monthly into your account during your studies."
+  },
+  {
+   "id": "imp-deans-impact",
+   "name": "Dean's Impact Scholarship (Imperial Business School)",
+   "provider": "Imperial College London",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "imp-iem",
+     "imp-baai"
+    ]
+   },
+   "apply": "separate",
+   "value": "£25,000 off tuition",
+   "elig": [
+    "Leadership potential and a clear aim to make an impact, for example in entrepreneurship, technology or sustainability.",
+    "Apply for the course first; you're then invited to send a written assessment. New students only."
+   ],
+   "links": [
+    {
+     "t": "Dean's Impact Scholarship 2027-28",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/deans-impact-scholarship-20272028.php"
+    }
+   ],
+   "note": "No separate deadline is published, so apply for the course early.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Imperial: MSc Innovation, Entrepreneurship & Management",
+     "college": "imperial",
+     "fee": "£48,000",
+     "amount": "£25,000",
+     "pct": 52
+    },
+    {
+     "for": "Imperial: MSc Business Analytics & AI",
+     "college": "imperial",
+     "fee": "£51,000",
+     "amount": "£25,000",
+     "pct": 49
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "imp-excellence",
+   "name": "Imperial Excellence Scholarship (Business School)",
+   "provider": "Imperial College London",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "imp-iem",
+     "imp-baai"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to £15,000 off tuition",
+   "elig": [
+    "Strong grades, professional achievements and references, judged from your application and interview.",
+    "Every eligible offer holder is considered; no form."
+   ],
+   "links": [
+    {
+     "t": "Imperial Excellence Scholarship 2027-28",
+     "u": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/imperial-excellence-scholarship-20272028.php"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Imperial: MSc Innovation, Entrepreneurship & Management",
+     "college": "imperial",
+     "fee": "£48,000",
+     "amount": "£15,000",
+     "pct": 31
+    },
+    {
+     "for": "Imperial: MSc Business Analytics & AI",
+     "college": "imperial",
+     "fee": "£51,000",
+     "amount": "£15,000",
+     "pct": 29
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "ox-vandenabeele",
+   "name": "Anne Vandenabeele Scholarship in Quantum Technologies",
+   "provider": "St Cross College & Department of Physics, Oxford",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ox-qt"
+    ]
+   },
+   "apply": "auto",
+   "value": "Full course fees plus the UKRI living stipend",
+   "cover": [
+    {
+     "for": "Oxford: MSc Quantum Technologies",
+     "fee": "Full tuition",
+     "amount": "Full fees + living stipend",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Apply to the course by (noon UK)",
+     "d": "2027-01-27"
+    }
+   ],
+   "elig": [
+    "Open to every applicant to the one-year MSc in Quantum Technologies.",
+    "No separate application: all offer holders who applied by the deadline are considered."
+   ],
+   "links": [
+    {
+     "t": "St Cross College scholarships",
+     "u": "https://www.stx.ox.ac.uk/study-here/scholarships/"
+    },
+    {
+     "t": "MSc Quantum Technologies",
+     "u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-quantum-technologies"
+    }
+   ],
+   "region": "United Kingdom",
+   "recheck": [],
+   "when": "Decided by Oxford after course offers go out; no date is published.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "cam-de-vries",
+   "name": "David de Vries Bursary (MPhil Bioscience Enterprise)",
+   "provider": "University of Cambridge",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "cam-mbe"
+    ]
+   },
+   "apply": "separate",
+   "value": "One £10,000 bursary or two of £5,000",
+   "elig": [
+    "Home or overseas offer holders with exceptional promise who couldn't otherwise take up the place.",
+    "Offer holders are invited in April-June 2027 to send a 1,000-word case for support."
+   ],
+   "links": [
+    {
+     "t": "MPhil Bioscience Enterprise",
+     "u": "https://www.med.cam.ac.uk/study/mphil-bioscience-enterprise-mbe"
+    }
+   ],
+   "tag": "Need-based",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Cambridge: MPhil Bioscience Enterprise (smallest award)",
+     "college": "cambridge",
+     "fee": "£49,714",
+     "amount": "£5,000",
+     "pct": 10
+    },
+    {
+     "for": "Cambridge: MPhil Bioscience Enterprise (largest award)",
+     "college": "cambridge",
+     "fee": "£49,714",
+     "amount": "£10,000",
+     "pct": 20
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Offer holders are invited to apply in April-June 2027.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ucl-pousaz",
+   "name": "Pousaz Family Scholarship",
+   "provider": "UCL Engineering & Pousaz Philanthropies",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucl-ent",
+     "ucl-eie"
+    ]
+   },
+   "apply": "separate",
+   "value": "Full tuition, £21,300 for living costs, and visa and health surcharge costs (up to 5 awards)",
+   "cover": [
+    {
+     "for": "UCL: MSc Entrepreneurship; MSc Engineering, Innovation & Entrepreneurship",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Financial need (with evidence) and an interest in entrepreneurship, innovation and social value.",
+    "An official offer for an eligible course; home and overseas students, with preference for under-represented groups."
+   ],
+   "links": [
+    {
+     "t": "Pousaz Family Scholarship",
+     "u": "https://www.ucl.ac.uk/engineering/pousaz-family-scholarship"
+    },
+    {
+     "t": "UCL School of Management scholarships",
+     "u": "https://www.ucl.ac.uk/management/postgraduate-study/postgraduate-scholarships-and-funding"
+    }
+   ],
+   "tag": "Need-based",
+   "note": "The amounts shown are for 2026 entry, when the deadline was 31 May 2026.",
+   "recheck": [
+    {
+     "w": "2027 entry form and deadline",
+     "x": "The scholarship page still shows the 2026 round; the School of Management page lists it again.",
+     "u": "https://www.ucl.ac.uk/engineering/pousaz-family-scholarship",
+     "d": "2026-12-24"
+    }
+   ],
+   "region": "United Kingdom",
+   "deadlines": [],
+   "when": "After the scholarship deadline; 2027 dates aren't out yet.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "ucl-som",
+   "name": "UCL School of Management Scholarships",
+   "provider": "University College London",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ucl-ent",
+     "ucl-di",
+     "ucl-ba"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to £20,000 off tuition for outstanding candidates",
+   "elig": [
+    "All applicants are considered automatically for the course's own scholarships in 2027/28.",
+    "A small number of awards, so apply for the course early."
+   ],
+   "links": [
+    {
+     "t": "UCL School of Management scholarships",
+     "u": "https://www.ucl.ac.uk/management/postgraduate-study/postgraduate-scholarships-and-funding"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "UCL: MSc Entrepreneurship; MSc Digital Innovation",
+     "college": "ucl",
+     "fee": "£44,400",
+     "amount": "£20,000",
+     "pct": 45
+    },
+    {
+     "for": "UCL: MSc Business Analytics",
+     "college": "ucl",
+     "fee": "£48,600",
+     "amount": "£20,000",
+     "pct": 41
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "ed-business-school",
+   "name": "Edinburgh Business School Scholarships (Dean's Excellence; Sustainability & Social Impact)",
+   "provider": "The University of Edinburgh Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ed-ei",
+     "ed-aib",
+     "ed-ba"
+    ]
+   },
+   "apply": "separate",
+   "value": "£7,500 or £10,000 off tuition (2026 entry)",
+   "elig": [
+    "Merit awards open to every offer holder for a taught master's at the Business School."
+   ],
+   "links": [
+    {
+     "t": "Business School MSc scholarships",
+     "u": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/business/bs-msc"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027/28 funding and deadlines",
+     "x": "Edinburgh says funding for 2027/28 is yet to be confirmed; the amounts are from 2026.",
+     "u": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/business/bs-msc",
+     "d": "2026-12-24"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Edinburgh: MSc Entrepreneurship & Innovation (smallest award)",
+     "college": "edinburgh",
+     "fee": "£28,460",
+     "amount": "£7,500",
+     "pct": 26
+    },
+    {
+     "for": "Edinburgh: MSc Entrepreneurship & Innovation (largest award)",
+     "college": "edinburgh",
+     "fee": "£28,460",
+     "amount": "£10,000",
+     "pct": 35
+    },
+    {
+     "for": "Edinburgh: MSc AI for Business (smallest award)",
+     "college": "edinburgh",
+     "fee": "£33,600",
+     "amount": "£7,500",
+     "pct": 22
+    },
+    {
+     "for": "Edinburgh: MSc AI for Business (largest award)",
+     "college": "edinburgh",
+     "fee": "£33,600",
+     "amount": "£10,000",
+     "pct": 30
+    },
+    {
+     "for": "Edinburgh: MSc Business Analytics (smallest award)",
+     "college": "edinburgh",
+     "fee": "£36,540",
+     "amount": "£7,500",
+     "pct": 21
+    },
+    {
+     "for": "Edinburgh: MSc Business Analytics (largest award)",
+     "college": "edinburgh",
+     "fee": "£36,540",
+     "amount": "£10,000",
+     "pct": 27
+    }
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "uk-great-kbs",
+   "name": "GREAT Scholarship India - King's Business School",
+   "provider": "British Council & King's College London",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "kcl-sei"
+    ]
+   },
+   "apply": "separate",
+   "value": "£10,000 off tuition (2 awards shared between India and Turkey)",
+   "deadlines": [
+    {
+     "l": "Scholarship form by",
+     "d": "2027-05-16"
+    }
+   ],
+   "elig": [
+    "Passport holder and resident of India with an offer for a full-time King's Business School master's.",
+    "Offer holders are emailed an invitation with a short written assessment. You can accept only one King's Business School award."
+   ],
+   "links": [
+    {
+     "t": "King's GREAT Scholarships",
+     "u": "https://www.kcl.ac.uk/business/postgraduate/great-scholarships"
+    },
+    {
+     "t": "GREAT Scholarships India 2027-28 (British Council)",
+     "u": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india"
+    }
+   ],
+   "tag": "2 awards",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "KCL: MSc Strategic Entrepreneurship & Innovation",
+     "college": "kcl",
+     "fee": "£40,600",
+     "amount": "£10,000",
+     "pct": 25
+    }
+   ],
+   "recheck": [],
+   "when": "Told by the end of June 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "kcl-kbs-global",
+   "name": "King's Business School Global Scholarship",
+   "provider": "King's College London",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "kcl-sei"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to £10,000 off tuition",
+   "elig": [
+    "Nationals of countries outside Europe, chosen on academic merit.",
+    "No form: offer holders who have firmly accepted and paid the deposit are considered in May and July."
+   ],
+   "links": [
+    {
+     "t": "King's Business School scholarships",
+     "u": "https://www.kcl.ac.uk/business/postgraduate/postgraduate-scholarships"
+    },
+    {
+     "t": "Scholarship FAQs",
+     "u": "https://www.kcl.ac.uk/business/postgraduate/faqs"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "KCL: MSc Strategic Entrepreneurship & Innovation",
+     "college": "kcl",
+     "fee": "£40,600",
+     "amount": "£10,000",
+     "pct": 25
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Told by the end of May 2027 (first round) or in July 2027 (second round).",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "kcl-hinduja",
+   "name": "Hinduja Scholarship (MedTech Innovation & Entrepreneurship)",
+   "provider": "Hinduja Foundation & King's College London",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "kcl-mie"
+    ]
+   },
+   "apply": "separate",
+   "value": "80% of tuition (one award) or 50% of tuition (four awards)",
+   "cover": [
+    {
+     "for": "KCL: MSc MedTech Innovation & Entrepreneurship (50% award)",
+     "college": "kcl",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    },
+    {
+     "for": "KCL: MSc MedTech Innovation & Entrepreneurship (80% award)",
+     "college": "kcl",
+     "fee": "Tuition",
+     "amount": "80% of tuition",
+     "pct": 80
+    }
+   ],
+   "elig": [
+    "Indian citizen living in India with an offer for the MSc MedTech Innovation & Entrepreneurship.",
+    "After the offer you're sent a form: a statement on your purpose, career and impact on healthcare. The top-ranked application gets 80%."
+   ],
+   "links": [
+    {
+     "t": "Hinduja Scholarship",
+     "u": "https://www.kcl.ac.uk/study-legacy/funding/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc"
+    },
+    {
+     "t": "King's Business School scholarships",
+     "u": "https://www.kcl.ac.uk/business/postgraduate/postgraduate-scholarships"
+    }
+   ],
+   "tag": "India only",
+   "note": "King's says it runs every year for four years; the last round closed on 19 Jun 2026.",
+   "recheck": [
+    {
+     "w": "2027 round dates",
+     "x": "The page still shows 2026/27 as closed.",
+     "u": "https://www.kcl.ac.uk/study-legacy/funding/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc",
+     "d": "2026-12-24"
+    }
+   ],
+   "region": "United Kingdom",
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "bris-india-excellence",
+   "name": "Bristol India Excellence Scholarship",
+   "provider": "University of Bristol",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bris-ie",
+     "bris-sie",
+     "bris-dbi",
+     "bris-tie",
+     "bris-mei",
+     "bri-ba"
+    ]
+   },
+   "apply": "auto",
+   "value": "£5,000 off tuition",
+   "deadlines": [
+    {
+     "l": "Apply to the course before",
+     "d": "2027-06-30"
+    }
+   ],
+   "elig": [
+    "Domiciled in India with a UK first-class equivalent (CGPA 6.5/10 from an Institute of National Importance, 7.0 state or central, 7.5 private).",
+    "No form: considered automatically; pay the deposit by the date in your offer letter.",
+    "If you also win Think Big, you get whichever is larger."
+   ],
+   "links": [
+    {
+     "t": "India Excellence Scholarship",
+     "u": "https://www.bristol.ac.uk/international/fees-finance/scholarships/india-excellence-scholarship/"
+    }
+   ],
+   "tag": "India only",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Bristol: MSc Innovation & Entrepreneurship; MSc Social Innovation & Entrepreneurship; MA Digital Business Innovation; MSc Technology Innovation & Entrepreneurship",
+     "college": "bristol",
+     "fee": "£37,700",
+     "amount": "£5,000",
+     "pct": 13
+    },
+    {
+     "for": "Bristol: MSc Management (Entrepreneurship & Innovation); MSc Business Analytics",
+     "college": "bristol",
+     "fee": "£34,500",
+     "amount": "£5,000",
+     "pct": 14
+    }
+   ],
+   "recheck": [],
+   "when": "Emailed separately after your course offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "lse-ciborra",
+   "name": "Claudio Ciborra Scholarship Fund",
+   "provider": "London School of Economics",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "lse-misdi"
+    ]
+   },
+   "apply": "separate",
+   "value": "Contribution to tuition fees (amount to be confirmed); one award",
+   "coverNote": "Amount to be confirmed by LSE",
+   "deadlines": [
+    {
+     "l": "Graduate Financial Support Application by",
+     "d": "2027-04-22"
+    }
+   ],
+   "elig": [
+    "Any applicant to the MSc Management of Information Systems and Digital Innovation; chosen on merit and financial need.",
+    "Fill in section F of LSE's Graduate Financial Support Application."
+   ],
+   "links": [
+    {
+     "t": "Claudio Ciborra Scholarship Fund",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Claudio-Ciborra-Scholarship-Fund"
+    },
+    {
+     "t": "How to complete the application",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/how-to-complete-the-application"
+    }
+   ],
+   "tag": "1 award",
+   "recheck": [
+    {
+     "w": "Amount for 2027/28",
+     "x": "LSE says the value is to be confirmed.",
+     "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Claudio-Ciborra-Scholarship-Fund",
+     "d": "2026-12-24"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "war-wbs",
+   "name": "Warwick Business School Scholarships",
+   "provider": "Warwick Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "war-bai",
+     "war-dail",
+     "war-baai"
+    ]
+   },
+   "apply": "auto",
+   "value": "10% to 50% of tuition (over £1.5 million in awards)",
+   "cover": [
+    {
+     "for": "Warwick: MSc Business with Artificial Intelligence (WBS); MSc Digital & AI Leadership (WBS); MSc Business Analytics & AI (WBS) (10% award)",
+     "college": "warwick",
+     "fee": "Tuition",
+     "amount": "10% of tuition",
+     "pct": 10
+    },
+    {
+     "for": "Warwick: MSc Business with Artificial Intelligence (WBS); MSc Digital & AI Leadership (WBS); MSc Business Analytics & AI (WBS) (50% award)",
+     "college": "warwick",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    }
+   ],
+   "elig": [
+    "Competitive awards for strong academic and professional records, open to applicants from any country.",
+    "Awarded on a rolling basis, so apply for the course early."
+   ],
+   "links": [
+    {
+     "t": "WBS master's scholarships",
+     "u": "https://www.wbs.ac.uk/courses/masters/scholarships/"
+    },
+    {
+     "t": "Fees and funding: Business with AI",
+     "u": "https://www.wbs.ac.uk/courses/masters/msc-business-with-artificial-intelligence/fees/"
+    }
+   ],
+   "note": "No separate form or closing date is published.",
+   "region": "United Kingdom",
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "gla-asbs-india",
+   "name": "ASBS Indian Excellence Award",
+   "provider": "University of Glasgow (Adam Smith Business School)",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "gla-ent",
+     "gla-dae",
+     "gla-ft"
+    ]
+   },
+   "apply": "separate",
+   "value": "£12,500 off tuition (7 awards)",
+   "deadlines": [
+    {
+     "l": "Apply by (11:45 am UK, or earlier if all awards go)",
+     "d": "2027-04-29"
+    }
+   ],
+   "elig": [
+    "Indian national with international fee status and a UK first-class equivalent.",
+    "You must have accepted your offer for a one-year master's before applying.",
+    "Pay the deposit within 4 weeks of the scholarship offer. Glasgow awards can't be combined."
+   ],
+   "links": [
+    {
+     "t": "ASBS Indian Excellence Award",
+     "u": "https://www.gla.ac.uk/scholarships/asbsindianexcellenceaward/"
+    }
+   ],
+   "tag": "India only",
+   "note": "Awards are made from January, so apply as soon as you've accepted an offer. Glasgow's scholarship portal is offline until 5 Jan 2027.",
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Glasgow: MSc Management with Enterprise & Business Growth",
+     "college": "glasgow",
+     "fee": "£37,089",
+     "amount": "£12,500",
+     "pct": 34
+    },
+    {
+     "for": "Glasgow: MSc Data Analytics for Economics & Finance",
+     "college": "glasgow",
+     "fee": "£33,708",
+     "amount": "£12,500",
+     "pct": 37
+    },
+    {
+     "for": "Glasgow: MSc Financial Technology",
+     "college": "glasgow",
+     "fee": "£38,670",
+     "amount": "£12,500",
+     "pct": 32
+    }
+   ],
+   "recheck": [],
+   "when": "Decisions every two weeks from 11 Jan 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "gla-global-leadership",
+   "name": "Global Leadership Scholarship",
+   "provider": "University of Glasgow",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "glasgow"
+    ]
+   },
+   "apply": "separate",
+   "value": "£10,000 off tuition (350 awards)",
+   "elig": [
+    "International fee status (India is listed), a UK first-class equivalent and an offer for a one-year master's starting Sep 2027.",
+    "Rolling: a decision within 6 weeks of your offer or your form, whichever is later.",
+    "Can't be combined with other Glasgow awards; you keep the larger one."
+   ],
+   "links": [
+    {
+     "t": "Global Leadership Scholarship",
+     "u": "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/"
+    }
+   ],
+   "note": "Glasgow's scholarship portal is offline until 5 Jan 2027.",
+   "recheck": [
+    {
+     "w": "Closing date",
+     "x": "Glasgow says it will be confirmed later, usually late August.",
+     "u": "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/",
+     "d": "2026-12-24"
+    }
+   ],
+   "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [
+    {
+     "for": "Glasgow: MSc Computing Science; MSc Data Science & Artificial Intelligence; MSc Cybersecurity; MSc Human Computer Interaction",
+     "college": "glasgow",
+     "fee": "£34,815",
+     "amount": "£10,000",
+     "pct": 29
+    },
+    {
+     "for": "Glasgow: MSc Space Science",
+     "college": "glasgow",
+     "fee": "£31,515",
+     "amount": "£10,000",
+     "pct": 32
+    },
+    {
+     "for": "Glasgow: MSc Management with Enterprise & Business Growth",
+     "college": "glasgow",
+     "fee": "£37,089",
+     "amount": "£10,000",
+     "pct": 27
+    },
+    {
+     "for": "Glasgow: MSc Data Analytics for Economics & Finance",
+     "college": "glasgow",
+     "fee": "£33,708",
+     "amount": "£10,000",
+     "pct": 30
+    },
+    {
+     "for": "Glasgow: MSc Financial Technology",
+     "college": "glasgow",
+     "fee": "£38,670",
+     "amount": "£10,000",
+     "pct": 26
+    }
+   ],
+   "deadlines": [],
+   "when": "Within 6 weeks of your offer or your form, whichever is later.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "dur-business-achievement",
+   "name": "Masters Achievement Scholarship (Durham Business School)",
+   "provider": "Durham University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "dur-ent"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to £10,000 off tuition (up to 100 awards)",
+   "deadlines": [
+    {
+     "l": "Apply to the course by",
+     "d": "2027-07-30"
+    }
+   ],
+   "elig": [
+    "Outstanding academic record; fully self-funded, with no other Durham discount.",
+    "No form: every Business School offer holder is considered, except for MSc Business Analytics and MSc Law and Finance.",
+    "Winners pay the £2,000 deposit within four weeks of accepting."
+   ],
+   "links": [
+    {
+     "t": "Masters Achievement Scholarships 2027",
+     "u": "https://www.durham.ac.uk/business/programmes/masters/scholarships/masters-achievement-scholarships-2027/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Durham: MSc Management (Entrepreneurship)",
+     "college": "durham",
+     "fee": "£34,500",
+     "amount": "£10,000",
+     "pct": 29
+    }
+   ],
+   "recheck": [],
+   "when": "Within 15 working days of your admission offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "bath-som",
+   "name": "Bath School of Management Scholarships",
+   "provider": "University of Bath",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "bath-em",
+     "bath-itm"
+    ]
+   },
+   "apply": "separate",
+   "value": "£10,000 (Academic Excellence or Outstanding Individual, up to 20 each) or £15,000 (Dream Big Fly High, up to 10)",
+   "deadlines": [
+    {
+     "l": "Round 1 (decision by 27 Feb)",
+     "d": "2027-02-04"
+    },
+    {
+     "l": "Round 2 (decision by 8 May)",
+     "d": "2027-04-08"
+    }
+   ],
+   "elig": [
+    "An offer for a full-time School of Management master's, held before the scholarship deadline.",
+    "Apply in Bath's Application Tracker with the form for the award you want.",
+    "Some offers also come with a discretionary award of up to £10,000; there's no form for that one."
+   ],
+   "links": [
+    {
+     "t": "School of Management MSc funding",
+     "u": "https://www.bath.ac.uk/corporate-information/school-of-management-msc-funding-and-scholarships/"
+    }
+   ],
+   "region": "United Kingdom",
+   "cover": [
+    {
+     "for": "Bath: both courses (smallest award)",
+     "college": "bath",
+     "fee": "£32,300",
+     "amount": "£10,000",
+     "pct": 31
+    },
+    {
+     "for": "Bath: both courses (largest award)",
+     "college": "bath",
+     "fee": "£32,300",
+     "amount": "£15,000",
+     "pct": 46
+    }
+   ],
+   "recheck": [],
+   "when": "By 27 Feb 2027 (round 1) or 8 May 2027 (round 2).",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "lan-india",
+   "name": "Lancaster Postgraduate India Scholarship",
+   "provider": "Lancaster University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "lancaster"
+    ]
+   },
+   "apply": "auto",
+   "value": "£10,000 off tuition",
+   "elig": [
+    "National of India or with a permanent home there, with a first or 2:1 equivalent.",
+    "Automatic when you accept an offer for a full-time on-campus master's in 2027."
+   ],
+   "links": [
+    {
+     "t": "Postgraduate India Scholarship",
+     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-india-scholarship/"
+    },
+    {
+     "t": "Management School scholarships",
+     "u": "https://www.lancaster.ac.uk/lums/postgraduate/scholarships-and-funding/masters/"
+    }
+   ],
+   "tag": "India only",
+   "note": "Lancaster's Management School shows this together with the £2,000 Early Acceptance award (£18,900 to pay), but the scholarship page says it can't be combined with other awards. Ask Lancaster to confirm.",
+   "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [
+    {
+     "for": "Lancaster: both courses",
+     "college": "lancaster",
+     "fee": "£30,900",
+     "amount": "£10,000",
+     "pct": 32
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Awarded when you meet your offer conditions or accept an unconditional offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "lan-early",
+   "name": "Lancaster Early Acceptance Scholarship",
+   "provider": "Lancaster University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "lancaster"
+    ]
+   },
+   "apply": "auto",
+   "value": "£2,000 off tuition",
+   "deadlines": [
+    {
+     "l": "Accept your offer by",
+     "d": "2027-04-07"
+    }
+   ],
+   "elig": [
+    "International fee payer who accepts an offer for a full-time on-campus master's by the deadline.",
+    "Automatic; no form."
+   ],
+   "links": [
+    {
+     "t": "Early Acceptance Scholarship",
+     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
+    }
+   ],
+   "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [
+    {
+     "for": "Lancaster: both courses",
+     "college": "lancaster",
+     "fee": "£30,900",
+     "amount": "£2,000",
+     "pct": 6
+    }
+   ],
+   "recheck": [],
+   "when": "Awarded when you accept your offer.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "lan-chancellor",
+   "name": "Lancaster Chancellor's Scholarship",
+   "provider": "Lancaster University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "lancaster"
+    ]
+   },
+   "apply": "separate",
+   "value": "£3,000, £5,000 or £10,000 off tuition (27 awards)",
+   "deadlines": [
+    {
+     "l": "Form opens",
+     "d": "2027-01-13"
+    },
+    {
+     "l": "Apply by (5 pm UK)",
+     "d": "2027-04-29"
+    }
+   ],
+   "elig": [
+    "Full-time master's applicants in any subject; choose one theme: Sustainable Futures, Opportunity or Community Impact.",
+    "Up to 300 words on what you want to contribute and how the course helps.",
+    "Lancaster says it can be combined with the India and Early Acceptance scholarships."
+   ],
+   "links": [
+    {
+     "t": "Chancellor's Scholarship",
+     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/chancellors-scholarship/"
+    }
+   ],
+   "region": "United Kingdom",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [
+    {
+     "for": "Lancaster: both courses (smallest award)",
+     "college": "lancaster",
+     "fee": "£30,900",
+     "amount": "£3,000",
+     "pct": 10
+    },
+    {
+     "for": "Lancaster: both courses (largest award)",
+     "college": "lancaster",
+     "fee": "£30,900",
+     "amount": "£10,000",
+     "pct": 32
+    }
+   ],
+   "recheck": [],
+   "when": "By 27 May 2027.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "in-inlaks",
+   "region": "India (study anywhere)",
+   "name": "Inlaks Shivdasani Scholarship (physics and astronomy)",
+   "provider": "Inlaks Shivdasani Foundation",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "ox-qt",
+     "cam-planet",
+     "ucl-qt",
+     "dur-ca",
+     "nott-qst",
+     "leeds-qt",
+     "gla-ss"
+    ]
+   },
+   "apply": "separate",
+   "value": "Tuition, living costs, one-way travel, visa and health costs, up to $120,000",
+   "cover": [
+    {
+     "for": "UK physics and astronomy master's at a top-rated university",
+     "fee": "Full tuition",
+     "amount": "Full tuition + living costs",
+     "pct": 100
+    }
+   ],
+   "elig": [
+    "Indian passport holder living in India, aged 30 or under, with a degree from an Indian university.",
+    "At least 70% or CGPA 7.2/10 for sciences, and an offer letter when you apply.",
+    "Physics, astronomy and astrophysics are on its subject list. Computer science, engineering, business and finance are excluded.",
+    "Interviews online, then a final one in Mumbai."
+   ],
+   "links": [
+    {
+     "t": "Inlaks Scholarship",
+     "u": "https://inlaksfoundation.org/opportunities/scholarship/"
+    },
+    {
+     "t": "Inlaks Cambridge Scholarship",
+     "u": "https://www.cambridgetrust.org/scholarship/inlaks-cambridge-scholarship/"
+    }
+   ],
+   "note": "For quantum technology courses, ask Inlaks first whether it counts them as physics or engineering.",
+   "tag": "Age limit",
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "The page still shows the 2026 round, when applications were reviewed in April.",
+     "u": "https://inlaksfoundation.org/opportunities/scholarship/",
+     "d": "2026-12-24"
+    }
+   ],
+   "deadlines": [],
+   "when": "In 2026: online interviews in May and a final interview in Mumbai in late May.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   }
+ ],
+ "fieldsDone": [
+  "UK"
  ],
  "checked": {
   "ucla": [
@@ -8584,8 +10405,48 @@
   ],
   "cambridge": [
    {
-    "t": "Cambridge Trust finder (India, master's) checked: apart from the awards listed here, the others are for the LLM, theology/religion, or Inlaks (which excludes Computer Science).",
+    "t": "Cambridge Trust finder (India, master's) checked: apart from the awards listed here, the others are for the LLM or theology/religion. Inlaks is listed separately for planetary science.",
     "u": "https://www.cambridgetrust.org/find-a-scholarship/?jump-to=scholarship-listing&country=india&degree%5B%5D=masters#scholarship-listing"
+   }
+  ],
+  "birmingham": [
+   {
+    "t": "Birmingham Business School Masters Scholarship (up to £25,000): students living in India can't get it and are sent to the Chancellor's Scholarship for India.",
+    "u": "https://www.birmingham.ac.uk/study/scholarships-funding/birmingham-business-school-masters-scholarship"
+   }
+  ],
+  "bristol": [
+   {
+    "t": "Bristol's nuclear engineering bursary (£6,500) is for home-fee students only.",
+    "u": "https://www.bristol.ac.uk/students/support/finances/scholarships/msc-nuclear-engineering-bursary/"
+   }
+  ],
+  "bath": [
+   {
+    "t": "Bath's full CMA CGM scholarship doesn't include these two courses for international students, and its GREAT awards are for Germany, Kenya, Malaysia and Vietnam.",
+    "u": "https://www.bath.ac.uk/guides/applying-for-the-cma-cgm-excellence-fund-for-education/"
+   },
+   {
+    "t": "Bath Global Excellence Scholarship isn't for School of Management courses.",
+    "u": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/"
+   }
+  ],
+  "manchester": [
+   {
+    "t": "Alliance Manchester Business School: its own scholarships are for UK students in accounting and finance; Global Futures is the award for India.",
+    "u": "https://www.alliancembs.manchester.ac.uk/study/masters/scholarships-and-funding/"
+   }
+  ],
+  "sheffield": [
+   {
+    "t": "Sheffield's list has no separate Management School award for these courses; the £7,000 India scholarship is the one that applies.",
+    "u": "https://sheffield.ac.uk/international/fees-and-funding/scholarships/postgraduate"
+   }
+  ],
+  "warwick": [
+   {
+    "t": "The OR Society scholarship on Warwick's Business Analytics page is for UK students only.",
+    "u": "https://www.wbs.ac.uk/courses/masters/business-analytics-artificial-intelligence/fees/"
    }
   ],
   "mcgill": [
@@ -8597,8 +10458,13 @@
  },
  "notForYou": [
   {
-   "n": "Inlaks Shivdasani Scholarship",
-   "x": "Computer Science is an excluded subject (Engineering only at Imperial).",
+   "n": "Imperial Global, Inclusive and Female Future Leaders awards",
+   "x": "For Africa, the Middle East and Latin America; for Black or LGBTQ+ applicants; and for women.",
+   "u": "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/"
+  },
+  {
+   "n": "Inlaks Shivdasani Scholarship (CS, data and startup courses)",
+   "x": "Computer science, business and finance are excluded, and engineering is only considered at Imperial. Physics is allowed, so it's listed for physics courses.",
    "u": "https://www.inlaksfoundation.org/scholarships/"
   },
   {

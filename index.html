@@ -534,7 +534,9 @@ const APPLY={auto:"Automatic with course application",optin:"Tick a box on cours
 const APPLYS={auto:"Automatic",optin:"Tick-box",separate:"Separate application"};
 const APPLYC={auto:"a-auto",optin:"a-optin",separate:"a-sep"};
 /* a scholarship covers the CS & data courses in its scope unless its "fields" list adds others */
-const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f))&&!c.schTodo;
+const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f))&&(!c.schTodo||(s.fields||[]).length>1);
+/* startup, physics and moved courses in countries whose university awards are still to be researched */
+const schPend=c=>!(SCH.fieldsDone||[]).includes(c.college.country)&&(c.schTodo||!c.fields.includes("it"));
 const scopeCourses=s=>{const sc=s.scope||{};
   if(sc.courses&&sc.courses.length)return COURSES.filter(c=>sc.courses.includes(c.id));
   if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id)&&inField(s,c));
@@ -716,7 +718,7 @@ function courseHtml(c){
       <div class="fitw">${fitB(c)}${c.fit&&c.fit.w?`<span>${esc(c.fit.w)}</span>`:""}</div>
       <div><div class="lbl">${I("i-list","sm")}Details</div><ol class="details">${c.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol></div>
       ${c.note?`<div class="cnote">${I("i-info","sm")}<span>${esc(c.note)}</span></div>`:""}
-      ${ss.length?`<div><div class="lbl">${I("i-gift","sm")}Scholarships for this course</div><div class="chips">${ss.map(s=>`<a class="chip" href="#scholarship-${esc(s.id)}">${esc(s.name)}${covText(s)?` · ${esc(covText(s))}`:""}</a>`).join("")}</div></div>`:""}
+      ${ss.length?`<div><div class="lbl">${I("i-gift","sm")}Scholarships for this course</div><div class="chips">${ss.map(s=>`<a class="chip" href="#scholarship-${esc(s.id)}">${esc(s.name)}${covText(s)?` · ${esc(covText(s))}`:""}</a>`).join("")}</div>${schPend(c)?`<div class="hint">These are the awards you can use anywhere. University awards for this course are still to be researched.</div>`:""}</div>`:""}
     </div>
     <div class="track">
       ${dl}
@@ -797,7 +799,7 @@ function renderShortSchol(){
 function renderSRecheck(){
   const its=SCHOLS.filter(s=>(s.recheck||[]).length);const n=its.reduce((a,s)=>a+s.recheck.length,0);$("nSRecheck").textContent=n||"";
   $("srecheckView").innerHTML=!SCHOLS.length?`<div class="empty">Nothing yet: scholarship research hasn't started.</div>`:`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")}</span></div>
-  <p class="rintro">Scholarship dates and details that weren't on the official sites when last checked${SCH.updated?` (${esc(fmt(SCH.updated))})`:""}.</p>
+  <p class="rintro">Scholarship dates and details that weren't on the official sites when last checked.</p>
   ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck,SCH.updated)}</div></div>`).join("")}</section>`}
 
 function renderAll(keep){const y=window.scrollY;
@@ -869,7 +871,7 @@ Promise.all([
   DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({fields:["it"]},c,{college:col})));
   if(sd&&Array.isArray(sd.scholarships)){SCH=sd;SCHOLS=sd.scholarships}
   $("meta").textContent=`CS & Data · Startup · Physics`;
-  $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships checked ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
+  $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships updated ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
   const fc=$("fCollege"),gc=$("gCollege");d.colleges.forEach(c=>{const o=`<option value="${esc(c.id)}">${esc(c.name)}</option>`;fc.insertAdjacentHTML("beforeend",o);gc.insertAdjacentHTML("beforeend",o)});
   [...new Set(d.colleges.map(c=>c.country))].forEach(c=>$("fCountry").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
   [...new Set(SCHOLS.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b)).forEach(r=>$("gRegion").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`));
