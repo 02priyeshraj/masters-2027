@@ -31336,18 +31336,27 @@
 "id": "fu-ds",
 "name": "MSc Data Science",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Winter 2027/28 deadline",
+"d": "2027-05-31"
+}
+],
 "links": [
 {
 "t": "Programme Page",
 "u": "https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html"
 },
 {
+"t": "Admission Rules (31 May deadline)",
+"u": "https://www.fu-berlin.de/en/studium/studienangebot/_medien/ZugS_Data-Science-2025_2025_EN_Lesefassung.pdf"
+},
+{
 "t": "Prospective Students (Department)",
 "u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
 }
 ],
-"note": "Taught in English, 4 semesters, winter start; only the 20 top-ranked applicants get a place. English C1; non-German bachelor's needs a uni-assist VPD. Winter 2027/28 applications open in 'late spring'.",
+"note": "Taught in English, 4 semesters, winter start; only the 20 top-ranked applicants get a place. English C1. The deadline is 31 May every year; applications normally open on 15 April, confirmed each March. A non-German bachelor's needs a uni-assist document (VPD), which takes 4 to 6 weeks or more and must be in your application by the deadline, so ask for it by March.",
 "fields": [
 "it"
 ],
@@ -31411,20 +31420,14 @@
 "Physics: checked, nothing fits. The master's needs a bachelor's in physics (https://www.fu-berlin.de/en/studium/studienangebot/master/physics/index.html).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [
-{
-"w": "MSc Data Science winter 2027/28 application window",
-"x": "Opens 'late spring' 2027. Berlin's site wasn't answering on 24 December",
-"u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
 "items": [
 {
 "t": "Application Deadlines for Master's Programs",
-"u": "https://www.fu-berlin.de/en/studium/bewerbung/frist-master/"
+"u": "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html"
 }
 ]
 }
@@ -31613,7 +31616,13 @@
 "Most master's courses are in English, some in German.",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Fall 2027 dates and GRE rule: read again when Zurich's site is back",
+"x": "The site didn't answer on 24 December, so the 1 January to 28 February window and the GRE rule come from search copies of its own pages",
+"u": "https://www.uzh.ch/en/studies/application/deadlines.html"
+}
+],
 "pages": [
 {
 "cat": "Apply",
