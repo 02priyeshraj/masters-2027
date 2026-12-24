@@ -16013,7 +16013,7 @@
 "deg": "MS",
 "deadlines": [
 {
-"l": "Fall 2027 deadline",
+"l": "Expected Fall 2027 deadline (confirm with the department)",
 "d": "2027-02-15"
 }
 ],
@@ -16219,7 +16219,14 @@
 "Left out: Financial Engineering, Electrical Engineering, the online/CVN degrees and the CS@CU Bridge programme.",
 "Physics: Philosophical Foundations of Physics is left out; it needs earlier physics and philosophy courses (https://www.gsas.columbia.edu/content/philosophical-foundations-physics)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Columbia MS Computer Engineering deadline",
+"x": "Columbia's deadline table doesn't name this course; 15 February is the date for Computer Science and Electrical Engineering",
+"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
+"d": "2026-12-24"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -24038,6 +24045,10 @@
 {
 "t": "Course Page & Requirements",
 "u": "https://warwick.ac.uk/study/postgraduate/courses/msc-cyber-security-management/"
+},
+{
+"t": "Course Page & Deadline (WMG)",
+"u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/cyber-security-management/"
 }
 ],
 "note": "The management side of cyber security. Needs a 2:1 in IT, computer science or a related subject. IELTS 6.5 with 6.0 in each part. Warwick's Cyber Security Engineering is the more technical choice.",
