@@ -8308,7 +8308,8 @@
    "kind": "gov",
    "scope": {
     "courses": [
-     "mcg-msc-thesis"
+     "mcg-msc-thesis",
+     "hecm-ux"
     ]
    },
    "apply": "separate",
@@ -8346,8 +8347,12 @@
    "provider": "Ontario Government via University of Toronto",
    "kind": "gov",
    "scope": {
-    "colleges": [
-     "toronto"
+    "courses": [
+     "uoft-mscs",
+     "uoft-mscac",
+     "uoft-ecemeng",
+     "uoft-mi",
+     "tor-mmi"
     ]
    },
    "apply": "separate",
@@ -8379,6 +8384,10 @@
     {
      "l": "Master of Information: apply by",
      "d": "2027-03-01"
+    },
+    {
+     "l": "Management of Innovation: apply by (international)",
+     "d": "2027-03-12"
     }
    ],
    "elig": [
@@ -8389,6 +8398,10 @@
     {
      "t": "OGS (U of T Faculty of Information)",
      "u": "https://ischool.utoronto.ca/award/ontario-graduate-scholarship/"
+    },
+    {
+     "t": "OGS (Management of Innovation)",
+     "u": "https://www.utm.utoronto.ca/mmi/application/awards"
     }
    ],
    "note": "Ask your department (Computer Science, ECE, MScAC) for its OGS deadline and quota.",
@@ -8423,6 +8436,13 @@
      "fee": "C$65,665.20 (2 years' non-thesis tuition)",
      "amount": "C$46,000 (2 years, if renewed)",
      "pct": 70
+    },
+    {
+     "for": "McGill: Master of Management in Analytics (in person)",
+     "college": "mcgill",
+     "fee": "C$79,020 (whole course)",
+     "amount": "C$23,000 (one year)",
+     "pct": 29
     }
    ],
    "deadlines": [
@@ -8442,6 +8462,11 @@
     }
    ],
    "note": "McGill lists the deadline as 13 June, or the Friday before if it falls on a weekend (13 Jun 2027 is a Sunday).",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -8609,7 +8634,7 @@
    "value": "25% of one year's tuition",
    "cover": [
     {
-     "for": "Auckland: all 5 courses (first year)",
+     "for": "Auckland: all 6 courses (first year)",
      "college": "auckland",
      "fee": "Tuition",
      "amount": "25% of tuition",
@@ -8637,8 +8662,13 @@
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Notified from 30 Nov 2026 (Semester One round).",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -8658,7 +8688,7 @@
    "value": "25% of one year's tuition",
    "cover": [
     {
-     "for": "Auckland: all 5 courses (first year)",
+     "for": "Auckland: all 6 courses (first year)",
      "college": "auckland",
      "fee": "Tuition",
      "amount": "25% of tuition",
@@ -8685,8 +8715,13 @@
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Notified from 30 Nov 2026 (Semester One round).",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -16144,6 +16179,1014 @@
    "recheck": [],
    "when": "You hear within a week whether you're through the first round. Final results come around September each year.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-ages",
+   "region": "Canada",
+   "name": "Alberta Graduate Excellence Scholarship (AGES)",
+   "provider": "Government of Alberta, awarded by the University of Alberta",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "alberta"
+    ]
+   },
+   "apply": "separate",
+   "value": "C$12,000, once",
+   "cover": [
+    {
+     "for": "Alberta: Master of Management Analytics",
+     "college": "alberta",
+     "fee": "about C$68,000 (whole course, autumn 2027)",
+     "amount": "C$12,000",
+     "pct": 18
+    }
+   ],
+   "elig": [
+    "Open to international students on a study permit, in thesis or course-based master's.",
+    "You must live in Alberta, study full-time and have strong grades (a GPA of 3.3 once you have results there).",
+    "Your faculty nominates you and sets its own deadline. The analytics master's office emails its students with the steps."
+   ],
+   "links": [
+    {
+     "t": "AGES at the University of Alberta",
+     "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html"
+    },
+    {
+     "t": "Alberta Student Aid: AGES",
+     "u": "https://studentaid.alberta.ca/scholarships/alberta-graduate-excellence-scholarship/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Rules for 2027-28",
+     "x": "The page covers the Fall 2026 and Winter 2027 terms.",
+     "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "One payment into a Canadian bank account, so plan to pay your first fees yourself."
+  },
+  {
+   "id": "ca-ua-entrance",
+   "region": "Canada",
+   "name": "University of Alberta Graduate Entrance Scholarship",
+   "provider": "University of Alberta",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "alberta"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$17,500 for living costs + C$10,000 off fees, for one year",
+   "cover": [
+    {
+     "for": "Alberta: Master of Management Analytics",
+     "college": "alberta",
+     "fee": "about C$68,000 (whole course, autumn 2027)",
+     "amount": "C$27,500",
+     "pct": 40
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2026 round: departments nominated by",
+     "d": "2026-04-14"
+    }
+   ],
+   "elig": [
+    "New full-time students, in thesis or course-based programmes, with an admission GPA of 3.7 or higher.",
+    "You can't apply yourself: your department nominates you, so ask it early. It can't be renewed."
+   ],
+   "links": [
+    {
+     "t": "Graduate Entrance Scholarship",
+     "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 round",
+     "x": "The page still covers people admitted in 2026.",
+     "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "C$10,000 goes straight to your fees; the rest is paid to you."
+  },
+  {
+   "id": "ca-ua-mma",
+   "region": "Canada",
+   "name": "Alberta Management Analytics Entrance Award",
+   "provider": "Alberta School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ualb-mma"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to C$4,000",
+   "cover": [
+    {
+     "for": "Alberta: Master of Management Analytics",
+     "college": "alberta",
+     "fee": "about C$68,000 (whole course, autumn 2027)",
+     "amount": "C$4,000",
+     "pct": 6
+    }
+   ],
+   "elig": [
+    "All admitted students are considered, and most full-time students get one."
+   ],
+   "links": [
+    {
+     "t": "Fees, awards and bursaries",
+     "u": "https://www.ualberta.ca/en/business/programs/master-management-analytics/financial-investment.html"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-ivey-intl",
+   "region": "Canada",
+   "name": "Ivey International Student Entrance Scholarship",
+   "provider": "Ivey Business School, Western University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ivey-dm",
+     "ivey-ba"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$20,000",
+   "cover": [
+    {
+     "for": "Western (Ivey): both courses",
+     "college": "western",
+     "fee": "C$93,770",
+     "amount": "C$20,000",
+     "pct": 21
+    }
+   ],
+   "elig": [
+    "Given automatically to every student paying international fees who is admitted to any stream of the MSc in Management."
+   ],
+   "links": [
+    {
+     "t": "Ivey MSc scholarships",
+     "u": "https://www.ivey.uwo.ca/msc/admission/funding/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "With your offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-ivey-excellence",
+   "region": "Canada",
+   "name": "Richard Ivey MSc Excellence and Financial Need Awards",
+   "provider": "Ivey Business School, Western University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ivey-dm",
+     "ivey-ba"
+    ]
+   },
+   "apply": "optin",
+   "value": "Up to C$20,000 each",
+   "cover": [
+    {
+     "for": "Western (Ivey): both courses (largest award)",
+     "college": "western",
+     "fee": "C$93,770",
+     "amount": "C$20,000",
+     "pct": 21
+    }
+   ],
+   "elig": [
+    "Excellence Awards: everyone is considered, on grades, leadership, experience and the admissions interview.",
+    "Financial Need Awards: you must fill in the whole scholarship section of the application, essays and finances included.",
+    "About 30% of the class gets a scholarship, C$7,500 on average."
+   ],
+   "links": [
+    {
+     "t": "Ivey MSc scholarships",
+     "u": "https://www.ivey.uwo.ca/msc/admission/funding/"
+    }
+   ],
+   "note": "The page doesn't say whether these add to the C$20,000 international scholarship, so ask Ivey.",
+   "deadlines": [],
+   "recheck": [],
+   "when": "With your offer.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-ubc-mban-asia",
+   "region": "Canada",
+   "name": "UBC Sauder Regional Top Talent Scholarship (Asia)",
+   "provider": "UBC Sauder School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ubc-mban"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$5,000 up to full tuition",
+   "cover": [
+    {
+     "for": "UBC: Sauder Master of Business Analytics (smallest award)",
+     "college": "ubc",
+     "fee": "C$75,436",
+     "amount": "C$5,000",
+     "pct": 7
+    },
+    {
+     "for": "UBC: Sauder Master of Business Analytics (largest award)",
+     "college": "ubc",
+     "fee": "C$75,436",
+     "amount": "Full tuition",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Submit the course application by",
+     "d": "2027-01-08"
+    },
+    {
+     "l": "Official documents by",
+     "d": "2027-06-30"
+    }
+   ],
+   "elig": [
+    "For top applicants from Asia with excellent grades and aptitude. Everyone who applies by the date is considered."
+   ],
+   "links": [
+    {
+     "t": "Business Analytics scholarships",
+     "u": "https://www.sauder.ubc.ca/master-business-analytics/application-process/mban-scholarships-and-funding"
+    }
+   ],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "C$6,000 or more: three parts, in September, January and May. Less than that: two equal parts."
+  },
+  {
+   "id": "ca-ubc-mban-intl",
+   "region": "Canada",
+   "name": "UBC Sauder International Talent and Global Leader Scholarships",
+   "provider": "UBC Sauder School of Business",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ubc-mban"
+    ]
+   },
+   "apply": "auto",
+   "value": "International Talent: C$5,000-25,000. Global Business Leader of Tomorrow: C$5,000-30,000. Accelerated Career: C$2,500-20,000",
+   "cover": [
+    {
+     "for": "UBC: Sauder Master of Business Analytics (International Talent, smallest)",
+     "college": "ubc",
+     "fee": "C$75,436",
+     "amount": "C$5,000",
+     "pct": 7
+    },
+    {
+     "for": "UBC: Sauder Master of Business Analytics (Global Business Leader, largest)",
+     "college": "ubc",
+     "fee": "C$75,436",
+     "amount": "C$30,000",
+     "pct": 40
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Submit the course application by",
+     "d": "2027-03-02"
+    },
+    {
+     "l": "Official documents by",
+     "d": "2027-06-30"
+    }
+   ],
+   "elig": [
+    "Everyone who applies by the date is considered. They look for career potential and leadership.",
+    "The page doesn't say whether awards can be combined."
+   ],
+   "links": [
+    {
+     "t": "Business Analytics scholarships",
+     "u": "https://www.sauder.ubc.ca/master-business-analytics/application-process/mban-scholarships-and-funding"
+    }
+   ],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "C$6,000 or more: three parts, in September, January and May. Less than that: two equal parts."
+  },
+  {
+   "id": "ca-ubc-mds",
+   "region": "Canada",
+   "name": "UBC Master of Data Science International Scholarship",
+   "provider": "University of British Columbia",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ubc-mds",
+     "ubc-mdscl"
+    ]
+   },
+   "apply": "auto",
+   "value": "Up to C$25,000 (offered to one international student in each programme)",
+   "cover": [
+    {
+     "for": "UBC: Master of Data Science (Vancouver); Master of Data Science in Computational Linguistics (largest award)",
+     "college": "ubc",
+     "fee": "C$62,158.62",
+     "amount": "C$25,000",
+     "pct": 40
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "International applications close",
+     "d": "2027-01-31"
+    }
+   ],
+   "elig": [
+    "Based on academic and leadership achievements. Everyone is considered automatically.",
+    "The Vancouver Data Science course also has scholarships of up to full tuition for outstanding students who identify as a Person of Colour."
+   ],
+   "links": [
+    {
+     "t": "Tuition and financial aid",
+     "u": "https://masterdatascience.ubc.ca/admissions/tuition-and-financial-aid"
+    }
+   ],
+   "recheck": [],
+   "when": "In your offer letter.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-ubc-meng-ta",
+   "region": "Canada",
+   "name": "UBC Electrical & Computer Engineering teaching assistant jobs",
+   "provider": "University of British Columbia",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "ubc-meng"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid work",
+   "coverNote": "Paid work; it doesn't reduce your fees",
+   "elig": [
+    "UBC says financial aid is generally not available to MEng students, but they can apply for teaching assistant posts in the department.",
+    "Not guaranteed, so don't count on it for fees."
+   ],
+   "links": [
+    {
+     "t": "MEng funding (UBC Graduate Studies)",
+     "u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-engineering-electrical-computer-engineering"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "ca-rotman",
+   "region": "Canada",
+   "name": "Rotman Management Analytics Entrance Awards",
+   "provider": "Rotman School of Management, University of Toronto",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "tor-mma"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$5,000-25,000; one Victor Tung Scholarship of C$4,000 for interest in innovation",
+   "cover": [
+    {
+     "for": "U of T: Rotman Master of Management Analytics (smallest award)",
+     "college": "toronto",
+     "fee": "C$85,000 (2026 fee)",
+     "amount": "C$5,000",
+     "pct": 6
+    },
+    {
+     "for": "U of T: Rotman Master of Management Analytics (largest award)",
+     "college": "toronto",
+     "fee": "C$85,000 (2026 fee)",
+     "amount": "C$25,000",
+     "pct": 29
+    }
+   ],
+   "elig": [
+    "For applicants who show exceptional merit.",
+    "The Dean's Scholars and Vice-Dean's awards on the same page are for Canadian students only."
+   ],
+   "links": [
+    {
+     "t": "Tuition and scholarships",
+     "u": "https://www.rotman.utoronto.ca/programs/specialized-programs/master-of-management-analytics/tuition-scholarships/"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-vector",
+   "region": "Canada",
+   "name": "Vector Scholarship in AI",
+   "provider": "Vector Institute",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "tor-mma",
+     "uoft-mscac",
+     "uoft-mscs",
+     "uoft-ecemeng",
+     "uoft-mi"
+    ]
+   },
+   "apply": "optin",
+   "value": "C$17,500 for one year (Rotman's page says about C$21,000)",
+   "cover": [
+    {
+     "for": "U of T: Rotman Master of Management Analytics",
+     "college": "toronto",
+     "fee": "C$85,000 (2026 fee)",
+     "amount": "C$17,500",
+     "pct": 21
+    },
+    {
+     "for": "U of T: MSc in Applied Computing (MScAC)",
+     "college": "toronto",
+     "fee": "about C$90,050 (whole programme)",
+     "amount": "C$17,500",
+     "pct": 19
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Nominations open",
+     "d": "2027-01-04"
+    },
+    {
+     "l": "Universities must nominate by",
+     "d": "2027-03-17"
+    }
+   ],
+   "elig": [
+    "For people starting an AI-related master's in Ontario in 2027-28, with an A- average or better in the last two years of study. A B+ with relevant work experience can be considered.",
+    "You can't apply yourself. Ask your programme to nominate you, and expect its own earlier deadline. It needs two references, a CV and a 500-word statement.",
+    "Rotman says international students are eligible. Courses Vector hasn't recognised need an approved AI-focused study plan, so ask your department."
+   ],
+   "links": [
+    {
+     "t": "Eligibility and dates",
+     "u": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/"
+    },
+    {
+     "t": "Recognised universities",
+     "u": "https://vectorinstitute.ai/research-talent/students/ai-masters-programs/"
+    },
+    {
+     "t": "Award value (U of T)",
+     "u": "https://ihpme.utoronto.ca/award/vector-scholarship-in-ai/"
+    }
+   ],
+   "note": "Open to master's courses across Ontario, so Ivey and Waterloo applicants with an AI-focused plan can ask too.",
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Vector pays the university, which pays you."
+  },
+  {
+   "id": "ca-mmi-hatch",
+   "region": "Canada",
+   "name": "HATCH Scholarship (Management of Innovation)",
+   "provider": "Hatch Ltd., through the University of Toronto Mississauga",
+   "kind": "ext",
+   "scope": {
+    "courses": [
+     "tor-mmi"
+    ]
+   },
+   "apply": "separate",
+   "value": "Two awards; amount not published",
+   "coverNote": "Amount not published",
+   "elig": [
+    "For selected engineering students entering the Master of Management of Innovation.",
+    "Ask the programme office how to apply; its contact is on the page."
+   ],
+   "links": [
+    {
+     "t": "Management of Innovation awards",
+     "u": "https://www.utm.utoronto.ca/mmi/application/awards"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-mbet",
+   "region": "Canada",
+   "name": "Waterloo MBET Entrance Scholarships",
+   "provider": "Conrad School of Entrepreneurship and Business, University of Waterloo",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "wat-mbet"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$10,000 (three Norman Esch awards, plus the Beynon and Nicol awards), C$6,500 (two Dixon awards), or C$5,000-20,000 (Conrad Family)",
+   "cover": [
+    {
+     "for": "Waterloo: Master of Business, Entrepreneurship & Technology (MBET) (Dixon award)",
+     "college": "waterloo",
+     "fee": "C$72,774 (2026/27)",
+     "amount": "C$6,500",
+     "pct": 9
+    },
+    {
+     "for": "Waterloo: Master of Business, Entrepreneurship & Technology (MBET) (Norman Esch award)",
+     "college": "waterloo",
+     "fee": "C$72,774 (2026/27)",
+     "amount": "C$10,000",
+     "pct": 14
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Complete course application by",
+     "d": "2027-06-01"
+    }
+   ],
+   "elig": [
+    "All full-time MBET students are considered on admission, on grades and entrepreneurial outlook.",
+    "The Norman Esch awards favour people already working on a technology or engineering venture.",
+    "The Conrad Family awards prefer Canadians, but exceptional international applicants may be considered."
+   ],
+   "links": [
+    {
+     "t": "MBET scholarships",
+     "u": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/master-business-entrepreneurship-and-technology/tuition-scholarships-and-financial-aid/scholarships"
+    }
+   ],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-iqc",
+   "region": "Canada",
+   "name": "IQC Fellowships and Awards (incl. Mike & Ophelia Lazaridis)",
+   "provider": "Institute for Quantum Computing, University of Waterloo",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "wat-amqi"
+    ]
+   },
+   "apply": "optin",
+   "value": "Lazaridis Fellowship: C$31,000 a year plus an award equal to tuition. Entrance Award: C$5,000. Sharma Scholarship: at least C$3,000",
+   "cover": [
+    {
+     "for": "Waterloo: MMath Applied Mathematics (Quantum Information) (Lazaridis Fellowship)",
+     "college": "waterloo",
+     "fee": "C$46,176 (6 terms, winter 2027 rate)",
+     "amount": "All tuition + C$31,000 a year",
+     "pct": 100
+    },
+    {
+     "for": "Waterloo: MMath Applied Mathematics (Quantum Information) (Entrance Award)",
+     "college": "waterloo",
+     "fee": "C$46,176 (6 terms, winter 2027 rate)",
+     "amount": "C$5,000",
+     "pct": 11
+    }
+   ],
+   "elig": [
+    "The Lazaridis Fellowship is for international students, on academic excellence and research potential in quantum information.",
+    "A supervisor in the quantum information programme must nominate you, so contact possible supervisors before you apply.",
+    "Apply by the course deadline to be considered for everything."
+   ],
+   "links": [
+    {
+     "t": "IQC graduate scholarships",
+     "u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/scholarships-and-awards"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Decided alongside your admission; you're told with or after the offer.",
+   "paid": "Awards go to your student account and pay your fees first."
+  },
+  {
+   "id": "ca-wat-am",
+   "region": "Canada",
+   "name": "Waterloo Applied Mathematics funding (thesis master's)",
+   "provider": "University of Waterloo",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "wat-amqi"
+    ]
+   },
+   "apply": "auto",
+   "value": "Normally enough to cover study and living costs for two years, from teaching and research posts and scholarships",
+   "coverNote": "Normally covers study and living costs, but the amount isn't promised",
+   "elig": [
+    "Master's thesis students normally get this; you apply for funding automatically when you apply for the course.",
+    "Teaching work is at most 10 hours a week.",
+    "Your faculty may add the International Master's Award of Excellence: C$2,500 a term for up to five terms."
+   ],
+   "links": [
+    {
+     "t": "Applied Mathematics funding",
+     "u": "https://uwaterloo.ca/applied-mathematics/graduate-students/funding-and-awards"
+    },
+    {
+     "t": "International student funding",
+     "u": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding"
+    }
+   ],
+   "note": "This is for the thesis route. Get the exact amount in writing in your offer.",
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "ca-hec-exempt",
+   "region": "Canada",
+   "name": "HEC Montréal International Fee Exemption (thesis MSc)",
+   "provider": "HEC Montréal",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hecm-ux"
+    ]
+   },
+   "apply": "auto",
+   "value": "You pay the Quebec rate for your first term, sometimes for a second",
+   "coverNote": "Quebec rate for a term or two. For scale, the whole course costs C$7,200 at that rate and C$34,500 at the international rate",
+   "elig": [
+    "For new full-time thesis students paying international fees; User Experience is on the list. Chosen entirely on your admission file.",
+    "Thesis students who have finished a term are considered for more exemptions each term."
+   ],
+   "links": [
+    {
+     "t": "Exemption for new students",
+     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/1683?lang=en"
+    },
+    {
+     "t": "Exemption for current students",
+     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/17900?lang=en"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Fall 2027 exemptions",
+     "x": "Only the Fall 2026 and Winter 2027 terms are shown.",
+     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/1683?lang=en",
+     "d": "2026-12-24"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "A few days after your admission letter.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-hec-entrance",
+   "region": "Canada",
+   "name": "HEC Montréal MSc Entrance Scholarships",
+   "provider": "HEC Montréal",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "hecm-ux"
+    ]
+   },
+   "apply": "auto",
+   "value": "C$2,000-10,000",
+   "cover": [
+    {
+     "for": "HEC Montréal: MSc User Experience (HEC Montréal) (smallest award)",
+     "college": "hecm",
+     "fee": "C$34,500",
+     "amount": "C$2,000",
+     "pct": 6
+    },
+    {
+     "for": "HEC Montréal: MSc User Experience (HEC Montréal) (largest award)",
+     "college": "hecm",
+     "fee": "C$34,500",
+     "amount": "C$10,000",
+     "pct": 29
+    }
+   ],
+   "elig": [
+    "For the top candidates admitted, on their academic record. There's nothing to fill in."
+   ],
+   "links": [
+    {
+     "t": "User Experience: fees and scholarships",
+     "u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "By email, after your admission letter.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "ca-mcg-mma",
+   "region": "Canada",
+   "name": "McGill Management Analytics Entrance Scholarship",
+   "provider": "Desautels Faculty of Management, McGill University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mcg-mma"
+    ]
+   },
+   "apply": "auto",
+   "value": "Amount varies",
+   "coverNote": "Amount varies; it's in your offer",
+   "elig": [
+    "All admitted students are considered on merit, and the most outstanding may get one.",
+    "The course has no need-based aid."
+   ],
+   "links": [
+    {
+     "t": "Tuition and financial aid",
+     "u": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+    }
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "With your offer of admission.",
+   "paid": "Paid into your fee account in two halves: early September and early January."
+  },
+  {
+   "id": "ca-mccall",
+   "region": "Canada",
+   "name": "McCall MacBain Scholarship",
+   "provider": "McCall MacBain Foundation, at McGill University",
+   "kind": "ext",
+   "scope": {
+    "colleges": [
+     "mcgill"
+    ]
+   },
+   "apply": "separate",
+   "value": "All tuition and fees + C$2,300 a month in term time + a relocation grant. International finalists can get C$20,000 a year instead",
+   "cover": [
+    {
+     "for": "McGill: full-time master's of 45 credits or more",
+     "fee": "Full tuition",
+     "amount": "Tuition, fees + living costs",
+     "pct": 100
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "2027 entry closed (international)",
+     "d": "2026-08-19"
+    }
+   ],
+   "elig": [
+    "For 2027 it needed a first bachelor's degree earned in January 2021 or later, or age 30 or under.",
+    "Chosen on character, community work, leadership and grades: 10 full awards, 25 finalist awards and 15 regional awards of C$10,000 for international applicants.",
+    "You also apply to McGill separately."
+   ],
+   "links": [
+    {
+     "t": "Apply: dates and eligibility",
+     "u": "https://mccallmacbainscholars.org/apply/"
+    },
+    {
+     "t": "What it covers",
+     "u": "https://mccallmacbainscholars.org/program/"
+    }
+   ],
+   "note": "Only useful if you would start in 2028. This year's round opened in June 2026.",
+   "recheck": [
+    {
+     "w": "Round for 2028 entry",
+     "x": "Not announced. The last round opened in June and closed on 19 August for international applicants.",
+     "u": "https://mccallmacbainscholars.org/apply/",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "ca-khare",
+   "region": "Canada",
+   "name": "Pradeep Khare Memorial Scholarship",
+   "provider": "Khare family, through the Shastri Indo-Canadian Institute",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Canada"
+    ]
+   },
+   "apply": "separate",
+   "value": "Small awards; amount not published",
+   "coverNote": "Small: about C$55,000 given out in total over ten years",
+   "elig": [
+    "For people born in India, or who lived there for a long time, doing graduate study at a recognised Canadian university.",
+    "Asks for essays on volunteering, goals and leadership, and about your financial need. Then an interview."
+   ],
+   "links": [
+    {
+     "t": "2026 scholarship and form",
+     "u": "https://shastriinstitute.org/pradeepkharescholarships2026"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "2027 round",
+     "x": "Only the 2026 form is published.",
+     "u": "https://shastriinstitute.org/pradeepkharescholarships2026",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "deadlines": [],
+   "when": "The 2026 form promised an email in late autumn.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "nz-nzea",
+   "region": "New Zealand",
+   "name": "New Zealand Excellence Awards (India)",
+   "provider": "Education New Zealand and the eight universities",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "auckland"
+    ]
+   },
+   "apply": "separate",
+   "value": "NZ$7,500-15,000 towards fees",
+   "cover": [
+    {
+     "for": "Auckland: Master of Business Analytics (smallest award)",
+     "college": "auckland",
+     "fee": "NZ$81,989.80",
+     "amount": "NZ$7,500",
+     "pct": 9
+    },
+    {
+     "for": "Auckland: Master of Business Analytics (largest award)",
+     "college": "auckland",
+     "fee": "NZ$81,989.80",
+     "amount": "NZ$15,000",
+     "pct": 18
+    }
+   ],
+   "elig": [
+    "Only for Indian citizens living in India, aged 18 or over, with an unconditional offer for an eligible course.",
+    "Each university picks which of its courses count, so check that yours is listed."
+   ],
+   "links": [
+    {
+     "t": "New Zealand Excellence Awards",
+     "u": "https://www.studywithnewzealand.govt.nz/en/new-zealand-excellence-awards"
+    },
+    {
+     "t": "Award amounts (University of Waikato)",
+     "u": "https://www.waikato.ac.nz/int/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/"
+    }
+   ],
+   "tag": "India only",
+   "recheck": [
+    {
+     "w": "Next round",
+     "x": "The official page still describes the 2025 awards and says applications are closed.",
+     "u": "https://www.studywithnewzealand.govt.nz/en/new-zealand-excellence-awards",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "nz-auck-bus",
+   "region": "New Zealand",
+   "name": "Auckland International Business Masters Scholarship",
+   "provider": "University of Auckland Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "auck-mba2"
+    ]
+   },
+   "apply": "separate",
+   "value": "Up to NZ$24,000 off fees",
+   "cover": [
+    {
+     "for": "Auckland: Master of Business Analytics (largest award)",
+     "college": "auckland",
+     "fee": "NZ$81,989.80",
+     "amount": "NZ$24,000",
+     "pct": 29
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "April 2027 start: opens",
+     "d": "2027-01-13"
+    },
+    {
+     "l": "April 2027 start: closes",
+     "d": "2027-02-23"
+    },
+    {
+     "l": "September 2027 start: opens",
+     "d": "2027-04-14"
+    },
+    {
+     "l": "September 2027 start: closes",
+     "d": "2027-05-25"
+    }
+   ],
+   "elig": [
+    "New international students in Business Analytics and five other business master's, with a grade average of at least 6.0 out of 9 or the equivalent.",
+    "Needs a personal statement on your goals and motivation. Keep a B average each quarter.",
+    "Not with any other University of Auckland scholarship, and it can't be deferred."
+   ],
+   "links": [
+    {
+     "t": "Scholarship page",
+     "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-business-masters-scholarship-704-bande.html"
+    },
+    {
+     "t": "Regulations (PDF)",
+     "u": "https://www.auckland.ac.nz/assets/study/scholarships-and-funding/find-a-scholarship-or-award/regulations/university-of-auckland-international-business-masters-scholarship.pdf"
+    }
+   ],
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your fees each quarter."
   }
  ],
  "fieldsDone": [
@@ -16160,6 +17203,8 @@
   "Spain",
   "USA",
   "Australia",
+  "Canada",
+  "New Zealand",
   "China",
   "Hong Kong",
   "Singapore",
@@ -16447,6 +17492,36 @@
     "u": "https://www.wbs.ac.uk/courses/masters/business-analytics-artificial-intelligence/fees/"
    }
   ],
+  "toronto": [
+   {
+    "t": "Rotman's Ontario Graduate Scholarships for Management Analytics go to Canadian students only.",
+    "u": "https://www.rotman.utoronto.ca/programs/specialized-programs/master-of-management-analytics/tuition-scholarships/"
+   }
+  ],
+  "waterloo": [
+   {
+    "t": "Waterloo's Ontario Graduate Scholarship isn't open to international students who haven't started yet. In a two-year course you can apply in your first winter for the second year (C$15,000); it had five international awards last year.",
+    "u": "https://uwaterloo.ca/current-graduate-students/current-students/awards-and-funding/OGS-QEII"
+   }
+  ],
+  "calgary": [
+   {
+    "t": "Quantum Computing: the university's main award competition, which also decides Alberta's international scholarship there, is only for thesis students. This course isn't one.",
+    "u": "https://grad.ucalgary.ca/awards-and-funding/award-opportunities/ages"
+   }
+  ],
+  "ubc": [
+   {
+    "t": "UBC's Graduate Support Initiative leaves out the MEng, Data Science and Business Analytics courses.",
+    "u": "https://www.grad.ubc.ca/awards/graduate-support-initiative-gsi-awards"
+   }
+  ],
+  "alberta": [
+   {
+    "t": "Course-based Computing Science students (Multimedia) are self-funded: teaching and research posts go to thesis students.",
+    "u": "https://www.ualberta.ca/en/computing-science/graduate-studies/financial-support-and-awards/index.html"
+   }
+  ],
   "mcgill": [
    {
     "t": "McGill non-thesis MSc / MEng: no programme funding; most funding goes to thesis students.",
@@ -16455,6 +17530,36 @@
   ]
  },
  "notForYou": [
+  {
+   "n": "Quebec tuition exemption for Indian students (Shastri Institute)",
+   "x": "Old pages still advertise it, but India isn't on the Quebec government's current list of countries with an agreement.",
+   "u": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/education/publications-adm/ES/Etudier-quebec/Agreement_international_organization_countries.pdf"
+  },
+  {
+   "n": "Canada Graduate Research Scholarship - Master's",
+   "x": "Only for Canadian citizens, permanent residents and protected persons.",
+   "u": "https://nserc-crsng.canada.ca/en/funding-opportunity/canada-graduate-research-scholarship-masters-program"
+  },
+  {
+   "n": "Study in Canada Scholarships",
+   "x": "For short study or research visits, not a full degree.",
+   "u": "https://www.educanada.ca/scholarships-bourses/non_can/opportunities-opportunites.aspx?lang=eng"
+  },
+  {
+   "n": "Canada Impact+ Research Training Awards",
+   "x": "For PhD students and postdoctoral researchers.",
+   "u": "https://uwaterloo.ca/institute-for-quantum-computing/research/canada-global-impact-research-talent-initiative"
+  },
+  {
+   "n": "University of Toronto scholarships for Indian students",
+   "x": "The awards in the 2026 Canada-India announcement are for bachelor's students.",
+   "u": "https://www.utoronto.ca/news/u-t-deepen-collaboration-india-new-initiative-focused-ai-and-health"
+  },
+  {
+   "n": "Manaaki New Zealand Scholarships",
+   "x": "India isn't on the list of eligible countries.",
+   "u": "https://www.nzscholarships.govt.nz/check-eligible-countries/"
+  },
   {
    "n": "Maitri Scholars Program (Australia)",
    "x": "For Indian students, but only for research degrees (a master's by research or a PhD), and the university applies for you. The Australian courses here are taught master's.",
