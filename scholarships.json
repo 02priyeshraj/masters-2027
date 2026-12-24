@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "regions": [
   "United Kingdom",
   "Switzerland",
@@ -2774,10 +2774,15 @@
    ],
    "links": [
     {
+     "t": "PhD Track in Computer Science (funding)",
+     "u": "https://www.psl.eu/en/education/choose-your-program/phd-track-in-computer-science/"
+    },
+    {
      "t": "PSL scholarships and grants for graduate students",
      "u": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
     }
    ],
+   "note": "PSL's general PhD Tracks page says €10,000 a year; the Computer Science track's own page says €12,000.",
    "closed": true,
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -2847,7 +2852,7 @@
     ]
    },
    "apply": "separate",
-   "value": "Full tuition for 2 years plus living costs (about €60,000 for non-EU students)",
+   "value": "Full tuition for 2 years plus a living allowance (€14,200 for 2026-27; set each year)",
    "cover": [
     {
      "for": "All TU Delft courses on this site",
@@ -4038,6 +4043,10 @@
     {
      "t": "GRS scholarships & fellowships",
      "u": "https://www.bu.edu/cas/admissions/ma-ms/financial-aid/scholarships-and-fellowships/"
+    },
+    {
+     "t": "Application deadlines",
+     "u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
     }
    ],
    "cover": [],
@@ -4158,6 +4167,10 @@
     {
      "t": "Tandon tuition, financial aid & scholarships",
      "u": "https://engineering.nyu.edu/admissions/graduate/tuition-and-financial-aid"
+    },
+    {
+     "t": "Application deadlines",
+     "u": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
     }
    ],
    "cover": [],
@@ -4195,7 +4208,7 @@
     ]
    },
    "apply": "separate",
-   "value": "Full tuition plus a living stipend (2026-27: £20,780-£22,780), cohort events and a chance of an industry placement",
+   "value": "Full tuition plus a living stipend (2026-27: £21,805 at Bristol, £22,780 at UCL), cohort events and a chance of an industry placement",
    "cover": [
     {
      "for": "Eligible courses at Imperial, Cambridge, Oxford, UCL, Manchester, Bristol (2026-27 lists)",
@@ -5867,6 +5880,10 @@
     {
      "t": "SENG taught postgraduate scholarships",
      "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate/scholarships-and-financial-aids"
+    },
+    {
+     "t": "SENG taught postgraduate page (amount)",
+     "u": "https://seng.hkust.edu.hk/academics/taught-postgraduate"
     }
    ],
    "recheck": [],
@@ -9066,7 +9083,7 @@
    "links": [
     {
      "t": "MPhil Bioscience Enterprise",
-     "u": "https://www.med.cam.ac.uk/study/mphil-bioscience-enterprise-mbe"
+     "u": "https://www.medschl.cam.ac.uk/institutions/medicine/study/mphil-bioscience-enterprise"
     }
    ],
    "tag": "Need-based",
@@ -11428,9 +11445,9 @@
     {
      "for": "UChicago",
      "college": "uchicago",
-     "fee": "about $61,700 (MPCS 9-course, whole programme)",
+     "fee": "$66,762 (MPCS 9-course, whole programme)",
      "amount": "$40,000",
-     "pct": 65
+     "pct": 60
     },
     {
      "for": "Princeton",
@@ -11977,6 +11994,10 @@
     {
      "t": "Financial aid for international students",
      "u": "https://carey.jhu.edu/admissions/financial-aid/prospective-international-students"
+    },
+    {
+     "t": "Application rounds",
+     "u": "https://carey.jhu.edu/admissions/deadlines"
     }
    ],
    "cover": [],
@@ -13442,7 +13463,7 @@
      "u": "https://masters.smu.edu.sg/programme/master-entrepreneurship-innovation"
     }
    ],
-   "note": "SMU also has awards only for women and only for ASEAN nationals.",
+   "note": "SMU gives the closing month (May 2027) but no exact day, so apply well before. It also has awards only for women and only for ASEAN nationals.",
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -15418,14 +15439,14 @@
     {
      "for": "UBC: Sauder Master of Business Analytics (smallest award)",
      "college": "ubc",
-     "fee": "C$75,436",
+     "fee": "C$75,435",
      "amount": "C$5,000",
      "pct": 7
     },
     {
      "for": "UBC: Sauder Master of Business Analytics (largest award)",
      "college": "ubc",
-     "fee": "C$75,436",
+     "fee": "C$75,435",
      "amount": "Full tuition",
      "pct": 100
     }
@@ -15470,14 +15491,14 @@
     {
      "for": "UBC: Sauder Master of Business Analytics (International Talent, smallest)",
      "college": "ubc",
-     "fee": "C$75,436",
+     "fee": "C$75,435",
      "amount": "C$5,000",
      "pct": 7
     },
     {
      "for": "UBC: Sauder Master of Business Analytics (Global Business Leader, largest)",
      "college": "ubc",
-     "fee": "C$75,436",
+     "fee": "C$75,435",
      "amount": "C$30,000",
      "pct": 40
     }
@@ -17364,6 +17385,10 @@
     "22 students in total get their fees waived. You can only hold an Erasmus Mundus scholarship once."
    ],
    "links": [
+    {
+     "t": "Home page (closing date)",
+     "u": "https://www.emm-nucphys.eu/en"
+    },
     {
      "t": "Admission requirements",
      "u": "https://www.emm-nucphys.eu/en/application-admission/admission-requirements"

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "batch": "QS 2027 ranks 1-100",
 "rankNote": "Overall: QS World University Rankings 2027. Subjects: QS Rankings by Subject 2026.",
 "rankings": {
@@ -5505,8 +5505,8 @@
 "S$69,215",
 "S$58,860",
 "S$58,860",
-"S$59,241.50 - 60,713",
-"S$59,350.50 - 61,585",
+"S$56,136.09 - 60,713",
+"S$52,976.18 - 55,972.59",
 "S$59,600"
 ],
 [
@@ -5621,6 +5621,10 @@
 [
 "Full programme",
 "S$87,550 with tax"
+],
+[
+"Acceptance fee (counts toward tuition)",
+"S$21,800"
 ],
 [
 "Application fee",
@@ -8674,6 +8678,10 @@
 {
 "t": "Application Requirements & Deadlines",
 "u": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+},
+{
+"t": "Application Rounds (Carey)",
+"u": "https://carey.jhu.edu/admissions/deadlines"
 }
 ],
 "note": "For recent graduates who want AI and business together. Nine months in Washington, D.C. GMAT or GRE is optional.",
@@ -8715,6 +8723,10 @@
 {
 "t": "Application Requirements & Deadlines",
 "u": "https://carey.jhu.edu/admissions/how-to-apply/ms-full-time"
+},
+{
+"t": "Application Rounds (Carey)",
+"u": "https://carey.jhu.edu/admissions/deadlines"
 }
 ],
 "note": "Nine months in Washington, D.C. GMAT or GRE is optional.",
@@ -10184,13 +10196,13 @@
 "rows": [
 [
 "MPCS 9-course MS",
-"About $61,700",
-"Whole programme, current rates"
+"$66,762",
+"Whole programme, at this year's rate"
 ],
 [
 "MPCS 12-course MS",
-"About $85,500",
-"Whole programme, current rates"
+"$89,016",
+"Whole programme, at this year's rate"
 ],
 [
 "MS Applied Data Science",
@@ -10219,6 +10231,10 @@
 ]
 ],
 "links": [
+{
+"t": "MPCS Tuition & Fees",
+"u": "https://masters.cs.uchicago.edu/tuition-fees/"
+},
 {
 "t": "DSI Tuition, Fees & Aid",
 "u": "https://datascience.uchicago.edu/education/tuition-fees-aid/"
@@ -15849,6 +15865,12 @@
 "w": "Detailed Fall 2027 admission guideline",
 "x": "Comes out in March 2027 (window 6-13 Apr)",
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do"
+},
+{
+"w": "Yonsei tuition for Fall 2027",
+"x": "Spring 2026 rates shown; Yonsei's site didn't open on 25 December, so they couldn't be checked again",
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -17000,7 +17022,7 @@
 "rows": [
 [
 "International tuition",
-"CA$75,436"
+"CA$75,435"
 ]
 ],
 "links": [
@@ -21064,6 +21086,10 @@
 {
 "t": "Course Details",
 "u": "https://engineering.nyu.edu/academics/programs/computer-science-ms"
+},
+{
+"t": "Application Deadlines (Tandon)",
+"u": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
 }
 ],
 "note": "Tandon School of Engineering; 30 credits. Focus areas include AI/ML, cybersecurity, data science, algorithms, software engineering and systems.",
@@ -21093,6 +21119,10 @@
 {
 "t": "Course Details",
 "u": "https://engineering.nyu.edu/academics/programs/cybersecurity-ms"
+},
+{
+"t": "Application Deadlines (Tandon)",
+"u": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
 }
 ],
 "note": "Tandon; 30 credits, optional thesis.",
@@ -21122,6 +21152,10 @@
 {
 "t": "Course Details",
 "u": "https://engineering.nyu.edu/academics/programs/computer-engineering-ms"
+},
+{
+"t": "Application Deadlines (Tandon)",
+"u": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
 }
 ],
 "note": "Tandon ECE; thesis or project options.",
@@ -21150,6 +21184,10 @@
 {
 "t": "Course Details, Requirements & Deadlines",
 "u": "https://engineering.nyu.edu/academics/programs/quantum-science-and-technology-ms"
+},
+{
+"t": "Application Deadlines (Tandon)",
+"u": "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
 }
 ],
 "note": "An excellent fit: computer science is a named degree. You need basic mechanics, electricity and magnetism, and waves and optics, plus vector calculus, linear algebra, differential equations and Python. 30 credits. The priority deadline was 1 December.",
@@ -21714,6 +21752,10 @@
 {
 "t": "Programme (UvA)",
 "u": "https://www.uva.nl/en/masters/masters-programmes/computer-science"
+},
+{
+"t": "How to Apply & Deadlines (VU Amsterdam)",
+"u": "https://vu.nl/en/education/more-about/apply-masters-programme"
 }
 ],
 "note": "Joint degree; you apply through VU Amsterdam (Studielink), with a EUR 100 application fee. UvA lists specialisations such as Big Data Engineering, Computer Systems & Infrastructure and Foundations of Computing & Concurrency.",
@@ -30743,6 +30785,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.bu.edu/cs/masters/program/cs/"
+},
+{
+"t": "Application Deadlines (Graduate School)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
 }
 ],
 "note": "GRE not required.",
@@ -30772,6 +30818,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.bu.edu/cs/masters/program/ai/"
+},
+{
+"t": "Application Deadlines (Graduate School)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
 }
 ],
 "note": "GRE not required.",
@@ -30801,6 +30851,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.bu.edu/cs/masters/program/cs/cyber-security/"
+},
+{
+"t": "Application Deadlines (Graduate School)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
 }
 ],
 "fields": [
@@ -30829,6 +30883,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.bu.edu/cs/masters/program/cs/data-centric/"
+},
+{
+"t": "Application Deadlines (Graduate School)",
+"u": "https://www.bu.edu/cas/admissions/ma-ms/apply/"
 }
 ],
 "fields": [
@@ -30847,12 +30905,20 @@
 {
 "l": "Priority deadline",
 "d": "2027-02-01"
+},
+{
+"l": "Final deadline",
+"d": "2027-04-01"
 }
 ],
 "links": [
 {
 "t": "Admissions Requirements",
 "u": "https://www.bu.edu/cds-faculty/programs-admissions/graduate-admissions-requirements/"
+},
+{
+"t": "Course Page & Deadlines",
+"u": "https://www.bu.edu/cds-faculty/programs-admissions/ms-data-science/"
 }
 ],
 "note": "Fall start only; international applicants are encouraged to meet the priority deadline. Prerequisites: linear algebra, statistics & probability, calculus and algorithms. $95 fee; automatic merit-scholarship consideration.",
