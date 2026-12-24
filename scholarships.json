@@ -12,6 +12,8 @@
   "Ireland",
   "Italy",
   "Spain",
+  "Europe (joint master's)",
+  "Hungary",
   "USA",
   "Canada",
   "Australia",
@@ -28,67 +30,6 @@
   "India (study anywhere)"
  ],
  "scholarships": [
-  {
-   "id": "uk-chevening",
-   "name": "Chevening Scholarship (India)",
-   "provider": "UK Government (FCDO)",
-   "kind": "gov",
-   "scope": {
-    "countries": [
-     "UK"
-    ]
-   },
-   "apply": "separate",
-   "value": "Full tuition, monthly living stipend, return flights, visa cost and allowances",
-   "cover": [
-    {
-     "for": "Any one-year UK master's on this site",
-     "fee": "Full tuition",
-     "amount": "Full tuition + living costs",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Applications closed (India, 2027-28)",
-     "d": "2026-10-06"
-    }
-   ],
-   "elig": [
-    "Indian citizen who will return to India for at least 2 years after the award.",
-    "At least 2 years' work experience (2,800 hours) by the application deadline.",
-    "Apply to 3 eligible UK courses and hold an unconditional offer from one by the Chevening deadline."
-   ],
-   "links": [
-    {
-     "t": "Chevening India (2027-28 closed)",
-     "u": "https://www.chevening.org/scholarship/india/"
-    },
-    {
-     "t": "GOV.UK: 2027-28 application window",
-     "u": "https://www.gov.uk/government/news/applications-open-for-2027-to-2028-chevening-scholarships-to-study-in-the-uk"
-    },
-    {
-     "t": "Eligibility",
-     "u": "https://www.chevening.org/resource-hub/guidance/eligibility/"
-    },
-    {
-     "t": "What it covers",
-     "u": "https://www.chevening.org/faqs/what-does-a-chevening-scholarship-cover/"
-    }
-   ],
-   "note": "The 2027-28 India window ran 4 Aug - 6 Oct 2026 and is closed. The next window (for 2028-29) usually opens in August.",
-   "tag": "Needs 2 yrs work experience",
-   "region": "United Kingdom",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
   {
    "id": "uk-csc-masters",
    "name": "Commonwealth Master's Scholarship",
@@ -133,6 +74,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -183,6 +125,7 @@
    ],
    "note": "Closed for 2027/28 on 10 Dec 2026. The course list changes every year.",
    "region": "United Kingdom",
+   "closed": true,
    "recheck": [],
    "when": "Closed for 2027/28.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -342,61 +285,6 @@
    "recheck": [],
    "when": "Shortlisted candidates invited the week of 26 Apr 2027.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "uk-women-stem",
-   "name": "British Council Women in STEM Scholarship",
-   "provider": "British Council",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "edinburgh",
-     "glasgow",
-     "manchester"
-    ]
-   },
-   "apply": "separate",
-   "value": "Full scholarship worth at least £40,000: tuition, stipend, travel, visa and health fees",
-   "cover": [
-    {
-     "for": "Partner universities (2026-27 list: Edinburgh, Glasgow, Manchester on this site)",
-     "fee": "Full tuition",
-     "amount": "Full tuition + living costs",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "Women from South Asia (incl. India) from socio-economically disadvantaged backgrounds.",
-    "One-year STEM master's at a partner UK university; apply through that university."
-   ],
-   "links": [
-    {
-     "t": "Women in STEM (British Council India)",
-     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
-    },
-    {
-     "t": "Eligibility",
-     "u": "https://www.britishcouncil.org/study-work-abroad/in-uk/scholarship-women-stem/eligibility-criteria-applicants"
-    },
-    {
-     "t": "Edinburgh's Women in STEM page",
-     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-18"
-    }
-   ],
-   "note": "Applies-to list is the 2026-27 partner list; the 2027-28 partners may differ.",
-   "tag": "Women only",
-   "recheck": [
-    {
-     "w": "2027-28 partner universities and deadlines",
-     "x": "Pages still show 2026-27; Edinburgh says 2027/28 funding isn't confirmed yet.",
-     "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships",
-     "d": "2026-12-08"
-    }
-   ],
-   "region": "United Kingdom",
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "imp-inspires",
@@ -643,6 +531,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -778,58 +667,6 @@
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
-   "id": "cam-pemanda",
-   "name": "Pemanda Monappa Scholarship",
-   "provider": "Cambridge Trust",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "cam-acs",
-     "cam-mlmi",
-     "cam-hiai",
-     "cam-dis",
-     "cam-sc",
-     "cam-planet"
-    ]
-   },
-   "apply": "auto",
-   "value": "International tuition, maintenance and the Immigration Health Surcharge",
-   "cover": [
-    {
-     "for": "Cambridge: the computing, data and planetary science courses",
-     "fee": "Full tuition",
-     "amount": "Full fees + maintenance",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "ACS, MLMI, Human-Inspired AI, Data Intensive Sci.: funding deadline",
-     "d": "2026-12-08"
-    },
-    {
-     "l": "Scientific Computing, Planetary Science, Bioscience Enterprise: funding deadline",
-     "d": "2027-01-06"
-    }
-   ],
-   "elig": [
-    "Indian master's applicant in Computer Science, Technology, Physical Sciences or a similar subject.",
-    "Close connection with Andhra Pradesh, Karnataka, Kerala or Tamil Nadu (first degree, birth or most schooling there).",
-    "No separate application: apply for the course by its funding deadline."
-   ],
-   "links": [
-    {
-     "t": "Pemanda Monappa Scholarship",
-     "u": "https://www.cambridgetrust.org/scholarship/pemanda-monappa-scholarship/"
-    }
-   ],
-   "tag": "South India link",
-   "region": "United Kingdom",
-   "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
    "id": "ucl-global-masters",
    "name": "UCL Global Master's Scholarship",
    "provider": "University College London",
@@ -929,7 +766,7 @@
    "deadlines": [],
    "elig": [
     "Domiciled in India, international fee status, fully or partly self-funded.",
-    "Undergraduate degree studied and awarded in India: at least 9.0/10 CGPA or 80% (8.0 or 70% if your university is on Edinburgh's India universities list).",
+    "Undergraduate degree studied and awarded in India: at least 9.0/10 CGPA or 80% (8.0 or 70% if your university is on Edinburgh's India universities list; 8.5 for its Business School courses).",
     "Firmly accept an unconditional offer for an on-campus taught master's starting 2027-28. No separate application; can't be deferred."
    ],
    "links": [
@@ -2365,6 +2202,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decision at the end of March 2027.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -2421,6 +2259,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Selected candidates told in late March.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -2900,6 +2739,7 @@
      "u": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
     }
    ],
+   "closed": true,
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -3000,6 +2840,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Told by the end of March 2027.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -3699,6 +3540,7 @@
     }
    ],
    "note": "Only open to those who applied in the 1st admission call (closed 1 Dec 2026).",
+   "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -3757,216 +3599,6 @@
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
-   "id": "us-aauw",
-   "region": "USA",
-   "name": "AAUW International Fellowship (Master's)",
-   "provider": "American Association of University Women",
-   "kind": "ext",
-   "scope": {
-    "countries": [
-     "USA"
-    ]
-   },
-   "apply": "separate",
-   "value": "$20,000 for a first master's in a STEM programme",
-   "cover": [
-    {
-     "for": "MIT",
-     "college": "mit",
-     "fee": "$66,720 a year (2 terms)",
-     "amount": "$20,000",
-     "pct": 30
-    },
-    {
-     "for": "Stanford",
-     "college": "stanford",
-     "fee": "$69,717 a year (3 quarters, Engineering)",
-     "amount": "$20,000",
-     "pct": 29
-    },
-    {
-     "for": "Harvard",
-     "college": "harvard",
-     "fee": "$67,504 (year 1)",
-     "amount": "$20,000",
-     "pct": 30
-    },
-    {
-     "for": "UPenn",
-     "college": "upenn",
-     "fee": "$88,250 (10 course units)",
-     "amount": "$20,000",
-     "pct": 23
-    },
-    {
-     "for": "Cornell",
-     "college": "cornell",
-     "fee": "$73,946 a year",
-     "amount": "$20,000",
-     "pct": 27
-    },
-    {
-     "for": "Yale",
-     "college": "yale",
-     "fee": "$52,400 a year",
-     "amount": "$20,000",
-     "pct": 38
-    },
-    {
-     "for": "JHU",
-     "college": "jhu",
-     "fee": "$68,670 a year",
-     "amount": "$20,000",
-     "pct": 29
-    },
-    {
-     "for": "UC Berkeley",
-     "college": "berkeley",
-     "fee": "$74,005 a year (MEng)",
-     "amount": "$20,000",
-     "pct": 27
-    },
-    {
-     "for": "UChicago",
-     "college": "uchicago",
-     "fee": "about $61,700 (MPCS 9-course, whole programme)",
-     "amount": "$20,000",
-     "pct": 32
-    },
-    {
-     "for": "Princeton",
-     "college": "princeton",
-     "fee": "$65,210 a year",
-     "amount": "$20,000",
-     "pct": 31
-    },
-    {
-     "for": "Columbia",
-     "college": "columbia",
-     "fee": "about $84,660 (30-credit MS)",
-     "amount": "$20,000",
-     "pct": 24
-    },
-    {
-     "for": "Northwestern",
-     "college": "northwestern",
-     "fee": "$70,986 (3 quarters)",
-     "amount": "$20,000",
-     "pct": 28
-    },
-    {
-     "for": "UCLA",
-     "college": "ucla",
-     "fee": "$36,891 a year",
-     "amount": "$20,000",
-     "pct": 54
-    },
-    {
-     "for": "Michigan",
-     "college": "umich",
-     "fee": "$66,934 a year (CSE/ECE)",
-     "amount": "$20,000",
-     "pct": 30
-    },
-    {
-     "for": "CMU",
-     "college": "cmu",
-     "fee": "$62,200 a year (SCS)",
-     "amount": "$20,000",
-     "pct": 32
-    },
-    {
-     "for": "NYU",
-     "college": "nyu",
-     "fee": "$61,174 a year (Courant, 24 credits + fees)",
-     "amount": "$20,000",
-     "pct": 33
-    },
-    {
-     "for": "Brown",
-     "college": "brown",
-     "fee": "$87,816 (CS, 8 courses)",
-     "amount": "$20,000",
-     "pct": 23
-    },
-    {
-     "for": "Duke",
-     "college": "duke",
-     "fee": "$69,880 a year (Graduate School)",
-     "amount": "$20,000",
-     "pct": 29
-    },
-    {
-     "for": "UT Austin",
-     "college": "utaustin",
-     "fee": "$21,940 a year (MS CS)",
-     "amount": "$20,000",
-     "pct": 91
-    },
-    {
-     "for": "UCSD",
-     "college": "ucsd",
-     "fee": "$38,087 a year",
-     "amount": "$20,000",
-     "pct": 53
-    },
-    {
-     "for": "Penn State",
-     "college": "pennstate",
-     "fee": "$52,632 a year (Fall 2027 rate)",
-     "amount": "$20,000",
-     "pct": 38
-    },
-    {
-     "for": "UW",
-     "college": "uw",
-     "fee": "about $55,980 (MS Data Science, whole programme)",
-     "amount": "$20,000",
-     "pct": 36
-    },
-    {
-     "for": "BU",
-     "college": "bu",
-     "fee": "$73,024 a year",
-     "amount": "$20,000",
-     "pct": 27
-    },
-    {
-     "for": "Purdue",
-     "college": "purdue",
-     "fee": "$30,318 a year",
-     "amount": "$20,000",
-     "pct": 66
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Applications closed (2027-28 cycle)",
-     "d": "2026-09-17"
-    }
-   ],
-   "elig": [
-    "Women who are not US citizens or permanent residents, for a first master's degree in a STEM programme in the US.",
-    "Programme must start by 15 Sep 2027 and end on or after 30 Apr 2028."
-   ],
-   "links": [
-    {
-     "t": "AAUW International Fellowships",
-     "u": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/"
-    }
-   ],
-   "note": "The 2027-28 window (17 Aug - 17 Sep 2026) has closed. UIUC isn't in the % table because it doesn't publish a fee.",
-   "tag": "Women only",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
    "id": "us-knight-hennessy",
    "region": "USA",
    "name": "Knight-Hennessy Scholars",
@@ -4012,6 +3644,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -5676,292 +5309,6 @@
    "paid": "Paid as a loan before or at the start of the course; you repay it later on the funder's terms."
   },
   {
-   "id": "us-peo-ips",
-   "region": "USA",
-   "name": "P.E.O. International Peace Scholarship",
-   "provider": "P.E.O. International",
-   "kind": "ext",
-   "scope": {
-    "countries": [
-     "USA",
-     "Canada"
-    ]
-   },
-   "apply": "separate",
-   "value": "Up to $12,500 (need-based)",
-   "cover": [
-    {
-     "for": "MIT",
-     "college": "mit",
-     "fee": "$66,720 a year (2 terms)",
-     "amount": "$12,500",
-     "pct": 19
-    },
-    {
-     "for": "Stanford",
-     "college": "stanford",
-     "fee": "$69,717 a year (3 quarters, Engineering)",
-     "amount": "$12,500",
-     "pct": 18
-    },
-    {
-     "for": "Harvard",
-     "college": "harvard",
-     "fee": "$67,504 (year 1)",
-     "amount": "$12,500",
-     "pct": 19
-    },
-    {
-     "for": "UPenn",
-     "college": "upenn",
-     "fee": "$88,250 (10 course units)",
-     "amount": "$12,500",
-     "pct": 14
-    },
-    {
-     "for": "Cornell",
-     "college": "cornell",
-     "fee": "$73,946 a year",
-     "amount": "$12,500",
-     "pct": 17
-    },
-    {
-     "for": "Yale",
-     "college": "yale",
-     "fee": "$52,400 a year",
-     "amount": "$12,500",
-     "pct": 24
-    },
-    {
-     "for": "JHU",
-     "college": "jhu",
-     "fee": "$68,670 a year",
-     "amount": "$12,500",
-     "pct": 18
-    },
-    {
-     "for": "UC Berkeley",
-     "college": "berkeley",
-     "fee": "$74,005 a year (MEng)",
-     "amount": "$12,500",
-     "pct": 17
-    },
-    {
-     "for": "UChicago",
-     "college": "uchicago",
-     "fee": "about $61,700 (MPCS 9-course, whole programme)",
-     "amount": "$12,500",
-     "pct": 20
-    },
-    {
-     "for": "Princeton",
-     "college": "princeton",
-     "fee": "$65,210 a year",
-     "amount": "$12,500",
-     "pct": 19
-    },
-    {
-     "for": "Columbia",
-     "college": "columbia",
-     "fee": "about $84,660 (30-credit MS)",
-     "amount": "$12,500",
-     "pct": 15
-    },
-    {
-     "for": "Northwestern",
-     "college": "northwestern",
-     "fee": "$70,986 (3 quarters)",
-     "amount": "$12,500",
-     "pct": 18
-    },
-    {
-     "for": "UCLA",
-     "college": "ucla",
-     "fee": "$36,891 a year",
-     "amount": "$12,500",
-     "pct": 34
-    },
-    {
-     "for": "Michigan",
-     "college": "umich",
-     "fee": "$66,934 a year (CSE/ECE)",
-     "amount": "$12,500",
-     "pct": 19
-    },
-    {
-     "for": "CMU",
-     "college": "cmu",
-     "fee": "$62,200 a year (SCS)",
-     "amount": "$12,500",
-     "pct": 20
-    },
-    {
-     "for": "NYU",
-     "college": "nyu",
-     "fee": "$61,174 a year (Courant, 24 credits + fees)",
-     "amount": "$12,500",
-     "pct": 20
-    },
-    {
-     "for": "Brown",
-     "college": "brown",
-     "fee": "$87,816 (CS, 8 courses)",
-     "amount": "$12,500",
-     "pct": 14
-    },
-    {
-     "for": "Duke",
-     "college": "duke",
-     "fee": "$69,880 a year (Graduate School)",
-     "amount": "$12,500",
-     "pct": 18
-    },
-    {
-     "for": "UT Austin",
-     "college": "utaustin",
-     "fee": "$21,940 a year (MS CS)",
-     "amount": "$12,500",
-     "pct": 57
-    },
-    {
-     "for": "UCSD",
-     "college": "ucsd",
-     "fee": "$38,087 a year",
-     "amount": "$12,500",
-     "pct": 33
-    },
-    {
-     "for": "Penn State",
-     "college": "pennstate",
-     "fee": "$52,632 a year (Fall 2027 rate)",
-     "amount": "$12,500",
-     "pct": 24
-    },
-    {
-     "for": "UW",
-     "college": "uw",
-     "fee": "about $55,980 (MS Data Science, whole programme)",
-     "amount": "$12,500",
-     "pct": 22
-    },
-    {
-     "for": "BU",
-     "college": "bu",
-     "fee": "$73,024 a year",
-     "amount": "$12,500",
-     "pct": 17
-    },
-    {
-     "for": "Purdue",
-     "college": "purdue",
-     "fee": "$30,318 a year",
-     "amount": "$12,500",
-     "pct": 41
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Eligibility form by",
-     "d": "2026-12-15"
-    },
-    {
-     "l": "Full application (not yet enrolled) by",
-     "d": "2027-03-15"
-    }
-   ],
-   "elig": [
-    "Women who aren't US/Canadian citizens or permanent residents, seeking a graduate degree in the US or Canada, with a full year of coursework left.",
-    "Must plan to return home; you must show other funding covering the rest of your costs."
-   ],
-   "links": [
-    {
-     "t": "2027-2028 IPS application calendar",
-     "u": "https://www.peointernational.org/resource/ips-application-calendar/"
-    },
-    {
-     "t": "Eligibility and application process",
-     "u": "https://www.peointernational.org/educational-support/international-peace-scholarship-fund/eligibility-and-application-process/"
-    }
-   ],
-   "tag": "Women only",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "in-nos",
-   "region": "India (study anywhere)",
-   "name": "National Overseas Scholarship (Government of India)",
-   "provider": "Ministry of Social Justice & Empowerment / Ministry of Tribal Affairs",
-   "kind": "gov",
-   "scope": {
-    "countries": [
-     "Argentina",
-     "Australia",
-     "Belgium",
-     "Canada",
-     "China",
-     "Denmark",
-     "France",
-     "Germany",
-     "Hong Kong",
-     "Ireland",
-     "Italy",
-     "Japan",
-     "Malaysia",
-     "Netherlands",
-     "New Zealand",
-     "Saudi Arabia",
-     "Singapore",
-     "South Korea",
-     "Spain",
-     "Sweden",
-     "Switzerland",
-     "Taiwan",
-     "UK",
-     "USA"
-    ]
-   },
-   "apply": "separate",
-   "value": "Government of India scholarship for a master's or PhD abroad",
-   "coverNote": "Only for the groups named below",
-   "deadlines": [
-    {
-     "l": "2026-27 round 2 closed",
-     "d": "2026-12-02"
-    }
-   ],
-   "elig": [
-    "For low-income students who are Scheduled Castes, Denotified/Nomadic/Semi-Nomadic Tribes, Landless Agricultural Labourers or Traditional Artisans (ST students have a separate Tribal Affairs scheme).",
-    "Open only to those groups; other categories should look at the interest subsidy and state scholarships instead."
-   ],
-   "links": [
-    {
-     "t": "NOS on the ministry portal",
-     "u": "https://www.dosje.gov.in/organisation/national-overseas-scholarship/"
-    },
-    {
-     "t": "NOS guidelines 2026-27 (PDF)",
-     "u": "https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2026/10/NOS-Scheme-guidelines-2026-27-Eng.pdf"
-    }
-   ],
-   "tag": "SC/ST categories only",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "See the NOS guidelines."
-  },
-  {
    "id": "cn-cgs",
    "region": "China",
    "name": "Chinese Government Scholarship (Chinese University Program, Type B)",
@@ -6732,6 +6079,7 @@
      "u": "https://www.ntu.edu.sg/pace/for-individuals/ntu-interdisciplinary-graduate-programme/Master-of-Science-In-Enterprise-Artificial-Intelligence-Programme"
     }
    ],
+   "closed": true,
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -6784,6 +6132,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -7307,6 +6656,7 @@
      "u": "https://cgis.kfupm.edu.sa/admission/kfupm-scholarship"
     }
    ],
+   "closed": true,
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -8252,55 +7602,6 @@
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
-   "id": "au-uts-vc",
-   "region": "Australia",
-   "name": "UTS Vice-Chancellor's International Postgraduate Coursework Scholarship",
-   "provider": "University of Technology Sydney",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "uts"
-    ]
-   },
-   "apply": "separate",
-   "value": "Full UTS tuition for the standard course length",
-   "cover": [
-    {
-     "for": "UTS: all 5 courses",
-     "college": "uts",
-     "fee": "Tuition",
-     "amount": "100% of tuition",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "Bachelor's finished within 3 years before starting, with a 90% average (pass mark 50%) or equivalent; full-time on campus.",
-    "Autumn (Feb) 2027 round closed 2 Nov 2026; the Spring (July) 2027 round opens mid-March 2027."
-   ],
-   "links": [
-    {
-     "t": "UTS Vice-Chancellor's International Postgraduate Coursework Scholarship",
-     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
-    }
-   ],
-   "recheck": [
-    {
-     "w": "Spring 2027 round dates",
-     "x": "UTS says it opens mid-March 2027.",
-     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship",
-     "d": "2026-12-24"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "Outcome early December for the February intake.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
    "id": "ca-pbeee",
    "region": "Canada",
    "name": "Quebec Merit Scholarship for Foreign Students (PBEEE) - research master's",
@@ -8335,6 +7636,7 @@
     }
    ],
    "note": "The 2027-28 round has closed; the next round's preselection is usually in October.",
+   "closed": true,
    "cover": [],
    "recheck": [],
    "when": "Results in April 2027.",
@@ -9092,80 +8394,6 @@
    "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
-   "id": "in-mgos",
-   "region": "India (study anywhere)",
-   "name": "Marang Gomke Jaipal Singh Munda Overseas Scholarship (Jharkhand)",
-   "provider": "Government of Jharkhand (Scheduled Tribes, Scheduled Castes, Minority & Backward Class Welfare Dept.)",
-   "kind": "gov",
-   "scope": {
-    "countries": [
-     "UK"
-    ]
-   },
-   "apply": "separate",
-   "value": "Full tuition (paid to the university) + £20,000 a year maintenance in London or £16,500 elsewhere, £1,000 contingency, visa, economy airfare, medical insurance/IHS and travel allowances",
-   "cover": [
-    {
-     "for": "Any one-year UK master's on this site (all are QS top 1000)",
-     "fee": "Full tuition",
-     "amount": "Full tuition + living costs",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "2026-27 window closed",
-     "d": "2026-06-20"
-    }
-   ],
-   "elig": [
-    "Up to 50 awards a year: 14 reserved for OBC/BC candidates (20 ST, 10 SC, 6 minority); 30% of seats reserved for girls.",
-    "Jharkhand domicile with a caste certificate; family income up to ₹12 lakh a year (ITR needed); age 35 or under on 1 April.",
-    "Bachelor's with at least 55% and at least 2 years' relevant teaching or professional work experience (mandatory).",
-    "One-year Master's/MRes/MPhil in the UK; listed subjects include Data Science & ML, Data Science & AI, Engineering & Technology, Management Studies, Innovation/Entrepreneurship, Science & Innovation and nuclear energy. Astronomy isn't named, so ask first for astrophysics or planetary science. Applicants who already hold an offer letter get priority; interview.",
-    "Not combined with another government overseas scholarship; bond to return, with repayment at 12% compound interest if broken."
-   ],
-   "links": [
-    {
-     "t": "MGOS portal",
-     "u": "https://mgos.jharkhand.gov.in/"
-    },
-    {
-     "t": "Sankalp (rules) 2026 (PDF)",
-     "u": "https://mgos.jharkhand.gov.in/images/MGOS_sankalp_2026.pdf"
-    },
-    {
-     "t": "2026-27 selection order (PDF)",
-     "u": "https://mgos.jharkhand.gov.in/result/MGO_Scholarship_2026_27_Order_No_1623_Dt_11_09_2026.pdf"
-    },
-    {
-     "t": "Eligible subjects (PDF)",
-     "u": "https://mgos.jharkhand.gov.in/subjects.pdf"
-    },
-    {
-     "t": "Eligible universities (PDF)",
-     "u": "https://mgos.jharkhand.gov.in/universities.pdf"
-    }
-   ],
-   "note": "Also run with Chevening as the Chevening Marang Gomke Jaipal Singh Munda Scholarship (up to 5 a year), through the Chevening application, which is closed for 2027-28.",
-   "tag": "Needs 2 yrs work experience",
-   "recheck": [
-    {
-     "w": "2027-28 application window",
-     "x": "The 2026-27 window ran 14 May - 20 Jun 2026; the next one is expected around May-June 2027.",
-     "u": "https://mgos.jharkhand.gov.in/",
-     "d": "2026-12-08"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "Late: in 2026 the window closed 20 Jun, interviews were 11-17 Aug and the final list came on 11 Sep - so apply to courses and hold your offer first.",
-   "paid": "Tuition is paid straight to the university; maintenance, contingency and allowances are paid by DBT to your AD Category II bank account."
-  },
-  {
    "id": "in-obc-interest",
    "region": "India (study anywhere)",
    "name": "Dr. Ambedkar Interest Subsidy on Education Loans for Overseas Studies (OBC/EBC)",
@@ -9471,55 +8699,6 @@
    "paid": "Depends on the district - often paid to you or the university in instalments."
   },
   {
-   "id": "ox-optiver",
-   "name": "Optiver Foundation Scholarship (Oxford)",
-   "provider": "University of Oxford / Optiver Foundation",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "ox-acs",
-     "ox-mfocs",
-     "ox-mmsc",
-     "ox-qt"
-    ]
-   },
-   "apply": "optin",
-   "value": "Full course fees + a grant for living costs (up to 6 awards)",
-   "cover": [
-    {
-     "for": "Oxford: MSc ACS, MFoCS, MMSC and Quantum Technologies",
-     "fee": "Full tuition",
-     "amount": "Full fees + living grant",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply to ACS by",
-     "d": "2027-01-06"
-    },
-    {
-     "l": "Apply to MFoCS / MMSC / Quantum Technologies by",
-     "d": "2027-01-27"
-    }
-   ],
-   "elig": [
-    "Women ordinarily resident in an eligible low/middle-income country (India is on the list).",
-    "Tick the box on the graduate application form; you're then asked to fill a socio-economic form. Not for deferred offers."
-   ],
-   "links": [
-    {
-     "t": "Optiver Foundation Scholarships",
-     "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/optiver-foundation-scholarships"
-    }
-   ],
-   "tag": "Women only",
-   "region": "United Kingdom",
-   "recheck": [],
-   "when": "Offer holders who fill the extra form are assessed; told in spring 2027.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
    "id": "ox-weidenfeld",
    "name": "Weidenfeld-Hoffmann Scholarship (Oxford)",
    "provider": "Weidenfeld-Hoffmann Trust / University of Oxford",
@@ -9669,120 +8848,6 @@
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "jp-adb-jsp",
-   "region": "Japan",
-   "name": "ADB-Japan Scholarship Program (Institute of Science Tokyo)",
-   "provider": "Asian Development Bank (funded by the Government of Japan)",
-   "kind": "ext",
-   "scope": {
-    "courses": [
-     "st-cs",
-     "st-mcs",
-     "st-phys"
-    ]
-   },
-   "apply": "separate",
-   "value": "Application, enrolment and tuition fees, ¥147,000 a month, ¥100,000 book and ¥116,250 thesis allowances a year, medical insurance and return airfare (1 year, extendable to 2)",
-   "cover": [
-    {
-     "for": "Science Tokyo: Computer Science; Mathematical and Computing Science; Physics",
-     "fee": "Full tuition",
-     "amount": "Full tuition + living allowance",
-     "pct": 100
-    }
-   ],
-   "elig": [
-    "Citizen of an ADB borrowing member country (India is eligible); no dual citizenship of a developed country.",
-    "At least 2 years' full-time work experience after your degree; 35 or under; admitted to the approved master's course.",
-    "Not living or working outside India when applying; must return and work in India for at least 2 years after the course.",
-    "Apply to Science Tokyo's International Graduate Program (C) for September entry; first get an academic supervisor's consent by email. Preference for family income under USD 50,000."
-   ],
-   "links": [
-    {
-     "t": "Science Tokyo: ADB-JSP",
-     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
-    },
-    {
-     "t": "ADB-JSP overview & eligibility",
-     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program"
-    },
-    {
-     "t": "Approved institutions & courses",
-     "u": "https://www.adb.org/work-with-us/careers/japan-scholarship-program/institutions"
-    }
-   ],
-   "tag": "Needs 2 yrs work experience",
-   "recheck": [
-    {
-     "w": "Exact 2027 application dates",
-     "x": "Science Tokyo gives the window as mid-January to mid-April; the 2027 call (expected January 2027) isn't out yet.",
-     "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp",
-     "d": "2026-12-24"
-    }
-   ],
-   "deadlines": [],
-   "when": "Shortlisted by Science Tokyo, then final selection by ADB before the September intake.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "de-boell",
-   "region": "Germany",
-   "name": "Heinrich Böll Foundation Scholarship",
-   "provider": "Heinrich Böll Stiftung (funded by the German government)",
-   "kind": "ext",
-   "scope": {
-    "colleges": [
-     "tum",
-     "lmu",
-     "heidelberg",
-     "fuberlin",
-     "kit"
-    ]
-   },
-   "apply": "separate",
-   "value": "€992 a month plus individual allowances (possibly health insurance); tuition only in certain cases",
-   "coverNote": "Monthly stipend; doesn't normally pay tuition",
-   "deadlines": [
-    {
-     "l": "Portal opens",
-     "d": "2027-01-15"
-    },
-    {
-     "l": "Apply by (Winter 2027 start)",
-     "d": "2027-03-01"
-    },
-    {
-     "l": "Autumn round closes",
-     "d": "2027-09-01"
-    }
-   ],
-   "elig": [
-    "International graduates with a first degree from abroad can apply before starting a master's in Germany; priority for DAC countries (India is one).",
-    "Needs German at B2/DSH 1, a very good academic record, and social and political engagement.",
-    "Three stages: written application, interview with a liaison lecturer, then a committee interview. Results May-July; payments from October at the latest."
-   ],
-   "links": [
-    {
-     "t": "Scholarships for graduates",
-     "u": "https://www.boell.de/en/scholarships"
-    },
-    {
-     "t": "Info sheet for students (PDF)",
-     "u": "https://www.boell.de/sites/default/files/2026-03/a1-1b-info_checklist_application_stud_june_2025.pdf"
-    }
-   ],
-   "tag": "Needs German B2",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [],
-   "recheck": [],
-   "when": "Results May-July for the 1 March round.",
-   "paid": "Paid monthly into your account during your studies."
   },
   {
    "id": "imp-deans-impact",
@@ -11688,6 +10753,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -13016,6 +12082,7 @@
     }
    ],
    "note": "Columbia's catalogue asks for the application by 15 December to be considered for departmental funding. If you apply later, ask the department whether you can still be considered.",
+   "closed": true,
    "cover": [],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -13873,6 +12940,7 @@
     }
    ],
    "note": "Closed for autumn 2027. You can still apply for the course itself until 15 January.",
+   "closed": true,
    "cover": [],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -14044,6 +13112,7 @@
     }
    ],
    "note": "Funding offers usually come in February or March, separately from the admission decision.",
+   "closed": true,
    "cover": [],
    "recheck": [],
    "when": "Usually February or March, separately from the admission decision.",
@@ -14095,6 +13164,7 @@
     }
    ],
    "note": "The course itself is still open, but the scholarship round for August 2027 has closed.",
+   "closed": true,
    "recheck": [],
    "when": "Told with your admission offer.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -15060,169 +14130,6 @@
    "recheck": [],
    "when": "After you enrol.",
    "paid": "Taken off your fees; the registration fee you already paid is refunded after you enrol."
-  },
-  {
-   "id": "jp-honjo",
-   "region": "Japan",
-   "name": "Honjo International Scholarship",
-   "provider": "Honjo International Scholarship Foundation (private)",
-   "kind": "ext",
-   "scope": {
-    "colleges": [
-     "utokyo",
-     "kyoto",
-     "osaka",
-     "sciencetokyo",
-     "nagoya"
-    ]
-   },
-   "apply": "separate",
-   "value": "¥230,000 a month for a one- or two-year degree",
-   "cover": [
-    {
-     "for": "All Japanese courses on this site",
-     "fee": "Full tuition",
-     "amount": "¥230,000 a month (more than the fees)",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "2027 round closed",
-     "d": "2026-10-31"
-    }
-   ],
-   "elig": [
-    "Not a Japanese citizen, and starting the master's by age 30. Autumn 2027 starters could apply in the 2026 round.",
-    "Interviews are in Japanese, with no exceptions, so you need basic conversation.",
-    "About 10 scholars a year. It can be held with the MEXT and Honors scholarships but not most others."
-   ],
-   "links": [
-    {
-     "t": "Honjo scholarship for foreign students",
-     "u": "https://hisf.or.jp/en/scholarship/foreign/"
-    }
-   ],
-   "tag": "Needs Japanese",
-   "note": "The next round should run from September to October 2027, for people starting in April 2028 or already studying in Japan.",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "For the 2027 round, final results come on 31 March 2027.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "jp-sisf",
-   "region": "Japan",
-   "name": "Sato Yo International Scholarship",
-   "provider": "Sato Yo International Scholarship Foundation (private)",
-   "kind": "ext",
-   "scope": {
-    "colleges": [
-     "utokyo",
-     "kyoto",
-     "osaka",
-     "sciencetokyo",
-     "nagoya"
-    ]
-   },
-   "apply": "separate",
-   "value": "¥200,000 a month for two years, plus help with tuition and conference costs",
-   "cover": [
-    {
-     "for": "All Japanese courses on this site",
-     "fee": "Full tuition",
-     "amount": "¥200,000 a month (more than the fees)",
-     "pct": 100
-    }
-   ],
-   "elig": [
-    "Self-supporting students from 18 countries, including India, enrolled in or accepted to a course in Japan.",
-    "Apply through your university's student office. The form and the interview are in Japanese.",
-    "About 10 scholars in each of the two yearly rounds."
-   ],
-   "links": [
-    {
-     "t": "Sato Yo scholarship for self-supporting students",
-     "u": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/"
-    }
-   ],
-   "tag": "Needs Japanese",
-   "recheck": [
-    {
-     "w": "Dates for 2027",
-     "x": "The page still shows 2025 dates (June for autumn, December for spring).",
-     "u": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/",
-     "d": "2026-12-24"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "deadlines": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "jp-yoneyama",
-   "region": "Japan",
-   "name": "Rotary Yoneyama Memorial Scholarship (overseas applicants)",
-   "provider": "Rotary Yoneyama Memorial Foundation (private)",
-   "kind": "ext",
-   "scope": {
-    "colleges": [
-     "utokyo",
-     "kyoto",
-     "osaka",
-     "sciencetokyo",
-     "nagoya"
-    ]
-   },
-   "apply": "separate",
-   "value": "¥140,000 a month (the foundation's rate for master's students)",
-   "cover": [
-    {
-     "for": "All Japanese courses on this site",
-     "fee": "Full tuition",
-     "amount": "¥140,000 a month (more than the fees)",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "2027 round closed",
-     "d": "2026-10-31"
-    }
-   ],
-   "elig": [
-    "You must have applied to a Japanese graduate school first and have a recommendation letter from a supervisor there.",
-    "Japanese test JLPT N3 or higher, already passed when you apply."
-   ],
-   "links": [
-    {
-     "t": "Scholarship types and amounts",
-     "u": "https://www.rotary-yoneyama.or.jp/english/scholarships/detail_101.html"
-    },
-    {
-     "t": "2027 guidelines notice",
-     "u": "https://www.rotary-yoneyama.or.jp/english/news/detail_745.html"
-    }
-   ],
-   "tag": "Needs Japanese (JLPT N3)",
-   "note": "The round opens every year on 1 October. Once you're studying in Japan, you can also be nominated by your university if it's one of the foundation's designated schools.",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "my-mis",
@@ -17023,6 +15930,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -17187,6 +16095,1316 @@
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Taken off your fees each quarter."
+  },
+  {
+   "id": "em-cybersure",
+   "region": "Europe (joint master's)",
+   "name": "CYBERSURE - Cybersecurity and Assurance (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: universities in Norway, Finland, Sweden, Denmark, Estonia, France and Austria. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (23:59 GMT+1)",
+     "d": "2027-01-04"
+    }
+   ],
+   "elig": [
+    "Degree in computer science, computer engineering, IT or mathematics.",
+    "Applicants from outside the EU must upload the final degree; English test results can follow until 18 January.",
+    "Up to 18 scholarships in the 2026 round, given on academic merit. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "How to apply",
+     "u": "https://www.cybersure-master.eu/admission/how-to-apply"
+    },
+    {
+     "t": "Scholarships and fees",
+     "u": "https://www.cybersure-master.eu/scholarships-and-fees"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "Results come out in March 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-codas",
+   "region": "Europe (joint master's)",
+   "name": "CoDaS - Communications Engineering and Data Science (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: five European universities, including TU Braunschweig, Técnico Lisboa and UPC Barcelona. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-01-05"
+    }
+   ],
+   "elig": [
+    "Good bachelor's in computer science, software engineering, communications engineering or electrical engineering (communications).",
+    "Solid university-level maths, algorithms, programming, operating systems and networks.",
+    "Apply for the scholarship in the same form. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission",
+     "u": "https://www.unite-codas-master.eu/admission.html"
+    },
+    {
+     "t": "Scholarships and fees",
+     "u": "https://www.unite-codas-master.eu/scholarship.html"
+    }
+   ],
+   "note": "Without the scholarship the fee is €8,000 a year.",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "Results come out at the end of March 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-geotech",
+   "region": "Europe (joint master's)",
+   "name": "Geospatial Technologies (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: universities in Germany, Portugal and Spain. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for 18 months (€25,200)",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-01-07"
+    }
+   ],
+   "elig": [
+    "Computer scientists with an interest in geoinformation are welcome.",
+    "The degree must be finished by the deadline.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Erasmus Mundus scholarships",
+     "u": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-ediss",
+   "region": "Europe (joint master's)",
+   "name": "EDISS - Data-Intensive Intelligent Software Systems (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Åbo Akademi (Finland), Balearic Islands (Spain), L'Aquila (Italy) and Mälardalen (Sweden). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship round (15:00 Helsinki)",
+     "d": "2027-01-12"
+    },
+    {
+     "l": "Fee-waiver round (opens 25 Feb)",
+     "d": "2027-03-11"
+    },
+    {
+     "l": "Self-funded round (opens 6 Apr)",
+     "d": "2027-04-14"
+    }
+   ],
+   "elig": [
+    "Bachelor's including computer science, software engineering or applied mathematics.",
+    "A TOEFL or IELTS test taken at a centre is required, even if your degree was taught in English in India.",
+    "The same round also gives EDISS scholarships: no fees plus €800 a month in year 1 and €310 a month in year 2.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Application process",
+     "u": "https://www.master-ediss.eu/application-process/"
+    },
+    {
+     "t": "Admission",
+     "u": "https://www.master-ediss.eu/admission/"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://www.master-ediss.eu/scholarship/"
+    }
+   ],
+   "note": "Without a scholarship the fee is €9,000 a year. The site gives both 14 and 15 April for the self-funded round, so use the earlier date.",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-imaging",
+   "region": "Europe (joint master's)",
+   "name": "Imaging (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: three partner universities. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-01-12"
+    }
+   ],
+   "elig": [
+    "ICT or computer engineering degree with about 30 ECTS of maths and 60 ECTS of computer engineering, including object-oriented programming and databases or signal processing.",
+    "About 15 scholarships. Strong applicants who miss out may get a full fee waiver.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Application and admission",
+     "u": "https://www.emjm-imaging.eu/application-and-admission/"
+    },
+    {
+     "t": "Costs and scholarship",
+     "u": "https://www.emjm-imaging.eu/costs-and-scholarship/"
+    }
+   ],
+   "note": "Without the scholarship the fee is €8,000 a year for non-EU students.",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-imlex",
+   "region": "Europe (joint master's)",
+   "name": "IMLEX - Imaging and Light in Extended Reality (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Eastern Finland, Toyohashi (Japan), Saint-Étienne (France) and KU Leuven (Belgium). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (23:59 UTC+2, on Studyinfo.fi)",
+     "d": "2027-01-13"
+    }
+   ],
+   "elig": [
+    "Degree in IT, computer science, physics or mathematics.",
+    "At most 25 students a year.",
+    "The best applicants without a scholarship may get part or all of the fee waived. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission criteria",
+     "u": "https://imlex.org/how-to-apply/admission-criteria/"
+    },
+    {
+     "t": "Fees and scholarships",
+     "u": "https://www.imlex.org/fees-and-scholarships/"
+    }
+   ],
+   "note": "Without the scholarship the fee is €9,000 a year.",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-emildai",
+   "region": "Europe (joint master's)",
+   "name": "EMILDAI - Law, Data and Artificial Intelligence (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Dublin City University (Ireland) and its European partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship round closes",
+     "d": "2027-01-17"
+    },
+    {
+     "l": "Self-funded round (opens 21 Mar)",
+     "d": "2027-05-28"
+    }
+   ],
+   "elig": [
+    "Computing stream: an honours degree in computer science, computing or a related subject such as engineering, with at least three computing modules.",
+    "English at C1 (IELTS 6.5 or equal).",
+    "For 2027-29: up to 12 full scholarships, 6 full fee waivers and 4 partial fee waivers. Everyone in the first round is considered.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "How to apply",
+     "u": "https://emildai.eu/admissions/how-to-apply/"
+    },
+    {
+     "t": "Scholarships and fee waivers",
+     "u": "https://emildai.eu/admissions/scholarships-and-fee-waivers/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "Results in March 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-deai",
+   "region": "Europe (joint master's)",
+   "name": "DEAI - Data Engineering and Artificial Intelligence (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: ULB Brussels, UPC Barcelona, TU Wien, Lyon 1 and Padua. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Full-grant round (11:00 UTC, strict)",
+     "d": "2027-01-18"
+    },
+    {
+     "l": "Reference letters",
+     "d": "2027-01-25"
+    },
+    {
+     "l": "Partial grant and self-funded (opens 1 Mar)",
+     "d": "2027-05-15"
+    }
+   ],
+   "elig": [
+    "Bachelor's of at least 180 ECTS; the more computer science credits, the higher the score.",
+    "A second, partial grant pays all fees but no monthly money.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission",
+     "u": "https://deai.ulb.be/home/students/admission"
+    },
+    {
+     "t": "Fees and scholarships",
+     "u": "https://deai.ulb.be/home/students/tuition-fees-scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-cde",
+   "region": "Europe (joint master's)",
+   "name": "Copernicus Master in Digital Earth (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Salzburg (Austria) with partners in France and Czechia. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (23:59 CET)",
+     "d": "2027-01-22"
+    }
+   ],
+   "elig": [
+    "Asks for some geospatial background, so read the call document before applying.",
+    "Selected students without the scholarship still have their participation costs waived.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Call for applications",
+     "u": "https://master-cde.eu/admission/procedures-deadlines/calls/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-emlds",
+   "region": "Europe (joint master's)",
+   "name": "EMLDS - Linguistic Data Science (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: NOVA Lisbon (Portugal) with partners including Italy. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship call closes (23:59 WET)",
+     "d": "2027-01-29"
+    }
+   ],
+   "elig": [
+    "Open to any bachelor's degree.",
+    "The final diploma is needed; a provisional certificate isn't accepted.",
+    "25 places, 15 scholarships. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Erasmus Mundus scholarships",
+     "u": "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-smaccs",
+   "region": "Europe (joint master's)",
+   "name": "SMACCs - Smart Cities and Communities (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: UMONS (Belgium), IHU (Greece), Vaasa (Finland) and the Basque Country (Spain). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline",
+     "d": "2027-02-01"
+    },
+    {
+     "l": "Self-funded, visa needed",
+     "d": "2027-04-30"
+    }
+   ],
+   "elig": [
+    "Bachelor's in engineering (computer engineering included) or in sciences such as computer science, maths or physics.",
+    "Interviews in April 2027. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission criteria",
+     "u": "https://www.smaccs.eu/admissions/admission-criteria/"
+    },
+    {
+     "t": "Deadlines",
+     "u": "https://www.smaccs.eu/admissions/deadlines/"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://www.smaccs.eu/practical/scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "By 9 May 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-aiss",
+   "region": "Europe (joint master's)",
+   "name": "AISS - AI for Sustainable Societies (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Tallinn University (Estonia) and its partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-02-02"
+    }
+   ],
+   "elig": [
+    "Computer science and IT degrees accepted.",
+    "10 scholarships, for the ten best-ranked applicants.",
+    "You must attach a self-funding plan even when you apply for the scholarship, or the application is rejected.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Application procedure",
+     "u": "https://aissprogram.eu/application-procedure/"
+    },
+    {
+     "t": "Scholarship rules",
+     "u": "https://aissprogram.eu/scholarships/"
+    }
+   ],
+   "note": "Without the scholarship the fee is €8,000 for the whole programme.",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-emai",
+   "region": "Europe (joint master's)",
+   "name": "EMAI - Artificial Intelligence (tuition waivers only)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Pompeu Fabra University (Barcelona) and its partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "Tuition waiver; no monthly money",
+   "deadlines": [
+    {
+     "l": "Scholarship round closes",
+     "d": "2027-02-02"
+    }
+   ],
+   "elig": [
+    "No full scholarships for 2027-29.",
+    "Two tuition waivers for students from outside the EU."
+   ],
+   "links": [
+    {
+     "t": "Scholarships and fees",
+     "u": "https://www.upf.edu/web/emai/scholarships-fees"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "coverNote": "Tuition only; just 2 waivers for non-EU students",
+   "cover": [],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Taken off the programme fee."
+  },
+  {
+   "id": "em-maia",
+   "region": "Europe (joint master's)",
+   "name": "MAIA - Medical Image Analysis (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Girona (Spain), Bourgogne (France) and Cassino (Italy). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline",
+     "d": "2027-02-19"
+    },
+    {
+     "l": "Self-funded, non-EU (opens 1 Mar)",
+     "d": "2027-04-30"
+    }
+   ],
+   "elig": [
+    "For engineering or science graduates interested in IT; the programme is mostly software.",
+    "Consortium grants from the same application may go to strong applicants who miss the main scholarship.",
+    "You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission",
+     "u": "https://maiamaster.org/admission/"
+    },
+    {
+     "t": "Fees and grants",
+     "u": "https://maiamaster.org/admission/fees-grants/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "Scholarship results on 12 April 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-intermaths",
+   "region": "Europe (joint master's)",
+   "name": "InterMaths - Interdisciplinary Mathematics (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: L'Aquila (Italy) with partners including Hamburg and Vienna. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (13:00 CET)",
+     "d": "2027-02-17"
+    },
+    {
+     "l": "Reference letters",
+     "d": "2027-03-03"
+    }
+   ],
+   "elig": [
+    "Bachelor's in maths, physics, engineering or similar with a very strong maths background.",
+    "18 scholarships for 2027, at least 3 of them for regions that include Asia.",
+    "Others can get a waiver and pay €3,000 in total. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Apply, requirements and scholarships",
+     "u": "https://www.intermaths.eu/apply"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "30 April 2027.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-mathsdisc",
+   "region": "Europe (joint master's)",
+   "name": "MATHS-DISC - Mathematical Modelling, Simulation and Data Science (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Verona (Italy), Wuppertal (Germany), Grenoble (France) and partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (17:00 CET)",
+     "d": "2027-02-26"
+    }
+   ],
+   "elig": [
+    "Bachelor's in maths or a related subject, computer science and engineering included, with a strong maths background and an average above 75%.",
+    "Recommended: calculus 18 ECTS and 6 each of linear algebra, numerical analysis, programming and statistics.",
+    "On average 15 scholarships a year plus 4 for targeted regions. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "How to apply",
+     "u": "https://www.mathsdisc.eu/admission/how-to-apply/"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://www.mathsdisc.eu/study-programme/scholarships-maths-master-degree/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-eminent",
+   "region": "Europe (joint master's)",
+   "name": "EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: partner universities including Siegen (Germany) and Hellenic Mediterranean (Greece). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-03-01"
+    }
+   ],
+   "elig": [
+    "Bachelor's in electrical, electronic or computer engineering, physics or an equal programme closely related to electronics.",
+    "Grade of at least 2.7 on the German scale.",
+    "Students without the scholarship pay no tuition apart from small fees. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Application requirements",
+     "u": "https://eminent-master.eu/application/"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://eminent-master.eu/scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-microscom",
+   "region": "Europe (joint master's)",
+   "name": "MICROSCOM - Advanced Microscopy with Artificial Intelligence (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: the partner universities named on its website. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline",
+     "d": "2027-03-15"
+    },
+    {
+     "l": "Self-funded",
+     "d": "2027-05-15"
+    }
+   ],
+   "elig": [
+    "STEM bachelor's, computer science included.",
+    "Say in the form if you'd also accept a self-funded place. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Who can apply and how",
+     "u": "https://microscom.eu/apply"
+    },
+    {
+     "t": "Fees and scholarships",
+     "u": "https://microscom.eu/fees-scholarships"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-cyberus",
+   "region": "Europe (joint master's)",
+   "name": "CYBERUS - Cybersecurity (fee waivers only)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: South Brittany (France) with partners in Belgium, Luxembourg and Estonia. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "Tuition waiver; the fee is €4,500 a year",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-03-31"
+    }
+   ],
+   "elig": [
+    "Fee waivers only, with no monthly money.",
+    "Interviews start on 2 May 2027."
+   ],
+   "links": [
+    {
+     "t": "Financial support",
+     "u": "https://master-cyberus.eu/admission/financial-support"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "CS & Data",
+   "coverNote": "Tuition only, for some students",
+   "cover": [],
+   "when": "18 May 2027.",
+   "paid": "Taken off the programme fee."
+  },
+  {
+   "id": "em-ssi2",
+   "region": "Europe (joint master's)",
+   "name": "SSI² - Semiconductor Chips Integration and Innovation (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: partner universities in Finland, Norway and Hungary. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-01-10"
+    }
+   ],
+   "elig": [
+    "Bachelor's in computer engineering, electronics, physics or a closely related subject.",
+    "You must show courses in basic electronics.",
+    "30 places; only some come with the scholarship. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission",
+     "u": "https://ssi-master.eu/admission/"
+    },
+    {
+     "t": "Fees and scholarships",
+     "u": "https://ssi-master.eu/fees-and-scholarships/"
+    }
+   ],
+   "note": "Without the scholarship the fee is €4,000 a year for non-EU students.",
+   "recheck": [],
+   "tag": "CS & Data · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-ipcvai",
+   "region": "Europe (joint master's)",
+   "name": "IPCVai - Image Processing and Computer Vision (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Bordeaux (France) and its partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "Erasmus Mundus programme; 2027 scholarships not confirmed",
+   "deadlines": [],
+   "elig": [
+    "Its website couldn't be opened on 24 December, so nothing about the 2027 call is confirmed yet."
+   ],
+   "links": [
+    {
+     "t": "Programme website",
+     "u": "http://ipcv.eu/"
+    },
+    {
+     "t": "Official Erasmus Mundus catalogue",
+     "u": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
+    }
+   ],
+   "note": "",
+   "recheck": [
+    {
+     "w": "2027 call and scholarships",
+     "x": "The website says access is limited until 4 January 2027.",
+     "u": "http://ipcv.eu/",
+     "d": "2026-12-24"
+    }
+   ],
+   "tag": "CS & Data",
+   "coverNote": "Not confirmed yet",
+   "cover": [],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Taken off the programme fee."
+  },
+  {
+   "id": "em-ipsrs",
+   "region": "Europe (joint master's)",
+   "name": "iPSRS - Intelligent Photonics (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: Saint-Étienne (France), Eastern Finland and a partner in Lithuania. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline (23:59 UTC)",
+     "d": "2027-02-07"
+    }
+   ],
+   "elig": [
+    "Bachelor of Science; computer science and engineering physics are named as accepted subjects.",
+    "Expects maths, optics and wave physics; image processing and deep learning also count as useful background.",
+    "One application covers every scholarship, including smaller ones of €750 a month or €5,500 a year. Students without a scholarship pay no tuition. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Who can apply",
+     "u": "https://master-photonics4security.eu/who/"
+    },
+    {
+     "t": "Key dates",
+     "u": "https://master-photonics4security.eu/key-dates/"
+    },
+    {
+     "t": "Tuition fees and scholarships",
+     "u": "https://master-photonics4security.eu/tuition-fees-and-scholarships-2025-2027/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "Physics",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-radmep",
+   "region": "Europe (joint master's)",
+   "name": "RADMEP+ - Radiation Effects on Electronics and Photonics (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: partner universities in France, Finland and Belgium. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline (12:00 UTC)",
+     "d": "2027-02-09"
+    },
+    {
+     "l": "Final deadline",
+     "d": "2027-03-15"
+    }
+   ],
+   "elig": [
+    "Any bachelor's of 180 ECTS, preferably microelectronics, photonics or physics.",
+    "Expects a solid background in physics and electronics, so check yours first.",
+    "About 70 scholarships over four intakes; everyone who applies in time is considered. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Deadlines",
+     "u": "https://master-radmep.org/deadlines/"
+    },
+    {
+     "t": "Eligibility",
+     "u": "https://master-radmep.org/eligibility/"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://master-radmep.org/scholarships/"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "Physics · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-sarena",
+   "region": "Europe (joint master's)",
+   "name": "SARENA - Safe and Reliable Nuclear Applications (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: IMT Atlantique (France) and its partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close (23:59 Paris)",
+     "d": "2027-02-15"
+    }
+   ],
+   "elig": [
+    "Bachelor's in engineering, physics, chemistry or another relevant scientific subject.",
+    "Ranked on background, grades and class rank, and your university. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admissions",
+     "u": "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena/admissions"
+    },
+    {
+     "t": "Fees and scholarship",
+     "u": "https://www.imt-atlantique.fr/en/study/masters/emjmd/sarena/fees-scholarship"
+    },
+    {
+     "t": "Application site (closing date)",
+     "u": "https://sarena.imt-atlantique.fr/home"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "Physics · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-lascala",
+   "region": "Europe (joint master's)",
+   "name": "LASCALA - Large-Scale Accelerators and Lasers (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: five partner universities, including Szeged (Hungary). It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Scholarship deadline (23:59 CET)",
+     "d": "2027-02-17"
+    },
+    {
+     "l": "Self-funded",
+     "d": "2027-04-30"
+    }
+   ],
+   "elig": [
+    "Bachelor's in physics, engineering or a closely related field.",
+    "The courses are physics-heavy, so check your background first.",
+    "About 12 scholarships a year. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission criteria",
+     "u": "https://www.master-lascala.eu/apply/admission-criteria"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://www.master-lascala.eu/apply/scholarships"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "Physics · check first",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-nucphys",
+   "region": "Europe (joint master's)",
+   "name": "NucPhys - Nuclear Physics (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: six universities in Spain, France and Italy. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
+   "deadlines": [
+    {
+     "l": "Applications close",
+     "d": "2027-01-15"
+    }
+   ],
+   "elig": [
+    "For physics graduates; engineers with a related background are considered, but with lower preference.",
+    "At most two scholarships for any one nationality in 2027-29, so this is a long shot.",
+    "22 students in total get their fees waived. You can only hold an Erasmus Mundus scholarship once."
+   ],
+   "links": [
+    {
+     "t": "Admission requirements",
+     "u": "https://www.emm-nucphys.eu/en/application-admission/admission-requirements"
+    },
+    {
+     "t": "Scholarships",
+     "u": "https://www.emm-nucphys.eu/en/scholarships/general-info"
+    }
+   ],
+   "note": "",
+   "recheck": [],
+   "tag": "Physics · long shot",
+   "cover": [
+    {
+     "for": "The whole programme",
+     "fee": "Full tuition",
+     "amount": "All fees + €1,400/month",
+     "pct": 100
+    }
+   ],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Fees are waived, so you aren't billed for them. The €1,400 is paid monthly once you've started."
+  },
+  {
+   "id": "em-emmie",
+   "region": "Europe (joint master's)",
+   "name": "EMMIE - Impact Entrepreneurship (Erasmus Mundus)",
+   "provider": "European Union (Erasmus Mundus) and the partner universities",
+   "kind": "gov",
+   "scope": {},
+   "forText": "This programme only: University of Liège (Belgium) and its partners. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "Erasmus Mundus programme; scholarships for the next intake not confirmed",
+   "deadlines": [],
+   "elig": [
+    "Any degree of 240 ECTS (four years).",
+    "The programme is being redesigned, and the next recruitment is planned for 2027."
+   ],
+   "links": [
+    {
+     "t": "EMMIE",
+     "u": "https://www.emmie.uliege.be/cms/c_7950389/en/emmie"
+    }
+   ],
+   "note": "",
+   "recheck": [
+    {
+     "w": "Next intake and scholarships",
+     "x": "The site only says recruitment restarts in 2027.",
+     "u": "https://www.emmie.uliege.be/cms/c_7950389/en/emmie",
+     "d": "2026-12-24"
+    }
+   ],
+   "tag": "Startup",
+   "coverNote": "Not confirmed yet",
+   "cover": [],
+   "when": "After the selection round, usually in spring. Check the programme's own dates.",
+   "paid": "Taken off the programme fee."
+  },
+  {
+   "id": "eu-innoenergy",
+   "region": "Europe (joint master's)",
+   "name": "InnoEnergy Masters+ Scholarships",
+   "provider": "InnoEnergy",
+   "kind": "ext",
+   "scope": {},
+   "forText": "This programme only: energy master's, including Advanced Energy Systems and AI, with an entrepreneurship side. It's a degree of its own, not a course at a college on this site.",
+   "apply": "separate",
+   "value": "Full waiver of the €19,000 yearly fee, or €4,000-5,000 off a year",
+   "deadlines": [],
+   "elig": [
+    "The energy and AI master's accepts degrees in computer science, data science or engineering.",
+    "Everyone is considered for the Energy Impact award. There are also entrepreneurship and digital awards.",
+    "A place on the course doesn't guarantee a scholarship."
+   ],
+   "links": [
+    {
+     "t": "Scholarships and fee waivers",
+     "u": "https://mastersplus.innoenergy.com/scholarships/"
+    },
+    {
+     "t": "Advanced Energy Systems and AI",
+     "u": "https://mastersplus.innoenergy.com/programmes/masters-in-advanced-energy-systems-and-ai/"
+    }
+   ],
+   "note": "",
+   "recheck": [
+    {
+     "w": "Remaining 2027 application rounds",
+     "x": "Applications are open; the dates of each round weren't readable on the pages checked.",
+     "u": "https://mastersplus.innoenergy.com/faq/",
+     "d": "2026-12-24"
+    }
+   ],
+   "tag": "CS & Data · Startup",
+   "coverNote": "21-26% of the yearly fee, or 100% for the few full waivers",
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "hu-stipendium",
+   "region": "Hungary",
+   "name": "Stipendium Hungaricum",
+   "provider": "Government of Hungary",
+   "kind": "gov",
+   "scope": {},
+   "forText": "Master's at universities in Hungary. None of them is in this site's college list.",
+   "apply": "separate",
+   "value": "Hungarian government scholarship for a full degree",
+   "coverNote": "Amounts still to be confirmed on the official call",
+   "deadlines": [
+    {
+     "l": "Applications close (14:00 CET, extended)",
+     "d": "2027-02-01"
+    }
+   ],
+   "elig": [
+    "Applications for 2027-28 are open on the official portal.",
+    "Applicants also need to be nominated by their own country. For India, see the UGC website."
+   ],
+   "links": [
+    {
+     "t": "Official application portal",
+     "u": "https://apply.stipendiumhungaricum.hu/"
+    },
+    {
+     "t": "University Grants Commission",
+     "u": "https://www.ugc.gov.in/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Full rules, amounts and India's nomination step",
+     "x": "The call's own page couldn't be opened, and no 2027-28 notice was found on the UGC home page.",
+     "u": "https://apply.stipendiumhungaricum.hu/",
+     "d": "2026-12-24"
+    }
+   ],
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   }
  ],
  "fieldsDone": [
@@ -17644,6 +17862,106 @@
    "n": "Prathiba M Singh Cambridge Scholarship",
    "x": "India-only, but for the Cambridge LLM (law).",
    "u": "https://www.cambridgetrust.org/scholarship/prathiba-m-singh-cambridge-scholarship/"
+  },
+  {
+   "n": "Chevening Scholarship (India)",
+   "x": "Needs two years of work after the degree, and the 2027-28 round has closed.",
+   "u": "https://www.chevening.org/scholarship/india/"
+  },
+  {
+   "n": "Marang Gomke Jaipal Singh Munda Overseas Scholarship (Jharkhand)",
+   "x": "Needs two years of relevant work. With work starting in mid-2026, the earliest possible round is the one for autumn 2028.",
+   "u": "https://mgos.jharkhand.gov.in/"
+  },
+  {
+   "n": "ADB-Japan Scholarship Program (Institute of Science Tokyo)",
+   "x": "Needs two years of full-time work after the degree.",
+   "u": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/scholarships/adb-jsp"
+  },
+  {
+   "n": "British Council Women in STEM Scholarship",
+   "x": "For women only.",
+   "u": "https://www.britishcouncil.in/study-uk/scholarships/womeninstem-scholarships"
+  },
+  {
+   "n": "AAUW International Fellowship (Master's)",
+   "x": "For women only.",
+   "u": "https://www.aauw.org/resources/programs/fellowships-grants/aauw-international-fellowships/"
+  },
+  {
+   "n": "P.E.O. International Peace Scholarship",
+   "x": "For women only.",
+   "u": "https://www.peointernational.org/resource/ips-application-calendar/"
+  },
+  {
+   "n": "Optiver Foundation Scholarship (Oxford)",
+   "x": "For women only.",
+   "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/optiver-foundation-scholarships"
+  },
+  {
+   "n": "Pemanda Monappa Scholarship",
+   "x": "Needs a link to Andhra Pradesh, Karnataka, Kerala or Tamil Nadu.",
+   "u": "https://www.cambridgetrust.org/scholarship/pemanda-monappa-scholarship/"
+  },
+  {
+   "n": "Honjo International Scholarship",
+   "x": "The interview is in Japanese.",
+   "u": "https://hisf.or.jp/en/scholarship/foreign/"
+  },
+  {
+   "n": "Sato Yo International Scholarship",
+   "x": "The form and the interview are in Japanese.",
+   "u": "https://sisf.or.jp/en/scholarship-2/foreign-studies-2/self-supporting/"
+  },
+  {
+   "n": "Rotary Yoneyama Memorial Scholarship (overseas applicants)",
+   "x": "Needs Japanese at level N3 or above.",
+   "u": "https://www.rotary-yoneyama.or.jp/english/scholarships/detail_101.html"
+  },
+  {
+   "n": "Heinrich Böll Foundation Scholarship",
+   "x": "Needs German at level B2 or DSH 1.",
+   "u": "https://www.boell.de/en/scholarships"
+  },
+  {
+   "n": "UTS Vice-Chancellor's International Postgraduate Coursework Scholarship",
+   "x": "Needs a 90% average.",
+   "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship"
+  },
+  {
+   "n": "NeuroData (Erasmus Mundus)",
+   "x": "The course accepts CS graduates, but from 2027 it only takes students who pay for themselves.",
+   "u": "https://www.neurodata-master.org/programme-costs/"
+  },
+  {
+   "n": "MASS - Astrophysics and Space Science (Erasmus Mundus)",
+   "x": "Not taking applications at the moment because it has no funding.",
+   "u": "https://www.master-mass.eu/call-for-applications/"
+  },
+  {
+   "n": "QuanTEEM - Quantum Technologies (Erasmus Mundus)",
+   "x": "Says a strong background in physics is necessary.",
+   "u": "https://www.quanteem.eu/"
+  },
+  {
+   "n": "QUARMEN - Quantum Research (Erasmus Mundus)",
+   "x": "No scholarships for 2027-29.",
+   "u": "http://www.master-quarmen.eu/"
+  },
+  {
+   "n": "CyberMACS - Applied Cybersecurity (Erasmus Mundus)",
+   "x": "No scholarships from 2027.",
+   "u": "http://cybermacs.eu/"
+  },
+  {
+   "n": "QEM - Quantitative Economics (Erasmus Mundus)",
+   "x": "Needs a bachelor's in economics or an equal degree.",
+   "u": "https://master-economics-qem.eu/application-and-practical-information/who-can-apply"
+  },
+  {
+   "n": "RE_PLAY - Games (Erasmus Mundus)",
+   "x": "Needs study or work experience in games.",
+   "u": "https://www.replaymasters.eu/admissions-and-requirements.html"
   }
  ],
  "work": [
