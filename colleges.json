@@ -25752,7 +25752,16 @@
 "id": "sac-ai",
 "name": "M1 Artificial Intelligence",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Applications open (Inception)",
+"d": "2027-01-15"
+},
+{
+"l": "Applications close (Inception)",
+"d": "2027-03-16"
+}
+],
 "links": [
 {
 "t": "Programme Page",
@@ -25772,7 +25781,16 @@
 "id": "sac-dkai",
 "name": "M1 Data, Knowledge and Hybrid AI (DKAI)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Applications open (Inception)",
+"d": "2027-01-15"
+},
+{
+"l": "Applications close (Inception)",
+"d": "2027-03-16"
+}
+],
 "links": [
 {
 "t": "Programme Page",
@@ -25792,7 +25810,16 @@
 "id": "sac-hci",
 "name": "M1 Human-Computer Interaction",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Applications open (Inception)",
+"d": "2027-01-15"
+},
+{
+"l": "Applications close (Inception)",
+"d": "2027-03-16"
+}
+],
 "links": [
 {
 "t": "Programme Page",
@@ -25812,7 +25839,16 @@
 "id": "sac-dipaq",
 "name": "M1 Distributed, Parallel and Quantum Computing (DiPaQ)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Applications open (Inception)",
+"d": "2027-01-15"
+},
+{
+"l": "Applications close (Inception)",
+"d": "2027-03-16"
+}
+],
 "links": [
 {
 "t": "Programme Page",
@@ -25832,14 +25868,31 @@
 "id": "sac-mpri",
 "name": "M1 Parisian Research Master in Computer Science (MPRI)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Round 1 opens (Inception)",
+"d": "2027-01-15"
+},
+{
+"l": "Round 1 closes",
+"d": "2027-03-01"
+},
+{
+"l": "Round 2 opens",
+"d": "2027-04-05"
+},
+{
+"l": "Round 2 closes",
+"d": "2027-05-31"
+}
+],
 "links": [
 {
 "t": "Programme Page",
 "u": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-parisian-research-master-computer-science-mpri"
 }
 ],
-"note": "Theoretical CS research track, taught in English and French, 30 places; no English certificate required. Last year its window ran 25 Feb-25 Apr.",
+"note": "Theoretical CS research track, taught in English and French, 30 places; no English certificate required.",
 "fields": [
 "it"
 ],
@@ -25881,7 +25934,7 @@
 "foot": "Exemptions from the differentiated fee follow the decree of 19 May 2026; Paris-Saclay says its 2027-28 exemption arrangements will be announced later."
 },
 "notes": [
-"Non-EU applicants apply on Paris-Saclay's Inception platform. Last year the window was 15 Jan-16 Mar 2026; the 2027 dates aren't published yet.",
+"From India, apply on Paris-Saclay's Inception platform first. Once you're admitted, complete your file on the Études en France portal under 'I am accepted'. You also need contact details for two people who can recommend you academically.",
 "International Master's Scholarship: you must be admitted before its deadline and be under 30. Last year the programme coordinators had to select candidates by 25 Mar 2026 and the candidate deadline was 31 Mar 2026.",
 "These are first-year (M1) entries; M2 follows on.",
 "Left out: Computer & Network Systems and Data Management in Large-scale Distributed Systems (French-taught), the apprenticeship tracks, the security track and AMIS.",
@@ -25890,11 +25943,6 @@
 "Startup: the innovation and entrepreneurship master's (EMPI) is taught in French and needs a first master's year in management (https://universite-paris-saclay.fr/en/education/master/strategic-management/m2-entrepreneuriat-et-management-de-projets-innovants)."
 ],
 "recheck": [
-{
-"w": "2027 application windows (Inception platform)",
-"x": "Last year: 15 Jan-16 Mar",
-"u": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-artificial-intelligence"
-},
 {
 "w": "International Master's Scholarship 2027 deadlines",
 "x": "Last year: 25 / 31 March",

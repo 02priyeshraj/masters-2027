@@ -641,7 +641,7 @@
     }
    ],
    "elig": [
-    "International fee status; one-year postgraduate course.",
+    "International fee status; one-year postgraduate course. Not for part-time or 'premium rate' courses, so check the fee on your course page.",
     "Not if you already hold, or are finishing, a master's or PhD.",
     "No separate application: apply for the course by its funding deadline."
    ],
@@ -845,11 +845,17 @@
     ]
    },
    "apply": "separate",
-   "value": "Up to £16,000 off tuition (up to 2 awards)",
-   "deadlines": [],
+   "value": "Up to £16,800 off tuition for one year (one award)",
+   "deadlines": [
+    {
+     "l": "Apply by (23:59 UK)",
+     "d": "2027-03-01"
+    }
+   ],
    "elig": [
     "Applicants for the MSc High Performance Computing or HPC with Data Science.",
-    "First or 2:1 equivalent; awarded on merit and motivation."
+    "First or 2:1 equivalent (or expected). You explain in your own words why you want to study high performance computing.",
+    "Apply for the course first, because the scholarship form is only open to people who have applied."
    ],
    "links": [
     {
@@ -857,25 +863,18 @@
      "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20"
     }
    ],
-   "recheck": [
-    {
-     "w": "2027-28 funding and deadline",
-     "x": "Edinburgh says funding for 2027/28 is not confirmed yet.",
-     "u": "https://registryservices.ed.ac.uk/scholarships-and-student-funding/prospective-postgraduates/funding-for-international-students-20",
-     "d": "2026-12-08"
-    }
-   ],
+   "recheck": [],
    "region": "United Kingdom",
    "cover": [
     {
      "for": "Edinburgh: MSc High Performance Computing (EPCC); MSc High Performance Computing with Data Science (EPCC)",
      "college": "edinburgh",
      "fee": "£41,160",
-     "amount": "£16,000",
-     "pct": 39
+     "amount": "£16,800",
+     "pct": 41
     }
    ],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "when": "By mid-March 2027.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -2346,10 +2345,6 @@
     {
      "t": "LMU application period",
      "u": "https://www.lmu.de/en/workspace-for-students/student-support-services/finance-your-studies/scholarships/deutschlandstipendium/application/"
-    },
-    {
-     "t": "DAAD database entry",
-     "u": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?origin=4&status=3&detail=10000207"
     }
    ],
    "note": "Each university runs its own call. TUM Heilbronn's Information Engineering isn't in the % table because its fee isn't published.",
@@ -2368,6 +2363,50 @@
    ],
    "when": "KIT: October to November. LMU: March for its January round.",
    "paid": "Paid monthly (€300) during your studies; TUM needs a German address and bank account."
+  },
+  {
+   "id": "de-daad-stem",
+   "region": "Germany",
+   "name": "DAAD Study Scholarship for STEM subjects",
+   "provider": "DAAD (German Academic Exchange Service)",
+   "kind": "gov",
+   "scope": {
+    "colleges": [
+     "lmu",
+     "fuberlin"
+    ]
+   },
+   "apply": "separate",
+   "value": "Monthly stipend for a tuition-free master's in Germany",
+   "coverNote": "Not confirmed: DAAD's site is offline",
+   "deadlines": [],
+   "elig": [
+    "Not confirmed yet: whether applicants from India qualify, how much it pays and the deadline.",
+    "DAAD took its scholarship site and application portal offline after a cyberattack on 17 December 2026.",
+    "DAAD says deadlines that fall before 10 January will be extended."
+   ],
+   "links": [
+    {
+     "t": "DAAD notice and updates",
+     "u": "https://www.daad-interim.de/en/"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Whether India is eligible, amount and deadline",
+     "x": "DAAD's scholarship database is offline over the new year, so the rules can't be read. Look again in January 2027.",
+     "u": "https://www.daad-interim.de/en/",
+     "d": "2026-12-24"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "de-relai",
@@ -2425,7 +2464,7 @@
    "recheck": [
     {
      "w": "2027 MSc call",
-     "x": "The 2026 MSc call is closed and only the PhD call is open now; relAI opens MSc calls in spring or summer.",
+     "x": "relAI says the next MSc call opens in May 2027.",
      "u": "https://zuseschoolrelai.de/application/",
      "d": "2026-12-24"
     }
@@ -2647,7 +2686,7 @@
    "recheck": [
     {
      "w": "2027 call, amount and deadline",
-     "x": "The Charpak Master page still says access denied, so the rules can't be read yet.",
+     "x": "The Charpak Master page is closed to visitors. Campus France's main Charpak page currently describes only the short training and exchange awards, so don't count on this one.",
      "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship",
      "d": "2026-12-24"
     }
@@ -2785,7 +2824,7 @@
      "w": "2027-28 call and deadlines",
      "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
      "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -4204,7 +4243,7 @@
    "recheck": [
     {
      "w": "2027-28 courses and deadlines",
-     "x": "Only the 2026-27 round is published; Oxford lists 2027-28 details as 'to be confirmed'.",
+     "x": "GOV.UK updated its page in November 2026 and says application details will appear when applications open. Only the 2026-27 course lists and dates are published.",
      "u": "https://www.gov.uk/guidance/sparck-masters-scholarship",
      "d": "2026-12-24"
     }
@@ -5166,7 +5205,7 @@
      "w": "Form dates for Fall 2027",
      "x": "Last cycle's form was open 5 Jan - 29 Mar 2026; 2027 dates not published.",
      "u": "https://jntataendowment.org/",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -5296,7 +5335,7 @@
      "w": "2027-28 cycle",
      "x": "The 2026-27 cycle is closed; the next opens in early 2027.",
      "u": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -5451,10 +5490,10 @@
    ],
    "recheck": [
     {
-     "w": "2027 application dates",
-     "x": "PKU hasn't posted the 2027 scholarship dates.",
+     "w": "2027 scholarship dates",
+     "x": "PKU says admitted students can apply for this scholarship, but gives no separate scholarship dates.",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -5491,10 +5530,10 @@
    ],
    "recheck": [
     {
-     "w": "2027 application dates",
-     "x": "PKU hasn't posted the 2027 scholarship dates.",
+     "w": "2027 scholarship dates",
+     "x": "PKU says admitted students can apply for this scholarship, but gives no separate scholarship dates.",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -8617,7 +8656,7 @@
      "w": "2027 loans and scholarships",
      "x": "Currently paused (funding capacity reached for 2026).",
      "u": "https://www.mpowerfinancing.com/scholarships",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -8686,7 +8725,7 @@
      "w": "Your district's dates and amount",
      "x": "Each district sets its own; contact a Rotary club in your area.",
      "u": "https://my.rotary.org/en/search/club-finder",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
    ],
    "fields": [
@@ -14352,9 +14391,14 @@
    "coverNote": "A loan, not a grant",
    "elig": [
     "Admitted on merit to one of the listed institutions in India; not for study abroad.",
-    "The interest support is for family income up to ₹8 lakh (the official explainer doesn't say if your own pay counts, so ask the bank) and only if you hold no other government scholarship, which could rule it out if you get IISc's stipend."
+    "The loan has no income limit. The interest support is for family income up to ₹8 lakh, and the rules count your own pay as well as your parents' (and a spouse's), so a salary can rule you out.",
+    "You also can't combine the interest support with another scholarship, which could include IISc's stipend."
    ],
    "links": [
+    {
+     "t": "Scheme guidelines (Ministry of Education)",
+     "u": "https://www.dohe-education.gov.in/offerings/schemes_and_services/details/pm-vidyalaxmi-scheme-guidelines-gjM3AjMtQWa"
+    },
     {
      "t": "Government explainer, July 2026 (PDF)",
      "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
@@ -14418,10 +14462,14 @@
    "value": "Yearly help with study costs",
    "coverNote": "Set by course group",
    "elig": [
-    "Jharkhand students in the backward classes with family income of ₹2.5 lakh a year or less. Ask whether your own recent pay counts.",
+    "Jharkhand students in the backward classes. The rules set the limit on parents' or guardian's family income: ₹2.5 lakh a year or less, shown by an income certificate.",
     "The institution must be registered on Jharkhand's scholarship portal, so ask IISc first."
    ],
    "links": [
+    {
+     "t": "Official FAQ",
+     "u": "https://ekalyan.cgg.gov.in/Faqs.do"
+    },
     {
      "t": "Scheme rules, 2022 (PDF, Hindi)",
      "u": "https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf"
@@ -17333,11 +17381,29 @@
    "forText": "This programme only: energy master's, including Advanced Energy Systems and AI, with an entrepreneurship side. It's a degree of its own, not a course at a college on this site.",
    "apply": "separate",
    "value": "Full waiver of the €19,000 yearly fee, or €4,000-5,000 off a year",
-   "deadlines": [],
+   "deadlines": [
+    {
+     "l": "Round 2 closes",
+     "d": "2027-01-17"
+    },
+    {
+     "l": "Round 3 closes",
+     "d": "2027-03-07"
+    },
+    {
+     "l": "Round 4 closes",
+     "d": "2027-04-18"
+    },
+    {
+     "l": "Round 5 closes",
+     "d": "2027-05-30"
+    }
+   ],
    "elig": [
     "The energy and AI master's accepts degrees in computer science, data science or engineering.",
     "Everyone is considered for the Energy Impact award. There are also entrepreneurship and digital awards.",
-    "A place on the course doesn't guarantee a scholarship."
+    "Full waivers on the energy and AI master's are open to Indian citizens. A place on the course doesn't guarantee one.",
+    "For the entrepreneurship or digital award, choose it in your application, send a short video and pay the €295 registration fee once you accept your place."
    ],
    "links": [
     {
@@ -17345,23 +17411,20 @@
      "u": "https://mastersplus.innoenergy.com/scholarships/"
     },
     {
+     "t": "Application rounds 2027",
+     "u": "https://mastersplus.innoenergy.com/application-process/dates/"
+    },
+    {
      "t": "Advanced Energy Systems and AI",
      "u": "https://mastersplus.innoenergy.com/programmes/masters-in-advanced-energy-systems-and-ai/"
     }
    ],
    "note": "",
-   "recheck": [
-    {
-     "w": "Remaining 2027 application rounds",
-     "x": "Applications are open; the dates of each round weren't readable on the pages checked.",
-     "u": "https://mastersplus.innoenergy.com/faq/",
-     "d": "2026-12-24"
-    }
-   ],
+   "recheck": [],
    "tag": "CS & Data · Startup",
    "coverNote": "21-26% of the yearly fee, or 100% for the few full waivers",
    "cover": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "when": "With your round: 2 March (round 2), 15 April (round 3), 20 May (round 4) or 16 June 2027 (round 5).",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -17373,8 +17436,8 @@
    "scope": {},
    "forText": "Master's at universities in Hungary. None of them is in this site's college list.",
    "apply": "separate",
-   "value": "Hungarian government scholarship for a full degree",
-   "coverNote": "Amounts still to be confirmed on the official call",
+   "value": "Free tuition, HUF 43,700 a month (about €120), and a dorm place or HUF 40,000 a month (about €110) towards rent",
+   "coverNote": "All tuition; only part of living costs",
    "deadlines": [
     {
      "l": "Applications close (14:00 CET, extended)",
@@ -17382,10 +17445,19 @@
     }
    ],
    "elig": [
-    "Applications for 2027-28 are open on the official portal.",
-    "Applicants also need to be nominated by their own country. For India, see the UGC website."
+    "Indian citizens can apply. Choose up to two programmes, in order of preference, from the official portal.",
+    "You only count if India's University Grants Commission (UGC) nominates you, so apply to UGC as well as on the portal. Nominations are due by the end of February 2027.",
+    "Not for people already on this scholarship at the same level. The official call says you will need money of your own for living costs."
    ],
    "links": [
+    {
+     "t": "Official call 2027-28 (PDF)",
+     "u": "https://apply.stipendiumhungaricum.hu/contents/content/18-call-applications---babsc-mamsc"
+    },
+    {
+     "t": "Deadline extended to 1 February",
+     "u": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants"
+    },
     {
      "t": "Official application portal",
      "u": "https://apply.stipendiumhungaricum.hu/"
@@ -17397,15 +17469,15 @@
    ],
    "recheck": [
     {
-     "w": "Full rules, amounts and India's nomination step",
-     "x": "The call's own page couldn't be opened, and no 2027-28 notice was found on the UGC home page.",
-     "u": "https://apply.stipendiumhungaricum.hu/",
+     "w": "UGC's 2027-28 nomination notice",
+     "x": "UGC hasn't put a 2027-28 notice on its notices page. Its last one came out in November 2025, so keep checking and don't wait to start the portal form.",
+     "u": "https://www.ugc.gov.in/Notices",
      "d": "2026-12-24"
     }
    ],
    "cover": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
+   "when": "Results come out around the end of June 2027.",
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   }
  ],
  "fieldsDone": [
@@ -17749,6 +17821,16 @@
   ]
  },
  "notForYou": [
+  {
+   "n": "Rowan Williams Cambridge Studentship",
+   "x": "For people from conflict zones or at risk of persecution or serious discrimination.",
+   "u": "https://www.cambridgetrust.org/scholarship/rowan-williams-cambridge-studentship/"
+  },
+  {
+   "n": "Woolf Institute Cambridge Scholarship",
+   "x": "Only for the master's in Muslim-Jewish Relations.",
+   "u": "https://www.cambridgetrust.org/scholarship/woolf-institute-cambridge-scholarship/"
+  },
   {
    "n": "Quebec tuition exemption for Indian students (Shastri Institute)",
    "x": "Old pages still advertise it, but India isn't on the Quebec government's current list of countries with an agreement.",
