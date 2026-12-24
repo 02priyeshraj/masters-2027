@@ -116,7 +116,7 @@
    "links": [
     {
      "t": "Commonwealth Shared Scholarships",
-     "u": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/"
+     "u": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/"
     },
     {
      "t": "Eligible courses",
@@ -709,7 +709,7 @@
      "w": "Application form",
      "x": "UCL says how to apply will be updated in January 2027.",
      "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -913,7 +913,7 @@
      "w": "2027-28 round",
      "x": "Not in King's funding database yet; amount to be confirmed.",
      "u": "https://www.kcl.ac.uk/study/funding",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -974,7 +974,7 @@
    "links": [
     {
      "t": "Manchester scholarships for India",
-     "u": "http://www.manchester.ac.uk/study/international/country-specific-information/india/scholarships/"
+     "u": "https://www.manchester.ac.uk/study/international/country-specific-information/india/"
     },
     {
      "t": "Global Futures Scholarships",
@@ -2353,7 +2353,7 @@
      "w": "2027-28 application dates",
      "x": "TUM says its next round is in summer 2027, with dates from spring 2027.",
      "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -2396,7 +2396,7 @@
      "w": "Whether India is eligible, amount and deadline",
      "x": "DAAD's scholarship database is offline over the new year, so the rules can't be read. Look again in January 2027.",
      "u": "https://www.daad-interim.de/en/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -2466,7 +2466,7 @@
      "w": "2027 MSc call",
      "x": "relAI says the next MSc call opens in May 2027.",
      "u": "https://zuseschoolrelai.de/application/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -2688,7 +2688,7 @@
      "w": "2027 call, amount and deadline",
      "x": "The Charpak Master page is closed to visitors. Campus France's main Charpak page currently describes only the short training and exchange awards, so don't count on this one.",
      "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -2779,7 +2779,7 @@
     },
     {
      "t": "PSL scholarships and grants for graduate students",
-     "u": "https://psl.eu/en/education/scholarships-and-grants-graduate-students"
+     "u": "https://www.psl.eu/en/admission/scholarships-and-grants-for-graduate-students/"
     }
    ],
    "note": "PSL's general PhD Tracks page says €10,000 a year; the Computer Science track's own page says €12,000.",
@@ -2817,7 +2817,7 @@
    "links": [
     {
      "t": "International Master's Scholarships",
-     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships"
+     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/scholarships-and-training-grants"
     },
     {
      "t": "Regulations (PDF)",
@@ -2828,8 +2828,8 @@
     {
      "w": "2027-28 call and deadlines",
      "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
-     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/international-masters-scholarships",
-     "d": "2026-12-24"
+     "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/scholarships-and-training-grants",
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -3228,11 +3228,11 @@
    "links": [
     {
      "t": "Fees and scholarships",
-     "u": "https://masterschool.eitdigital.eu/admissions/fees"
+     "u": "https://masterschool.28digital.eu/admissions/fees"
     },
     {
      "t": "Admissions and dates",
-     "u": "https://masterschool.eitdigital.eu/admissions"
+     "u": "https://masterschool.28digital.eu/admissions"
     }
    ],
    "note": "ICT Innovation is applied for through 28DIGITAL, not University Admissions, so the KTH Scholarship doesn't apply.",
@@ -3271,7 +3271,7 @@
      "w": "2027 application window",
      "x": "Usually opens in early February; last deadline was 16 Feb 2026.",
      "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -3362,7 +3362,7 @@
    "links": [
     {
      "t": "UCPH scholarships",
-     "u": "https://www.ku.dk/studies/masters/application-and-admission/scholarships"
+     "u": "https://www.ku.dk/studies/admission/scholarships-for-full-degree-students"
     }
    ],
    "fields": [
@@ -3421,7 +3421,7 @@
      "w": "2027 call and deadline",
      "x": "The HEA says details of the 2027 call will be published in due course.",
      "u": "https://hea.ie/policy/internationalisation/goi-ies/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -3580,7 +3580,7 @@
     },
     {
      "t": "Polimi scholarships",
-     "u": "https://www.polimi.it/en/prospective-students/scholarships"
+     "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships"
     }
    ],
    "note": "Only open to those who applied in the 1st admission call (closed 1 Dec 2026).",
@@ -3636,7 +3636,7 @@
      "w": "2027-28 call, participating courses and deadline",
      "x": "The site says 2027-2028 applications aren't open yet.",
      "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -4259,7 +4259,7 @@
      "w": "2027-28 courses and deadlines",
      "x": "GOV.UK updated its page in November 2026 and says application details will appear when applications open. Only the 2026-27 course lists and dates are published.",
      "u": "https://www.gov.uk/guidance/sparck-masters-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -4303,7 +4303,7 @@
      "w": "Eligible master's courses for 2027-28",
      "x": "Oxford says eligible courses will be confirmed in due course.",
      "u": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/scholarships-a-z-listing",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -4429,7 +4429,7 @@
    "links": [
     {
      "t": "IP Paris scholarships",
-     "u": "https://www.ip-paris.fr/en/education/scholarships"
+     "u": "https://www.ip-paris.fr/en/education/useful-information/scholarships"
     }
    ],
    "recheck": [],
@@ -4597,7 +4597,7 @@
      "w": "2027-28 DSU call",
      "x": "Not published yet; it usually opens in summer.",
      "u": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -4705,7 +4705,7 @@
      "w": "CMA CGM fund: 2027 application date",
      "x": "The page gives no date",
      "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -4772,7 +4772,7 @@
    "links": [
     {
      "t": "UMSI scholarships",
-     "u": "https://www.si.umich.edu/programs/master-science-information/tuition-and-funding/umsi-scholarships"
+     "u": "https://www.si.umich.edu/admissions-aid/tuition-and-funding/master-science-information/umsi-scholarships"
     }
    ],
    "cover": [],
@@ -4924,7 +4924,7 @@
    "links": [
     {
      "t": "Tuition Reduction Benefit",
-     "u": "https://gradschool.utexas.edu/funding/student-employment/academic/tuition-benefit"
+     "u": "https://graduate.utexas.edu/funding/student-employment/academic/tuition-benefit"
     },
     {
      "t": "CS cost and aid",
@@ -5228,7 +5228,7 @@
      "w": "Form dates for Fall 2027",
      "x": "Last cycle's form was open 5 Jan - 29 Mar 2026; 2027 dates not published.",
      "u": "https://jntataendowment.org/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -5293,7 +5293,7 @@
      "w": "Cycle for courses starting in 2027",
      "x": "The current cycle is for courses starting Aug 2026 - Feb 2027.",
      "u": "https://www.kcmet.org/what-we-do-scholarship-grants.aspx",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -5358,7 +5358,7 @@
      "w": "2027-28 cycle",
      "x": "The 2026-27 cycle is closed; the next opens in early 2027.",
      "u": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -5474,7 +5474,7 @@
      "w": "PKU scholarship dates for 2027",
      "x": "PKU lists the scholarships but not 2027 dates (2026: PKU form 9 Mar, CSC 17 Mar).",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Usually announced in summer (ZJU: late July/early August 2027).",
@@ -5516,7 +5516,7 @@
      "w": "2027 scholarship dates",
      "x": "PKU says admitted students can apply for this scholarship, but gives no separate scholarship dates.",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -5556,7 +5556,7 @@
      "w": "2027 scholarship dates",
      "x": "PKU says admitted students can apply for this scholarship, but gives no separate scholarship dates.",
      "u": "https://isd.pku.edu.cn/en/detail.php?id=839",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -5645,8 +5645,8 @@
    ],
    "links": [
     {
-     "t": "SJTU: Shanghai Government Scholarship",
-     "u": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships/61"
+     "t": "SJTU scholarships (includes the Shanghai Government Scholarship)",
+     "u": "https://en.sjtu.edu.cn/study-sjtu/prospective/scholarships"
     },
     {
      "t": "SJTU 2027 English-taught master's catalogue (PDF)",
@@ -5960,7 +5960,7 @@
      "w": "2027-28 fellowship terms",
      "x": "Only the 2026-27 package is published.",
      "u": "https://master.cds.hku.hk/delta-x-26-27/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -6322,7 +6322,7 @@
      "w": "2027 GKS graduate guidelines",
      "x": "Not published yet (usually around February-March).",
      "u": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -6412,7 +6412,7 @@
      "w": "2027 guide and dates",
      "x": "Not published yet.",
      "u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -6499,7 +6499,7 @@
      "w": "SNU Global Scholarship: autumn 2027 dates",
      "x": "The page gives no date for 2027",
      "u": "https://en.snu.ac.kr/admission/graduate/scholarships/after_admission",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -6635,7 +6635,7 @@
      "w": "2027 application dates for India",
      "x": "The MOE site shows no 2027 dates for TECC India yet.",
      "u": "https://taiwanscholarship.moe.gov.tw/Apply/Enroll/availabilitystatus",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -7014,13 +7014,13 @@
      "w": "Which awards are in the Term 2 2027 round",
      "x": "UNSW's page gives only the dates so far. Last year's Term 2 round included this scholarship.",
      "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     },
     {
      "w": "Term 3 2027 round",
      "x": "Not published yet.",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -7357,7 +7357,7 @@
      "w": "Next application window",
      "x": "The last round ran 1 Apr - 24 May 2026.",
      "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -8047,7 +8047,7 @@
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-india-high-achievers-scholarship-1143-all.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -8100,7 +8100,7 @@
      "w": "Second-half 2027 round",
      "x": "Offered twice a year; the next round's dates aren't published.",
      "u": "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-international-student-excellence-scholarship-844-all.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -8187,7 +8187,7 @@
      "w": "2027 application dates",
      "x": "NJU's page gives the period (1 Mar - 15 Jun) without a year.",
      "u": "https://stuex.nju.edu.cn/en_/23291/list.htm",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -8591,7 +8591,7 @@
    "links": [
     {
      "t": "SBI Global Ed-Vantage",
-     "u": "https://sbi.co.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
+     "u": "https://sbi.bank.in/web/personal-banking/loans/education-loans/global-ed-vantage-scheme"
     }
    ],
    "tag": "Loan",
@@ -8700,7 +8700,7 @@
      "w": "2027 loans and scholarships",
      "x": "Currently paused (funding capacity reached for 2026).",
      "u": "https://www.mpowerfinancing.com/scholarships",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -8757,7 +8757,7 @@
    "links": [
     {
      "t": "Rotary scholarships",
-     "u": "https://www.rotary.org/en/our-programs/scholarships"
+     "u": "https://www.rotary.org/get-involved/rotary-scholarships"
     },
     {
      "t": "Find a local club",
@@ -8769,7 +8769,7 @@
      "w": "Your district's dates and amount",
      "x": "Each district sets its own; contact a Rotary club in your area.",
      "u": "https://my.rotary.org/en/search/club-finder",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -9157,7 +9157,7 @@
      "w": "2027 entry form and deadline",
      "x": "The scholarship page still shows the 2026 round; the School of Management page lists it again.",
      "u": "https://www.ucl.ac.uk/engineering/pousaz-family-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -9239,7 +9239,7 @@
      "w": "2027/28 funding and deadlines",
      "x": "Edinburgh says funding for 2027/28 is yet to be confirmed; the amounts are from 2026.",
      "u": "https://registryservices.ed.ac.uk/student-funding/postgraduate/international/humanities/business/bs-msc",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -9414,7 +9414,7 @@
    "links": [
     {
      "t": "Hinduja Scholarship",
-     "u": "https://www.kcl.ac.uk/study-legacy/funding/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc"
+     "u": "https://www.kcl.ac.uk/study/funding/funding-opportunities/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc"
     },
     {
      "t": "King's Business School scholarships",
@@ -9427,8 +9427,8 @@
     {
      "w": "2027 round dates",
      "x": "The page still shows 2026/27 as closed.",
-     "u": "https://www.kcl.ac.uk/study-legacy/funding/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc",
-     "d": "2026-12-24"
+     "u": "https://www.kcl.ac.uk/study/funding/funding-opportunities/hinduja-scholarship-for-medtech-innovation-entrepreneurship-msc",
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -9531,7 +9531,7 @@
      "w": "Amount for 2027/28",
      "x": "LSE says the value is to be confirmed.",
      "u": "https://www.lse.ac.uk/study-at-lse/Graduate/fees-and-funding/Claudio-Ciborra-Scholarship-Fund",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -9680,7 +9680,7 @@
      "w": "Closing date",
      "x": "Glasgow says it will be confirmed later, usually late August.",
      "u": "https://www.gla.ac.uk/scholarships/globalleadershipscholarship/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "region": "United Kingdom",
@@ -9851,7 +9851,7 @@
     },
     {
      "t": "Management School scholarships",
-     "u": "https://www.lancaster.ac.uk/lums/postgraduate/scholarships-and-funding/masters/"
+     "u": "https://www.lancaster.ac.uk/lums/postgraduate/scholarships-and-funding/"
     }
    ],
    "tag": "India only",
@@ -10040,7 +10040,7 @@
      "w": "2027 application dates",
      "x": "The page still shows the 2026 round, when applications were reviewed in April.",
      "u": "https://inlaksfoundation.org/opportunities/scholarship/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "deadlines": [],
@@ -10191,7 +10191,7 @@
      "w": "2027 application window",
      "x": "It follows the Global Scholarship, which usually opens in early February.",
      "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "With the Lund Global Scholarship results in spring.",
@@ -10279,7 +10279,7 @@
     },
     {
      "t": "Scholarships for this course",
-     "u": "https://www.uva.nl/en/programmes/masters/business-information-technology-management/tuition-fee/scholarships.html"
+     "u": "https://www.uva.nl/en/masters/masters-programmes/business-information-technology-management/tuition-fee/scholarships"
     }
    ],
    "recheck": [],
@@ -10558,7 +10558,7 @@
      "w": "2027-28 amounts and income limits",
      "x": "The Lombardy Region sets them in June or July 2027; the page shows 2026-27.",
      "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/amount-cash-stipend-ay-2027-28",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -10729,7 +10729,7 @@
      "w": "2027/28 regional call",
      "x": "Not published yet; the 2026/27 call ran from 10 June to 22 July 2026.",
      "u": "https://laziodisco.it/borse-di-studio-e-contributi/borse-di-studio/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -10791,7 +10791,7 @@
      "w": "2027-28 call",
      "x": "Not published yet; for 2026-27 the application deadline was 30 September 2026.",
      "u": "https://www.unipd.it/borse-studio-regionali",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -10990,7 +10990,7 @@
     },
     {
      "t": "IP Paris scholarships",
-     "u": "https://www.ip-paris.fr/en/education/scholarships"
+     "u": "https://www.ip-paris.fr/en/education/useful-information/scholarships"
     }
    ],
    "cover": [],
@@ -11243,7 +11243,7 @@
      "w": "2027 scholarship deadline",
      "x": "The page still shows 15 June 2025.",
      "u": "https://www.ksop.kit.edu/scholarships.php",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -11610,7 +11610,7 @@
      "w": "2027 application dates",
      "x": "The timeline still says \"To be announced\". The 2025 round ran from 15 January to 3 March, so look again in mid-January.",
      "u": "https://www.quadfellowship.org/apply",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "The 2025 fellows were announced on 4 August 2025, so expect to hear shortly before the course starts.",
@@ -12265,7 +12265,7 @@
    "links": [
     {
      "t": "SPS financial aid and scholarships",
-     "u": "https://sps.columbia.edu/students/student-advising/tuition-finance/financial-aid-and-scholarships"
+     "u": "https://sps.columbia.edu/students/student-advising-academic-success/tuition-finance/financial-aid-and-scholarships"
     }
    ],
    "cover": [],
@@ -12373,7 +12373,7 @@
    "links": [
     {
      "t": "Scholarships for this course",
-     "u": "https://www.heinz.cmu.edu/programs/information-systems-management-master/financial-aid-and-scholarships-mism"
+     "u": "https://www.heinz.cmu.edu/admissions/scholarships-and-financial-aid"
     },
     {
      "t": "How to apply",
@@ -12878,7 +12878,7 @@
      "w": "Bridge to Boston: closing date for autumn 2027",
      "x": "The page gives no date",
      "u": "https://www.bu.edu/met/admissions/financial-aid/scholarships/bridge-to-boston-scholarship/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -13820,7 +13820,7 @@
      "w": "Scholarships for the 2027/28 intake",
      "x": "The page still shows the 2026/27 awards.",
      "u": "https://www.polyu.edu.hk/lms/study/tpg/gbda/admissions/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "deadlines": [],
@@ -14092,7 +14092,7 @@
      "w": "Tsinghua GIX tuition scholarship: 2027 date",
      "x": "The page gives no date",
      "u": "https://gix.tsinghua.edu.cn/en/Admissions/cost_scholarship.htm",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -14129,7 +14129,7 @@
      "w": "2027 application dates",
      "x": "Neither Bai Xian's page nor Zhejiang's 2027 application guide gives a date.",
      "u": "https://www.bxai.org/partner-universities/zhejiang-university/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -14178,7 +14178,7 @@
      "w": "Guidelines for October 2027 entry",
      "x": "Expected around January 2027.",
      "u": "https://www.aflsp.kyoto-u.ac.jp/eligibility/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -14283,7 +14283,7 @@
      "w": "2027/28 application dates",
      "x": "The site only says the 2026/27 round is closed.",
      "u": "https://biasiswa.mohe.gov.my/INTER/index.php",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -14336,7 +14336,7 @@
      "w": "2027/28 application dates",
      "x": "No dates for 2027/28 yet; the FAQ on the site is for 2026/27.",
      "u": "https://mtcp.kln.gov.my/scholarship",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -14399,7 +14399,7 @@
      "w": "Early discount dates for 2027",
      "x": "The discounts page still shows the 2026 dates (4 January to 8 February).",
      "u": "https://ms.kfupm.edu.sa/tuition-discounts/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "deadlines": [],
@@ -14606,7 +14606,7 @@
     },
     {
      "t": "WA Government: application information",
-     "u": "https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-2-2026-application-information"
+     "u": "https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-1-2027-application-information"
     },
     {
      "t": "2027 guidelines (PDF)",
@@ -14924,7 +14924,7 @@
      "w": "Whether it's offered for Term 2 or Term 3 2027",
      "x": "Only the Term 1 2027 round names it, and that has closed.",
      "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -14972,7 +14972,7 @@
      "w": "2027 application dates",
      "x": "The award's page is archived until UQ sets new dates.",
      "u": "https://scholarships.uq.edu.au/scholarships",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "deadlines": [],
@@ -15055,7 +15055,7 @@
     },
     {
      "t": "Casual tutors (Maths & Physics)",
-     "u": "https://smp.uq.edu.au/casual-academic-tutor-opportunities"
+     "u": "https://smp.uq.edu.au/casual-academic-staff-opportunities"
     }
    ],
    "tag": "Assistantship (job)",
@@ -15249,7 +15249,7 @@
      "w": "Rules for 2027-28",
      "x": "The page covers the Fall 2026 and Winter 2027 terms.",
      "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/alberta-graduate-excellence-scholarship.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -15304,7 +15304,7 @@
      "w": "2027 round",
      "x": "The page still covers people admitted in 2026.",
      "u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/scholarships-awards/entrance-scholarship.html",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -15748,7 +15748,7 @@
      "w": "HATCH Scholarship: how and when to apply",
      "x": "The page gives no date",
      "u": "https://www.utm.utoronto.ca/mmi/application/awards",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -15921,7 +15921,7 @@
      "w": "Fall 2027 exemptions",
      "x": "Only the Fall 2026 and Winter 2027 terms are shown.",
      "u": "https://inscription.hec.ca/rep_bourses/app/bourse/1683?lang=en",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -15964,7 +15964,7 @@
    "links": [
     {
      "t": "User Experience: fees and scholarships",
-     "u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+     "u": "https://www.hec.ca/en/programs/masters/master-user-experience"
     }
    ],
    "deadlines": [],
@@ -15993,7 +15993,7 @@
    "links": [
     {
      "t": "Tuition and financial aid",
-     "u": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+     "u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions/tuition-financial-aid"
     }
    ],
    "cover": [],
@@ -16050,7 +16050,7 @@
      "w": "Round for 2028 entry",
      "x": "Not announced. The last round opened in June and closed on 19 August for international applicants.",
      "u": "https://mccallmacbainscholars.org/apply/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -16091,7 +16091,7 @@
      "w": "2027 round",
      "x": "Only the 2026 form is published.",
      "u": "https://shastriinstitute.org/pradeepkharescholarships2026",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -16144,7 +16144,7 @@
     },
     {
      "t": "Award amounts (University of Waikato)",
-     "u": "https://www.waikato.ac.nz/int/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/"
+     "u": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/"
     }
    ],
    "tag": "India only",
@@ -16153,7 +16153,7 @@
      "w": "Next round",
      "x": "The official page still describes the 2025 awards and says applications are closed.",
      "u": "https://www.studywithnewzealand.govt.nz/en/new-zealand-excellence-awards",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "fields": [
@@ -16983,7 +16983,7 @@
    "links": [
     {
      "t": "Application requirements",
-     "u": "https://eminent-master.eu/application/"
+     "u": "https://eminent-master.eu/application-requirement/"
     },
     {
      "t": "Scholarships",
@@ -17165,7 +17165,7 @@
      "w": "2027 call and scholarships",
      "x": "The website says access is limited until 4 January 2027.",
      "u": "http://ipcv.eu/",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "tag": "CS & Data",
@@ -17449,7 +17449,7 @@
      "w": "Next intake and scholarships",
      "x": "The site only says recruitment restarts in 2027.",
      "u": "https://www.emmie.uliege.be/cms/c_7950389/en/emmie",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "tag": "Startup",
@@ -17559,7 +17559,7 @@
      "w": "UGC's 2027-28 nomination notice",
      "x": "UGC hasn't put a 2027-28 notice on its notices page. Its last one came out in November 2025, so keep checking and don't wait to start the portal form.",
      "u": "https://www.ugc.gov.in/Notices",
-     "d": "2026-12-24"
+     "d": "2026-12-25"
     }
    ],
    "cover": [],
@@ -17649,7 +17649,7 @@
   "umd": [
    {
     "t": "Maryland's Science Academy doesn't offer or guarantee assistantships or fellowships, but you can apply for posts in other departments.",
-    "u": "https://cmns.umd.edu/graduate/science-academy/about/faqs"
+    "u": "https://cmns.umd.edu/graduate/science-academy/about/frequently-asked-questions"
    }
   ],
   "wisc": [
@@ -17971,7 +17971,7 @@
   {
    "n": "Rotary Peace Fellowship",
    "x": "Only for peace and development studies, for people with work experience in that field.",
-   "u": "https://www.rotary.org/en/our-programs/peace-fellowships"
+   "u": "https://www.rotary.org/get-involved/our-programs/peace-fellowships"
   },
   {
    "n": "Imperial Global, Inclusive and Female Future Leaders awards",
@@ -17981,7 +17981,7 @@
   {
    "n": "Inlaks Shivdasani Scholarship (CS, data and startup courses)",
    "x": "Computer science, business and finance are excluded, and engineering is only considered at Imperial. Physics is allowed, so it's listed for physics courses.",
-   "u": "https://www.inlaksfoundation.org/scholarships/"
+   "u": "https://inlaksfoundation.org/opportunities/scholarship/"
   },
   {
    "n": "Swedish Institute Scholarship for Global Professionals",
@@ -18076,7 +18076,7 @@
   {
    "n": "Honjo International Scholarship",
    "x": "The interview is in Japanese.",
-   "u": "https://hisf.or.jp/en/scholarship/foreign/"
+   "u": "https://www.hisf.or.jp/en/scholarship/foreigner/"
   },
   {
    "n": "Sato Yo International Scholarship",
@@ -18153,7 +18153,7 @@
   {
    "r": "France",
    "x": "Up to 964 hours a year (60% of full-time); no separate work permit.",
-   "u": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2713?lang=en"
+   "u": "https://www.campusfrance.org/en/working-student"
   },
   {
    "r": "Netherlands",
@@ -18168,7 +18168,7 @@
   {
    "r": "Sweden",
    "x": "New rules from 11 June 2026: up to 15 hours a week in semesters, unlimited in June-August; study-related work at your university is unlimited.",
-   "u": "https://www.migrationsverket.se/nyheter/news-archive/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html"
+   "u": "https://www.migrationsverket.se/en/news/2026-05-25-new-rules-for-residence-permits-for-studies-in-higher-education.html"
   },
   {
    "r": "Denmark",
@@ -18188,7 +18188,7 @@
   {
    "r": "USA",
    "x": "On-campus jobs up to 20 hours a week while school is in session, full-time in breaks; off-campus only via CPT/OPT.",
-   "u": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/section-214.2#p-214.2(f)(9)(i)"
+   "u": "https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-214/subpart-A/section-214.2#p-214.2(f)(9)(i)"
   },
   {
    "r": "Canada",

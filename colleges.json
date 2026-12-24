@@ -2931,7 +2931,7 @@
 "links": [
 {
 "t": "Course Details, Requirements & Fees",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/"
+"u": "https://www.imperial.ac.uk/business-school/study/masters/business-analytics/"
 }
 ],
 "note": "Made for recent graduates and people early in their careers who are comfortable with numbers. Imperial reads applications in rounds, so apply in an early one.",
@@ -3078,7 +3078,7 @@
 "links": [
 {
 "t": "Course Page",
-"u": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/business-analytics/"
+"u": "https://www.imperial.ac.uk/business-school/study/masters/business-analytics/"
 }
 ],
 "foot": ""
@@ -3744,7 +3744,7 @@
 },
 {
 "t": "Accommodation",
-"u": "https://www.postgraduate.study.cam.ac.uk/colleges/accommodation"
+"u": "https://www.postgraduate.study.cam.ac.uk/student-life/accommodation"
 }
 ]
 }
@@ -6337,7 +6337,7 @@
 },
 {
 "t": "Programme FAQ",
-"u": "https://www.ntu.edu.sg/eee/admissions/programmes/graduate-programmes/msc/FAQ"
+"u": "https://www.ntu.edu.sg/eee/eee-students/graduate/frequently-asked-questions"
 }
 ],
 "note": "Electrical & Electronic Engineering school; machine learning is a core part of the course.",
@@ -6489,7 +6489,7 @@
 "links": [
 {
 "t": "Requirements, Deadlines & Fees",
-"u": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-business-analytics"
+"u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-business-analytics"
 }
 ],
 "note": "Takes a good bachelor's degree in any subject. GMAT or GRE is optional and work experience isn't required. One year, full-time.",
@@ -6654,7 +6654,7 @@
 "links": [
 {
 "t": "Course Page",
-"u": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-business-analytics"
+"u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-business-analytics"
 }
 ],
 "foot": ""
@@ -7680,11 +7680,11 @@
 "links": [
 {
 "t": "Programme Page",
-"u": "https://www.johnson.cornell.edu/programs/specialized-masters/ms-in-business-analytics/"
+"u": "https://business.cornell.edu/programs/msba/"
 },
 {
 "t": "Application Guide & Deadlines",
-"u": "https://www.johnson.cornell.edu/programs/specialized-masters/ms-in-business-analytics/application-guide/"
+"u": "https://business.cornell.edu/admissions/graduate/msba/application-guide/"
 }
 ],
 "note": "GMAT or GRE isn't required. Pick the full-time New York track, because Cornell doesn't sponsor student visas for the part-time Online+ track.",
@@ -7779,7 +7779,7 @@
 "links": [
 {
 "t": "Application Guide",
-"u": "https://www.johnson.cornell.edu/programs/specialized-masters/ms-in-business-analytics/application-guide/"
+"u": "https://business.cornell.edu/admissions/graduate/msba/application-guide/"
 }
 ],
 "foot": ""
@@ -10161,7 +10161,7 @@
 "links": [
 {
 "t": "Requirements & Deadlines",
-"u": "https://pme.uchicago.edu/master-engineering/application-requirements-deadlines"
+"u": "https://pme.uchicago.edu/admissions/master-engineering-admissions/requirements-deadlines"
 },
 {
 "t": "Quantum Engineering Track",
@@ -10262,7 +10262,7 @@
 "w": "UChicago Master of Engineering tuition for 2027-28",
 "x": "2026-27 rate shown",
 "u": "https://bursar.uchicago.edu/tuition-and-fees",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -10817,7 +10817,7 @@
 "w": "Fudan Physics tuition",
 "x": "Fudan only gives a range for all courses, RMB 50,000 to 458,000 a year; ask the Department of Physics",
 "u": "https://iso.fudan.edu.cn/_upload/article/files/50/31/d35c9ec34ba4947e598663df37f3/f0b08a5f-5f2f-48ae-8bde-564e281a24f9.pdf",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -11454,7 +11454,7 @@
 "w": "ANU Quantum Technology: is there a July 2027 start?",
 "x": "Not on the course page. ANU's closing date for February 2027 was 15 December, so July or 2028 would be next",
 "u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -11642,7 +11642,7 @@
 },
 {
 "t": "Department Programme Page",
-"u": "https://www.mcgill.ca/ece/graduate/programinfo/master-engineering-non-thesis-applied-artificial-intelligence-45-credits-launching-fall-2025"
+"u": "https://www.mcgill.ca/ece/graduate/programinfo/master-engineering-non-thesis-applied-artificial-intelligence-45-credits"
 }
 ],
 "note": "45-credit professional degree started in Fall 2025; ML, deep learning, computer vision and AI deployment. Needs a 3.0/4.0 GPA.",
@@ -11670,15 +11670,15 @@
 "links": [
 {
 "t": "Admissions",
-"u": "https://www.mcgill.ca/desautels/programs/mma/admissions"
+"u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions"
 },
 {
 "t": "Questions & Answers",
-"u": "https://www.mcgill.ca/desautels/programs/mma/admissions/mma-faq"
+"u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions/mma-faq"
 },
 {
 "t": "Tuition",
-"u": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+"u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions/tuition-financial-aid"
 }
 ],
 "note": "For recent graduates with strong quantitative skills. Needs a CGPA of 3.0 out of 4, or 3.2 over the last two years. No work experience needed and GMAT or GRE is optional. Starts in summer 2027.",
@@ -11785,7 +11785,7 @@
 "links": [
 {
 "t": "Fee source: Management in Analytics",
-"u": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+"u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions/tuition-financial-aid"
 }
 ],
 "foot": ""
@@ -12228,7 +12228,7 @@
 "links": [
 {
 "t": "Requirements & Documents",
-"u": "https://www.utm.utoronto.ca/mmi/general-info/how-apply"
+"u": "https://www.utm.utoronto.ca/mmi/application/required-documents-application"
 },
 {
 "t": "Application Dates",
@@ -12342,7 +12342,7 @@
 },
 {
 "t": "SGS Admissions FAQ",
-"u": "https://www.sgs.utoronto.ca/admissions/frequently-asked-questions-faqs/"
+"u": "https://www.sgs.utoronto.ca/future-students/faq/"
 }
 ]
 },
@@ -13665,7 +13665,7 @@
 "links": [
 {
 "t": "Tuition Fee Deposits",
-"u": "https://www.ed.ac.uk/studying/postgraduate/fees-finance/tuition/tuition-fee-deposits"
+"u": "https://study.ed.ac.uk/postgraduate/fees-funding/tuition-fees/deposits"
 },
 {
 "t": "Living Costs",
@@ -13798,8 +13798,8 @@
 ],
 "links": [
 {
-"t": "2027 Graduate Admissions (programme catalogue)",
-"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+"t": "Application Page (choose Master Degree, English-Taught)",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/application"
 },
 {
 "t": "2027 Master's Programmes in English (PDF)",
@@ -13839,8 +13839,8 @@
 ],
 "links": [
 {
-"t": "2027 Graduate Admissions (programme catalogue)",
-"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+"t": "Application Page (choose Master Degree, English-Taught)",
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/application"
 },
 {
 "t": "2027 Master's Programmes in English (PDF)",
@@ -13876,7 +13876,7 @@
 "links": [
 {
 "t": "Requirements & Deadlines",
-"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/degree-programs/268"
+"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/application"
 },
 {
 "t": "2027 Master's Programmes in English (PDF)",
@@ -13932,10 +13932,6 @@
 {
 "t": "Online Application System",
 "u": "http://apply.sjtu.edu.cn"
-},
-{
-"t": "How to Apply",
-"u": "https://en.sjtu.edu.cn/study-sjtu/prospective/application"
 }
 ]
 },
@@ -14475,7 +14471,7 @@
 "w": "Seoul National University autumn 2027 graduate guide",
 "x": "Only the spring 2027 guide is out; check then for Physics",
 "u": "https://en.snu.ac.kr/admission/graduate/application",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -15758,7 +15754,7 @@
 "links": [
 {
 "t": "Department of Computer Science",
-"u": "https://cs.yonsei.ac.kr/"
+"u": "https://computing.yonsei.ac.kr/eng/eng2_2_a.php"
 }
 ],
 "note": "College of Computing. Interview is face to face; date set by the department.",
@@ -15783,7 +15779,7 @@
 "links": [
 {
 "t": "Department of Artificial Intelligence",
-"u": "https://ai.yonsei.ac.kr/"
+"u": "https://computing.yonsei.ac.kr/eng/eng2_2_b.php"
 }
 ],
 "note": "College of Computing. The Fall 2026 guide set the interview for mid-May, face to face.",
@@ -15870,7 +15866,7 @@
 "w": "Yonsei tuition for Fall 2027",
 "x": "Spring 2026 rates shown; Yonsei's site didn't open on 25 December, so they couldn't be checked again",
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -16013,7 +16009,7 @@
 "deg": "MS",
 "deadlines": [
 {
-"l": "Expected Fall 2027 deadline (confirm with the department)",
+"l": "Fall 2027 deadline",
 "d": "2027-02-15"
 }
 ],
@@ -16105,7 +16101,7 @@
 },
 {
 "t": "Tuition & Fees",
-"u": "https://sps.columbia.edu/academics/masters/technology-management/full-time-master-science/tuition-fees"
+"u": "https://sps.columbia.edu/admissions/masters-degree-applicants/tuition-and-financing"
 },
 {
 "t": "Fall 2027 Deadlines",
@@ -16219,14 +16215,7 @@
 "Left out: Financial Engineering, Electrical Engineering, the online/CVN degrees and the CS@CU Bridge programme.",
 "Physics: Philosophical Foundations of Physics is left out; it needs earlier physics and philosophy courses (https://www.gsas.columbia.edu/content/philosophical-foundations-physics)."
 ],
-"recheck": [
-{
-"w": "Columbia MS Computer Engineering deadline",
-"x": "Columbia's deadline table doesn't name this course; 15 February is the date for Computer Science and Electrical Engineering",
-"u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements",
-"d": "2026-12-24"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -16387,7 +16376,7 @@
 },
 {
 "t": "PhD Track: Computer Science",
-"u": "https://www.ip-paris.fr/en/education/phd-track/computer-science"
+"u": "https://www.ip-paris.fr/en/education/phd-track/phd-track-computer-science"
 }
 ],
 "note": "5 years (2-year master's + 3-year PhD), taught in English, open to holders of a CS or maths bachelor's. Reduced fees (€255 a year) and excellence scholarships for the best candidates.",
@@ -16790,7 +16779,7 @@
 "links": [
 {
 "t": "Graduate School tuition",
-"u": "https://www.northwestern.edu/sfs/tuition/graduate/the-graduate-school.html"
+"u": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html"
 }
 ],
 "foot": "The course takes 18 months. Ask how many quarters you pay for."
@@ -18419,7 +18408,7 @@
 "w": "MEng AI Engineering (ECE) tuition",
 "x": "New course for Fall 2027; its rate isn't out",
 "u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -19080,7 +19069,7 @@
 "w": "Physics for international students",
 "x": "Look for the fall 2027 graduate guide and check if the physics department accepts a computer science degree.",
 "u": "https://graduate2.korea.ac.kr/admission/guide.html",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -19428,7 +19417,7 @@
 "links": [
 {
 "t": "Course Details",
-"u": "https://www.csd.cmu.edu/education/master/index.html"
+"u": "https://www.csd.cmu.edu/academics/masters/ms-in-computer-science"
 }
 ],
 "note": "School of Computer Science (SCS). 3-4 semesters; the Applied Study option includes a required internship. 2025: 154 admitted of 1,289 applicants (12%); GRE Quant 25-75th 168-170; median salary $145,000.",
@@ -19603,7 +19592,7 @@
 "links": [
 {
 "t": "Course Details",
-"u": "http://www.ri.cmu.edu/MSCV"
+"u": "https://www.ri.cmu.edu/education/graduate/mscv/"
 }
 ],
 "note": "Robotics Institute (part of SCS); 3 semesters with a required internship. 2025: 103 of 199 admitted (52%); GRE Quant 167-170; median salary $153,500.",
@@ -19698,7 +19687,7 @@
 "links": [
 {
 "t": "Course Details",
-"u": "https://mse.isri.cmu.edu/applicants/mse-as/index.html"
+"u": "https://mse.s3d.cmu.edu/applicants/mse-as/index.html"
 }
 ],
 "note": "Software and Societal Systems Department; 4 semesters. No early (discounted-fee) deadline for MSE. 2025: 56 of 93 admitted (60%); GRE Quant 167-170; median salary $140,000.",
@@ -20339,7 +20328,12 @@
 "fields": [
 "phys"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "March 2027 intake closes",
+"d": "2027-01-30"
+}
+],
 "links": [
 {
 "t": "Requirements & Fees",
@@ -21287,7 +21281,7 @@
 },
 {
 "t": "Tandon Admissions Requirements (fee)",
-"u": "https://engineering.nyu.edu/admissions/graduate/apply/admissions-requirements"
+"u": "https://engineering.nyu.edu/admissions/graduate/admissions-requirements"
 }
 ],
 "foot": "From NYU's official tuition look-up tool. The Center for Data Science sends applicants to the GSAS tuition page, so the GSAS rate applies; its master's is 36 credits."
@@ -21296,8 +21290,7 @@
 "Courant and Data Science: 12 Feb 2027 for Fall. Tandon: 1 Dec 2026 priority (passed) and 15 Feb 2027 general consideration.",
 "Courant waives TOEFL/IELTS/Duolingo if your bachelor's was taught in English, which usually helps Indian applicants.",
 "Left out: Tandon Bridge (for non-CS backgrounds), the online Tandon degrees, Financial Engineering, Business Analytics and other non-computing master's.",
-"Physics: Tandon's MS Applied Physics isn't listed; its page gives no entry rules for other degrees, and it includes graduate quantum mechanics (https://engineering.nyu.edu/academics/programs/applied-physics-ms).",
-"Physics: Tandon's Applied Physics MS asks for a degree in physics or a closely related subject, though people from other fields may be let in with extra courses (https://engineering.nyu.edu/academics/programs/applied-physics-ms).",
+"Physics: Tandon's Applied Physics MS is left out. Its page no longer opens, and the department now lists only the Quantum Science & Technology master's (https://engineering.nyu.edu/academics/departments/applied-physics).",
 "Physics: the MS Physics is left out; you must show you know electromagnetism, classical and quantum mechanics and statistical physics (https://as.nyu.edu/departments/physics/programs/graduate/physics-graduate-admissions-faq.html)."
 ],
 "recheck": [],
@@ -21529,7 +21522,7 @@
 "Deadline for Indian nationals for all three: 1 Mar 2027 (applications opened 8 Oct 2026). Later files are accepted until 22 Sep 2027, but leave time for the visa.",
 "All three require a GRE score (Statistics & Data Science also accepts GMAT) from applicants whose degree is from outside the EEA/UK/Switzerland. For Statistics & Data Science, English needs TOEFL 94 or IELTS 7.0 (6.5 reading); an English-taught Indian degree does not exempt you.",
 "Left out: AI in Business and Industry (Bruges), the online/blended version of Statistics & Data Science, Information Management (no current page found) and the Dutch-taught programmes.",
-"Physics: the Master of Space Studies is left out; it's an advanced master's that needs a previous master's degree (https://www.kuleuven.be/programmes/master-space-studies).",
+"Physics: the Master of Space Studies is left out; it's an advanced master's that needs a previous master's degree (https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016979/diploma_omschrijving).",
 "Physics: the Master of Physics is left out. Engineering graduates from Flanders must first take 54 to 66 credits of physics; other degrees are judged one by one (https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53281871/toelatingsvoorwaarden).",
 "Startup & analytics: KU Leuven was still revising its 2027-28 tuition fees when checked.",
 "Startup & analytics: the Master of AI in Business and Industry is left out because it needs a four-year master's-level education already finished (https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_56117796/toelatingsvoorwaarden).",
@@ -21542,7 +21535,7 @@
 "items": [
 {
 "t": "Application Window Tool",
-"u": "https://www.kuleuven.be/application-windows"
+"u": "https://icts.kuleuven.be/apps/tuitionfees/application-windows"
 },
 {
 "t": "Apply to KU Leuven",
@@ -22585,7 +22578,7 @@
 "w": "KFUPM MS in Quantum Computing: open for 2027-28?",
 "x": "All of KFUPM's computing project courses are marked closed until applications start on 3 January; check then",
 "u": "https://ms.kfupm.edu.sa/",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -24664,7 +24657,7 @@
 "links": [
 {
 "t": "Programme Page",
-"u": "https://masters.pratt.duke.edu/ai/"
+"u": "https://masters.pratt.duke.edu/aipi/"
 }
 ],
 "note": "Campus programme: two semesters and a summer (online version also offered). Round 1 (3 Nov 2026) has passed.",
@@ -24821,7 +24814,7 @@
 "links": [
 {
 "t": "Course Details",
-"u": "https://masters.pratt.duke.edu/dti/"
+"u": "https://masters.pratt.duke.edu/design-technology-innovation/"
 },
 {
 "t": "Requirements",
@@ -25009,7 +25002,7 @@
 "w": "Duke business analytics (MQM) tuition for 2027",
 "x": "Fuqua shows US$87,800 for the July 2026 start; the 2027 figure isn't out",
 "u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/tuition-costs",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -25429,7 +25422,7 @@
 "links": [
 {
 "t": "Admission Requirements & Deadlines",
-"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics/ms-business-analytics-on-campus/admissions/"
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/on-campus/admissions"
 }
 ],
 "note": "Needs programming courses or work. C, C++, Python or Java is preferred. GMAT or GRE is optional. Ten months.",
@@ -25544,7 +25537,7 @@
 "links": [
 {
 "t": "Fee source: Business Analytics & AI",
-"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics/ms-business-analytics-on-campus/admissions/"
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/on-campus/admissions"
 }
 ],
 "foot": ""
@@ -25631,11 +25624,20 @@
 "id": "sor-mind",
 "name": "Master of Computer Science - MIND (Machine Learning, AI and Data)",
 "deg": "MSc",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+}
+],
 "links": [
 {
 "t": "MIND Track",
 "u": "https://sciences.sorbonne-universite.fr/en/masters/master-computer-science/mind"
+},
+{
+"t": "Études en France Dates (India)",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
 }
 ],
 "note": "Most courses are in French, so French B2 is required.",
@@ -26392,7 +26394,7 @@
 "links": [
 {
 "t": "Programme Page",
-"u": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-distributed-parallel-and-quantum-computing-1st-year-masters-dipaq"
+"u": "https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/distributed-parallel-and-quantum-computing-m1-dipaq"
 }
 ],
 "note": "All courses in English, 20 places; HPC, distributed and quantum computing.",
@@ -26453,7 +26455,7 @@
 "€254 a year"
 ],
 [
-"Differentiated fee for non-EU students (2027-28)",
+"Differentiated fee for non-EU students (2026-27)",
 "€3,950 a year"
 ],
 [
@@ -26480,7 +26482,7 @@
 "Left out: Computer & Network Systems and Data Management in Large-scale Distributed Systems (French-taught), the apprenticeship tracks, the security track and AMIS.",
 "Physics: the QUARMEN quantum master's is left out. The Paris-Saclay page names computer science, but QUARMEN's own rules say you're not eligible without core physics courses, including quantum mechanics (https://master-quarmen.eu/apply/admission-criteria). General Physics (M1) also needs that background.",
 "Physics: M1 General Physics is taught in English but is left out; it expects strong physics, including quantum mechanics and electrodynamics (https://www.universite-paris-saclay.fr/en/education/masters-degree/physique-fondamentale-et-applications/m1-general-physics).",
-"Startup: the innovation and entrepreneurship master's (EMPI) is taught in French and needs a first master's year in management (https://universite-paris-saclay.fr/en/education/master/strategic-management/m2-entrepreneuriat-et-management-de-projets-innovants)."
+"Startup: the innovation and entrepreneurship master's (EMPI) is taught in French and needs a first master's year in management (https://www.universite-paris-saclay.fr/en/education/masters-degree/strategic-management/m2-entrepreneuriat-et-management-de-projets-innovants-empi)."
 ],
 "recheck": [
 {
@@ -26497,7 +26499,7 @@
 "w": "Paris-Saclay national master's fee for 2026-27",
 "x": "2025-26 fee shown; the page says the new one is coming soon",
 "u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -27315,7 +27317,7 @@
 "items": [
 {
 "t": "Apply as an International Student",
-"u": "https://international.adelaide.edu.au/admissions/apply"
+"u": "https://adelaide.edu.au/study/international-students/how-to-apply/"
 }
 ]
 }
@@ -28273,7 +28275,7 @@
 "KTH India Scholarship (Indian citizens with an Indian bachelor's) and the general KTH Scholarship: full tuition; apply 1 Dec 2026-15 Jan 2027, results 1 Apr 2027. The KTH programme must be your first priority and the application fee paid.",
 "Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation.",
 "Physics: MSc Engineering Physics is left out; it needs about 45 ECTS of physics, including quantum mechanics.",
-"Physics: Electromagnetics, Fusion & Space Engineering is left out; it needs earlier courses in electrical engineering and electromagnetic field theory or plasma physics (https://www.kth.se/en/studies/master/electromagnetics-fusion-and-space-engineering/entry-requirements-1.13049)."
+"Physics: Electromagnetics, Fusion & Space Engineering is left out; it needs earlier courses in electrical engineering and electromagnetic field theory or plasma physics (https://www.kth.se/en/studies/master/electromagnetics-fusion-and-space-engineering/entry-requirements-electromagnetics-fusion-space-engineering-1.13049)."
 ],
 "recheck": [],
 "pages": [
@@ -30065,7 +30067,7 @@
 "notes": [
 "The Computer Science page warns that access to the application portal is currently restricted after a cyber-attack on the university; check before the 15 Jan deadline.",
 "Left out: Statistics, Social Data Science, Data Stewardship, Bioinformatics and the part-time CS master's.",
-"Physics: the MSc in Physics is left out; it needs set credits in mechanics, thermodynamics, electromagnetism and advanced physics (https://studies.ku.dk/masters/physics/admission-requirements/).",
+"Physics: the MSc in Physics is left out; it needs set credits in mechanics, thermodynamics, electromagnetism and advanced physics (https://www.ku.dk/studies/masters/physics).",
 "Startup: Copenhagen has no general business or entrepreneurship master's for a CS graduate (the business school is a separate institution)."
 ],
 "recheck": [],
@@ -30075,7 +30077,7 @@
 "items": [
 {
 "t": "Important Dates and Deadlines (MSc)",
-"u": "https://www.ku.dk/studies/masters/important-dates-and-deadlines-master-of-science-programmes"
+"u": "https://www.ku.dk/studies/admission/masters-important-dates-and-deadlines"
 }
 ]
 }
@@ -31552,7 +31554,7 @@
 "w": "Physics master's in English, IGP(C), for autumn 2027",
 "x": "The next call opens in January 2027 and usually runs to early April; check then whether a CS degree qualifies",
 "u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -31599,7 +31601,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "2:1; open with or without a CS first degree. For the AI title you take the AI project and an extra 40 credits of core AI modules. Jubilee Campus, 12 months.",
@@ -31628,7 +31630,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "School of Computer Science; 2:1 with an affinity for programming and/or advanced statistics.",
@@ -31657,7 +31659,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "School of Mathematical Sciences; choose the statistical machine learning & AI pathway (others are business analytics and health/pharmacology).",
@@ -31686,7 +31688,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "Taught by the School of Computer Science and the Department of Engineering; no programming experience needed. 2:1 in CS, engineering, natural or social sciences, or art & design; IELTS 6.5.",
@@ -31715,7 +31717,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "School of Computer Science, Jubilee Campus; technical, organisational and industry-focused security training. 2:1.",
@@ -31744,7 +31746,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "School of Computer Science: AI, robotics, cyber security, modelling & simulation and interactive systems. 2:1 with programming skills shown by study or experience.",
@@ -31773,7 +31775,7 @@
 },
 {
 "t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
 "note": "Run by Physics & Astronomy with Computer Science and Mathematical Sciences; machine learning applied to scientific problems. 2:1 in physics, maths, CS, chemistry or engineering (a high 2:2 may be considered).",
@@ -31807,10 +31809,6 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
-},
-{
-"t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Nottingham's startup master's. 2:1 in any subject.",
@@ -31840,10 +31838,6 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
-},
-{
-"t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "2:1 in any subject. A direct way to use a computing degree in business.",
@@ -31873,10 +31867,6 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
-},
-{
-"t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "2:1 in a business, engineering or science-related subject.",
@@ -31906,10 +31896,6 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
-},
-{
-"t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Asks for a 2:1 and names no subject. It's run by the engineering faculty and covers energy in buildings, so choose it only if that area interests you.",
@@ -31939,10 +31925,6 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
-},
-{
-"t": "How to Apply & Deadlines",
-"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Names computer science and engineering as accepted degrees, with a 2:1 and some scientific computing. It leans on quantum mechanics, so expect to catch up on physics.",
@@ -32087,10 +32069,6 @@
 {
 "t": "Admission Rules (31 May deadline)",
 "u": "https://www.fu-berlin.de/en/studium/studienangebot/_medien/ZugS_Data-Science-2025_2025_EN_Lesefassung.pdf"
-},
-{
-"t": "Prospective Students (Department)",
-"u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
 }
 ],
 "note": "Taught in English, 4 semesters, winter start; only the 20 top-ranked applicants get a place. English C1. The deadline is 31 May every year; applications normally open on 15 April, confirmed each March. A non-German bachelor's needs a uni-assist document (VPD), which takes 4 to 6 weeks or more and must be in your application by the deadline, so ask for it by March.",
@@ -32114,11 +32092,11 @@
 ],
 "links": [
 {
-"t": "Master's Programme",
-"u": "https://www.mi.fu-berlin.de/en/inf/stud/master/index.html"
+"t": "Programme Page",
+"u": "https://www.fu-berlin.de/en/studium/studienangebot/master/informatik/index.html"
 }
 ],
-"note": "Lectures are usually in German (English is the exception). Deadlines: 31 May for winter, 15 Jan for summer.",
+"note": "Taught in German: if your bachelor's wasn't taught in German, FU requires the DSH or an equivalent German exam. Deadlines: 31 May for winter, 15 Jan for summer.",
 "tag": "German-taught",
 "fields": [
 "it"
@@ -32957,7 +32935,7 @@
 "links": [
 {
 "t": "Course Details, Requirements & Fees",
-"u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+"u": "https://www.hec.ca/en/programs/masters/master-user-experience"
 }
 ],
 "note": "Business meets product design. Asks for a degree in management or a related field, but information technology is on its list of preferred subjects. Average of 12 out of 20 or equal. In English, with some courses online. 16 to 24 months. The page prints the deadline as 1 February without a year.",
@@ -32981,7 +32959,7 @@
 "links": [
 {
 "t": "Tuition Fees",
-"u": "https://www.hec.ca/en/programs/masters/master-user-experience/admission/index.html"
+"u": "https://www.hec.ca/en/programs/masters/master-user-experience"
 }
 ],
 "foot": ""
@@ -33023,7 +33001,7 @@
 "links": [
 {
 "t": "Requirements & Deadlines",
-"u": "https://grad.ucalgary.ca/future-students/explore-programs/quantum-computing-masters"
+"u": "https://grad.ucalgary.ca/future-students/graduate/discover-opportunities/explore-programs/quantum-computing-masters"
 },
 {
 "t": "Course Overview",
@@ -33117,7 +33095,7 @@
 },
 {
 "t": "Degree Requirements",
-"u": "https://degrees.apps.asu.edu/masters-phd/major/ASU00/HIIVDMS/entrepreneurship-and-innovation-ms"
+"u": "https://degrees.asu.edu/masters-phd/major/ASU00/HIIVDMS/entrepreneurship-and-innovation-ms"
 }
 ],
 "note": "A startup degree run by the engineering and business schools together. Takes degrees in business, design, engineering or a related field with a 3.0 GPA; CS isn't named, so ask if yours isn't a BTech. 9 to 16 months.",
@@ -33193,11 +33171,11 @@
 },
 {
 "t": "Course Details",
-"u": "https://www.hhs.se/en/education/msc/mbi/"
+"u": "https://www.hhs.se/education/master/business-innovation/"
 },
 {
 "t": "Tuition",
-"u": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/"
+"u": "https://www.hhs.se/education/information/tuition-and-fees/"
 }
 ],
 "note": "Any subject, but a stretch: without 30 ECTS of business you must show exceptional achievements. Needs a GMAT of 555 (600 on the old version) or a GRE quantitative score of 155, and IELTS 7. Two years, about 75 students.",
@@ -33221,7 +33199,7 @@
 "links": [
 {
 "t": "Fee source: Business Innovation",
-"u": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/"
+"u": "https://www.hhs.se/education/information/tuition-and-fees/"
 }
 ],
 "foot": ""
@@ -33873,7 +33851,7 @@
 "w": "USC Marshall tuition for 2026-27 or later",
 "x": "Marshall's page still shows the 2025-26 rate",
 "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/tuition",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [],
@@ -34011,7 +33989,7 @@
 },
 {
 "t": "Application Deadline",
-"u": "https://www.lancaster.ac.uk/study/postgraduate/how-to-apply/"
+"u": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/"
 }
 ],
 "note": "One of the most open startup courses here: a 2:2 in any subject, with computing named. Work experience helps but isn't essential. IELTS 6.5 with 6.0 in each part. One year.",
@@ -34040,7 +34018,7 @@
 },
 {
 "t": "Application Deadline",
-"u": "https://www.lancaster.ac.uk/study/postgraduate/how-to-apply/"
+"u": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/"
 }
 ],
 "note": "A 2:2 in any subject. A natural bridge from CS into management. IELTS 6.5 with 6.0 in each part. One year.",
@@ -34711,7 +34689,7 @@
 "w": "Arizona graduate tuition for 2027-28",
 "x": "2026-27 estimate shown",
 "u": "https://financialaid.arizona.edu/cost/graduate-professional",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": []
@@ -34837,7 +34815,7 @@
 "links": [
 {
 "t": "Course Details, Requirements & Deadline",
-"u": "https://cmns.umd.edu/graduate/science-academy/quantum-computing/masters"
+"u": "https://cmns.umd.edu/graduate/science-academy/quantum-computing/quantum-computing-master-science"
 },
 {
 "t": "Tuition & Fees",
@@ -34883,7 +34861,7 @@
 "w": "Maryland MS Quantum Computing fees",
 "x": "2027-28 rates (2026-27 shown)",
 "u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": []
@@ -34968,7 +34946,7 @@
 "w": "IISc MTech application dates for 2027-28",
 "x": "The 2027-28 notice isn't out; last year applications opened on 11 February",
 "u": "https://www.iisc.ac.in/admissions/m-tech-m-des/",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": []
@@ -35092,7 +35070,7 @@
 "w": "Waterloo international master's tuition",
 "x": "Rates from fall 2027 (winter 2027 shown)",
 "u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international",
-"d": "2026-12-24"
+"d": "2026-12-25"
 }
 ],
 "pages": [],
@@ -35325,10 +35303,6 @@
 {
 "t": "Fees & Financing",
 "u": "https://www.esade.edu/master-of-science/en/program/masters-in-innovation-entrepreneurship/fees-and-financing"
-},
-{
-"t": "Application Calendar",
-"u": "https://www.esade.edu/master-of-science/en/admissions/admissions-process"
 }
 ],
 "note": "Esade aims its management master's mainly at business graduates, but other backgrounds can apply to this one; you may have to take its Business Integration Path pre-programme first. Aimed at people with two years' experience or less.",
