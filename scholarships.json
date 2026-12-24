@@ -8431,7 +8431,8 @@
    "value": "The government pays the interest on your education loan during the moratorium (course period + 1 year, or 6 months after you get a job, whichever is earlier)",
    "coverNote": "Pays loan interest only; doesn't pay fees directly",
    "elig": [
-    "OBC below the creamy layer: family income up to ₹8 lakh a year (your own income if you're employed); EBC also ₹8 lakh.",
+    "OBC or EBC with income up to ₹8 lakh a year. If you're employed, only your own income counts, so anyone earning more than that can't get it while in work.",
+    "Parents' income is used only if you're unemployed or on unpaid leave (sabbatical). What counts is the income certificate given with the loan application; later changes don't matter.",
     "Admission to a Master's, MPhil or PhD abroad and a loan from a scheduled bank under the IBA education-loan scheme; subsidy counted on loans up to ₹20 lakh, available once only.",
     "Listed subjects include Engineering, IT/Computer Engineering/Software, AI, Pure Sciences, Nuclear Engineering, Commerce and MBA. A startup or management MSc isn't named; the list ends with 'any other subject', so check with the bank.",
     "Claimed through your bank; funds are limited and given first-come first-served, with at least 50% earmarked for girls."
@@ -8450,7 +8451,7 @@
      "u": "https://www.dosje.gov.in/scheme-documents/guidelines-of-scheme-of-interest-subsidy-on-educational-loan-for-overseas-studies-for-obcs-and-ebcs-revised-w-e-f-01-10-2017/"
     }
    ],
-   "tag": "Loan support",
+   "tag": "Loan support · own income limit ₹8 lakh",
    "fields": [
     "it",
     "biz",
@@ -14351,7 +14352,7 @@
    "coverNote": "A loan, not a grant",
    "elig": [
     "Admitted on merit to one of the listed institutions in India; not for study abroad.",
-    "The interest support is for family income up to ₹8 lakh and only if you hold no other government scholarship, which could rule it out if you get IISc's stipend."
+    "The interest support is for family income up to ₹8 lakh (the official explainer doesn't say if your own pay counts, so ask the bank) and only if you hold no other government scholarship, which could rule it out if you get IISc's stipend."
    ],
    "links": [
     {
@@ -14417,7 +14418,7 @@
    "value": "Yearly help with study costs",
    "coverNote": "Set by course group",
    "elig": [
-    "Jharkhand students in the backward classes with family income of ₹2.5 lakh a year or less.",
+    "Jharkhand students in the backward classes with family income of ₹2.5 lakh a year or less. Ask whether your own recent pay counts.",
     "The institution must be registered on Jharkhand's scholarship portal, so ask IISc first."
    ],
    "links": [
