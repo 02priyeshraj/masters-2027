@@ -5481,8 +5481,8 @@
 "recheck": [
 {
 "w": "MSc Computer Engineering: January 2028 intake dates",
-"x": "Applications open around July 2027",
-"u": "https://cde.nus.edu.sg/ece/graduate/msc-computer-engineering/overview/"
+"x": "NUS shows 'To be advised'; applications open around July 2027",
+"u": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/application-period/"
 }
 ],
 "pages": [
@@ -6644,7 +6644,7 @@
 "recheck": [
 {
 "w": "Official 2027 tuition list for science master's",
-"x": "The 2027 CS guide already gives RMB 50,000 a year",
+"x": "The list says science fees come after approval; the 2027 CS guide already gives RMB 50,000 a year",
 "u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf"
 }
 ],
@@ -8321,20 +8321,20 @@
 ],
 "fees": {
 "cols": [
-"Course (2026 international, indicative)",
+"Course (2027 international, indicative)",
 "First year",
 "Whole course"
 ],
 "rows": [
 [
 "Master of Information Technology",
-"A$63,000",
-"A$130,500"
+"A$65,500",
+"A$136,500"
 ],
 [
 "Master of Data Science & Decisions",
-"A$62,000",
-"A$128,000"
+"A$65,000",
+"A$134,000"
 ]
 ],
 "links": [
@@ -8343,7 +8343,7 @@
 "u": "https://www.unsw.edu.au/study/how-to-apply/fees"
 }
 ],
-"foot": "UNSW's indicative fees are for 2026 and are reviewed each year; 2027 fees will be higher."
+"foot": "These are UNSW's 2027 indicative fees, shown on each course page once you choose 'International'. Fees are reviewed each year."
 },
 "notes": [
 "Applying from India counts as 'offshore', and offshore deadlines are about two months earlier than onshore ones. Term 1 2027 has closed; Term 2 (25 Feb 2027) and Term 3 (10 Jun 2027) are open.",
@@ -8351,13 +8351,7 @@
 "Left out: UNSW's Master of Data Science and Master of Cyber Security, which are now online only.",
 "Physics: the only taught course is a certificate for school teachers (https://www.unsw.edu.au/science/study-with-us/study-areas/physics)."
 ],
-"recheck": [
-{
-"w": "2027 fees (2026 indicative fees shown)",
-"x": "Check before applying",
-"u": "https://www.unsw.edu.au/study/how-to-apply/fees"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -8450,11 +8444,15 @@
 "u": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-computer-science/ai-masters-track/"
 },
 {
+"t": "New MSE in Artificial Intelligence",
+"u": "https://www.cs.jhu.edu/academic-programs/graduate-studies/masters-artificial-intelligence/"
+},
+{
 "t": "Human Language Technology Concentration",
 "u": "https://www.clsp.jhu.edu/human-language-technology-masters/"
 }
 ],
-"note": "Usually 3 semesters. You can add the AI track or the Human Language Technology (NLP/speech) concentration.",
+"note": "Usually 3 semesters. You can add the AI track or the Human Language Technology (NLP/speech) concentration. A separate MSE in AI launches in 2027-28: to join it, apply for this course for Fall 2027 and pick 'AI' as your area of interest. Changing over later isn't guaranteed.",
 "fields": [
 "it"
 ],
@@ -8638,7 +8636,7 @@
 "notes": [
 "All three courses take Fall and Spring starts; the Spring 2027 deadlines have passed.",
 "No GRE is required for any of the three courses.",
-"JHU Engineering for Professionals also runs a full-time, in-person AI master's in Washington DC, its only programme that sponsors F-1 visas (see its admission requirements). No programme page with 2027 dates or fees was found, so it isn't listed as a course yet.",
+"Left out: the AI master's from Engineering for Professionals. Its page describes an online course, and its international-students page says none of its programmes can sponsor an F-1 visa (https://ep.jhu.edu/admissions-aid/admission-requirements/international-students/). JHU's catalogue still mentions a Washington DC version that can.",
 "Physics: the department only admits PhD students (https://krieger.jhu.edu/graduate-admissions/programs-and-deadlines/). The separate Applied Physics master's is online (https://ep.jhu.edu/programs/applied-physics/).",
 "Startup & analytics: you need a paid check of your Indian degree by a NACES member agency when you apply to the Carey courses."
 ],
@@ -8647,11 +8645,6 @@
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
 "u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
-},
-{
-"w": "Engineering for Professionals in-person AI master's (Washington DC): programme page, dates and fees",
-"x": "Only the F-1 note in EP's admission requirements was found",
-"u": "https://e-catalogue.jhu.edu/engineering/engineering-professionals/admission-requirements/"
 }
 ],
 "pages": [
@@ -9647,7 +9640,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Next intake is January 2028"
 }
 ],
 "fees": {
@@ -10124,7 +10118,7 @@
 "w": "UChicago Master of Engineering tuition for 2027-28",
 "x": "2026-27 rate shown",
 "u": "https://bursar.uchicago.edu/tuition-and-fees",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -10474,7 +10468,7 @@
 "recheck": [
 {
 "w": "MSc Information Engineering (Heilbronn) tuition",
-"x": "Not on its course page",
+"x": "Its page gives only the €97 semester fee and points to the general tuition page",
 "u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc"
 }
 ],
@@ -10679,7 +10673,7 @@
 "w": "Fudan Physics tuition",
 "x": "Fudan only gives a range for all courses, RMB 50,000 to 458,000 a year; ask the Department of Physics",
 "u": "https://iso.fudan.edu.cn/_upload/article/files/50/31/d35c9ec34ba4947e598663df37f3/f0b08a5f-5f2f-48ae-8bde-564e281a24f9.pdf",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -11210,7 +11204,12 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Semester 2 2027 closes (ANU-wide date)",
+"d": "2027-05-15"
+}
+],
 "links": [
 {
 "t": "Course Page, Requirements & Fees",
@@ -11295,7 +11294,7 @@
 "w": "ANU Quantum Technology: is there a July 2027 start?",
 "x": "Not on the course page. ANU's closing date for February 2027 was 15 December, so July or 2028 would be next",
 "u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -11658,7 +11657,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; apply early"
 },
 {
 "id": "mon-ds",
@@ -11686,7 +11686,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; apply early"
 },
 {
 "id": "mon-it",
@@ -11714,7 +11715,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; apply early"
 },
 {
 "id": "mon-cyber",
@@ -11742,7 +11744,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; apply early"
 },
 {
 "id": "mon-bis",
@@ -11762,7 +11765,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; apply early"
 }
 ],
 "fees": {
@@ -14251,7 +14255,7 @@
 "w": "Seoul National University autumn 2027 graduate guide",
 "x": "Only the spring 2027 guide is out; check then for Physics",
 "u": "https://en.snu.ac.kr/admission/graduate/application",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -14455,7 +14459,7 @@
 "notes": [
 "Admission is by entrance examination. The AY2027 summer exam applications closed 4 Jun 2026; the winter exam (IPC and Creative Informatics only, for October 2027 entry) closed 17 Nov 2026.",
 "Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; entry is April 2028, or October 2027 in some departments.",
-"All applicants must send an official TOEFL score; most IST lectures have been taught in English since April 2026.",
+"All applicants must send an official TOEFL score. For the AY2028 summer exam it must be from a test taken on or after 1 September 2025; Tokyo confirms the rules in late April 2027. Most IST lectures have been taught in English since April 2026.",
 "Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes.",
 "Physics: the English-taught physics course (GSGC) closed on 22 December 2026 for October 2027 (https://www.phys.s.u-tokyo.ac.jp/en/%E5%9B%BA%E5%AE%9A%E3%83%9A%E3%83%BC%E3%82%B8/462/).",
 "Startup: the English-taught Technology Management for Innovation course closed on 31 October 2026 for October 2027 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/international-admission/III%E3%80%90G30%E3%80%91%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf)."
@@ -14963,7 +14967,24 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+},
+{
+"l": "Stage 5",
+"d": "2027-08-23"
+}
+],
 "links": [
 {
 "t": "Course Page",
@@ -14972,6 +14993,10 @@
 {
 "t": "Entry Requirements",
 "u": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/entry-requirements/"
+},
+{
+"t": "Application Stages & Dates",
+"u": "https://www.alliancembs.manchester.ac.uk/study/masters/how-to-apply/"
 }
 ],
 "note": "Needs an upper second-class degree (60%) in a quantitative subject, and computing and engineering are named. Manchester wants maths-type modules in every year of your degree, so check your transcript.",
@@ -14987,7 +15012,20 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Stage 2",
+"d": "2027-03-01"
+},
+{
+"l": "Stage 3",
+"d": "2027-05-04"
+},
+{
+"l": "Stage 4",
+"d": "2027-07-04"
+}
+],
 "links": [
 {
 "t": "Course Page & Requirements",
@@ -16303,18 +16341,23 @@
 "id": "nu-ce",
 "name": "MS Computer Engineering",
 "deg": "MS",
-"deadlines": [],
+"deadlines": [
+{
+"l": "Fall 2027 deadline",
+"d": "2027-02-26"
+}
+],
 "links": [
 {
 "t": "Course Details",
 "u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/masters/computer-engineering/index.html"
 },
 {
-"t": "ECE Admissions (TOEFL, tips)",
+"t": "ECE Admissions (deadline, TOEFL, tips)",
 "u": "https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/admissions/"
 }
 ],
-"note": "Fall entry only; no fixed MS deadline, and the portal may close when the cohort is full. GRE not required for Fall 2027; TOEFL 90 minimum. ECE prioritises 'First Class with Distinction' Indian applicants.",
+"note": "Fall entry only. GRE not required for Fall 2027; TOEFL 90 minimum. ECE prioritises 'First Class with Distinction' Indian applicants.",
 "fields": [
 "it"
 ],
@@ -16433,8 +16476,7 @@
 "MS CS decisions follow the round you apply in (e.g. by 31 Dec -> decision by 10 Feb). With 1,700+ applications for ~250 offers, apply in an early round.",
 "Apply through The Graduate School online application; choose the terminal MS option (not PhD) unless you want a PhD.",
 "Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes.",
-"Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html).",
-"MS Computer Engineering has no fixed deadline and may close once it's full."
+"Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html)."
 ],
 "recheck": [],
 "pages": [
@@ -18058,14 +18100,14 @@
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science.",
 "Physics: PhD only; there's no separate master's (https://lsa.umich.edu/physics/graduate-students/program-details.html).",
 "Startup: Michigan's Master of Entrepreneurship no longer takes students.",
-"AI Engineering's 15 January date comes from the deadlines page Industrial & Operations Engineering keeps for its MEng and AI courses. The electrical and computer engineering page couldn't be opened, so check it there too."
+"AI Engineering's 15 January date comes from the deadlines page Industrial & Operations Engineering keeps for its MEng and AI courses. The electrical and computer engineering pages give no date of their own."
 ],
 "recheck": [
 {
 "w": "MEng AI Engineering (ECE) tuition",
 "x": "New course for Fall 2027; its rate isn't out",
 "u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -18347,11 +18389,20 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-05-31"
+}
+],
 "links": [
 {
 "t": "Requirements & Fees",
 "u": "https://www.cb.cityu.edu.hk/en/masters/our-programmes/department-of-information-systems/msc-artificial-intelligence-in-business"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p85"
 }
 ],
 "note": "Takes a recognised bachelor's with a middle-level knowledge of IT or business, which a CS degree covers. Applications are read as they arrive, so apply early.",
@@ -18367,11 +18418,20 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-04-30"
+}
+],
 "links": [
 {
 "t": "Requirements & Fees",
 "u": "https://www.cb.cityu.edu.hk/en/masters/our-programmes/department-of-information-systems/msc-business-and-data-analytics-information-analytics-management-iam-stream"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/college-of-business/p84"
 }
 ],
 "note": "Takes any bachelor's that included enough maths. You may be interviewed. Applications are read as they arrive, so apply early.",
@@ -18387,11 +18447,20 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Application deadline (rolling review)",
+"d": "2027-05-31"
+}
+],
 "links": [
 {
 "t": "Course Page",
 "u": "https://www.cb.cityu.edu.hk/en/masters/our-programmes/department-of-information-systems/msc-business-information-systems-financial-and-intelligent-technology-stream"
+},
+{
+"t": "Application Deadline",
+"u": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p05b"
 }
 ],
 "note": "Asks for a middle-level knowledge of IT or finance. The course's other stream, Management of Intelligent Systems, is mainly for people without an IT background.",
@@ -18685,7 +18754,7 @@
 "w": "Physics for international students",
 "x": "Look for the fall 2027 graduate guide and check if the physics department accepts a computer science degree.",
 "u": "https://graduate2.korea.ac.kr/admission/guide.html",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -21557,7 +21626,16 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Application closes (opens 1 Feb)",
+"d": "2027-05-15"
+},
+{
+"l": "LMU International Office deadline",
+"d": "2027-07-15"
+}
+],
 "links": [
 {
 "t": "Admission Requirements & Application",
@@ -22106,9 +22184,9 @@
 },
 {
 "w": "KFUPM MS in Quantum Computing: open for 2027-28?",
-"x": "KFUPM marks which courses are open when applications start on 3 January",
+"x": "All of KFUPM's computing project courses are marked closed until applications start on 3 January; check then",
 "u": "https://ms.kfupm.edu.sa/",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -22950,7 +23028,7 @@
 },
 {
 "w": "Application fee for on-campus master's",
-"x": "Not shown on the programme pages",
+"x": "The FAQ says there is a fee but gives no amount",
 "u": "https://masters.brown.edu/admissions/masters-programs-faq"
 }
 ],
@@ -23586,6 +23664,10 @@
 "£39,330"
 ],
 [
+"MSc by Research, Computer Science",
+"£34,765"
+],
+[
 "Application assessment fee (2027 entry)",
 "£75"
 ]
@@ -23596,11 +23678,15 @@
 "u": "https://warwick.ac.uk/services/finance/studentfinance/fees/postgraduatefees/"
 },
 {
+"t": "Postgraduate Research Fees (Band 2)",
+"u": "https://warwick.ac.uk/services/finance/studentfinance/fees/pgr/"
+},
+{
 "t": "How to Apply (application fee)",
 "u": "https://warwick.ac.uk/study/postgraduate/apply/"
 }
 ],
-"foot": "The MSc by Research isn't on the taught-fees table."
+"foot": "The MSc by Research pays Warwick's overseas research fee; Computer Science is in Band 2."
 },
 "notes": [
 "English for all four: IELTS 6.5 overall with no component below 6.0 (Band A).",
@@ -23609,13 +23695,7 @@
 "Left out: and data programmes tied to economics, behaviour, health or visualisation.",
 "Physics: checked. Warwick has no taught physics master's. The Physics MSc by Research asks for an upper second-class degree and depends on finding a supervisor (https://warwick.ac.uk/study/postgraduate/courses/msc-physics-by-research/)."
 ],
-"recheck": [
-{
-"w": "MSc by Research (Computer Science) fee",
-"x": "Not on the taught-fees table",
-"u": "https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science-by-research/"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Requirements",
@@ -23999,8 +24079,8 @@
 "recheck": [
 {
 "w": "Joint MSc DS & AI (IIT Madras): 2027 application dates and entrance exam",
-"x": "IIT Madras site still shows the July 2025 intake",
-"u": "https://ge.iitm.ac.in/uob/datascience/"
+"x": "Last round: 12 January to 28 February 2026, test later, results in June. 2027 dates aren't up yet",
+"u": "https://admissions.ge.iitm.ac.in/iitm-birmingham-dsai"
 }
 ],
 "pages": [
@@ -24496,8 +24576,8 @@
 {
 "w": "Duke business analytics (MQM) tuition for 2027",
 "x": "Fuqua shows US$87,800 for the July 2026 start; the 2027 figure isn't out",
-"u": "https://admissions.fuqua.duke.edu/portal/oneyear",
-"d": "2026-12-23"
+"u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/tuition-costs",
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -25419,17 +25499,25 @@
 "$90"
 ],
 [
+"Engineering & Computer Science graduate tuition, international (2026-27)",
+"$40,444 a year ($20,222 a semester)"
+],
+[
 "MCS tuition from Fall 2027 (self-supporting)",
-"Use the Illinois Cost Calculator; no figure published"
+"Not published yet"
 ]
 ],
 "links": [
 {
 "t": "MCS Tuition, Fees & Financial Assistance",
 "u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees"
+},
+{
+"t": "2026-27 Graduate Tuition Rates (Registrar)",
+"u": "https://www.registrar.illinois.edu/g-tuition-rates-2627/"
 }
 ],
-"foot": "UIUC publishes graduate tuition through its cost calculator rather than a fixed figure for the new self-supporting MCS."
+"foot": "The MCS becomes self-supporting in Fall 2027, so its own rate may differ from the 2026-27 figure."
 },
 "notes": [
 "Siebel School: you need a 4-year bachelor's (a 3-year degree may not be eligible), GPA 3.0 in the last two years, and CS background (programming, data structures & algorithms, architecture, theory). Everything, including the $90 fee, must arrive by 11:59 pm CT; submit a month early.",
@@ -25441,7 +25529,7 @@
 "recheck": [
 {
 "w": "Self-supporting MCS tuition from Fall 2027",
-"x": "Only the cost calculator is linked",
+"x": "The 2026-27 engineering and computing rate is shown; the new MCS rate isn't out",
 "u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees"
 }
 ],
@@ -26573,7 +26661,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date; apply 3 months before the start"
 },
 {
 "id": "adl-maiml",
@@ -26593,7 +26682,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date; apply 3 months before the start"
 },
 {
 "id": "adl-mds",
@@ -26613,7 +26703,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date; apply 3 months before the start"
 },
 {
 "id": "adl-tie",
@@ -26654,7 +26745,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date; apply 3 months before the start"
 }
 ],
 "fees": {
@@ -26949,7 +27041,24 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Round 3 closes",
+"d": "2027-02-04"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
+},
+{
+"l": "Final round (6) closes",
+"d": "2027-07-08"
+}
+],
 "links": [
 {
 "t": "Course Page, Requirements & Fees",
@@ -26969,7 +27078,24 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Round 3 closes",
+"d": "2027-02-04"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
+},
+{
+"l": "Final round (6) closes",
+"d": "2027-07-08"
+}
+],
 "links": [
 {
 "t": "Course Page, Requirements & Fees",
@@ -28037,7 +28163,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 },
 {
 "id": "dur-ai",
@@ -28057,7 +28184,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 },
 {
 "id": "dur-aircv",
@@ -28077,7 +28205,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 },
 {
 "id": "dur-aiip",
@@ -28097,7 +28226,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 },
 {
 "id": "dur-ent",
@@ -28138,7 +28268,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 },
 {
 "id": "dur-ba",
@@ -28158,7 +28289,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "No closing date given; at least 8 weeks before the start"
 }
 ],
 "fees": {
@@ -28467,7 +28599,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: apply 3 months before the October start"
 },
 {
 "id": "polimi-dsab",
@@ -28487,7 +28620,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: apply 3 months before the October start"
 },
 {
 "id": "polimi-eds",
@@ -29297,6 +29431,10 @@
 "DKK 100,000 a year"
 ],
 [
+"MSc Quantum Information Science",
+"€8,700 a semester (about €17,400 a year)"
+],
+[
 "Application fee",
 "DKK 1,120 (about EUR 150)"
 ]
@@ -29305,9 +29443,13 @@
 {
 "t": "Application and Tuition Fees",
 "u": "https://www.ku.dk/studies/admission/application-and-tuition-fees"
+},
+{
+"t": "Quantum Course Fee (Study in Denmark)",
+"u": "https://studyindenmark.dk/portal/university-of-copenhagen-ucph/north-campus/quantum-information-science"
 }
 ],
-"foot": "Copenhagen estimates living costs at EUR 1,280-1,800 a month."
+"foot": "The quantum course's fee is from Study in Denmark, the Danish government's official portal, which lists the same fee for Computer Science. Copenhagen estimates living costs at EUR 1,280-1,800 a month."
 },
 "notes": [
 "The Computer Science page warns that access to the application portal is currently restricted after a cyber-attack on the university; check before the 15 Jan deadline.",
@@ -29315,14 +29457,7 @@
 "Physics: the MSc in Physics is left out; it needs set credits in mechanics, thermodynamics, electromagnetism and advanced physics (https://studies.ku.dk/masters/physics/admission-requirements/).",
 "Startup: Copenhagen has no general business or entrepreneurship master's for a CS graduate (the business school is a separate institution)."
 ],
-"recheck": [
-{
-"w": "MSc Quantum Information Science tuition for 2027",
-"x": "Copenhagen gives only a range for all courses, €10,000-17,000 a year",
-"u": "https://www.ku.dk/studies/admission/application-and-tuition-fees",
-"d": "2026-12-23"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",
@@ -30410,7 +30545,7 @@
 },
 "notes": [
 "From April 2027 the school merges its six departments (incl. Computer Science, Information Networking and Multimedia Engineering) into one Department of Information Science and Technology.",
-"IST has announced changes to the international selection for April 2028 entry; the new guidelines aren't out yet.",
+"For April 2028 entry (and October 2027), Osaka plans this English course's selection for June 2027. Your TOEFL, IELTS or TOEIC score must be from a test taken after May 2025, and you hand it in at the pre-screening. The full guide isn't out yet (https://www.ist.osaka-u.ac.jp/english/news/newsDetailNews.php?id=678).",
 "Left out: the general Japanese-language selections and Pure & Applied Mathematics.",
 "Physics: the English-taught International Physics Course closed on 6 November 2026 for both 2027 intakes (https://www.sci.osaka-u.ac.jp/en/admissions/graduate-admissions/).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
@@ -30418,7 +30553,7 @@
 "recheck": [
 {
 "w": "ITSCE application guide for April 2028 entry (selection changes announced)",
-"x": "Guide not out yet; check from spring 2027",
+"x": "Selection is planned for June 2027; guide not out yet, so check from spring 2027",
 "u": "https://www.ist.osaka-u.ac.jp/english/examinees/"
 }
 ],
@@ -30742,14 +30877,14 @@
 "recheck": [
 {
 "w": "IGP(C) Fall 2027 application dates",
-"x": "Next call starts January 2027",
+"x": "Usually mid-January to early April; the 2027 dates aren't out",
 "u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
 },
 {
 "w": "Physics master's in English, IGP(C), for autumn 2027",
 "x": "The next call opens in January 2027 and usually runs to early April; check then whether a CS degree qualifies",
 "u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -31279,7 +31414,7 @@
 "recheck": [
 {
 "w": "MSc Data Science winter 2027/28 application window",
-"x": "Opens 'late spring' 2027",
+"x": "Opens 'late spring' 2027. Berlin's site wasn't answering on 24 December",
 "u": "https://www.mi.fu-berlin.de/en/data-science/prospective-students/index.html"
 }
 ],
@@ -31418,7 +31553,12 @@
 "fields": [
 "it"
 ],
-"deadlines": [],
+"deadlines": [
+{
+"l": "Visa applicants: fall 2027 deadline",
+"d": "2027-02-28"
+}
+],
 "links": [
 {
 "t": "Informatics Admission",
@@ -31801,7 +31941,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: closes when full"
 },
 {
 "id": "ucd-phys",
@@ -31821,7 +31962,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: closes when full"
 },
 {
 "id": "ucd-space",
@@ -31841,7 +31983,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"tag": "Rolling: closes when full"
 }
 ],
 "fees": {
@@ -33734,7 +33877,7 @@
 "w": "Arizona graduate tuition for 2027-28",
 "x": "2026-27 estimate shown",
 "u": "https://financialaid.arizona.edu/cost/graduate-professional",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": []
@@ -33896,7 +34039,7 @@
 "w": "Maryland MS Quantum Computing fees",
 "x": "2027-28 rates (2026-27 shown)",
 "u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": []
@@ -33976,7 +34119,7 @@
 "w": "IISc MTech application dates for 2027-28",
 "x": "The 2027-28 notice isn't out; last year applications opened on 11 February",
 "u": "https://www.iisc.ac.in/admissions/m-tech-m-des/",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": []
@@ -34100,7 +34243,7 @@
 "w": "Waterloo international master's tuition",
 "x": "Rates from fall 2027 (winter 2027 shown)",
 "u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international",
-"d": "2026-12-23"
+"d": "2026-12-24"
 }
 ],
 "pages": [],

@@ -6918,16 +6918,16 @@
     {
      "for": "UNSW: Master of Information Technology (8543) (A$20,000 a year)",
      "college": "unsw",
-     "fee": "A$130,500",
+     "fee": "A$136,500",
      "amount": "A$40,000",
-     "pct": 31
+     "pct": 29
     },
     {
      "for": "UNSW: Master of Data Science & Decisions (8959) (A$20,000 a year)",
      "college": "unsw",
-     "fee": "A$128,000",
+     "fee": "A$134,000",
      "amount": "A$40,000",
-     "pct": 31
+     "pct": 30
     },
     {
      "for": "UNSW: Master of Commerce (A$20,000 a year)",
@@ -14771,16 +14771,16 @@
     {
      "for": "UNSW: Master of Information Technology (8543)",
      "college": "unsw",
-     "fee": "A$130,500",
+     "fee": "A$136,500",
      "amount": "A$10,000",
-     "pct": 8
+     "pct": 7
     },
     {
      "for": "UNSW: Master of Data Science & Decisions (8959)",
      "college": "unsw",
-     "fee": "A$128,000",
+     "fee": "A$134,000",
      "amount": "A$10,000",
-     "pct": 8
+     "pct": 7
     },
     {
      "for": "UNSW: Master of Commerce",
