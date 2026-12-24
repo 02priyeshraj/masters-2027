@@ -1870,7 +1870,12 @@
 "US$150"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics",
+"u": "https://mitsloan.mit.edu/master-of-business-analytics/admissions/tuition-and-financial-aid"
+}
+],
 "foot": ""
 }
 ]
@@ -2122,7 +2127,12 @@
 "$23,239 per quarter (11-18 units)"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management Science & Engineering",
+"u": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission"
+}
+],
 "foot": "2027-28 rates not published yet."
 }
 ]
@@ -3045,7 +3055,12 @@
 "£7,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation, Entrepreneurship & Management",
+"u": "https://www.imperial.ac.uk/business-school/study/masters/innovation-entrepreneurship-management/"
+}
+],
 "foot": ""
 },
 {
@@ -3333,7 +3348,12 @@
 "£75"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Technologies",
+"u": "https://www.ox.ac.uk/admissions/graduate/courses/msc-quantum-technologies#funding-and-costs"
+}
+],
 "foot": ""
 }
 ]
@@ -3758,7 +3778,20 @@
 "£85"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Data Intensive Science",
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphmpdis/finance"
+},
+{
+"t": "Fee source: Scientific Computing",
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphmpscm/finance"
+},
+{
+"t": "Fee source: Planetary Science & Life in the Universe",
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/pcasmppsl/finance"
+}
+],
 "foot": "From each course's fee calculator, overseas status."
 },
 {
@@ -3781,7 +3814,12 @@
 "£85"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Bioscience Enterprise",
+"u": "https://postgraduate.study.cam.ac.uk/courses/directory/egcempbse/finance"
+}
+],
 "foot": ""
 }
 ]
@@ -4694,7 +4732,16 @@
 "£44,400"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/entrepreneurship-msc"
+},
+{
+"t": "Fee source: Quantum Technologies",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/quantum-technologies-msc"
+}
+],
 "foot": ""
 },
 {
@@ -4711,7 +4758,20 @@
 "£36,800"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Digital Innovation",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/digital-innovation-msc"
+},
+{
+"t": "Fee source: Engineering, Innovation & Entrepreneurship",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/engineering-innovation-and-entrepreneurship-msc"
+},
+{
+"t": "Fee source: Prosperity, Innovation & Entrepreneurship",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/prosperity-innovation-and-entrepreneurship-msc"
+}
+],
 "foot": ""
 },
 {
@@ -4728,7 +4788,16 @@
 "£48,600"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Physics & Engineering in Medicine",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/physics-and-engineering-medicine-msc"
+},
+{
+"t": "Fee source: Space Science & Engineering: Space Technology",
+"u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/space-science-and-engineering-space-technology-msc"
+}
+],
 "foot": ""
 },
 {
@@ -5530,7 +5599,16 @@
 "S$109"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Venture Creation",
+"u": "https://scale.nus.edu.sg/programmes/graduate/msc-(venture-creation)"
+},
+{
+"t": "Fee source: Management of Technology & Innovation",
+"u": "https://cde.nus.edu.sg/isem/masters-of-science-management-of-technology-and-innovation-programme/"
+}
+],
 "foot": ""
 },
 {
@@ -5549,7 +5627,12 @@
 "S$100"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics",
+"u": "https://msba.nus.edu.sg/programme/"
+}
+],
 "foot": ""
 },
 {
@@ -6000,7 +6083,12 @@
 "HK$330,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation & Technology",
+"u": "https://msc.ischool.hku.hk/"
+}
+],
 "foot": "Full-time over 10 months."
 }
 ]
@@ -6507,7 +6595,12 @@
 "S$18,530"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technopreneurship & Innovation",
+"u": "https://www.ntu.edu.sg/ntupreneur/programmes/postgraduate-programmes/msctip-en/tuition-fees-funding-grants-and-financial-aid"
+}
+],
 "foot": ""
 },
 {
@@ -6530,7 +6623,12 @@
 "S$50"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Precision Scientific Instrumentation",
+"u": "https://www.ntu.edu.sg/science/admissions/graduate/msc-programmes-by-coursework/msc-in-precision-scientific-instrumentation/tuition-fees"
+}
+],
 "foot": ""
 },
 {
@@ -6951,7 +7049,12 @@
 "Extra; see the University of Washington page"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: GIX Dual Master's with the University of Washington",
+"u": "https://gix.tsinghua.edu.cn/en/Admissions.htm"
+}
+],
 "foot": ""
 }
 ]
@@ -7294,7 +7397,12 @@
 "See the engineering table above"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Integrated Product Design",
+"u": "https://ipd.me.upenn.edu/admissions/"
+}
+],
 "foot": "2027-28 rates not published yet."
 }
 ]
@@ -8160,7 +8268,12 @@
 "HK$199,200"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Physics",
+"u": "https://www.gs.cuhk.edu.hk/programmes/science/msc-physics"
+}
+],
 "foot": ""
 },
 {
@@ -8393,7 +8506,12 @@
 "AUD $100,500"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Commerce",
+"u": "https://www.unsw.edu.au/study/postgraduate/master-of-commerce?studentType=International"
+}
+],
 "foot": ""
 }
 ]
@@ -9005,7 +9123,12 @@
 "$37,002.25"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Industrial Engineering & Operations Research",
+"u": "https://ieor.berkeley.edu/academics/master-of-engineering/how-to-apply/"
+}
+],
 "foot": "From the registrar's fee schedule linked in the table above. 2027-28 rates not published yet."
 }
 ]
@@ -9361,7 +9484,12 @@
 "CHF 730 to 2,190"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Master in Management Science & Engineering",
+"u": "https://www.epfl.ch/schools/cdm/college-of-management-of-technology/education/masters/master_in_management_technology_entrepreneurship/mte-application-admission/"
+}
+],
 "foot": ""
 }
 ]
@@ -10109,8 +10237,8 @@
 "notes": [
 "MPCS and the research MS Data Science use UChicago's shared master's application: Round 1 closed 2 Nov 2026; Round 2 closes 1 Feb 2027; Round 3 closes 3 May 2027, but some programmes may not take part in Round 3.",
 "Applied Data Science and Applied AI have their own deadlines; apply by 26 Jan 2027 if you need a visa.",
-"Left out: Computational Analysis & Public Policy, Financial Mathematics, Biomedical Informatics and the online Applied Data Science programme.",
-"Physics: the Master of Science in the Physical Sciences isn't listed, because its site (https://mspsd.uchicago.edu/) wouldn't load, so I couldn't check whether it's taking applications.",
+"Left out: Computational Analysis & Public Policy, Financial Mathematics, Statistics, Computational & Applied Mathematics, Biomedical Informatics and the online Applied Data Science programme.",
+"Physics: there's no physics master's here. The Physical Sciences Division's own list of master's courses doesn't include one (https://physicalsciences.uchicago.edu/academics/).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
 "recheck": [
@@ -10876,6 +11004,10 @@
 {
 "t": "Course Details, Requirements & Dates",
 "u": "https://www.sydney.edu.au/courses/courses/pc/master-of-computer-science-advanced-entry.html"
+},
+{
+"t": "Application Dates",
+"u": "https://www.sydney.edu.au/study/applying/application-dates.html"
 }
 ],
 "note": "2 years; for graduates with a computing qualification and a 65% (credit) average.",
@@ -10905,6 +11037,10 @@
 {
 "t": "Course Details, Requirements & Dates",
 "u": "https://www.sydney.edu.au/courses/courses/pc/master-of-data-science0.html"
+},
+{
+"t": "Application Dates",
+"u": "https://www.sydney.edu.au/study/applying/application-dates.html"
 }
 ],
 "note": "1.5 years; needs a bachelor's showing a background in programming or statistics, with a 65% average.",
@@ -10934,6 +11070,10 @@
 {
 "t": "Course Details, Requirements & Dates",
 "u": "https://www.sydney.edu.au/courses/courses/pc/master-of-cybersecurity.html"
+},
+{
+"t": "Application Dates",
+"u": "https://www.sydney.edu.au/study/applying/application-dates.html"
 }
 ],
 "note": "1.5 years; needs a cognate bachelor's with a 65% average and a major or minor in IT.",
@@ -10963,6 +11103,10 @@
 {
 "t": "Course Details, Requirements & Dates",
 "u": "https://www.sydney.edu.au/courses/courses/pc/master-of-engineering-software-engineering.html"
+},
+{
+"t": "Application Dates",
+"u": "https://www.sydney.edu.au/study/applying/application-dates.html"
 }
 ],
 "note": "1.5 years; needs an engineering bachelor's in the relevant discipline with a 65% average.",
@@ -11339,7 +11483,12 @@
 "AUD $57,640"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Science in Quantum Technology",
+"u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT"
+}
+],
 "foot": ""
 },
 {
@@ -11374,7 +11523,12 @@
 "A$57,640"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://programsandcourses.anu.edu.au/2027/program/MEINV"
+}
+],
 "foot": "Two years."
 }
 ]
@@ -11612,7 +11766,12 @@
 "CA$5,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management in Analytics",
+"u": "https://www.mcgill.ca/desautels/programs/mma/admissions/tuition-financial-aid"
+}
+],
 "foot": ""
 }
 ]
@@ -12646,7 +12805,16 @@
 "HK$250"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technology Leadership & Entrepreneurship",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-tle"
+},
+{
+"t": "Fee source: Physics",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-phys"
+}
+],
 "foot": ""
 },
 {
@@ -12673,7 +12841,20 @@
 "HK$800"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Information Systems Management",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ism"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-ba"
+},
+{
+"t": "Fee source: Financial Technology",
+"u": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-fintech"
+}
+],
 "foot": ""
 }
 ]
@@ -12899,7 +13080,7 @@
 "deadlines": [
 {
 "l": "Application deadline",
-"d": "2027-03-30"
+"d": "2027-03-31"
 }
 ],
 "links": [
@@ -13522,7 +13703,12 @@
 "£2,500"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://www.business-school.ed.ac.uk/msc/entrepreneurship-innovation/fees-living-expenses"
+}
+],
 "foot": ""
 },
 {
@@ -13544,7 +13730,16 @@
 "£60"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: AI for Business",
+"u": "https://www.business-school.ed.ac.uk/msc/ai-business/fees-living-expenses"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.business-school.ed.ac.uk/msc/business-analytics/fees-living-expenses"
+}
+],
 "foot": ""
 }
 ]
@@ -14102,7 +14297,16 @@
 "See the fees page"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Strategic Entrepreneurship & Innovation",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/strategic-entrepreneurship-and-innovation-msc/fees"
+},
+{
+"t": "Fee source: MedTech Innovation & Entrepreneurship",
+"u": "https://www.kcl.ac.uk/study/postgraduate-taught/courses/medtech-innovation-entrepreneurship/fees"
+}
+],
 "foot": ""
 }
 ]
@@ -15115,7 +15319,12 @@
 "£2,500"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation Management & Entrepreneurship",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/08199/msc-innovation-management-and-entrepreneurship/"
+}
+],
 "foot": ""
 },
 {
@@ -15134,7 +15343,12 @@
 "Not stated on the course page"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Nuclear Science & Technology",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/02275/msc-nuclear-science-and-technology/"
+}
+],
 "foot": ""
 },
 {
@@ -15153,7 +15367,12 @@
 "£60"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Digital Transformation",
+"u": "https://www.alliancembs.manchester.ac.uk/study/masters/msc-digital-transformation/"
+}
+],
 "foot": ""
 },
 {
@@ -15180,7 +15399,24 @@
 "£60"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Data Science & AI",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22195/msc-data-science-and-artificial-intelligence-computer-science-data-informatics/#fees"
+},
+{
+"t": "Fee source: Data Science & AI",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22197/msc-data-science-and-artificial-intelligence-mathematics/#fees"
+},
+{
+"t": "Fee source: Business Analytics & AI",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22043/msc-business-analytics-and-artificial-intelligence/"
+},
+{
+"t": "Fee source: Data Science & AI",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/22194/msc-data-science-and-artificial-intelligence-business-and-management/"
+}
+],
 "foot": ""
 }
 ]
@@ -15449,7 +15685,12 @@
 "AUD $60,952"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Technology",
+"u": "https://study.uq.edu.au/study-options/programs/master-quantum-technology-5711?year=2027"
+}
+],
 "foot": ""
 },
 {
@@ -15464,7 +15705,12 @@
 "AUD $60,952"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business",
+"u": "https://study.uq.edu.au/study-options/programs/master-business-5583?year=2027"
+}
+],
 "foot": ""
 }
 ]
@@ -16240,7 +16486,12 @@
 "€4,327 a year"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: QMI: Master's in Quantum, Mathematics & Computer Science",
+"u": "https://quriosity.telecom-paris.fr/qmi/apply.html"
+}
+],
 "foot": "The 2027-28 rate will be slightly higher."
 }
 ]
@@ -16793,7 +17044,7 @@
 "links": [
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
-"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/e27df070-a2d4-45c1-910f-67f71e8b4dc4.pdf"
 },
 {
 "t": "Chinese Government Scholarship (Type B) - deadline",
@@ -16830,7 +17081,7 @@
 "links": [
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
-"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/e27df070-a2d4-45c1-910f-67f71e8b4dc4.pdf"
 },
 {
 "t": "Chinese Government Scholarship (Type B) - deadline",
@@ -16863,7 +17114,7 @@
 "links": [
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
-"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/e27df070-a2d4-45c1-910f-67f71e8b4dc4.pdf"
 },
 {
 "t": "Chinese Government Scholarship (Type B) - deadline",
@@ -16896,7 +17147,7 @@
 "links": [
 {
 "t": "2027 English-taught Master's Catalogue (PDF)",
-"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/f4b1552d-ca71-4f8e-ae27-b201d4811b90.pdf"
+"u": "https://iczu.zju.edu.cn/_upload/article/files/25/a1/842e33f040caaf0d1341eaa5dba3/e27df070-a2d4-45c1-910f-67f71e8b4dc4.pdf"
 },
 {
 "t": "Chinese Government Scholarship (Type B) - deadline",
@@ -17013,7 +17264,12 @@
 "CNY 800"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Master in Innovation, Entrepreneurship & Global Leadership",
+"u": "http://en.som.zju.edu.cn/programs/piegl.aspx"
+}
+],
 "foot": ""
 }
 ]
@@ -17868,7 +18124,12 @@
 "HK$267,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Knowledge & Technology Management",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/45100-mt-mtt"
+}
+],
 "foot": ""
 },
 {
@@ -17891,7 +18152,20 @@
 "HK$399,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technology Entrepreneurship",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/07001-fte-pte"
+},
+{
+"t": "Fee source: Global Business & Decision Analysis",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/44094-bfm-bpm"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-maf-map"
+}
+],
 "foot": ""
 },
 {
@@ -17910,7 +18184,16 @@
 "HK$8,400"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Advanced Photonic Technology & Materials",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/11045-mft-mpt"
+},
+{
+"t": "Fee source: Microelectronics Technology & Materials",
+"u": "https://www.polyu.edu.hk/study/pg/tpg/2027/11044-mft"
+}
+],
 "foot": ""
 }
 ]
@@ -18617,7 +18900,16 @@
 "HK$360,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Artificial Intelligence in Business",
+"u": "https://www.cb.cityu.edu.hk/en/masters/our-programmes/department-of-information-systems/msc-artificial-intelligence-in-business"
+},
+{
+"t": "Fee source: Business & Data Analytics",
+"u": "https://www.cb.cityu.edu.hk/en/masters/our-programmes/department-of-information-systems/msc-business-and-data-analytics-information-analytics-management-iam-stream"
+}
+],
 "foot": ""
 },
 {
@@ -18632,7 +18924,12 @@
 "HK$428,400"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Venture Creation",
+"u": "https://www.cityu.edu.hk/en/cai/programmes/msvc/admission-and-tuition"
+}
+],
 "foot": ""
 }
 ]
@@ -19306,7 +19603,15 @@
 "links": [
 {
 "t": "Course Details",
-"u": "https://www.ri.cmu.edu/ri_static_content.html?menu_id=322"
+"u": "https://www.ri.cmu.edu/education/graduate/msr/"
+},
+{
+"t": "How to Apply & Deadline",
+"u": "https://www.ri.cmu.edu/education/graduate/msr/apply"
+},
+{
+"t": "Tuition",
+"u": "https://www.ri.cmu.edu/education/graduate/msr/tuition"
 }
 ],
 "note": "Robotics Institute (part of SCS); research master's, 4 semesters. 2025: 155 of 396 admitted (39%); GRE Quant 167-170; median salary $133,500.",
@@ -20525,7 +20830,28 @@
 "£37,700"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation & Entrepreneurship",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-innovation-and-entrepreneurship/"
+},
+{
+"t": "Fee source: Social Innovation & Entrepreneurship",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-social-innovation-and-entrepreneurship/"
+},
+{
+"t": "Fee source: Digital Business Innovation",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/ma-digital-business-innovation/"
+},
+{
+"t": "Fee source: Technology Innovation & Entrepreneurship",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-technology-innovation-and-entrepreneurship/"
+},
+{
+"t": "Fee source: Management",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-management-entrepreneurship-and-innovation/"
+}
+],
 "foot": ""
 },
 {
@@ -20542,7 +20868,16 @@
 "£37,300"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Optoelectronic & Quantum Technologies",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-optoelectronic-and-quantum-technologies/"
+},
+{
+"t": "Fee source: Nuclear Science & Engineering",
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-nuclear-science-and-engineering/"
+}
+],
 "foot": ""
 },
 {
@@ -20949,7 +21284,12 @@
 "About $78,780, plus fees"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Science & Technology",
+"u": "https://engineering.nyu.edu/academics/programs/quantum-science-and-technology-ms"
+}
+],
 "foot": ""
 },
 {
@@ -20972,7 +21312,12 @@
 "$95"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Management",
+"u": "https://www.sps.nyu.edu/join/graduate-admissions/tuition-and-financial-aid.html"
+}
+],
 "foot": ""
 }
 ]
@@ -21872,7 +22217,12 @@
 "£39,400"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Social Innovation & Entrepreneurship",
+"u": "https://www.lse.ac.uk/study-at-lse/graduate/msc-social-innovation-and-entrepreneurship"
+}
+],
 "foot": "LSE sets no closing date for these; 22 April 2027 is its funding deadline."
 }
 ]
@@ -22234,7 +22584,12 @@
 "SAR 11,250"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Computing",
+"u": "https://coe.kfupm.edu.sa/academics/graduate-programs/mx-programs/mx-in-quantum-computing"
+}
+],
 "foot": "Use the calculator on the application site to see your discount."
 }
 ]
@@ -23327,7 +23682,12 @@
 "NZ$81,989.80 for the full course"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-business-analytics.html"
+}
+],
 "foot": ""
 }
 ]
@@ -23724,7 +24084,12 @@
 "See course page"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation & Entrepreneurship",
+"u": "https://warwick.ac.uk/fac/sci/wmg/study/masters-degrees/entrepreneurship/"
+}
+],
 "foot": ""
 },
 {
@@ -24111,7 +24476,12 @@
 "£32,580"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Physics & Technology of Nuclear Reactors",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/nuclear-and-energy-courses/physics-technology-nuclear-reactors-msc"
+}
+],
 "foot": ""
 },
 {
@@ -24146,7 +24516,16 @@
 "£34,830"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Sustainable Innovation & Entrepreneurship",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/sustainable-innovation-and-entrepreneurship-msc?location=India"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/business-analytics-msc?location=India"
+}
+],
 "foot": "The pages open on UK fees: pick India as your location."
 }
 ]
@@ -24508,7 +24887,7 @@
 "links": [
 {
 "t": "Degree Page",
-"u": "https://fintech.meng.duke.edu/degree"
+"u": "https://masters.pratt.duke.edu/fintech/"
 },
 {
 "t": "Application Deadlines",
@@ -24614,7 +24993,12 @@
 "$107,040 (three semesters)"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Engineering Management",
+"u": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
+}
+],
 "foot": ""
 },
 {
@@ -24633,7 +25017,12 @@
 "US$125"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantitative Management: Business Analytics",
+"u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/tuition-costs"
+}
+],
 "foot": ""
 },
 {
@@ -24831,7 +25220,12 @@
 "SEK 900"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://www.lunduniversity.lu.se/study/entrepreneurship-and-innovation-masters-programme-one-year-EAGEI"
+}
+],
 "foot": ""
 }
 ]
@@ -25094,7 +25488,12 @@
 "US$90"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics & AI",
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics/ms-business-analytics-on-campus/admissions/"
+}
+],
 "foot": ""
 }
 ]
@@ -26040,6 +26439,12 @@
 "w": "2027-28 exemption from the non-EU differentiated fee",
 "x": "To be announced",
 "u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees"
+},
+{
+"w": "Paris-Saclay national master's fee for 2026-27",
+"x": "2025-26 fee shown; the page says the new one is coming soon",
+"u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+"d": "2026-12-24"
 }
 ],
 "pages": [
@@ -26258,6 +26663,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/f753/advanced-computer-science-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in computer science; 12 months.",
@@ -26283,6 +26692,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/i537/advanced-computer-science-artificial-intelligence-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in computer science.",
@@ -26308,6 +26721,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/g313/advanced-computer-science-cloud-computing-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in computer science.",
@@ -26333,6 +26750,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/g314/advanced-computer-science-data-analytics-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in computer science with a breadth of relevant modules.",
@@ -26358,6 +26779,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "School of Mathematics; 2:1 in a subject with significant maths, statistics or computing.",
@@ -26383,6 +26808,10 @@
 {
 "t": "Course Page",
 "u": "https://courses.leeds.ac.uk/i070/high-performance-graphics-and-games-engineering-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "Bachelor's in computer science; heavy C++, systems and graphics.",
@@ -26411,6 +26840,10 @@
 {
 "t": "Course Details, Requirements & Fees",
 "u": "https://courses.leeds.ac.uk/K147/quantum_technologies_msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "Names computer science as an accepted degree (2:1) if it has substantial physics and maths. You must show evidence that you're familiar with quantum physics, so finish a quantum mechanics course before you apply. Leeds says it's flexible and judges each application on its merits.",
@@ -26465,6 +26898,10 @@
 {
 "t": "Course Details, Requirements & Fees",
 "u": "https://courses.leeds.ac.uk/J796/management_of_information_systems_and_digital_innovation_msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in business, management or a relevant subject; the page names computing, information systems and engineering.",
@@ -26490,6 +26927,10 @@
 {
 "t": "Course Details, Requirements & Fees",
 "u": "https://courses.leeds.ac.uk/I285/global_strategy_and_innovation_management_msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "2:1 in any subject. Includes two weeks of guaranteed work experience.",
@@ -26515,6 +26956,10 @@
 {
 "t": "Course Page, Requirements & Fees",
 "u": "https://courses.leeds.ac.uk/g503/business-analytics-and-decision-sciences-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "Needs a 2:1 and comfort with quantitative work. IELTS 6.5 with 6.0 in each part.",
@@ -26540,6 +26985,10 @@
 {
 "t": "Course Page, Requirements & Fees",
 "u": "https://courses.leeds.ac.uk/K198/ai_for_business_msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.leeds.ac.uk/masters-applying/doc/apply-masters-courses"
 }
 ],
 "note": "Needs a 2:1 in any subject. How companies choose, build and manage AI. IELTS 6.5 with 6.0 in each part.",
@@ -26601,7 +27050,16 @@
 "£32,600"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Technologies",
+"u": "https://courses.leeds.ac.uk/K147/quantum_technologies_msc"
+},
+{
+"t": "Fee source: Enterprise & Entrepreneurship",
+"u": "https://courses.leeds.ac.uk/G183/enterprise_and_entrepreneurship_msc"
+}
+],
 "foot": "Global Strategy & Innovation Management is also £32,600."
 },
 {
@@ -26624,7 +27082,20 @@
 "£32,600"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management of Information Systems & Digital Innovation",
+"u": "https://courses.leeds.ac.uk/J796/management_of_information_systems_and_digital_innovation_msc"
+},
+{
+"t": "Fee source: Business Analytics & Decision Sciences",
+"u": "https://courses.leeds.ac.uk/g503/business-analytics-and-decision-sciences-msc"
+},
+{
+"t": "Fee source: AI for Business",
+"u": "https://courses.leeds.ac.uk/K198/ai_for_business_msc"
+}
+],
 "foot": ""
 }
 ]
@@ -26817,7 +27288,16 @@
 "A$150"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technology, Innovation & Entrepreneurship",
+"u": "https://adelaide.edu.au/study/degrees/master-of-technology-innovation-and-entrepreneurship/int/"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://adelaide.edu.au/study/degrees/master-of-business-analytics/int/"
+}
+],
 "foot": ""
 }
 ]
@@ -27178,7 +27658,16 @@
 "£2,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Space Science",
+"u": "https://www.gla.ac.uk/postgraduate/taught/space-science/"
+},
+{
+"t": "Fee source: Management with Enterprise & Business Growth",
+"u": "https://www.gla.ac.uk/postgraduate/taught/managementwithenterprise/"
+}
+],
 "foot": ""
 },
 {
@@ -27197,7 +27686,16 @@
 "£38,670"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Data Analytics for Economics & Finance",
+"u": "https://www.gla.ac.uk/postgraduate/taught/dataanalyticsforeconomicsfinance/"
+},
+{
+"t": "Fee source: Financial Technology",
+"u": "https://www.gla.ac.uk/postgraduate/taught/financialtechnology/"
+}
+],
 "foot": ""
 }
 ]
@@ -27757,7 +28255,12 @@
 "SEK 900"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technology-based Entrepreneurship",
+"u": "https://www.kth.se/en/studies/master/technology-based-entrepreneurship"
+}
+],
 "foot": ""
 }
 ]
@@ -27790,6 +28293,10 @@
 {
 "t": "Course Page (2027)",
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-computer-science-msc"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in a relevant subject (CS, AI, computer engineering, data science, cyber, IS, EE and similar).",
@@ -27815,6 +28322,10 @@
 {
 "t": "Course Page (2027)",
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject with at least one maths and one programming module.",
@@ -27840,6 +28351,10 @@
 {
 "t": "Course Page (2027)",
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/cybersecurity-and-artificial-intelligence-msc"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in computer applications, CS, cybersecurity or software engineering.",
@@ -27865,6 +28380,10 @@
 {
 "t": "Course Page (2027)",
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. Run by the Information School, which describes it as a flexible conversion course open to STEM and non-STEM graduates, so it starts from the basics.",
@@ -27897,6 +28416,10 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. IELTS 6.5 with 6.0 in each part.",
@@ -27926,6 +28449,10 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "Fintech for graduates of any subject, 2:1. IELTS 6.5 with 6.0 in each part.",
@@ -27955,6 +28482,10 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
+},
+{
+"t": "Application Deadlines",
+"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. How organisations choose and run technology. IELTS 6.5 with 6.0 in each part.",
@@ -28039,7 +28570,20 @@
 "£34,550"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/business-analytics-msc"
+},
+{
+"t": "Fee source: Financial Technology & Innovation",
+"u": "https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/financial-technology-and-innovation-msc"
+},
+{
+"t": "Fee source: Information Systems Management",
+"u": "https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/information-systems-management-msc"
+}
+],
 "foot": "Sheffield fixes the fee for the length of the course."
 }
 ]
@@ -28358,7 +28902,16 @@
 "£35,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management",
+"u": "https://www.durham.ac.uk/business/courses/management-entrepreneurship-n2p309/"
+},
+{
+"t": "Fee source: Computational Astrophysics",
+"u": "https://www.durham.ac.uk/study/courses/computational-astrophysics-g6t209/"
+}
+],
 "foot": ""
 },
 {
@@ -29195,7 +29748,12 @@
 "SEK 900"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Industrial Management & Innovation",
+"u": "https://www.uu.se/en/study/programme/masters-programme-industrial-management-and-innovation"
+}
+],
 "foot": ""
 }
 ]
@@ -29486,7 +30044,12 @@
 "See the programme page"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Information Science",
+"u": "https://www.ku.dk/studies/admission/application-and-tuition-fees"
+}
+],
 "foot": ""
 }
 ]
@@ -30106,7 +30669,20 @@
 "US$62,955"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship",
+"u": "https://foster.uw.edu/academics/degree-programs/master-of-science-in-entrepreneurship/program-fees-financing/"
+},
+{
+"t": "Fee source: Information Systems",
+"u": "https://foster.uw.edu/academics/degree-programs/master-of-science-in-information-systems/tuition-and-fees/"
+},
+{
+"t": "Fee source: Business Analytics",
+"u": "https://foster.uw.edu/academics/degree-programs/master-science-business-analytics/program-fees-financing-msba/"
+}
+],
 "foot": ""
 },
 {
@@ -30125,7 +30701,12 @@
 "$70,428"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Technology Innovation",
+"u": "https://gix.uw.edu/graduate/msti/tuition"
+}
+],
 "foot": ""
 }
 ]
@@ -30476,7 +31057,12 @@
 "$82,387"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation & Entrepreneurship: Technology",
+"u": "https://www.bu.edu/met/degrees-certificates/ms-innovation-entrepreneurship-technology/"
+}
+],
 "foot": ""
 }
 ]
@@ -30760,7 +31346,12 @@
 "CA$4,500"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management Analytics",
+"u": "https://www.ualberta.ca/en/business/programs/master-management-analytics/financial-investment.html"
+}
+],
 "foot": ""
 }
 ]
@@ -30928,6 +31519,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "2:1; open with or without a CS first degree. For the AI title you take the AI project and an extra 40 credits of core AI modules. Jubilee Campus, 12 months.",
@@ -30953,6 +31548,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "School of Computer Science; 2:1 with an affinity for programming and/or advanced statistics.",
@@ -30978,6 +31577,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "School of Mathematical Sciences; choose the statistical machine learning & AI pathway (others are business analytics and health/pharmacology).",
@@ -31003,6 +31606,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/human-computer-interaction-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Taught by the School of Computer Science and the Department of Engineering; no programming experience needed. 2:1 in CS, engineering, natural or social sciences, or art & design; IELTS 6.5.",
@@ -31028,6 +31635,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cybersecurity.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "School of Computer Science, Jubilee Campus; technical, organisational and industry-focused security training. 2:1.",
@@ -31053,6 +31664,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cyberphysical-systems-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "School of Computer Science: AI, robotics, cyber security, modelling & simulation and interactive systems. 2:1 with programming skills shown by study or experience.",
@@ -31078,6 +31693,10 @@
 {
 "t": "Course Page",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/machine-learning-in-science-msc.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Run by Physics & Astronomy with Computer Science and Mathematical Sciences; machine learning applied to scientific problems. 2:1 in physics, maths, CS, chemistry or engineering (a high 2:2 may be considered).",
@@ -31111,6 +31730,10 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Nottingham's startup master's. 2:1 in any subject.",
@@ -31140,6 +31763,10 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "2:1 in any subject. A direct way to use a computing degree in business.",
@@ -31169,6 +31796,10 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "2:1 in a business, engineering or science-related subject.",
@@ -31198,6 +31829,10 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Asks for a 2:1 and names no subject. It's run by the engineering faculty and covers energy in buildings, so choose it only if that area interests you.",
@@ -31227,6 +31862,10 @@
 {
 "t": "Application Dates & Deposit",
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.nottingham.ac.uk/pgstudy/how-to-apply/taught.aspx"
 }
 ],
 "note": "Names computer science and engineering as accepted degrees, with a 2:1 and some scientific computing. It leans on quantum mechanics, so expect to catch up on physics.",
@@ -31313,7 +31952,28 @@
 "£4,500"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship, Innovation & Management",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/entrepreneurship-innovation-and-management-msc.html"
+},
+{
+"t": "Fee source: Business, Analytics & AI",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/business-analytics-and-ai-msc.html"
+},
+{
+"t": "Fee source: Industrial Management & Information Systems",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/industrial-management-and-information-systems.html"
+},
+{
+"t": "Fee source: Sustainable Energy & Entrepreneurship",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/sustainable-energy-and-entrepreneurship-msc.html"
+},
+{
+"t": "Fee source: Quantum Science & Technology",
+"u": "https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/quantum-science-and-technology-msc.html"
+}
+],
 "foot": "The pages open on UK fees: choose 'I'm an international student'."
 }
 ]
@@ -31834,7 +32494,12 @@
 "US$1,575"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics & Information Management",
+"u": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/tuition.php"
+}
+],
 "foot": ""
 }
 ]
@@ -32060,7 +32725,16 @@
 "€70"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Digital Innovation & AI",
+"u": "https://www.smurfitschool.ie/programmes/masters/mscindigitalinnovation/eligibilityfees/"
+},
+{
+"t": "Fee source: Business Analytics & AI",
+"u": "https://www.smurfitschool.ie/programmes/masters/mscinbusinessanalytics/eligibilityfees/"
+}
+],
 "foot": ""
 },
 {
@@ -32079,7 +32753,16 @@
 "€30,095"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Physics",
+"u": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=PROG&MAJR=F012"
+},
+{
+"t": "Fee source: Space Science & Technology",
+"u": "https://hub.ucd.ie/usis/!W_HU_MENU.P_PUBLISH?p_tag=PROG&MAJR=F060"
+}
+],
 "foot": ""
 }
 ]
@@ -32386,7 +33069,12 @@
 "$115"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://wpcarey.asu.edu/masters-programs/entrepreneurship"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -32453,7 +33141,12 @@
 "SEK 360,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Innovation",
+"u": "https://www.hhs.se/en/education/study-at-sse/tuition-and-fees/"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -32522,7 +33215,12 @@
 "€16,000 plus regional tax"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Management",
+"u": "https://www.luiss.it/en/courses-and-masters-programmes/graduate-school/management"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -32610,7 +33308,16 @@
 "€120"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Global Innovation & Entrepreneurship",
+"u": "https://em-lyon.com/en/student/master/msc-global-innovation-entrepreneurship"
+},
+{
+"t": "Fee source: Master in Data Science & AI Strategy",
+"u": "https://em-lyon.com/en/student/master/master-data-science-and-ai-strategy"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -32732,7 +33439,12 @@
 "About C$2,600"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Ivey MSc in Management: Digital Management",
+"u": "https://www.ivey.uwo.ca/msc/admission/cost/"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -32899,7 +33611,12 @@
 "$54,158.40"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurial Leadership",
+"u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -33074,7 +33791,14 @@
 "foot": "Marshall says tuition usually rises 3-5% a year."
 },
 "notes": [],
-"recheck": [],
+"recheck": [
+{
+"w": "USC Marshall tuition for 2026-27 or later",
+"x": "Marshall's page still shows the 2025-26 rate",
+"u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/tuition",
+"d": "2026-12-24"
+}
+],
 "pages": [],
 "feesMore": [
 {
@@ -33089,7 +33813,12 @@
 "US$175"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Analytics",
+"u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/admissions"
+}
+],
 "foot": ""
 }
 ]
@@ -33158,7 +33887,12 @@
 "€100"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://www.edhec.edu/en/programmes/masters-degree/business-degrees/msc-in-entrepreneurship-and-innovation"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -33254,7 +33988,16 @@
 "None"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business Innovation & Entrepreneurial Management",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/business-innovation-and-entrepreneurial-management-msc/2027/"
+},
+{
+"t": "Fee source: Management & Artificial Intelligence",
+"u": "https://www.lancaster.ac.uk/study/postgraduate/postgraduate-courses/management-and-artificial-intelligence-msc/2027/"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -33803,7 +34546,12 @@
 "¥20,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Engineering Physics",
+"u": "https://admissions.g30.nagoya-u.ac.jp/wp-content/uploads/2026/10/06_AY2027_G30_MEngPh_AdmissionRequirement.pdf"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -33967,7 +34715,12 @@
 "€7,720"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation, Technology & Entrepreneurship",
+"u": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -34036,7 +34789,12 @@
 "$4,484"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Computing",
+"u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees"
+}
+],
 "foot": "Mandatory fees are extra. 2027-28 rates aren't out yet."
 },
 "notes": [
@@ -34117,7 +34875,12 @@
 "₹35,800"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Technology",
+"u": "https://www.iisc.ac.in/admissions/fees-and-scholarships/"
+}
+],
 "foot": "IISc says tuition and other charges rise 5% a year."
 },
 "notes": [
@@ -34269,7 +35032,12 @@
 "C$72,774"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Business, Entrepreneurship & Technology",
+"u": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/master-business-entrepreneurship-and-technology/tuition-scholarships-and-financial-aid/tuition-and-other-fees"
+}
+],
 "foot": "The rate for a September 2027 start isn't out yet."
 }
 ]
@@ -34338,7 +35106,12 @@
 "€212"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Physics of Data",
+"u": "https://apply.unipd.it/courses/course/30-physics-data"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -34400,7 +35173,12 @@
 "$51,000"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Quantum Computing",
+"u": "https://www.physics.wisc.edu/graduate/msqc-program/"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -34498,7 +35276,12 @@
 "€150"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Innovation & Entrepreneurship",
+"u": "https://www.esade.edu/master-of-science/en/program/masters-in-innovation-entrepreneurship/fees-and-financing"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -34577,7 +35360,12 @@
 "€29,680"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: CentraleSupélec-ESSEC Entrepreneurs",
+"u": "https://www.essec.edu/en/program/msc-centralesupelec-essec-entrepreneurs/?tab=admission"
+}
+],
 "foot": ""
 },
 "notes": [],
@@ -34668,7 +35456,12 @@
 "€130"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Product Management & Technology",
+"u": "https://escp.eu/programmes/specialised-masters-MSc/MSc-product-management-technology"
+}
+],
 "foot": ""
 },
 "notes": [
@@ -34733,7 +35526,12 @@
 "S$63,220"
 ]
 ],
-"links": [],
+"links": [
+{
+"t": "Fee source: Entrepreneurship & Innovation",
+"u": "https://masters.smu.edu.sg/programme/master-entrepreneurship-innovation"
+}
+],
 "foot": "SMU says fees can still change."
 },
 "notes": [],

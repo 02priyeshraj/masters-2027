@@ -412,10 +412,12 @@ a.chip:hover{color:var(--link)}
     <a href="#courses/colleges" data-sub="courses/colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
     <a href="#courses/rankings" data-sub="courses/rankings"><svg class="ic sm"><use href="#i-trophy"/></svg>Rankings</a>
     <a href="#courses/recheck" data-sub="courses/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nRecheck"></span></a>
+    <a href="report.html"><svg class="ic sm"><use href="#i-book"/></svg>Full report</a>
   </nav>
   <nav class="subnav" id="sub-schol" aria-label="Scholarships" hidden>
     <a href="#schol/all" data-sub="schol/all"><svg class="ic sm"><use href="#i-gift"/></svg>All scholarships<span class="nb" id="nSchol"></span></a>
     <a href="#schol/recheck" data-sub="schol/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nSRecheck"></span></a>
+    <a href="report.html"><svg class="ic sm"><use href="#i-book"/></svg>Full report</a>
   </nav>
 
   <!-- Shortlisted > Colleges -->
@@ -552,6 +554,8 @@ const scholShort=s=>{const o=rec(S.schol,s.id).short;return o!==undefined?o:auto
 const sApplied=s=>rec(S.schol,s.id).status==="Applied";
 const sAppliedOn=s=>rec(S.schol,s.id).applied||"";
 const sNext=s=>(s.deadlines||[]).filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
+/* what stands in for the date when a scholarship has none */
+const noDl=s=>s.noDate||(s.apply==='auto'?'Same as the course deadline':s.apply==='optin'&&!(s.recheck||[]).length?'With your course application':(s.recheck||[]).length?'Not published yet':'No fixed date; see the details');
 const covRange=s=>{const p=(s.cover||[]).map(x=>x.pct).filter(x=>typeof x==="number");if(!p.length)return null;return [Math.min(...p),Math.max(...p)]};
 const covText=s=>{const r=covRange(s);if(!r)return "";return r[0]===r[1]?`${r[0]}%`:`${r[0]}–${r[1]}%`};
 const scholsFor=c=>SCHOLS.filter(s=>scopeCourses(s).includes(c));
@@ -759,7 +763,7 @@ function scardHtml(s,open){
     </div>
     <div class="side">
       ${covBlock(s)}
-      <div><div class="k">${I("i-cal","sm")}Deadline</div>${(s.deadlines||[]).length?dlRows(s.deadlines):`<span class="hint">${s.apply==="auto"?"Same as the course deadline":"Not published yet"}</span>`}<div style="margin-top:6px">${s.apply==="auto"&&!(s.deadlines||[]).length?"":dlPill(n,(s.deadlines||[]).length)}</div></div>
+      <div><div class="k">${I("i-cal","sm")}Deadline</div>${(s.deadlines||[]).length?dlRows(s.deadlines):`<span class="hint">${esc(noDl(s))}</span>`}<div style="margin-top:6px">${(s.deadlines||[]).length||noDl(s)==="Not published yet"?dlPill(n,(s.deadlines||[]).length):""}</div></div>
       <div><div class="k">${I("i-star","sm")}Shortlist</div>${starBtn("schol",s.id,on,{auto})}${auto?`<div class="autonote" style="margin-top:6px">${I("i-info","sm")}<span>Added because a course it covers is shortlisted.</span></div>`:""}</div>
       ${on&&s.apply==="separate"?`<div><div class="k">${I("i-flag","sm")}My status</div>${statusSel("schol",s.id,sApplied(s))}</div><div class="appliedbox${ap?" on":""}"><label class="k" for="sd-${esc(s.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="sd-${esc(s.id)}" data-applied="schol" data-id="${esc(s.id)}" value="${esc(ap)}"></div>`:""}
     </div></article>`}
@@ -782,7 +786,7 @@ function renderScholOne(){const m=location.hash.match(/^#scholarship-([a-z0-9-]+
 function srowHtml(s,col){
   const on=scholShort(s),n=sNext(s);
   return `<div class="srow"><div class="nm"><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a><div class="chips" style="margin-top:5px"><span class="chip ${KINDC[s.kind]||""}">${esc(KIND[s.kind]||"")}</span><span class="chip ${APPLYC[s.apply]||""}">${esc(APPLYS[s.apply]||"")}</span>${s.closed?`<span class="ctag" style="margin:0">Closed for 2027</span>`:""}</div></div>
-    <div class="dlist">${covBlock(s,col)}${(s.deadlines||[]).length?dlRows(s.deadlines)+`<div>${on&&s.apply==="separate"&&sApplied(s)?`<span class="pill p-ok">${I("i-check","sm")}Applied${sAppliedOn(s)?" "+esc(fmt(sAppliedOn(s))):""}</span>`:dlPill(n,true)}</div>`:`<div class="dl"><span class="lab">${s.apply==="auto"?"Same as the course deadline":"Deadline not published yet"}</span></div>`}</div>
+    <div class="dlist">${covBlock(s,col)}${(s.deadlines||[]).length?dlRows(s.deadlines)+`<div>${on&&s.apply==="separate"&&sApplied(s)?`<span class="pill p-ok">${I("i-check","sm")}Applied${sAppliedOn(s)?" "+esc(fmt(sAppliedOn(s))):""}</span>`:dlPill(n,true)}</div>`:`<div class="dl"><span class="lab">${esc(noDl(s))}</span></div>`}</div>
     <div class="act">${starBtn("schol",s.id,on,{auto:on&&rec(S.schol,s.id).short===undefined})}${on&&s.apply==="separate"?statusSel("schol",s.id,sApplied(s)):""}</div></div>`}
 function renderShortSchol(){
   const sh=SCHOLS.filter(scholShort),sep=sh.filter(s=>s.apply==="separate");

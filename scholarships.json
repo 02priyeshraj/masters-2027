@@ -3915,6 +3915,7 @@
      "u": "https://masters.pratt.duke.edu/admissions/tuition-financial-aid/"
     }
    ],
+   "noDate": "With your Pratt application, by its deadline",
    "cover": [],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -4380,6 +4381,7 @@
      "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/scholarship-for-international-students-of-tum"
     }
    ],
+   "noDate": "Once enrolled: 15 May (summer) and 15 November (winter)",
    "cover": [],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -4684,7 +4686,15 @@
      "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities"
     }
    ],
-   "recheck": [],
+   "noDate": "After you submit your course application",
+   "recheck": [
+    {
+     "w": "CMA CGM fund: 2027 application date",
+     "x": "The page gives no date",
+     "u": "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities",
+     "d": "2026-12-24"
+    }
+   ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
@@ -6245,6 +6255,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "Through your university after admission",
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Monthly payments after you start, usually for one year."
@@ -6465,8 +6476,16 @@
     "biz",
     "phys"
    ],
+   "noDate": "After admission; ask your department",
+   "recheck": [
+    {
+     "w": "SNU Global Scholarship: autumn 2027 dates",
+     "x": "The page gives no date for 2027",
+     "u": "https://en.snu.ac.kr/admission/graduate/scholarships/after_admission",
+     "d": "2026-12-24"
+    }
+   ],
    "cover": [],
-   "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -6554,6 +6573,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "No form: your department recommends you",
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
@@ -7595,6 +7615,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "Open now, until the places run out",
    "recheck": [],
    "when": "Told before you start at Adelaide.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -8930,6 +8951,7 @@
      "pct": 49
     }
    ],
+   "noDate": "By invitation, after you apply for the course",
    "deadlines": [],
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
@@ -10191,6 +10213,7 @@
      "u": "https://www.kth.se/en/studies/master/admissions/scholarships/kth-one-year-scholarship-1.290744"
     }
    ],
+   "noDate": "Once enrolled: April 2028 if you start in autumn 2027",
    "recheck": [],
    "when": "Late April of your first year.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -11096,6 +11119,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "Send the form with your course application",
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -12821,7 +12845,15 @@
     }
    ],
    "note": "The page doesn't mention nationality or a closing date, so ask MET Admissions when you get your offer.",
-   "recheck": [],
+   "noDate": "After admission, before classes start",
+   "recheck": [
+    {
+     "w": "Bridge to Boston: closing date for autumn 2027",
+     "x": "The page gives no date",
+     "u": "https://www.bu.edu/met/admissions/financial-aid/scholarships/bridge-to-boston-scholarship/",
+     "d": "2026-12-24"
+    }
+   ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "$2,500 off each semester's bill."
   },
@@ -13081,6 +13113,7 @@
      "u": "https://optics.arizona.edu/prospective-students/grad-faqs"
     }
    ],
+   "noDate": "Once enrolled: each spring",
    "cover": [],
    "recheck": [],
    "when": "Applied for each spring for the next academic year.",
@@ -13711,6 +13744,7 @@
      "u": "https://www.polyu.edu.hk/mm/study/tpg/ba/"
     }
    ],
+   "noDate": "By invitation, in May 2027",
    "deadlines": [],
    "recheck": [],
    "when": "After May 2027, when invited applicants apply.",
@@ -14025,9 +14059,17 @@
     }
    ],
    "note": "GIX students can't get the Chinese Government Scholarship through Tsinghua, only through the embassy route in their home country. GIX's page doesn't mention the Asian Future Leaders Scholarship, so ask before counting on it.",
+   "noDate": "Ask GIX; you reapply every year",
+   "recheck": [
+    {
+     "w": "Tsinghua GIX tuition scholarship: 2027 date",
+     "x": "The page gives no date",
+     "u": "https://gix.tsinghua.edu.cn/en/Admissions/cost_scholarship.htm",
+     "d": "2026-12-24"
+    }
+   ],
    "cover": [],
    "deadlines": [],
-   "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
@@ -14166,6 +14208,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "Once enrolled",
    "deadlines": [],
    "recheck": [],
    "when": "After you enrol.",
@@ -15130,6 +15173,7 @@
     "biz",
     "phys"
    ],
+   "noDate": "Open now, reviewed in rounds",
    "cover": [],
    "deadlines": [],
    "recheck": [],
@@ -15671,9 +15715,17 @@
      "u": "https://www.utm.utoronto.ca/mmi/application/awards"
     }
    ],
+   "noDate": "Ask the course office",
+   "recheck": [
+    {
+     "w": "HATCH Scholarship: how and when to apply",
+     "x": "The page gives no date",
+     "u": "https://www.utm.utoronto.ca/mmi/application/awards",
+     "d": "2026-12-24"
+    }
+   ],
    "cover": [],
    "deadlines": [],
-   "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
