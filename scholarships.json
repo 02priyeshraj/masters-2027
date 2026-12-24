@@ -7472,43 +7472,6 @@
    "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
   },
   {
-   "id": "au-maitri",
-   "region": "Australia",
-   "name": "Maitri Scholars Program",
-   "provider": "Australian Government (Centre for Australia-India Relations)",
-   "kind": "gov",
-   "scope": {
-    "countries": [
-     "Australia"
-    ]
-   },
-   "apply": "separate",
-   "value": "Scholarships for Indian students in Australian master's and PhD programmes, nominated by universities",
-   "coverNote": "Value set by the nominating university",
-   "deadlines": [],
-   "elig": [
-    "Indian students; universities nominate master's and PhD students, with priority for STEM fields."
-   ],
-   "links": [
-    {
-     "t": "Announcement: inaugural Maitri Scholars Program",
-     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program"
-    }
-   ],
-   "tag": "India only",
-   "recheck": [
-    {
-     "w": "Which universities offer it for 2027 and how to apply",
-     "x": "Only the 2023 launch announcement is published.",
-     "u": "https://ministers.education.gov.au/wong/inaugural-maitri-scholars-program",
-     "d": "2026-12-08"
-    }
-   ],
-   "cover": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
    "id": "au-unsw-isa",
    "region": "Australia",
    "name": "UNSW International Student Award",
@@ -7523,7 +7486,7 @@
    "value": "20% off tuition every year of the programme",
    "cover": [
     {
-     "for": "UNSW: both courses",
+     "for": "UNSW: all 3 courses",
      "college": "unsw",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -7539,6 +7502,11 @@
      "t": "UNSW scholarships for students from India",
      "u": "https://www.unsw.edu.au/study/your-future/india-scholarships"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -7573,7 +7541,14 @@
      "pct": 31
     },
     {
-     "for": "UNSW: both courses (full award)",
+     "for": "UNSW: Master of Commerce (A$20,000 a year)",
+     "college": "unsw",
+     "fee": "A$65,000 (first year)",
+     "amount": "A$20,000",
+     "pct": 31
+    },
+    {
+     "for": "UNSW: all 3 courses (full award)",
      "college": "unsw",
      "fee": "Tuition",
      "amount": "100% of tuition",
@@ -7584,6 +7559,10 @@
     {
      "l": "Term 1 2027 round closed",
      "d": "2026-10-30"
+    },
+    {
+     "l": "Term 2 2027 round closes",
+     "d": "2027-02-26"
     }
    ],
    "elig": [
@@ -7593,16 +7572,35 @@
     {
      "t": "UNSW scholarships for international students commencing Term 1, 2027",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1988"
+    },
+    {
+     "t": "Term 2 2027 round",
+     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027"
+    },
+    {
+     "t": "Term 2 2026 round (last year's rules)",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1923"
     }
    ],
-   "note": "The Term 1 2027 round closed on 30 Oct 2026; Data Science & Decisions also has a Term 3 intake.",
+   "note": "The Term 2 2027 round is open (1 Dec 2026 to 26 Feb 2027). You need a course offer by the closing date, and UNSW stops taking Commerce applications from India for Term 2 on 25 Feb, so apply for the course well before. Data Science & Decisions also has a Term 3 intake.",
    "recheck": [
+    {
+     "w": "Which awards are in the Term 2 2027 round",
+     "x": "UNSW's page gives only the dates so far. Last year's Term 2 round included this scholarship.",
+     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
+     "d": "2026-12-24"
+    },
     {
      "w": "Term 3 2027 round",
      "x": "Not published yet.",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Offers from late November for Term 1.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -7614,15 +7612,20 @@
    "provider": "The University of Melbourne",
    "kind": "uni",
    "scope": {
-    "colleges": [
-     "melbourne"
+    "courses": [
+     "mel-mcs",
+     "mel-mds",
+     "mel-mit",
+     "mel-mswe",
+     "mel-mis",
+     "mel-mei"
     ]
    },
    "apply": "auto",
    "value": "20% off tuition for the whole course (at least 180 awards)",
    "cover": [
     {
-     "for": "Melbourne: all 5 courses",
+     "for": "Melbourne: every course here except Business Analytics",
      "college": "melbourne",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -7631,7 +7634,8 @@
    ],
    "deadlines": [],
    "elig": [
-    "High-achieving international students with an offer for a master's starting from 2027; told within five working days of the course offer."
+    "High-achieving international students with an offer for a master's starting from 2027; ranked on course entry score.",
+    "You can't hold it with another fee discount."
    ],
    "links": [
     {
@@ -7650,8 +7654,12 @@
    "provider": "The University of Melbourne",
    "kind": "uni",
    "scope": {
-    "colleges": [
-     "melbourne"
+    "courses": [
+     "mel-mcs",
+     "mel-mds",
+     "mel-mit",
+     "mel-mswe",
+     "mel-mis"
     ]
    },
    "apply": "auto",
@@ -7711,7 +7719,7 @@
   {
    "id": "au-anu-chancellors",
    "region": "Australia",
-   "name": "ANU Chancellor's International Scholarship (India)",
+   "name": "ANU International Achievement Award",
    "provider": "Australian National University",
    "kind": "uni",
    "scope": {
@@ -7720,28 +7728,40 @@
     ]
    },
    "apply": "auto",
-   "value": "25% off tuition for the whole degree",
+   "value": "20% off tuition for the whole degree",
    "cover": [
     {
-     "for": "ANU: all 3 courses",
+     "for": "ANU: all 6 courses",
      "college": "anu",
      "fee": "Tuition",
-     "amount": "25% of tuition",
-     "pct": 25
+     "amount": "20% of tuition",
+     "pct": 20
     }
    ],
    "deadlines": [],
    "elig": [
-    "Commencing international students with an ANU offer; assessed automatically by citizenship category (India: 25%), on academic merit."
+    "New international students; for postgraduates, a GPA of at least 5.5 out of 7 (or the equivalent) in the degree used for admission.",
+    "India falls under this award. A separate one covers China, Japan, Korea and Mongolia.",
+    "Everyone who applies for admission is considered. Accept the scholarship offer as well as the course offer."
    ],
    "links": [
     {
-     "t": "ANU Chancellor's International Scholarship",
+     "t": "ANU International Achievement Award",
+     "u": "https://study.anu.edu.au/scholarships/find-scholarship/anu-international-achievement-award"
+    },
+    {
+     "t": "ANU Chancellor's International Scholarship (closed)",
      "u": "https://study.anu.edu.au/scholarships/find-scholarship/anu-chancellors-international-scholarship"
     }
    ],
+   "note": "ANU's 25% Chancellor's award for India is now marked closed on its page, so this is the one to plan on.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "when": "The scholarship offer comes with your admission offer letter.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -7776,6 +7796,11 @@
      "t": "Sydney International Student Award",
      "u": "https://www.sydney.edu.au/study/fees-and-loans/scholarships/sydney-international-student-award.html"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "A conditional award comes with your offer and becomes full once you meet all conditions.",
@@ -7839,13 +7864,19 @@
     }
    ],
    "elig": [
-    "No application: everyone holding an unconditional offer for a coursework degree by a round's close date is considered. Semester 1 2027 rounds closed (last 16 Nov 2026)."
+    "No application: everyone holding an unconditional offer for a coursework degree by a round's close date is considered. Semester 1 2027 rounds closed (last 16 Nov 2026).",
+    "Capped at A$40,000 if you also hold the Sydney International Student Award."
    ],
    "links": [
     {
      "t": "Vice-Chancellor's International Scholarships Scheme",
      "u": "https://www.sydney.edu.au/scholarships/e/vice-chancellor-international-scholarships-scheme.html"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -7900,8 +7931,13 @@
      "w": "Next application window",
      "x": "The last round ran 1 Apr - 24 May 2026.",
      "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-scholarship-program.html",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -7921,7 +7957,7 @@
    "value": "25% off tuition each semester",
    "cover": [
     {
-     "for": "UQ: all 3 courses",
+     "for": "UQ: all 5 courses",
      "college": "uq",
      "fee": "Tuition",
      "amount": "25% of tuition",
@@ -7938,8 +7974,13 @@
      "u": "https://scholarships.uq.edu.au/scholarship/uq-international-excellence-scholarship"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "when": "Told with your unconditional offer.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -7957,7 +7998,7 @@
    "value": "20% off tuition each semester",
    "cover": [
     {
-     "for": "UQ: all 3 courses",
+     "for": "UQ: all 5 courses",
      "college": "uq",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -7966,22 +8007,28 @@
    ],
    "deadlines": [],
    "elig": [
-    "International students starting full-time in 2027 with a competitive score; assessed automatically."
+    "International students starting full-time in 2027 with a competitive score; assessed automatically.",
+    "Not with another UQ tuition scholarship."
    ],
    "links": [
     {
      "t": "UQ International High Achievers Scholarship",
-     "u": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-award-india"
+     "u": "https://scholarships.uq.edu.au/scholarship/uq-international-high-achievers-scholarship"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "when": "Told with your unconditional offer.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "au-uq-faculty",
    "region": "Australia",
-   "name": "UQ Faculty International Scholarship (Engineering, Architecture & IT)",
+   "name": "UQ Faculty International Scholarship",
    "provider": "The University of Queensland",
    "kind": "uni",
    "scope": {
@@ -7993,7 +8040,7 @@
    "value": "10% off tuition each semester",
    "cover": [
     {
-     "for": "UQ: all 3 courses",
+     "for": "UQ: all 5 courses",
      "college": "uq",
      "fee": "Tuition",
      "amount": "10% of tuition",
@@ -8002,7 +8049,9 @@
    ],
    "deadlines": [],
    "elig": [
-    "International students starting full-time in 2027; assessed automatically."
+    "International students starting full-time in 2027; assessed automatically.",
+    "Each faculty has its own version, including Science and Business, so all the UQ courses here are covered.",
+    "Not with another UQ tuition scholarship."
    ],
    "links": [
     {
@@ -8010,8 +8059,13 @@
      "u": "https://scholarships.uq.edu.au/scholarship/uq-faculty-international-scholarship"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "when": "Told with your unconditional offer.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -8029,14 +8083,14 @@
    "value": "10% off tuition (WAM 65+) or 20% (WAM 75+) for the whole course",
    "cover": [
     {
-     "for": "UWA: both courses (10% award)",
+     "for": "UWA: all 3 courses (10% award)",
      "college": "uwa",
      "fee": "Tuition",
      "amount": "10% of tuition",
      "pct": 10
     },
     {
-     "for": "UWA: both courses (20% award)",
+     "for": "UWA: all 3 courses (20% award)",
      "college": "uwa",
      "fee": "Tuition",
      "amount": "20% of tuition",
@@ -8052,6 +8106,11 @@
      "t": "Global Excellence Scholarship",
      "u": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/global-excellence-scholarship"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -8072,14 +8131,14 @@
    "value": "15% off tuition (credit average) or 25% (distinction average)",
    "cover": [
     {
-     "for": "Adelaide: all 3 courses (15% award)",
+     "for": "Adelaide: all 5 courses (15% award)",
      "college": "adelaide",
      "fee": "Tuition",
      "amount": "15% of tuition",
      "pct": 15
     },
     {
-     "for": "Adelaide: all 3 courses (25% award)",
+     "for": "Adelaide: all 5 courses (25% award)",
      "college": "adelaide",
      "fee": "Tuition",
      "amount": "25% of tuition",
@@ -8100,6 +8159,11 @@
      "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-emerging-leaders-award-25/"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -8119,7 +8183,7 @@
    "value": "50% off tuition for the standard length of the degree (limited places)",
    "cover": [
     {
-     "for": "Adelaide: all 3 courses",
+     "for": "Adelaide: all 5 courses",
      "college": "adelaide",
      "fee": "Tuition",
      "amount": "50% of tuition",
@@ -8128,7 +8192,8 @@
    ],
    "deadlines": [],
    "elig": [
-    "Postgraduate: overall GPA of at least 6.7/7 (or comparable); selection panel; not with a sponsor's fee waiver."
+    "Postgraduate: overall GPA of at least 6.7/7 (or comparable); selection panel; not with a sponsor's fee waiver.",
+    "Applications opened on 24 Aug 2026 and are reviewed as they come in until places run out, so apply early."
    ],
    "links": [
     {
@@ -8136,8 +8201,13 @@
      "u": "https://adelaide.edu.au/study/scholarships/int/adelaide-academic-excellence-scholarship-50/"
     }
    ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
    "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "when": "Told before you start at Adelaide.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
@@ -8155,7 +8225,7 @@
    "value": "30% off tuition for the standard course length",
    "cover": [
     {
-     "for": "UTS: all 4 courses",
+     "for": "UTS: all 5 courses",
      "college": "uts",
      "fee": "Tuition",
      "amount": "30% of tuition",
@@ -8171,6 +8241,11 @@
      "t": "UTS Academic Excellence International Scholarship",
      "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-excellence-international-scholarship"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
@@ -8191,7 +8266,7 @@
    "value": "Full UTS tuition for the standard course length",
    "cover": [
     {
-     "for": "UTS: all 4 courses",
+     "for": "UTS: all 5 courses",
      "college": "uts",
      "fee": "Tuition",
      "amount": "100% of tuition",
@@ -8214,8 +8289,13 @@
      "w": "Spring 2027 round dates",
      "x": "UTS says it opens mid-March 2027.",
      "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-vice-chancellors-international-postgraduate-coursework-scholarship",
-     "d": "2026-12-08"
+     "d": "2026-12-24"
     }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
    ],
    "when": "Outcome early December for the February intake.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
@@ -15414,6 +15494,656 @@
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "au-wa-premier",
+   "region": "Australia",
+   "name": "Western Australian Premier's University Scholarship",
+   "provider": "Government of Western Australia, awarded by UWA",
+   "kind": "gov",
+   "scope": {
+    "courses": [
+     "uwa-mit",
+     "uwa-mds",
+     "uwa-ba"
+    ]
+   },
+   "apply": "separate",
+   "value": "A$50,000 once, taken off your UWA tuition (one award per round, two a year at UWA)",
+   "cover": [
+    {
+     "for": "UWA: Master of Information Technology; Master of Data Science",
+     "college": "uwa",
+     "fee": "A$108,800 (2 years at the 2027 fee)",
+     "amount": "A$50,000",
+     "pct": 46
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Semester 1 2027 starters: closes",
+     "d": "2027-03-19"
+    },
+    {
+     "l": "Semester 2 2027 starters: opens",
+     "d": "2027-05-10"
+    },
+    {
+     "l": "Semester 2 2027 starters: closes",
+     "d": "2027-09-10"
+    }
+   ],
+   "elig": [
+    "Citizens of 21 countries, India included, who are newly coming to Western Australia to study.",
+    "You need a UWA offer for at least two years of full-time study. These courses can be shorter if UWA gives you credit, so check the length on your offer.",
+    "Send a 500-1,000 word statement, plus proof of community service and of an academic, community or sporting achievement."
+   ],
+   "links": [
+    {
+     "t": "UWA application page",
+     "u": "https://www.uwa.edu.au/study/scholarship-listing/westernaustralianpremiersuniversityscholarshipf234681"
+    },
+    {
+     "t": "WA Government: application information",
+     "u": "https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-2-2026-application-information"
+    },
+    {
+     "t": "2027 guidelines (PDF)",
+     "u": "https://www.wa.gov.au/system/files/2026-11/western_australian_premiers_university_scholarship_guidelines_2027.pdf"
+    }
+   ],
+   "note": "UWA's Semester 1 closing date for applicants from India was 21 Dec 2026, so the Semester 2 round is the one to plan for. The guidelines call these dates indicative.",
+   "recheck": [],
+   "when": "Semester 1 starters hear in May 2027; Semester 2 starters in November 2027, after classes begin.",
+   "paid": "Taken off your UWA tuition."
+  },
+  {
+   "id": "au-uwa-isa",
+   "region": "Australia",
+   "name": "UWA International Student Award",
+   "provider": "The University of Western Australia",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uwa"
+    ]
+   },
+   "apply": "auto",
+   "value": "10% off tuition for the whole course",
+   "cover": [
+    {
+     "for": "UWA: all 3 courses",
+     "college": "uwa",
+     "fee": "Tuition",
+     "amount": "10% of tuition",
+     "pct": 10
+    }
+   ],
+   "elig": [
+    "Citizens of listed countries (India included) on a student visa, studying full-time.",
+    "UWA checks this when you apply and puts the award in your offer letter."
+   ],
+   "links": [
+    {
+     "t": "UWA International Student Award",
+     "u": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships/international-student-award"
+    }
+   ],
+   "note": "The page doesn't say whether it can be added to the Global Excellence Scholarship, so ask UWA.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "It's in your offer letter.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "au-mon-india",
+   "region": "Australia",
+   "name": "Monash International Student Excellence Scholarship (India)",
+   "provider": "Monash University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "monash"
+    ]
+   },
+   "apply": "auto",
+   "value": "A$10,000 a year off tuition for up to 2 years (70 awards)",
+   "cover": [
+    {
+     "for": "Monash: Master of Data Science; Master of Information Technology; Master of Business Information Systems",
+     "college": "monash",
+     "fee": "A$115,080 (2 years at the 2027 fee)",
+     "amount": "A$20,000",
+     "pct": 17
+    },
+    {
+     "for": "Monash: Master of Artificial Intelligence; Master of Cybersecurity",
+     "college": "monash",
+     "fee": "A$120,080 (2 years at the 2027 fee)",
+     "amount": "A$20,000",
+     "pct": 17
+    }
+   ],
+   "elig": [
+    "For students from India starting a postgraduate course at a Monash campus in Australia, with a course offer.",
+    "Needs a strong academic record: a Distinction or High Distinction average. Monash's page also asks for an ATAR of 95 or above (Australia's school-leaving rank), so ask how it reads Indian marks.",
+    "Keep an average of 70 each semester. It can't be deferred."
+   ],
+   "links": [
+    {
+     "t": "Monash International Student Excellence Scholarship",
+     "u": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-international-student-excellence-scholarship-6313-PG"
+    }
+   ],
+   "note": "Selection is run by Monash International Admissions. The page gives no separate form or closing date.",
+   "tag": "India only",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition each year."
+  },
+  {
+   "id": "au-mon-grant",
+   "region": "Australia",
+   "name": "Monash International Study Grant",
+   "provider": "Monash University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "monash"
+    ]
+   },
+   "apply": "auto",
+   "value": "A$5,000, A$10,000 or A$15,000, once",
+   "cover": [
+    {
+     "for": "Monash: Master of Data Science; Master of Information Technology; Master of Business Information Systems (smallest grant)",
+     "college": "monash",
+     "fee": "A$115,080 (2 years at the 2027 fee)",
+     "amount": "A$5,000",
+     "pct": 4
+    },
+    {
+     "for": "Monash: Master of Data Science; Master of Information Technology; Master of Business Information Systems (largest grant)",
+     "college": "monash",
+     "fee": "A$115,080 (2 years at the 2027 fee)",
+     "amount": "A$15,000",
+     "pct": 13
+    },
+    {
+     "for": "Monash: Master of Artificial Intelligence; Master of Cybersecurity (smallest grant)",
+     "college": "monash",
+     "fee": "A$120,080 (2 years at the 2027 fee)",
+     "amount": "A$5,000",
+     "pct": 4
+    },
+    {
+     "for": "Monash: Master of Artificial Intelligence; Master of Cybersecurity (largest grant)",
+     "college": "monash",
+     "fee": "A$120,080 (2 years at the 2027 fee)",
+     "amount": "A$15,000",
+     "pct": 12
+    }
+   ],
+   "elig": [
+    "Applicants from India, Vietnam, Bangladesh, Sri Lanka and Nepal with a full offer for a bachelor's or master's in Australia; assessed automatically.",
+    "Take at least 18 credit points a semester. Some courses may be left out.",
+    "Not with another scholarship or sponsorship that pays any of your fees."
+   ],
+   "links": [
+    {
+     "t": "2027 International Study Grants",
+     "u": "https://www.monash.edu/study/fees-scholarships/international-study-grants"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "One payment, split across your first two semesters."
+  },
+  {
+   "id": "au-mel-migs",
+   "region": "Australia",
+   "name": "Melbourne International Graduate Scholarship",
+   "provider": "The University of Melbourne",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mel-mcs",
+     "mel-mds",
+     "mel-mit",
+     "mel-mswe",
+     "mel-mis",
+     "mel-mei"
+    ]
+   },
+   "apply": "auto",
+   "value": "20% off tuition for the whole course (at least 300 awards)",
+   "cover": [
+    {
+     "for": "Melbourne: every course here except Business Analytics",
+     "college": "melbourne",
+     "fee": "Tuition",
+     "amount": "20% of tuition",
+     "pct": 20
+    }
+   ],
+   "elig": [
+    "For citizens of countries with a GDP of US$10,000 or less per person; India is on the list.",
+    "Offered to those ranked highest on course entry score.",
+    "You can't hold it with another fee discount, so it doesn't add to the 20% Excellence scholarship."
+   ],
+   "links": [
+    {
+     "t": "Melbourne International Graduate Scholarship",
+     "u": "https://scholarships.unimelb.edu.au/awards/melbourne-international-graduate-scholarship"
+    },
+    {
+     "t": "Eligible countries",
+     "u": "https://scholarships.unimelb.edu.au/eligible-countries/_nocache"
+    }
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "au-unsw-gua",
+   "region": "Australia",
+   "name": "Australia's Global University Award (UNSW)",
+   "provider": "UNSW Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "unsw"
+    ]
+   },
+   "apply": "auto",
+   "value": "A$10,000 once, off tuition",
+   "cover": [
+    {
+     "for": "UNSW: Master of Information Technology (8543)",
+     "college": "unsw",
+     "fee": "A$130,500",
+     "amount": "A$10,000",
+     "pct": 8
+    },
+    {
+     "for": "UNSW: Master of Data Science & Decisions (8959)",
+     "college": "unsw",
+     "fee": "A$128,000",
+     "amount": "A$10,000",
+     "pct": 8
+    },
+    {
+     "for": "UNSW: Master of Commerce",
+     "college": "unsw",
+     "fee": "A$100,500",
+     "amount": "A$10,000",
+     "pct": 10
+    }
+   ],
+   "elig": [
+    "International students with an offer for a full-time coursework degree; chosen on academic merit.",
+    "Limited places, so apply for your course early.",
+    "Can be held with the 20% International Student Award, but not with any other UNSW award."
+   ],
+   "links": [
+    {
+     "t": "Australia's Global University Award",
+     "u": "https://www.scholarships.unsw.edu.au/australias-global-university-award-puca1026"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Told with your admission offer.",
+   "paid": "Taken off your tuition in the second term of your first year, so plan to pay the first term in full."
+  },
+  {
+   "id": "au-unsw-bus",
+   "region": "Australia",
+   "name": "UNSW Business School International Scholarship",
+   "provider": "UNSW Business School",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "unsw-mcom"
+    ]
+   },
+   "apply": "separate",
+   "value": "A$5,000 off tuition for the minimum length of the course",
+   "cover": [
+    {
+     "for": "UNSW: Master of Commerce",
+     "college": "unsw",
+     "fee": "A$100,500",
+     "amount": "A$5,000",
+     "pct": 5
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Term 1 2027 round closed",
+     "d": "2026-10-30"
+    }
+   ],
+   "elig": [
+    "International students with an offer for an eligible Business School degree.",
+    "Chosen on academic merit, leadership, activities outside class and your reasons for choosing UNSW."
+   ],
+   "links": [
+    {
+     "t": "UNSW scholarships, Term 1 2027 (value and rules)",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1988"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Whether it's offered for Term 2 or Term 3 2027",
+     "x": "Only the Term 1 2027 round names it, and that has closed.",
+     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
+     "d": "2026-12-24"
+    }
+   ],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "au-uq-quantum",
+   "region": "Australia",
+   "name": "UQ Master of Quantum Technology Scholarship",
+   "provider": "UQ School of Mathematics and Physics",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uq-qt"
+    ]
+   },
+   "apply": "separate",
+   "value": "50% off tuition plus the full student services fee (up to 2 awards a year)",
+   "cover": [
+    {
+     "for": "UQ: Master of Quantum Technology",
+     "college": "uq",
+     "fee": "Tuition",
+     "amount": "50% of tuition",
+     "pct": 50
+    }
+   ],
+   "elig": [
+    "Meet the course entry requirements and, as an international student, be able to start in Australia on a student visa.",
+    "Chosen on your bachelor's results, personal statement and other material in the application."
+   ],
+   "links": [
+    {
+     "t": "UQ scholarship rules (PDF, search for \"Quantum Technology\")",
+     "u": "https://scholarships.uq.edu.au/sites/default/files/2026-06/scholarships-other-financial-awards-rules-register.pdf"
+    },
+    {
+     "t": "Find a UQ scholarship",
+     "u": "https://scholarships.uq.edu.au/scholarships"
+    }
+   ],
+   "note": "UQ's rules (as at 8 Dec 2026) still include it, but its own page is archived. UQ archives a page 30 days after applications close and puts it back when new dates are set.",
+   "recheck": [
+    {
+     "w": "2027 application dates",
+     "x": "The award's page is archived until UQ sets new dates.",
+     "u": "https://scholarships.uq.edu.au/scholarships",
+     "d": "2026-12-24"
+    }
+   ],
+   "deadlines": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Covers half of each semester's tuition while you hold it."
+  },
+  {
+   "id": "au-uts-merit",
+   "region": "Australia",
+   "name": "UTS Academic Merit International Scholarship",
+   "provider": "University of Technology Sydney",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "uts"
+    ]
+   },
+   "apply": "auto",
+   "value": "15% off tuition for the standard course length",
+   "cover": [
+    {
+     "for": "UTS: all 5 courses",
+     "college": "uts",
+     "fee": "Tuition",
+     "amount": "15% of tuition",
+     "pct": 15
+    }
+   ],
+   "elig": [
+    "International students starting full-time on campus, up to the Spring 2028 intake; considered automatically on your bachelor's results.",
+    "Not with another UTS scholarship, so it's the fallback if you miss the 30% award."
+   ],
+   "links": [
+    {
+     "t": "UTS Academic Merit International Scholarship",
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-merit-international-scholarship"
+    },
+    {
+     "t": "South Asia version (India included)",
+     "u": "https://www.uts.edu.au/for-students/admissions-entry/scholarships/scholarships-search/uts-academic-merit-international-scholarship---south-asia"
+    }
+   ],
+   "note": "The South Asia version is also 15%, but its page only mentions the 2025 and 2026 intakes.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "deadlines": [],
+   "recheck": [],
+   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "au-uq-tutor",
+   "region": "Australia",
+   "name": "UQ casual tutor and demonstrator jobs",
+   "provider": "The University of Queensland",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "uq-mcs",
+     "uq-mds",
+     "uq-cyber",
+     "uq-qt"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid by the hour",
+   "coverNote": "Hourly pay; it doesn't reduce your fees",
+   "elig": [
+    "Engineering and IT: high-achieving coursework master's students are invited to apply to teach undergraduates.",
+    "Maths and Physics hires casual tutors too. Most new tutors start in Semester 1, with very few openings in Semester 2.",
+    "You apply each round and there's no guarantee of work, so don't count on it for fees."
+   ],
+   "links": [
+    {
+     "t": "Demonstrators and tutors (Engineering & IT)",
+     "u": "https://www.eait.uq.edu.au/about/teaching-and-learning/demonstrators-and-tutors"
+    },
+    {
+     "t": "Casual tutors (Maths & Physics)",
+     "u": "https://smp.uq.edu.au/casual-academic-tutor-opportunities"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "au-mel-tutor",
+   "region": "Australia",
+   "name": "Melbourne computing tutor and marker jobs",
+   "provider": "Melbourne School of Computing and Information Systems",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "mel-mcs",
+     "mel-mds",
+     "mel-mit",
+     "mel-mswe",
+     "mel-mis"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid by the hour",
+   "coverNote": "Hourly pay; it doesn't reduce your fees",
+   "elig": [
+    "Experienced students are invited to apply for tutoring, marking and demonstrating roles.",
+    "You apply for specific subjects through the university's Casual Tutor Recruitment System. The Semester 1 2027 round ran from 16 Nov to 14 Dec 2026, so expect rounds to open months before each semester."
+   ],
+   "links": [
+    {
+     "t": "Tutoring opportunities",
+     "u": "https://cis.unimelb.edu.au/study/cis-student-hub/tutoring"
+    },
+    {
+     "t": "Casual staff: subjects and pay",
+     "u": "https://cis.unimelb.edu.au/about/casual-staff"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "au-unsw-tutor",
+   "region": "Australia",
+   "name": "UNSW Business School information systems tutor jobs",
+   "provider": "UNSW School of Information Systems & Technology Management",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "unsw-mcom",
+     "unsw-mit",
+     "unsw-mdsd"
+    ]
+   },
+   "apply": "separate",
+   "value": "Paid by the hour",
+   "coverNote": "Hourly pay; it doesn't reduce your fees",
+   "elig": [
+    "To teach undergraduate courses you need a finished, relevant degree (or matching experience). Tutoring experience isn't needed.",
+    "Postgraduate courses need a finished postgraduate degree or matching experience.",
+    "Send your interest by 25 Feb 2027 for Term 2 or 2 Jun 2027 for Term 3. You must be there for all ten weeks."
+   ],
+   "links": [
+    {
+     "t": "Casual academic talent pool, 2027",
+     "u": "https://external-careers.jobs.unsw.edu.au/jobs/casual-academic-talent-pool-business-istm-sydney-nsw-nsw-australia"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
+   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "in-education-future",
+   "region": "India (study anywhere)",
+   "name": "Education Future International Scholarship",
+   "provider": "Education Future (fund run by past winners)",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "Argentina",
+     "Australia",
+     "Belgium",
+     "Canada",
+     "China",
+     "Denmark",
+     "France",
+     "Germany",
+     "Hong Kong",
+     "Ireland",
+     "Italy",
+     "Japan",
+     "Malaysia",
+     "Netherlands",
+     "New Zealand",
+     "Saudi Arabia",
+     "Singapore",
+     "South Korea",
+     "Spain",
+     "Sweden",
+     "Switzerland",
+     "Taiwan",
+     "UK",
+     "USA"
+    ]
+   },
+   "apply": "separate",
+   "value": "₹2-10 lakh, once",
+   "coverNote": "₹2-10 lakh towards your costs",
+   "elig": [
+    "Indian citizens with at least 60% in 10th and 12th, going to a recognised university outside India for any subject.",
+    "You must plan to pay at least half your costs with an education loan.",
+    "Three rounds: online form, short written answers, then an interview."
+   ],
+   "links": [
+    {
+     "t": "Scholarship and timeline",
+     "u": "https://www.education-future.org/"
+    },
+    {
+     "t": "Terms and conditions",
+     "u": "https://www.education-future.org/terms-and-conditions/"
+    },
+    {
+     "t": "Application form",
+     "u": "https://application.education-future.org/"
+    }
+   ],
+   "note": "The catch: your loan has to be arranged through its partner, WeMakeScholars. The fund says there's no fee, but compare that loan with your own bank's offer first. Applications for 2027 or 2028 starts opened on 1 Oct 2026, and it says to apply early because places fill as applications come in.",
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "deadlines": [],
+   "recheck": [],
+   "when": "You hear within a week whether you're through the first round. Final results come around September each year.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   }
  ],
  "fieldsDone": [
@@ -15429,6 +16159,7 @@
   "Italy",
   "Spain",
   "USA",
+  "Australia",
   "China",
   "Hong Kong",
   "Singapore",
@@ -15616,8 +16347,40 @@
   ],
   "monash": [
    {
-    "t": "Monash: its International Merit Scholarship is for undergraduates; no postgraduate coursework award was found for these courses.",
+    "t": "Monash's International Merit and International Leadership scholarships are for bachelor's students only.",
     "u": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/international-merit-5770"
+   },
+   {
+    "t": "The Faculty of IT's 20% postgraduate fee scholarship is only for people finishing a Monash bachelor's.",
+    "u": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/faculty-of-it-postgraduate-fee-scholarship-6323"
+   }
+  ],
+  "melbourne": [
+   {
+    "t": "Business Analytics: Melbourne sends these students to the Business School's own scholarship list, which has no award there for international students on this course. Ask the school whether the university's 20% awards can apply.",
+    "u": "https://mbs.edu/scholarships"
+   },
+   {
+    "t": "The Business and Economics Graduate Merit Scholarship (25%) isn't offered to students starting in 2027.",
+    "u": "https://scholarships.unimelb.edu.au/awards/Business-and-Economics-Graduate-Merit-Scholarship"
+   }
+  ],
+  "uq": [
+   {
+    "t": "UQ Business School's own coursework master's scholarship is for Australian students only.",
+    "u": "https://scholarships.uq.edu.au/scholarship/business-school-postgraduate-coursework-masters-scholarship"
+   }
+  ],
+  "anu": [
+   {
+    "t": "We found no ANU college award for the quantum, business information or entrepreneurship courses that an Indian applicant can get. The university-wide 20% award is the one to plan on.",
+    "u": "https://study.anu.edu.au/scholarships/find-scholarship"
+   }
+  ],
+  "adelaide": [
+   {
+    "t": "The Ashok Khurana Scholarship for Indian students (A$30,000) closed on 4 Dec 2026 for 2027. Its page lists other degrees, not the ones here, though the rules say its subject areas aren't limited to the examples.",
+    "u": "https://adelaide.edu.au/study/scholarships/int/ashok-khurana-scholarship-for-outstanding-indian-students/"
    }
   ],
   "uba": [
@@ -15692,6 +16455,31 @@
   ]
  },
  "notForYou": [
+  {
+   "n": "Maitri Scholars Program (Australia)",
+   "x": "For Indian students, but only for research degrees (a master's by research or a PhD), and the university applies for you. The Australian courses here are taught master's.",
+   "u": "https://dfat.smartygrants.com.au/d/files/dlm/dbd17a57c7877c4ed7c5b4d9e63a238d7ec3c268"
+  },
+  {
+   "n": "Australia Awards Scholarships",
+   "x": "India isn't on the list of participating countries.",
+   "u": "https://www.dfat.gov.au/people-to-people/australia-awards/participating-countries"
+  },
+  {
+   "n": "Sydney Scholars India Equity Scholarship",
+   "x": "For people living in the Delhi communities where the charity ASHA works; ASHA nominates the student.",
+   "u": "https://www.sydney.edu.au/scholarships/e/sydney-scholars-india-equity-scholarship0.html"
+  },
+  {
+   "n": "Sydney Quantum Academy master's scholarship",
+   "x": "Only for Australian (domestic) students on a Master of Research.",
+   "u": "https://www.sydneyquantum.org/program/honours-and-masters-scholarships/"
+  },
+  {
+   "n": "Rotary Peace Fellowship",
+   "x": "Only for peace and development studies, for people with work experience in that field.",
+   "u": "https://www.rotary.org/en/our-programs/peace-fellowships"
+  },
   {
    "n": "Imperial Global, Inclusive and Female Future Leaders awards",
    "x": "For Africa, the Middle East and Latin America; for Black or LGBTQ+ applicants; and for women.",
