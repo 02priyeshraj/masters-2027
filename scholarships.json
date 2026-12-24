@@ -7975,24 +7975,30 @@
     ]
    },
    "apply": "auto",
-   "value": "Some years there's a small amount of funding for strong MSc applicants; most MSc students are funded by scholarships, RA or TA posts",
+   "value": "Most master's students get scholarships, research or teaching posts; funded ones average about C$15,000 a year",
    "coverNote": "Not guaranteed for MSc students",
    "deadlines": [
     {
      "l": "Complete application by (automatic consideration)",
-     "d": "2027-01-01"
+     "d": "2026-12-15"
     }
    ],
    "elig": [
-    "Applications complete by 1 January are considered automatically."
+    "Applications complete by 15 December are considered automatically, and your admission letter states any funding.",
+    "If you start without funding, you can still apply for teaching posts at McGill, usually from your second term."
    ],
    "links": [
     {
-     "t": "McGill CS graduate FAQ (tuition and funding)",
-     "u": "https://www.cs.mcgill.ca/academic/graduate/faq/"
+     "t": "Graduate FAQs (funding date)",
+     "u": "https://www.mcgill.ca/compsci/programs/graduate-studies/graduate-faqs"
+    },
+    {
+     "t": "Tuition and scholarships (thesis)",
+     "u": "https://www.mcgill.ca/compsci/programs/graduate-studies/masters-thesis/tuition-and-scholarships"
     }
    ],
    "tag": "Assistantship (job)",
+   "closed": true,
    "cover": [],
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
@@ -10722,7 +10728,7 @@
     {
      "w": "2027/28 regional call",
      "x": "Not published yet; the 2026/27 call ran from 10 June to 22 July 2026.",
-     "u": "https://laziodisco.it/servizi/scholarships/?lang=en",
+     "u": "https://laziodisco.it/borse-di-studio-e-contributi/borse-di-studio/",
      "d": "2026-12-24"
     }
    ],
@@ -17063,10 +17069,14 @@
     }
    ],
    "elig": [
-    "Fee waivers only, with no monthly money.",
+    "Fee waivers only, with no monthly money. They go to the best-ranked applicants: 5 students, worth €9,000 each.",
     "Interviews start on 2 May 2027."
    ],
    "links": [
+    {
+     "t": "Fees and scholarships",
+     "u": "https://master-cyberus.eu/admission/fees-and-scholarships"
+    },
     {
      "t": "Financial support",
      "u": "https://master-cyberus.eu/admission/financial-support"
@@ -17892,8 +17902,8 @@
   ],
   "mcgill": [
    {
-    "t": "McGill non-thesis MSc / MEng: no programme funding; most funding goes to thesis students.",
-    "u": "https://www.cs.mcgill.ca/academic/graduate/faq/"
+    "t": "McGill's non-thesis Computer Science offers include no guaranteed funding, but teaching assistant posts are advertised every term.",
+    "u": "https://www.mcgill.ca/compsci/programs/graduate-studies/masters-non-thesis/tuition-and-scholarships"
    }
   ]
  },
