@@ -145,10 +145,12 @@
 "lines": [
 "TOEFL iBT: 83 (Taken before Jan 21, 2026)",
 "TOEFL iBT: 4.5(Taken on or after Jan 21, 2026)"
-]
+],
+"miss": 1
 },
 "https://admission.kaist.ac.kr/intl-graduate/Admission/Notice": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines": {
 "lines": [
@@ -156,23 +158,28 @@
 "KAIST International Graduate Admission: Spring 2027 Entry:",
 "KAIST International Graduate Admission: August 18 – September 1, 2026",
 "2027 Global Korea Scholarship (GKS)"
-]
+],
+"miss": 1
 },
 "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship": {
 "lines": [
 "Full tuition coverage and a monthly stipend of 1,000,000 KRW for 4 regular semesters",
 "Full tuition coverage and a monthly stipend of 300,000 KRW for 8 regular semesters (applicants admitted to the Master’s-Ph.D. Integrated program will receive the scholarship at the start of the Ph.D. program)"
-]
+],
+"miss": 1
 },
 "https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0": {
 "lines": [],
+"miss": 1,
 "pdf": "056e119d677606ee"
 },
 "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0": {
 "lines": [],
+"miss": 1,
 "pdf": "d548ea24c1a2ded6"
 },
 "https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/index.htm": {
@@ -293,7 +300,9 @@
 "pdf": "3c61b6e0173e0fa8"
 },
 "https://admissions.sgs.utoronto.ca/apply/": {
-"lines": []
+"lines": [
+"The University of Toronto will be closed Thursday, December 24, 2026, and reopens at 8:45 am (EST) on January 6, 2027. You may complete applications and submit documents; however, staff will not be available to answer questions until Wednesday, January 6, 2027."
+]
 },
 "https://advancedscholars.uchicago.edu/frequently-asked-questions/": {
 "lines": [
@@ -333,10 +342,12 @@
 "lines": []
 },
 "https://aicollege.kaist.ac.kr/aic": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://aicollege.kaist.ac.kr/ais": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://aissprogram.eu/application-procedure/": {
 "lines": [
@@ -630,7 +641,7 @@
 "lines": []
 },
 "https://campuschina.org/content/details3_74776.html": {
-"miss": 1
+"miss": 2
 },
 "https://carey.jhu.edu/admissions/deadlines": {},
 "https://carey.jhu.edu/admissions/financial-aid/institutional-aid": {},
@@ -1274,7 +1285,8 @@
 "New Members: 48,000 KRW / semester",
 "Current Members: 45,000 KRW / semester",
 "34,000won/semester"
-]
+],
+"miss": 1
 },
 "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/": {
 "lines": [
@@ -1304,10 +1316,10 @@
 "lines": []
 },
 "https://ekalyan.cgg.gov.in/Faqs.do": {
-"miss": 1
+"miss": 2
 },
 "https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf": {
-"miss": 1
+"miss": 2
 },
 "https://em-lyon.com/en/student/master/master-data-science-and-ai-strategy": {
 "lines": [
@@ -1375,10 +1387,10 @@
 ]
 },
 "https://eminent-master.eu/application-requirement/": {
-"miss": 1
+"miss": 2
 },
 "https://eminent-master.eu/scholarships/": {
-"miss": 1
+"miss": 2
 },
 "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/": {
 "lines": [
@@ -1583,7 +1595,7 @@
 ]
 },
 "https://espacecandidature.psl.eu/s/login/?language=en_US": {
-"miss": 1
+"miss": 2
 },
 "https://ethz.ch/content/dam/ethz/common/docs/master-profile/englisch/ingenieurwissenschaften/MSc%20Cyber%20Security%20Appendix_Regulations.pdf": {
 "lines": [],
@@ -2276,16 +2288,16 @@
 ]
 },
 "https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf": {
-"miss": 1
+"miss": 2
 },
 "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do": {
-"miss": 1
+"miss": 2
 },
 "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do": {
-"miss": 1
+"miss": 2
 },
 "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do": {
-"miss": 1
+"miss": 2
 },
 "https://graduate2.korea.ac.kr/admission/eligibility.html": {
 "lines": [
@@ -2477,7 +2489,7 @@
 ]
 },
 "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf": {
-"miss": 1
+"miss": 2
 },
 "https://gsds.kaist.ac.kr/": {
 "lines": []
@@ -3999,7 +4011,7 @@
 ]
 },
 "https://pastel.diplomatie.gouv.fr/etudesenfrance": {
-"miss": 1
+"miss": 2
 },
 "https://pg.nsfoundation.co.in/application-process/": {
 "lines": [
@@ -4162,7 +4174,8 @@
 "lines": [
 "Admissions for 2027-28 open on September 9, 2026.",
 "Application deadline: December 9, 2026"
-]
+],
+"miss": 1
 },
 "https://prodigyfinance.com/": {
 "lines": [
@@ -5084,7 +5097,7 @@
 ]
 },
 "https://stat.yonsei.ac.kr/": {
-"miss": 1
+"miss": 2
 },
 "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf": {
 "lines": [],
@@ -7361,7 +7374,7 @@
 "pdf": "68a395f129d1529a"
 },
 "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/": {
 "lines": [
@@ -10268,7 +10281,7 @@
 ]
 },
 "https://www.ifi.uzh.ch/en/studies/msc.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.iie.org/programs/quad-fellowship/": {
 "lines": [
@@ -13312,22 +13325,22 @@
 "https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf": {},
 "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html": {},
 "https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.oec.uzh.ch/en/studies/admission/master/it.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.ox.ac.uk/admissions/graduate/application-guide": {},
 "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency": {},
@@ -16971,10 +16984,10 @@
 ]
 },
 "https://www.uzh.ch/en/studies/application/deadlines.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.uzh.ch/en/studies/application/fees.html": {
-"miss": 1
+"miss": 2
 },
 "https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-1-2027-application-information": {
 "lines": [
@@ -16984,10 +16997,12 @@
 "Applications for Semester 1, 2027 are open and will close at 3:00 PM (AWST) on Friday, 19 March 2027.",
 "The Western Australian Premier’s University Scholarship provides successful students with a $50,000 scholarship towards their course fees and other university costs.",
 "International Education Western Australian Premier's University Scholarship Guidelines 2027 (PDF, 293.71KB)"
-]
+],
+"miss": 1
 },
 "https://www.wa.gov.au/system/files/2026-11/western_australian_premiers_university_scholarship_guidelines_2027.pdf": {
 "lines": [],
+"miss": 1,
 "pdf": "8ae4b2ad02e85b2e"
 },
 "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/": {

@@ -1,60 +1,87 @@
 # Weekly page check, 25 Dec 2026
 
-2123 official pages: 0 with a changed date, fee or rule, 23 that didn't open, 199 that refuse automatic checks.
+2123 official pages: 1 with a changed date, fee or rule, 36 that didn't open, 199 that refuse automatic checks.
 
 The site shows these under Not confirmed > Changed pages. Read the official page before changing a detail.
 
-First run in this format: this week's lines were saved, and changes are reported from the next run.
-
+- **U of T, apply** (SGS Online Application)  
+  https://admissions.sgs.utoronto.ca/apply/
+  - now: `The University of Toronto will be closed Thursday, December 24, 2026, and reopens at 8:45 am (EST) on January 6, 2027. You may complete applications and submit documents; however, staff will not be available to answer qu`
 
 ## Didn't open
 
-- Chinese Government Scholarship (Chinese University Program, Type B): HTTP 412, 1 in a row  
+- KAIST, requirements: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility
+- KAIST, apply: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/intl-graduate/Admission/Notice
+- KAIST, apply: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines
+- Global Korea Scholarship (Graduate): ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS
+- KAIST, fees: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship
+- MS, Business & Technology Management, KAIST: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0
+- KAIST, apply: ConnectTimeout, 1 in a row  
+  https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0
+- MS, AI Computing (KAIST AI College), KAIST: ConnectTimeout, 1 in a row  
+  https://aicollege.kaist.ac.kr/aic
+- MS, AI Systems (KAIST AI College), KAIST: ConnectTimeout, 1 in a row  
+  https://aicollege.kaist.ac.kr/ais
+- Chinese Government Scholarship (Chinese University Program, Type B): HTTP 412, 2 in a row  
   https://campuschina.org/content/details3_74776.html
-- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 1 in a row  
+- KAIST, fees: ConnectTimeout, 1 in a row  
+  https://ee.kaist.ac.kr/en/admission-08/
+- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 2 in a row  
   https://ekalyan.cgg.gov.in/Faqs.do
-- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 1 in a row  
+- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 2 in a row  
   https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf
-- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 1 in a row  
+- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 2 in a row  
   https://eminent-master.eu/application-requirement/
-- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 1 in a row  
+- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 2 in a row  
   https://eminent-master.eu/scholarships/
-- PSL, apply: SSLError, 1 in a row  
+- PSL, apply: SSLError, 2 in a row  
   https://espacecandidature.psl.eu/s/login/?language=en_US
-- Yonsei, fees: ConnectTimeout, 1 in a row  
+- Yonsei, fees: ConnectTimeout, 2 in a row  
   https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf
-- Yonsei, not confirmed: ConnectTimeout, 1 in a row  
+- Yonsei, not confirmed: ConnectTimeout, 2 in a row  
   https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do
-- Yonsei, apply: ConnectTimeout, 1 in a row  
+- Yonsei, apply: ConnectTimeout, 2 in a row  
   https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do
-- Yonsei International Student Companion Scholarship: ConnectTimeout, 1 in a row  
+- Yonsei International Student Companion Scholarship: ConnectTimeout, 2 in a row  
   https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do
-- Guruji Student Credit Card (Jharkhand): ConnectTimeout, 1 in a row  
+- Guruji Student Credit Card (Jharkhand): ConnectTimeout, 2 in a row  
   https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf
-- Sorbonne, apply: SSLError, 1 in a row  
+- Sorbonne, apply: SSLError, 2 in a row  
   https://pastel.diplomatie.gouv.fr/etudesenfrance
-- MS Statistics and Data Science (Graduate School), Yonsei: ConnectTimeout, 1 in a row  
+- Master's in Privacy Engineering and AI Governance, CMU: ConnectionError, 1 in a row  
+  https://privacy.cs.cmu.edu/masters/index.html
+- MS Statistics and Data Science (Graduate School), Yonsei: ConnectTimeout, 2 in a row  
   https://stat.yonsei.ac.kr/
-- Part-time work, Canada: ReadTimeout, 1 in a row  
+- Part-time work, Canada: ReadTimeout, 2 in a row  
   https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html
-- UZH, requirements: ConnectTimeout, 1 in a row  
+- UZH, requirements: ConnectTimeout, 2 in a row  
   https://www.ifi.uzh.ch/en/studies/msc.html
-- MSc Informatics - Artificial Intelligence, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Artificial Intelligence, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html
-- MSc Informatics - Data Science, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Data Science, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html
-- MSc Informatics - Human-Centered Computing, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Human-Centered Computing, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html
-- MSc Informatics - Software Systems, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Software Systems, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html
-- MSc Informatics - Information Systems, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Information Systems, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html
-- MSc Informatics - Information Systems, UZH: ConnectTimeout, 1 in a row  
+- MSc Informatics - Information Systems, UZH: ConnectTimeout, 2 in a row  
   https://www.oec.uzh.ch/en/studies/admission/master/it.html
-- UZH, not confirmed: ConnectTimeout, 1 in a row  
+- UZH, not confirmed: ConnectTimeout, 2 in a row  
   https://www.uzh.ch/en/studies/application/deadlines.html
-- UZH, fees: ConnectTimeout, 1 in a row  
+- UZH, fees: ConnectTimeout, 2 in a row  
   https://www.uzh.ch/en/studies/application/fees.html
+- Western Australian Premier's University Scholarship: ReadTimeout, 1 in a row  
+  https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-1-2027-application-information
+- Western Australian Premier's University Scholarship: ReadTimeout, 1 in a row  
+  https://www.wa.gov.au/system/files/2026-11/western_australian_premiers_university_scholarship_guidelines_2027.pdf
 
 ## Refused the automatic check
 

@@ -2,6 +2,337 @@
 "checked": "2026-12-25",
 "pages": 2123,
 "blocked": 199,
-"changed": [],
-"broken": []
+"changed": [
+{
+"u": "https://admissions.sgs.utoronto.ca/apply/",
+"d": "2026-12-25",
+"before": [],
+"now": [
+"The University of Toronto will be closed Thursday, December 24, 2026, and reopens at 8:45 am (EST) on January 6, 2027. You may complete applications and submit documents; however, staff will not be available to answer qu"
+],
+"np": false,
+"where": [
+{
+"t": "college",
+"id": "toronto",
+"l": "U of T, apply",
+"p": "SGS Online Application"
+}
+]
+}
+],
+"broken": [
+{
+"u": "https://campuschina.org/content/details3_74776.html",
+"why": "HTTP 412",
+"where": [
+{
+"t": "schol",
+"id": "cn-cgs",
+"l": "Chinese Government Scholarship (Chinese University Program, Type B)",
+"p": "CSC: introduction to Chinese Government Scholarships"
+}
+]
+},
+{
+"u": "https://ekalyan.cgg.gov.in/Faqs.do",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "schol",
+"id": "in-jh-postmatric",
+"l": "Jharkhand Backward Classes Post-Matric Scholarship",
+"p": "Official FAQ"
+}
+]
+},
+{
+"u": "https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "schol",
+"id": "in-jh-postmatric",
+"l": "Jharkhand Backward Classes Post-Matric Scholarship",
+"p": "Scheme rules, 2022 (PDF, Hindi)"
+}
+]
+},
+{
+"u": "https://eminent-master.eu/application-requirement/",
+"why": "SSLError",
+"where": [
+{
+"t": "schol",
+"id": "em-eminent",
+"l": "EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus)",
+"p": "Application requirements"
+}
+]
+},
+{
+"u": "https://eminent-master.eu/scholarships/",
+"why": "SSLError",
+"where": [
+{
+"t": "schol",
+"id": "em-eminent",
+"l": "EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus)",
+"p": "Scholarships"
+}
+]
+},
+{
+"u": "https://espacecandidature.psl.eu/s/login/?language=en_US",
+"why": "SSLError",
+"where": [
+{
+"t": "college",
+"id": "psl",
+"l": "PSL, apply",
+"p": "PSL Application Portal (PhD Tracks)"
+}
+]
+},
+{
+"u": "https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "yonsei",
+"l": "Yonsei, fees",
+"p": "Fall 2026 Admissions Guideline for International Students (PDF; section 6)"
+}
+]
+},
+{
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "yonsei",
+"l": "Yonsei, not confirmed",
+"p": "Detailed Fall 2027 admission guideline"
+},
+{
+"t": "college",
+"id": "yonsei",
+"l": "Yonsei, not confirmed",
+"p": "Yonsei tuition for Fall 2027"
+},
+{
+"t": "college",
+"id": "yonsei",
+"l": "Yonsei, apply",
+"p": "Fall International Admission Schedule"
+}
+]
+},
+{
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "yonsei",
+"l": "Yonsei, apply",
+"p": "Spring International Admission Schedule"
+}
+]
+},
+{
+"u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "schol",
+"id": "kr-yonsei-companion",
+"l": "Yonsei International Student Companion Scholarship",
+"p": "Yonsei graduate scholarships for international students"
+},
+{
+"t": "schol",
+"id": "kr-yonsei-merit",
+"l": "Yonsei Global Leader Fellowship / Outstanding International Student Scholarships",
+"p": "Yonsei graduate scholarships for international students"
+}
+]
+},
+{
+"u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "schol",
+"id": "in-gscc",
+"l": "Guruji Student Credit Card (Jharkhand)",
+"p": "Scheme guidelines (PDF)"
+}
+]
+},
+{
+"u": "https://pastel.diplomatie.gouv.fr/etudesenfrance",
+"why": "SSLError",
+"where": [
+{
+"t": "college",
+"id": "sorbonne",
+"l": "Sorbonne, apply",
+"p": "Études en France Platform"
+}
+]
+},
+{
+"u": "https://stat.yonsei.ac.kr/",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "yon-sds",
+"l": "MS Statistics and Data Science (Graduate School), Yonsei",
+"p": "Department of Statistics and Data Science"
+}
+]
+},
+{
+"u": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+"why": "ReadTimeout",
+"where": [
+{
+"t": "guide",
+"id": "",
+"l": "Part-time work, Canada",
+"p": "Official page"
+}
+]
+},
+{
+"u": "https://www.ifi.uzh.ch/en/studies/msc.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, requirements",
+"p": "Master's Studies in Informatics (overview)"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-ai",
+"l": "MSc Informatics - Artificial Intelligence, UZH",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-ds",
+"l": "MSc Informatics - Data Science, UZH",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-hcc",
+"l": "MSc Informatics - Human-Centered Computing, UZH",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-sosy",
+"l": "MSc Informatics - Software Systems, UZH",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-is",
+"l": "MSc Informatics - Information Systems, UZH",
+"p": "Questions & Answers"
+},
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, apply",
+"p": "Master's Admission FAQ (GRE)"
+}
+]
+},
+{
+"u": "https://www.oec.uzh.ch/en/studies/admission/master/it.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "course",
+"id": "uzh-is",
+"l": "MSc Informatics - Information Systems, UZH",
+"p": "Informatics Admission"
+}
+]
+},
+{
+"u": "https://www.uzh.ch/en/studies/application/deadlines.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, not confirmed",
+"p": "Fall 2027 dates and GRE rule: read again when Zurich's site is back"
+},
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, apply",
+"p": "Application Deadlines"
+}
+]
+},
+{
+"u": "https://www.uzh.ch/en/studies/application/fees.html",
+"why": "ConnectTimeout",
+"where": [
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, fees",
+"p": "Fees and Contributions"
+},
+{
+"t": "college",
+"id": "uzh",
+"l": "UZH, not confirmed",
+"p": "Semester fees (CHF 720 + 100 + 59)"
+}
+]
+}
+]
 }
