@@ -63,10 +63,11 @@ def fetch(url):
                 r = requests.get(page, headers=UA, timeout=35)
                 break
             except requests.RequestException as e:
-                if attempt:
-                    return {"status": "broken", "why": type(e).__name__}
+                if attempt:   # a timeout or a certificate quirk is usually a firewall against servers abroad, not a dead page
+                    quiet = isinstance(e, (requests.Timeout, requests.exceptions.SSLError))
+                    return {"status": "blocked" if quiet else "broken", "why": type(e).__name__}
                 time.sleep(4)
-    if r.status_code in (401, 403, 405, 406, 429, 503) or "Just a moment" in r.text[:3000]:
+    if r.status_code in (401, 403, 405, 406, 412, 429, 503) or "Just a moment" in r.text[:3000]:
         return {"status": "blocked", "why": "HTTP %d" % r.status_code}
     if r.status_code >= 400:
         return {"status": "broken", "why": "HTTP %d" % r.status_code}
@@ -147,7 +148,7 @@ def main():
     STATE.write_text(json.dumps({"v": 2, "pages": state}, indent=0, ensure_ascii=False, sort_keys=True), encoding="utf8")
 
     q = lambda t: "`" + t.replace("`", "'") + "`"
-    head = ["# Weekly page check, %s" % TODAY.strftime("%d %b %Y"), "", "%d official pages: %d with a changed date, fee or rule, %d that didn't open, %d that refuse automatic checks." % (len(res), len(changed), len(broken), len(blocked)), "",
+    head = ["# Weekly page check, %s" % TODAY.strftime("%d %b %Y"), "", "%d official pages: %d with a changed date, fee or rule, %d that didn't open, %d that can't be read automatically." % (len(res), len(changed), len(broken), len(blocked)), "",
             "The site shows these under Not confirmed > Changed pages. Read the official page before changing a detail.", ""]
     if first:
         head += ["First run in this format: this week's lines were saved, and changes are reported from the next run.", ""]
@@ -157,7 +158,7 @@ def main():
         body += ["  - before: " + q(l) for l in x["before"]] + ["  - now: " + q(l) for l in x["now"]]
     if broken:
         body += ["", "## Didn't open", ""] + ["- %s: %s, %d in a row  \n  %s" % (x["where"][0]["l"], x["why"], x["n"], x["u"]) for x in broken]
-    full = "\n".join(head + body + ["", "## Refused the automatic check", ""] + ["- %s (%s)" % (x["u"], x["why"]) for x in blocked]) + "\n"
+    full = "\n".join(head + body + ["", "## Couldn't be read automatically", ""] + ["- %s (%s)" % (x["u"], x["why"]) for x in blocked]) + "\n"
     (OUT / "report.md").write_text(full, encoding="utf8")
     short = "\n".join(head)
     for l in body:
