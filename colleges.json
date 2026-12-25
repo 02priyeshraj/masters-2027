@@ -18580,6 +18580,14 @@
 "d": "2026-12-25",
 "s": "pub",
 "t": "fee"
+},
+{
+"w": "MEng AI Engineering: does the 15 January date apply to the Electrical & Computer Engineering course?",
+"x": "The date is on Industrial & Operations Engineering's page for MEng and AI courses; the department that runs this course couldn't be read",
+"u": "https://ece.engin.umich.edu/academics/graduate/",
+"s": "conf",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
