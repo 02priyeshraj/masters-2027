@@ -145,12 +145,10 @@
 "lines": [
 "TOEFL iBT: 83 (Taken before Jan 21, 2026)",
 "TOEFL iBT: 4.5(Taken on or after Jan 21, 2026)"
-],
-"miss": 1
+]
 },
 "https://admission.kaist.ac.kr/intl-graduate/Admission/Notice": {
-"lines": [],
-"miss": 1
+"lines": []
 },
 "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines": {
 "lines": [
@@ -158,28 +156,23 @@
 "KAIST International Graduate Admission: Spring 2027 Entry:",
 "KAIST International Graduate Admission: August 18 – September 1, 2026",
 "2027 Global Korea Scholarship (GKS)"
-],
-"miss": 1
+]
 },
 "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS": {
-"lines": [],
-"miss": 1
+"lines": []
 },
 "https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship": {
 "lines": [
 "Full tuition coverage and a monthly stipend of 1,000,000 KRW for 4 regular semesters",
 "Full tuition coverage and a monthly stipend of 300,000 KRW for 8 regular semesters (applicants admitted to the Master’s-Ph.D. Integrated program will receive the scholarship at the start of the Ph.D. program)"
-],
-"miss": 1
+]
 },
 "https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0": {
 "lines": [],
-"miss": 1,
 "pdf": "056e119d677606ee"
 },
 "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0": {
 "lines": [],
-"miss": 1,
 "pdf": "d548ea24c1a2ded6"
 },
 "https://admission.pku.edu.cn/zsxx/lxszs/lxszyml/index.htm": {
@@ -342,12 +335,10 @@
 "lines": []
 },
 "https://aicollege.kaist.ac.kr/aic": {
-"lines": [],
-"miss": 1
+"lines": []
 },
 "https://aicollege.kaist.ac.kr/ais": {
-"lines": [],
-"miss": 1
+"lines": []
 },
 "https://aissprogram.eu/application-procedure/": {
 "lines": [
@@ -640,9 +631,7 @@
 "https://campus.tum.de/tumonline/": {
 "lines": []
 },
-"https://campuschina.org/content/details3_74776.html": {
-"miss": 2
-},
+"https://campuschina.org/content/details3_74776.html": {},
 "https://carey.jhu.edu/admissions/deadlines": {},
 "https://carey.jhu.edu/admissions/financial-aid/institutional-aid": {},
 "https://carey.jhu.edu/admissions/financial-aid/prospective-international-students": {},
@@ -1285,8 +1274,7 @@
 "New Members: 48,000 KRW / semester",
 "Current Members: 45,000 KRW / semester",
 "34,000won/semester"
-],
-"miss": 1
+]
 },
 "https://eecs.berkeley.edu/academics/graduate/industry-programs/meng/": {
 "lines": [
@@ -1315,12 +1303,8 @@
 "https://eecs.berkeley.edu/book/meng-guide/requirements/vccg/": {
 "lines": []
 },
-"https://ekalyan.cgg.gov.in/Faqs.do": {
-"miss": 2
-},
-"https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf": {
-"miss": 2
-},
+"https://ekalyan.cgg.gov.in/Faqs.do": {},
+"https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf": {},
 "https://em-lyon.com/en/student/master/master-data-science-and-ai-strategy": {
 "lines": [
 "(next intake: September 2027)",
@@ -1386,12 +1370,8 @@
 "covers the costs of the Tuition Fees of your second year of study. In this case, you will be required to pay a deposit of €750 to secure your place, and subsequently pay the normal tuition fees for year 1 of the programme. However, you will be exempted from paying Tuition Fees in the second year of the programme."
 ]
 },
-"https://eminent-master.eu/application-requirement/": {
-"miss": 2
-},
-"https://eminent-master.eu/scholarships/": {
-"miss": 2
-},
+"https://eminent-master.eu/application-requirement/": {},
+"https://eminent-master.eu/scholarships/": {},
 "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/": {
 "lines": [
 "Scholarship 1,400 €/month for 24 months;",
@@ -1594,9 +1574,7 @@
 "application form: ] by 1st June 2027."
 ]
 },
-"https://espacecandidature.psl.eu/s/login/?language=en_US": {
-"miss": 2
-},
+"https://espacecandidature.psl.eu/s/login/?language=en_US": {},
 "https://ethz.ch/content/dam/ethz/common/docs/master-profile/englisch/ingenieurwissenschaften/MSc%20Cyber%20Security%20Appendix_Regulations.pdf": {
 "lines": [],
 "pdf": "6591c3d6595496ec"
@@ -2287,18 +2265,10 @@
 "For half-time appointments (20 hours/week) or more, the TRB provides 3 credit hours of resident (in-state) tuition.: Students enrolled in the MPA, MBA, Executive MBA, Evening MBA and International MBA programs have fixed TRB amounts set by OGPS as follows: +20 hours: $1,415. Please contact your program’s"
 ]
 },
-"https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf": {
-"miss": 2
-},
-"https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do": {
-"miss": 2
-},
-"https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do": {
-"miss": 2
-},
-"https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do": {
-"miss": 2
-},
+"https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf": {},
+"https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do": {},
+"https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do": {},
+"https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do": {},
 "https://graduate2.korea.ac.kr/admission/eligibility.html": {
 "lines": [
 "1) TOEFL iBT 71(including Home Edition, a score of 3.5 for tests taken on or after Jan 21. 2026) or higher",
@@ -2488,9 +2458,7 @@
 "Continuous Registration Fee (CRF), per term: $880: Yale Health Hospitalization/Specialty Coverage, twelve months: $3,764"
 ]
 },
-"https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf": {
-"miss": 2
-},
+"https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf": {},
 "https://gsds.kaist.ac.kr/": {
 "lines": []
 },
@@ -4010,9 +3978,7 @@
 "International applicants: TOEFL 79, IELTS 7.0, or CESL Endorsement"
 ]
 },
-"https://pastel.diplomatie.gouv.fr/etudesenfrance": {
-"miss": 2
-},
+"https://pastel.diplomatie.gouv.fr/etudesenfrance": {},
 "https://pg.nsfoundation.co.in/application-process/": {
 "lines": [
 "Applications for Fall 2027 open in January. Pre-register now.",
@@ -4174,8 +4140,7 @@
 "lines": [
 "Admissions for 2027-28 open on September 9, 2026.",
 "Application deadline: December 9, 2026"
-],
-"miss": 1
+]
 },
 "https://prodigyfinance.com/": {
 "lines": [
@@ -5096,9 +5061,7 @@
 "Petition deadline: November 1."
 ]
 },
-"https://stat.yonsei.ac.kr/": {
-"miss": 2
-},
+"https://stat.yonsei.ac.kr/": {},
 "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf": {
 "lines": [],
 "pdf": "e45658a2ac929712"
@@ -7373,9 +7336,7 @@
 "lines": [],
 "pdf": "68a395f129d1529a"
 },
-"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html": {
-"miss": 2
-},
+"https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html": {},
 "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/": {
 "lines": [
 "Application phase: April 13 to 30, 2026",
@@ -10280,9 +10241,7 @@
 "zum Sommersemester 2027 beginnt am 01. Dezember 2026 und endet am 15. Januar 2027 (Ausschlussfrist!).: Eine Rückmeldung der Auswahlkommission erhalten Sie bis ca. Anfang Februar 2027."
 ]
 },
-"https://www.ifi.uzh.ch/en/studies/msc.html": {
-"miss": 2
-},
+"https://www.ifi.uzh.ch/en/studies/msc.html": {},
 "https://www.iie.org/programs/quad-fellowship/": {
 "lines": [
 "The Quad Fellowship is an initiative of the governments of Australia, India, Japan, and the United States. Announced by the Quad partners on September 24, 2021, this first-of-its-kind scholarship program is designed to build ties among the next generation of scientists and technologists. The Quad Fellowship is operated in consultation with a non-governmental task force composed of academic, foreign policy, and private sector leaders from each Quad country."
@@ -13324,24 +13283,12 @@
 },
 "https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf": {},
 "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html": {},
-"https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html": {
-"miss": 2
-},
-"https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html": {
-"miss": 2
-},
-"https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html": {
-"miss": 2
-},
-"https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html": {
-"miss": 2
-},
-"https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html": {
-"miss": 2
-},
-"https://www.oec.uzh.ch/en/studies/admission/master/it.html": {
-"miss": 2
-},
+"https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html": {},
+"https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html": {},
+"https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html": {},
+"https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html": {},
+"https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html": {},
+"https://www.oec.uzh.ch/en/studies/admission/master/it.html": {},
 "https://www.ox.ac.uk/admissions/graduate/application-guide": {},
 "https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency": {},
 "https://www.ox.ac.uk/admissions/graduate/application-guide/references": {},
@@ -16983,12 +16930,8 @@
 "If you’re looking to start studying in 2027, you could receive 10%* off your tuition fees for the entire duration of your eligible undergraduate or postgraduate course."
 ]
 },
-"https://www.uzh.ch/en/studies/application/deadlines.html": {
-"miss": 2
-},
-"https://www.uzh.ch/en/studies/application/fees.html": {
-"miss": 2
-},
+"https://www.uzh.ch/en/studies/application/deadlines.html": {},
+"https://www.uzh.ch/en/studies/application/fees.html": {},
 "https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-1-2027-application-information": {
 "lines": [
 "Western Australian Premier’s University Scholarship: Semester 1, 2027 Application Information",
@@ -16997,12 +16940,10 @@
 "Applications for Semester 1, 2027 are open and will close at 3:00 PM (AWST) on Friday, 19 March 2027.",
 "The Western Australian Premier’s University Scholarship provides successful students with a $50,000 scholarship towards their course fees and other university costs.",
 "International Education Western Australian Premier's University Scholarship Guidelines 2027 (PDF, 293.71KB)"
-],
-"miss": 1
+]
 },
 "https://www.wa.gov.au/system/files/2026-11/western_australian_premiers_university_scholarship_guidelines_2027.pdf": {
 "lines": [],
-"miss": 1,
 "pdf": "8ae4b2ad02e85b2e"
 },
 "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/new-zealand-excellence-awards-for-india/": {
