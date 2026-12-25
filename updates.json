@@ -2,25 +2,7 @@
 "checked": "2026-12-25",
 "pages": 2123,
 "blocked": 199,
-"changed": [
-{
-"u": "https://admissions.sgs.utoronto.ca/apply/",
-"d": "2026-12-25",
-"before": [],
-"now": [
-"The University of Toronto will be closed Thursday, December 24, 2026, and reopens at 8:45 am (EST) on January 6, 2027. You may complete applications and submit documents; however, staff will not be available to answer qu"
-],
-"np": false,
-"where": [
-{
-"t": "college",
-"id": "toronto",
-"l": "U of T, apply",
-"p": "SGS Online Application"
-}
-]
-}
-],
+"changed": [],
 "broken": [
 {
 "u": "https://campuschina.org/content/details3_74776.html",
