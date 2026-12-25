@@ -4,885 +4,750 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0d6b63">
-<title>Master's 2027 Planner</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230d6b63'/%3E%3Cpath d='M20 10.5 12 6.5l-8 4 8 4 8-4z' fill='%23fff'/%3E%3Cpath d='M7.5 12.3v3.2c2.6 1.7 6.4 1.7 9 0v-3.2' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E">
+<meta name="description" content="Courses, colleges, fees, deadlines and scholarships for master's degrees starting in 2027.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#172029" media="(prefers-color-scheme: dark)">
+<title>Master's 2027</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230f5f56'/%3E%3Cpath d='M20 10.5 12 6.5l-8 4 8 4 8-4z' fill='%23fff'/%3E%3Cpath d='M7.5 12.3v3.2c2.6 1.7 6.4 1.7 9 0v-3.2' fill='none' stroke='%23fff' stroke-width='1.6'/%3E%3C/svg%3E">
 <script>try{var t=localStorage.getItem("ms27-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400..800&display=swap">
 <style>
-/* Layout: app bar with 3 parent tabs (Shortlisted, Colleges & Courses, Scholarships) -> sub-tabs -> views. */
+/* Master's 2027 planner. One page per question: what closes soon, which course, which college, which funding, my plan. */
 :root{
-  --bg:#f3f5f7; --surface:#ffffff; --raised:#ffffff; --sunk:#edf0f3; --line:#dde3e9; --line-2:#c9d2db;
-  --ink:#121c26; --ink-2:#44525f; --ink-3:#6b7885;
-  --accent:#0d6b63; --accent-2:#0a564f; --accent-soft:#e0f0ed; --on-accent:#ffffff; --link:#0a5c86;
-  --title:#123c38;
-  --up:#2453b3; --up-soft:#e4ebf9; --hot:#b4361f; --hot-soft:#fbe5df; --warm:#9a6200; --warm-soft:#f8eed9;
-  --ok:#1b7a3d; --ok-soft:#dff2e6; --past:#6b7885; --past-soft:#e9edf1; --skip:#7a5aa8; --skip-soft:#efe8f8;
-  --deg-m:#0d6b63; --deg-m-soft:#ddefec; --deg-r:#8a4b0f; --deg-r-soft:#f7ead9; --deg-p:#6a3fb5; --deg-p-soft:#ece4fa;
-  --shadow:0 1px 2px rgb(16 24 32 / .06),0 4px 14px rgb(16 24 32 / .06);
-  --f-display:"Schibsted Grotesk",ui-sans-serif,system-ui,sans-serif; --f-body:"Inter",ui-sans-serif,system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
-  --r:14px; --r-sm:9px; color-scheme:light;
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0d1319; --surface:#141d26; --raised:#18232e; --sunk:#1b2631; --line:#263442; --line-2:#334555;
-  --ink:#e8eef4; --ink-2:#a9b6c3; --ink-3:#8392a1;
-  --accent:#4cc3b6; --accent-2:#6fd3c8; --accent-soft:#16383a; --on-accent:#05201d; --link:#7cc6f0; --title:#bfe9e3;
-  --up:#93b3f7; --up-soft:#1c2a47; --hot:#f48b72; --hot-soft:#45231b; --warm:#e8b65e; --warm-soft:#3b2e14;
-  --ok:#6fd497; --ok-soft:#163a26; --past:#8392a1; --past-soft:#222e3a; --skip:#c3a6f0; --skip-soft:#2d2442;
-  --deg-m:#4cc3b6; --deg-m-soft:#16383a; --deg-r:#f0b071; --deg-r-soft:#3c2a16; --deg-p:#c3a6f0; --deg-p-soft:#2d2442;
-  --shadow:0 1px 2px rgb(0 0 0 / .3),0 6px 18px rgb(0 0 0 / .25); color-scheme:dark}}
+ --bg:#f6f7f9;--surface:#fff;--sunk:#eef1f4;--line:#dfe4ea;--line-2:#c6ced8;--ink:#15202b;--ink-2:#465364;--ink-3:#5c697a;
+ --accent:#0f5f56;--accent-ink:#0b4a43;--accent-soft:#e2f0ed;--on-accent:#fff;--link:#0b5a86;
+ --hot:#ad3019;--hot-soft:#fbe7e1;--warm:#875700;--warm-soft:#f9eed6;--ok:#1a6d39;--ok-soft:#dff1e5;--info:#28509f;--info-soft:#e5ecf9;
+ --shadow:0 1px 2px rgb(20 32 44/.05);--lift:0 8px 28px rgb(20 32 44/.14);--r:12px;--r-sm:8px;--head:60px;
+ --font:"Public Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#0f151b;--surface:#172029;--sunk:#1f2a35;--line:#2a3744;--line-2:#3b4b5b;--ink:#e9eef3;--ink-2:#b0bcc9;--ink-3:#8d9bab;
+ --accent:#57c4b6;--accent-ink:#8adbd0;--accent-soft:#17383a;--on-accent:#06211e;--link:#84c8ef;
+ --hot:#f79a83;--hot-soft:#46241c;--warm:#ecc071;--warm-soft:#3a2e16;--ok:#7bd79d;--ok-soft:#173a27;--info:#9dbbf5;--info-soft:#1f2d4a;
+ --shadow:none;--lift:0 10px 30px rgb(0 0 0/.5);color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0d1319; --surface:#141d26; --raised:#18232e; --sunk:#1b2631; --line:#263442; --line-2:#334555;
-  --ink:#e8eef4; --ink-2:#a9b6c3; --ink-3:#8392a1;
-  --accent:#4cc3b6; --accent-2:#6fd3c8; --accent-soft:#16383a; --on-accent:#05201d; --link:#7cc6f0; --title:#bfe9e3;
-  --up:#93b3f7; --up-soft:#1c2a47; --hot:#f48b72; --hot-soft:#45231b; --warm:#e8b65e; --warm-soft:#3b2e14;
-  --ok:#6fd497; --ok-soft:#163a26; --past:#8392a1; --past-soft:#222e3a; --skip:#c3a6f0; --skip-soft:#2d2442;
-  --deg-m:#4cc3b6; --deg-m-soft:#16383a; --deg-r:#f0b071; --deg-r-soft:#3c2a16; --deg-p:#c3a6f0; --deg-p-soft:#2d2442;
-  --shadow:0 1px 2px rgb(0 0 0 / .3),0 6px 18px rgb(0 0 0 / .25); color-scheme:dark}
-
+ --bg:#0f151b;--surface:#172029;--sunk:#1f2a35;--line:#2a3744;--line-2:#3b4b5b;--ink:#e9eef3;--ink-2:#b0bcc9;--ink-3:#8d9bab;
+ --accent:#57c4b6;--accent-ink:#8adbd0;--accent-soft:#17383a;--on-accent:#06211e;--link:#84c8ef;
+ --hot:#f79a83;--hot-soft:#46241c;--warm:#ecc071;--warm-soft:#3a2e16;--ok:#7bd79d;--ok-soft:#173a27;--info:#9dbbf5;--info-soft:#1f2d4a;
+ --shadow:none;--lift:0 10px 30px rgb(0 0 0/.5);color-scheme:dark}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);margin:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--head) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--font);overflow-wrap:break-word}
 [hidden]{display:none!important}
+h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+h1{font-size:clamp(1.55rem,1.2rem + 1.4vw,2.05rem);line-height:1.18;font-weight:750;letter-spacing:-.018em;text-wrap:balance}
+h2{font-size:1.2rem;line-height:1.3;font-weight:700;letter-spacing:-.008em}
+h3{font-size:1rem;line-height:1.35;font-weight:650}
 a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
-.wrap{max-width:1140px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3,h4{font-family:var(--f-display);text-wrap:balance;margin:0;line-height:1.2;letter-spacing:-.01em}
-.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-.ic{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px}
-.ic.sm{width:13px;height:13px;vertical-align:-2px}
-.ic.lg{width:20px;height:20px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,transparent);outline-offset:2px;border-radius:6px}
+[tabindex="-1"]:focus{outline:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left)) max(18px,env(safe-area-inset-right))}
+.ic{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+.ic.s{width:16px;height:16px;vertical-align:-3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:60;background:var(--accent);color:var(--on-accent);padding:10px 16px;border-radius:8px}
+.skip:focus{top:12px}
+.nw{white-space:nowrap}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-2)}.small{font-size:.875rem}
 
-/* ---------- app bar ---------- */
-header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
-.top .wrap{display:flex;align-items:center;gap:12px 18px;padding-block:10px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:11px;min-width:0;text-decoration:none;color:inherit}
-.logo{width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;flex:none}
-.logo .ic{width:22px;height:22px;stroke-width:1.8}
-.brand h1{font-size:1.2rem;font-weight:800}
-.brand small{display:block;color:var(--ink-3);font-size:.76rem;line-height:1.3}
-.bar-right{margin-left:auto;display:flex;align-items:center;gap:8px}
-nav.views{display:flex;gap:3px;background:var(--sunk);padding:3px;border-radius:11px;border:1px solid var(--line)}
-nav.views a{display:inline-flex;align-items:center;gap:7px;font:600 .88rem var(--f-body);color:var(--ink-2);text-decoration:none;padding:7px 14px;border-radius:8px}
-nav.views a[aria-current="page"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
-.iconbtn{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
-.iconbtn:hover{color:var(--ink);border-color:var(--line-2)}
-@media (max-width:620px){.bar-right{width:100%;margin-left:0}nav.views{flex:1;min-width:0}nav.views a{flex:1;justify-content:center;padding:7px 6px;gap:5px;font-size:.82rem}}
-@media (max-width:420px){nav.views a>.ic{display:none}}
+/* header */
+.bar{position:sticky;top:0;z-index:30;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar .wrap{display:flex;align-items:center;gap:8px;height:var(--head)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:750;font-size:1.05rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand span{width:32px;height:32px;border-radius:8px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center}
+.nav{display:flex;gap:2px;margin-left:14px}
+.nav a{display:flex;align-items:center;gap:7px;padding:8px 11px;border-radius:8px;color:var(--ink-2);text-decoration:none;font-weight:550;font-size:.94rem;white-space:nowrap}
+.nav a:hover{background:var(--sunk);color:var(--ink)}
+.nav a[aria-current]{background:var(--accent-soft);color:var(--accent-ink)}
+.nav .ic{display:none}
+.bubble{font-size:.75rem;font-weight:700;line-height:1;padding:3px 6px;border-radius:99px;background:var(--sunk);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.nav a[aria-current] .bubble{background:var(--surface)}
+.tools{margin-left:auto;display:flex;gap:4px}
+.ib{width:42px;height:42px;display:grid;place-items:center;border:0;background:none;border-radius:9px;color:var(--ink-2);cursor:pointer;text-decoration:none;position:relative}
+.ib:hover{background:var(--sunk);color:var(--ink)}
+.ib.nc{display:none}
+.ib.nc i{position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--warm);border:2px solid var(--surface)}
+@media (max-width:960px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ .nav{position:fixed;inset:auto 0 0 0;margin:0;z-index:30;background:var(--surface);border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));justify-content:space-around;gap:0}
+ .nav a{flex:1 1 0;min-width:0;flex-direction:column;gap:2px;padding:5px 2px;font-size:.72rem;font-weight:600;position:relative}
+ .nav .ic{display:block}.nav a[aria-current]{background:none;color:var(--accent-ink)}
+ .nav a[aria-current] .ic{stroke-width:2.3}
+ .nav .bubble{position:absolute;top:0;left:calc(50% + 7px);background:var(--accent);color:var(--on-accent);font-size:.66rem;padding:3px 5px}
+ .nav a[aria-current] .bubble{background:var(--accent)}
+ .nav .wide{display:none}.ib.nc{display:grid}}
 
-/* ---------- summary ---------- */
-.summary{display:grid;grid-template-columns:1.35fr repeat(3,minmax(0,1fr));gap:12px;padding-block:20px 4px}
-.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;gap:12px;align-items:flex-start;min-width:0;text-align:left;font:inherit;color:inherit;box-shadow:var(--shadow)}
-button.tile{cursor:pointer}
-button.tile:hover{border-color:var(--line-2)}
-.tile[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent),var(--shadow)}
-.tile .tic{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;flex:none}
-.tile>span:last-child{display:flex;flex-direction:column;gap:2px;min-width:0}
-.tile .k{font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);font-weight:700}
-.tile .v{font:800 1.6rem/1.15 var(--f-display)}
-.tile.next .v{font-size:1.08rem;line-height:1.35}
-.tile .sub{font-size:.78rem;color:var(--ink-2)}
-.t-next .tic{background:var(--hot-soft);color:var(--hot)} .t-pend .tic{background:var(--up-soft);color:var(--up)} .t-app .tic{background:var(--ok-soft);color:var(--ok)} .t-skip .tic{background:var(--skip-soft);color:var(--skip)}
-@media (max-width:820px){.summary{grid-template-columns:repeat(3,minmax(0,1fr))}.tile.next{grid-column:1/-1}.tile{padding:12px}.tile .tic{display:none}.tile .v{font-size:1.35rem}}
+/* page furniture */
+main{padding-block:28px 48px;min-height:70vh}
+.ph{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.ph p{color:var(--ink-2);margin-top:6px;max-width:68ch}
+.sec{margin-top:36px}
+.sh{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;min-height:34px;justify-content:space-between;margin-bottom:12px}
+.sh p{color:var(--ink-2);font-size:.94rem;flex-basis:100%;max-width:72ch}
+.crumb{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.92rem;text-decoration:none;margin-bottom:14px;padding:4px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:9px 16px;border-radius:9px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);font-weight:600;font-size:.94rem;line-height:1.25;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--ink-3)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.pri:hover{background:var(--accent-ink);border-color:var(--accent-ink)}
+:root[data-theme="dark"] .btn.pri:hover{color:var(--on-accent)}
+.btn.on{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+.btn.on .ic{fill:currentColor}
+.btn.sm{min-height:36px;padding:6px 12px;font-size:.88rem}
+.btn.full{width:100%}
+.lnk{background:none;border:0;padding:6px 0;color:var(--link);font-weight:600;cursor:pointer;text-decoration:none;font-size:.94rem;display:inline-flex;gap:6px;align-items:center}
+.lnk:hover{text-decoration:underline}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.pad{padding:18px 20px}
+.tag{display:inline-block;font-size:.8rem;font-weight:600;line-height:1.35;padding:2px 8px;border-radius:6px;background:var(--sunk);color:var(--ink-2)}
+.tag.ok{background:var(--ok-soft);color:var(--ok)}.tag.info{background:var(--info-soft);color:var(--info)}.tag.warm{background:var(--warm-soft);color:var(--warm)}.tag.hot{background:var(--hot-soft);color:var(--hot)}.tag.acc{background:var(--accent-soft);color:var(--accent-ink)}
+.empty{padding:40px 22px;text-align:center;color:var(--ink-2)}
+.empty h2,.empty h3{color:var(--ink);margin-bottom:6px}.empty .btns{justify-content:center;margin-top:16px}
+.callout{display:flex;gap:12px;padding:14px 16px;border-radius:var(--r);background:var(--accent-soft)}
+.callout>.ic{margin-top:2px;color:var(--accent-ink)}.callout.warm{background:var(--warm-soft)}.callout.warm>.ic{color:var(--warm)}.callout.hot{background:var(--hot-soft)}.callout.hot>.ic{color:var(--hot)}
+.callout b{font-weight:650}
 
-/* ---------- chips, pills, badges ---------- */
-.pill{display:inline-flex;align-items:center;gap:5px;font:700 .74rem/1 var(--f-body);padding:5px 9px;border-radius:999px;white-space:nowrap}
-.p-up{background:var(--up-soft);color:var(--up)} .p-hot{background:var(--hot-soft);color:var(--hot)} .p-warm{background:var(--warm-soft);color:var(--warm)}
-.p-ok{background:var(--ok-soft);color:var(--ok)} .p-past{background:var(--past-soft);color:var(--past)} .p-skip{background:var(--skip-soft);color:var(--skip)}
-.deg{display:inline-flex;align-items:center;gap:5px;font:700 .72rem/1 var(--f-mono);padding:5px 8px;border-radius:7px;white-space:nowrap;letter-spacing:.02em}
-.deg-m{background:var(--deg-m-soft);color:var(--deg-m)} .deg-r{background:var(--deg-r-soft);color:var(--deg-r)} .deg-p{background:var(--deg-p-soft);color:var(--deg-p)}
-.deg .ic{width:12px;height:12px}
-.mark{display:inline-flex;align-items:center;gap:6px;font:600 .76rem/1 var(--f-body);padding:5px 9px;border-radius:999px;border:1px solid var(--line);color:var(--ink-2);background:var(--surface);white-space:nowrap}
-.mark.m-applied{border-color:transparent;background:var(--ok-soft);color:var(--ok)}
-.mark.m-skip{border-color:transparent;background:var(--skip-soft);color:var(--skip)}
-.mark.m-pending{border-color:transparent;background:var(--up-soft);color:var(--up)}
+/* controls */
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;background:var(--sunk);border-radius:11px}
+.seg button{border:0;background:none;min-height:36px;padding:7px 13px;border-radius:8px;font-weight:600;font-size:.92rem;color:var(--ink-2);cursor:pointer}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgb(20 32 44/.14)}
+.seg small{font-size:.8rem;font-weight:500;color:var(--ink-3);margin-left:5px;font-variant-numeric:tabular-nums}
+.inp,.sel{width:100%;min-height:42px;border:1px solid var(--line-2);border-radius:9px;background:var(--surface);padding:8px 12px;font-size:.96rem}
+.sel{appearance:none;-webkit-appearance:none;padding-right:34px;font-weight:550;cursor:pointer;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23788596' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px}
+.sel.set{border-color:var(--accent);background-color:var(--accent-soft)}
+.field label,.flab{display:block;font-size:.86rem;font-weight:600;color:var(--ink-2);margin-bottom:5px}
+.find{position:relative}.find .ic{position:absolute;left:12px;top:11px;color:var(--ink-3);pointer-events:none}.find .inp{padding-left:40px}
+.filters{margin-bottom:18px;padding:16px}
+.ftop{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ftop .find{flex:1 1 260px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:14px}
+.fbtn{display:none}
+@media (max-width:720px){.fbtn{display:inline-flex}.fgrid{display:none}.filters.open .fgrid{display:grid;grid-template-columns:1fr 1fr}.filters{padding:12px}.ftop .seg{width:100%;justify-content:space-between}.ftop .seg button{flex:1 1 auto;padding-inline:8px}.ftop .find{order:-1}}
+@media (max-width:380px){.filters.open .fgrid{grid-template-columns:1fr}}
+.resbar{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;justify-content:space-between;margin:0 2px 8px;min-height:36px}
+.resbar b{font-weight:650}
 
-/* selects & inputs */
-.sel{appearance:none;-webkit-appearance:none;font:600 .84rem var(--f-body);padding:8px 32px 8px 11px;border-radius:9px;border:1px solid var(--line);color:var(--ink);min-width:0;cursor:pointer;
-  background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b7885' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 9px center/15px}
-.sel:hover{border-color:var(--line-2)}
-.sel.s-applied{background-color:var(--ok-soft);color:var(--ok);border-color:transparent}
-.sel.s-skip{background-color:var(--skip-soft);color:var(--skip);border-color:transparent}
-.sel.s-pending{background-color:var(--up-soft);color:var(--up);border-color:transparent}
-input.date{font:600 .86rem var(--f-mono);padding:7px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);min-width:0}
-.seg{display:inline-flex;background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:3px;gap:3px;flex-wrap:wrap}
-.seg button{display:inline-flex;align-items:center;gap:6px;font:600 .8rem var(--f-body);color:var(--ink-2);background:transparent;border:0;border-radius:7px;padding:7px 11px;cursor:pointer}
-.seg button[aria-pressed="true"].v-pending{background:var(--up-soft);color:var(--up)}
-.seg button[aria-pressed="true"].v-applied{background:var(--ok-soft);color:var(--ok)}
-.seg button[aria-pressed="true"].v-skip{background:var(--skip-soft);color:var(--skip)}
+@media (max-width:720px){.seg.g2{display:grid;grid-template-columns:1fr 1fr;width:100%}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:8px}.facts dt{font-size:.8rem}}
 
-/* ---------- filters ---------- */
-.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-top:18px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-.filters label{display:flex;flex-direction:column;gap:5px;font:700 .68rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);flex:1 1 170px;min-width:0}
-.filters .sel{width:100%}
-.filters .reset{font:600 .84rem var(--f-body);color:var(--link);background:none;border:0;cursor:pointer;padding:9px 6px}
-.count{color:var(--ink-3);font-size:.84rem;margin:14px 2px 0}
-/* ---------- not published / recheck ---------- */
-.ctag{display:inline-block;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.06em;color:var(--warm);background:var(--warm-soft);border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap}
-.np{background:var(--warm-soft);border:1px solid color-mix(in srgb,var(--warm) 35%,transparent);border-radius:var(--r);padding:14px 16px}
-.np ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.np li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start}
-.np li>.ic{color:var(--warm);margin-top:3px}
-.np .w{font-weight:600}
-.np .x{display:block;font-size:.84rem;color:var(--ink-2)}
-.np .tagnp{display:inline-block;font:700 .64rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--warm);margin-right:6px}
-.np a{font-size:.84rem;display:inline-flex;align-items:center;gap:4px}
-.rgroup{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-top:14px;box-shadow:var(--shadow);overflow:hidden}
-.rgroup h3{font-size:1.02rem;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--raised)}
-.rgroup h3 a{color:inherit;text-decoration:none}.rgroup h3 a:hover{text-decoration:underline}
-.rgroup .np{border:0;border-radius:0;background:transparent}
-.rintro{margin-top:4px;color:var(--ink-2);font-size:.9rem}
-nav.views a .nb{font:700 .7rem var(--f-mono);background:var(--warm-soft);color:var(--warm);border-radius:999px;padding:1px 7px}
+/* rows: a calendar leaf, the facts, the action */
+.gh{display:flex;gap:10px;align-items:baseline;margin:24px 2px 10px}
+.gh span{color:var(--ink-3);font-size:.9rem;font-variant-numeric:tabular-nums}
+.rows{overflow:hidden}
+.row{position:relative;display:grid;grid-template-columns:58px minmax(0,1fr) auto auto;gap:4px 16px;align-items:center;padding:13px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row:hover{background:color-mix(in srgb,var(--sunk) 55%,transparent)}
+.row h3 a{color:var(--ink);text-decoration:none}
+.row h3 a::after{content:"";position:absolute;inset:0}
+.row:hover h3 a{text-decoration:underline}
+.row .star,.row .sel,.row .lnk{position:relative;z-index:1}
+.row .sub{color:var(--ink-2);font-size:.92rem;margin-top:1px}
+.row .meta{display:flex;flex-wrap:wrap;gap:5px 8px;margin-top:6px;align-items:center;font-size:.86rem;color:var(--ink-2)}
+.leaf{width:58px;border-radius:9px;overflow:hidden;text-align:center;background:var(--sunk);line-height:1;padding:7px 0 8px}
+.leaf i{display:block;font-style:normal;font-size:.78rem;font-weight:650;color:var(--ink-2)}
+.leaf b{display:block;font-size:1.42rem;font-weight:750;letter-spacing:-.02em;margin-top:3px;font-variant-numeric:tabular-nums}
+.leaf.hot{background:var(--hot-soft)}.leaf.hot b,.leaf.hot i{color:var(--hot)}
+.leaf.warm{background:var(--warm-soft)}.leaf.warm b,.leaf.warm i{color:var(--warm)}
+.leaf.none{padding:12px 4px;font-size:.78rem;font-weight:600;color:var(--ink-3);line-height:1.2}
+.leaf.past b,.leaf.past i{color:var(--ink-3);text-decoration:line-through}
+.left{font-size:.9rem;font-weight:600;white-space:nowrap;text-align:right;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.left.hot{color:var(--hot)}.left.warm{color:var(--warm)}
+.left small{display:block;font-weight:450;color:var(--ink-3);font-size:.82rem;max-width:170px;white-space:normal}
+.star{width:42px;height:42px;border-radius:9px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;color:var(--ink-3);cursor:pointer}
+.star:hover{border-color:var(--ink-3);color:var(--ink)}
+.star[aria-pressed="true"]{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+.star[aria-pressed="true"] .ic{fill:currentColor}
+.row.sch{grid-template-columns:64px minmax(0,1fr) auto auto}
+.pct{width:64px;text-align:center;line-height:1.1}
+.pct b{display:block;font-size:1.16rem;font-weight:750;color:var(--accent-ink);font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.pct small{font-size:.76rem;color:var(--ink-3)}
+.row.plan{grid-template-columns:58px minmax(0,1fr) 158px 42px}
+@media (max-width:720px){
+ .row,.row.sch{grid-template-columns:58px minmax(0,1fr) auto;padding:13px 12px;gap:4px 12px;align-items:start}
+ .row.sch{grid-template-columns:54px minmax(0,1fr) auto}.pct{width:54px}.pct b{font-size:1.04rem}
+ .row .left{grid-column:2;grid-row:2;text-align:left}.row .left small{display:inline;margin-left:6px;max-width:none}
+ .row .star{grid-column:3;grid-row:1/span 2}.row>.leaf,.row>.pct{grid-row:1/span 2}
+ .row.plan{grid-template-columns:58px minmax(0,1fr) 42px}.row.plan .st{grid-column:2/-1;grid-row:3;margin-top:4px}}
+.more{display:flex;justify-content:center;margin-top:16px}
 
-/* ---------- deadlines: college groups ---------- */
-.dgroup{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);margin-top:14px;box-shadow:var(--shadow);overflow:hidden}
-.dghead{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--raised)}
-.dghead .who{flex:1 1 260px;min-width:0}
-.dghead h3{font-size:1.08rem}
-.dghead h3 a{color:inherit;text-decoration:none}
-.dghead h3 a:hover{text-decoration:underline}
-.dghead .loc{font-size:.8rem;color:var(--ink-3);display:flex;align-items:center;gap:5px;margin-top:2px}
-.dghead .nd{text-align:right}
-.dghead .nd .k{font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
-.dghead .nd b{font:700 1rem var(--f-mono)}
-.crow{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1.2fr) 220px;gap:10px 18px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
-.crow:first-of-type{border-top:0}
-.crow.dim{opacity:.6}
-.crow .cn{display:flex;gap:9px;align-items:flex-start;min-width:0}
-.crow .cn a{font-weight:600;color:var(--ink);text-decoration:none}
-.crow .cn a:hover{color:var(--link);text-decoration:underline}
-.dlist{display:flex;flex-direction:column;gap:4px;font-size:.84rem}
-.dl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.dl .lab{color:var(--ink-3)}
-.dl .dt{font:700 .86rem var(--f-mono);color:var(--ink)}
-.dl.gone .dt,.dl.gone .lab{color:var(--ink-3);text-decoration:line-through}
-.crow .act{display:flex;flex-direction:column;gap:6px}
-.crow .act .sel{width:100%}
-.crow .act .applied{display:flex;align-items:center;gap:6px;font-size:.76rem;color:var(--ok);font-weight:600}
-@media (max-width:820px){.crow{grid-template-columns:1fr;gap:8px}.crow .act{flex-direction:row;flex-wrap:wrap}.crow .act .sel{width:auto;flex:1 1 180px}}
-.empty{padding:36px 18px;text-align:center;color:var(--ink-3);background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r);margin-top:14px}
+/* home */
+.hero{padding:8px 0 4px}
+.hero h1{max-width:22ch}
+.hero>p{color:var(--ink-2);margin-top:10px;max-width:62ch}
+.bigfind{display:flex;align-items:center;gap:12px;width:100%;max-width:640px;margin-top:20px;min-height:54px;padding:10px 18px;border:1px solid var(--line-2);border-radius:12px;background:var(--surface);color:var(--ink-2);cursor:text;text-align:left;box-shadow:var(--shadow)}
+.bigfind:hover{border-color:var(--accent)}.bigfind kbd{margin-left:auto}
+kbd{font:600 .8rem var(--font);border:1px solid var(--line-2);border-radius:5px;padding:2px 7px;color:var(--ink-3)}
+@media (hover:none){kbd{display:none}}
+.quick{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:.94rem}
+.quick a{font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:34px}
+.split.one{grid-template-columns:minmax(0,1fr)}
+.split>*{min-width:0}.split .sec:first-child{margin-top:0}
+@media (max-width:960px){.split{grid-template-columns:1fr;gap:32px}}
+.steps{counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px}
+.steps li::before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:.88rem}
+.facts{display:flex;flex-wrap:wrap;gap:8px 30px}
+.facts div{display:flex;flex-direction:column-reverse}
+.facts dt{font-size:.88rem;color:var(--ink-2)}
+.facts dd{font-size:1.45rem;font-weight:750;letter-spacing:-.02em;line-height:1.2;font-variant-numeric:tabular-nums}
+.navlist a{display:flex;align-items:center;gap:12px;padding:13px 18px;color:var(--ink);text-decoration:none;border-top:1px solid var(--line);font-weight:600}
+.navlist li:first-child a{border-top:0}
+.navlist a:hover{background:color-mix(in srgb,var(--sunk) 55%,transparent)}
+.navlist small{display:block;font-weight:400;font-size:.88rem;color:var(--ink-2)}
+.navlist .bubble{margin-left:auto}
 
-/* ---------- college cards ---------- */
-.country{margin-top:26px}
-.country>h2{display:flex;align-items:center;gap:8px;font:700 .78rem var(--f-body);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin-bottom:12px}
-.country>h2 .n{font:600 .72rem var(--f-mono);color:var(--ink-3);background:var(--sunk);padding:2px 7px;border-radius:6px;letter-spacing:0}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.ccard{position:relative;display:flex;flex-direction:column;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;color:var(--ink);text-decoration:none;box-shadow:var(--shadow);transition:transform .15s,border-color .15s,box-shadow .15s;min-width:0}
-.ccard:hover{border-color:var(--line-2);transform:translateY(-2px)}
-.ccard .hd{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.ccard h3{font-size:1.12rem;font-weight:700}
-.ccard .loc{display:flex;align-items:center;gap:5px;color:var(--ink-3);font-size:.8rem;margin-top:3px}
-.ranks{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
-.ranks .rk{grid-column:span 2}.ranks .rk:nth-child(n+4){grid-column:span 3}
-.fbadge{display:inline-block;font:700 .66rem var(--f-body);letter-spacing:.03em;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle;white-space:nowrap;background:var(--sunk);color:var(--ink-2,var(--ink))}
-.fbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.fbar button{font:600 .86rem var(--f-body);padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
-.fbar button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
-.fbar+.fbar{margin-top:8px}
-.fbar.fit button{font-size:.8rem;padding:6px 12px}
-.fitb{display:inline-flex;align-items:center;gap:5px;font:700 .7rem var(--f-body);border-radius:999px;padding:3px 9px;white-space:nowrap}
-.fitb::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.fit-yes{background:var(--ok-soft);color:var(--ok)} .fit-test{background:var(--up-soft);color:var(--up)} .fit-ask{background:var(--warm-soft);color:var(--warm)} .fit-no{background:var(--past-soft);color:var(--past)}
-.fitw{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:.84rem;color:var(--ink-2)}
-.fsec{scroll-margin-top:96px;margin-top:22px;border-top:4px solid var(--fc);border-radius:var(--r);background:var(--raised);padding:14px}
-.fsec:first-of-type{margin-top:0}
-.fsec.f-it{--fc:var(--up)} .fsec.f-biz{--fc:var(--warm)} .fsec.f-phys{--fc:var(--skip)}
-.fsec>.fh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 2px 12px}
-.fsec>.fh h4{font-size:1.06rem}
-.fsec>.fh .hint{margin-left:auto}
-.fjump{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.fjump button{font:600 .84rem var(--f-body);color:var(--link);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 13px;cursor:pointer}
-.fbadge.f-it{background:var(--up-soft);color:var(--up)} .fbadge.f-biz{background:var(--warm-soft);color:var(--warm)} .fbadge.f-phys{background:var(--skip-soft);color:var(--skip)}
-@media (max-width:560px){.fsec{padding:12px 8px}.fsec>.fh .hint{margin-left:0;width:100%}}
-.fbar button .n{font:600 .74rem var(--f-mono);opacity:.75;margin-left:6px}
-.rankt th,.rankt td,.rankt td:not(:first-child),.rankt th:not(:first-child){text-align:left;font-family:var(--f-body);white-space:normal}.rankt td:first-child{font-family:var(--f-mono);width:64px}
-.rk{background:var(--sunk);border-radius:var(--r-sm);padding:8px 6px;text-align:center;min-width:0}
-.rk b{display:block;font:800 1.15rem/1.1 var(--f-display);color:var(--ink)}
-.rk span{display:block;font:700 .6rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rk.top b{color:var(--accent)}
-.hero{border:1px solid var(--line);border-radius:var(--r-sm);padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.hero .k{display:flex;align-items:center;gap:6px;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
-.hero .dt{font:700 1.25rem/1.25 var(--f-mono);margin-top:3px}
-.hero .cn{font-size:.79rem;color:var(--ink-2);margin-top:1px}
-.hero .days{text-align:right;flex:none}
-.hero .days b{display:block;font:800 1.9rem/1 var(--f-display)}
-.hero .days small{display:block;font:700 .62rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);margin-top:3px}
-.d-hot{color:var(--hot)} .d-warm{color:var(--warm)} .d-up{color:var(--up)} .d-past{color:var(--past)}
-.hero.h-hot{background:var(--hot-soft);border-color:transparent} .hero.h-warm{background:var(--warm-soft);border-color:transparent} .hero.h-up{background:var(--up-soft);border-color:transparent}
-.ccard .ft{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
-.degs{display:flex;gap:5px;flex-wrap:wrap}
-.ccard .cnt{font-size:.78rem;color:var(--ink-3)}
+/* colleges */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.col{position:relative;display:grid;align-content:start;grid-template-columns:52px minmax(0,1fr);gap:4px 14px;padding:16px 18px}
+.col:hover{border-color:var(--line-2)}
+.col .rk{grid-row:1/span 3;font-weight:750;font-size:1.3rem;letter-spacing:-.03em;color:var(--accent-ink);line-height:1.25;font-variant-numeric:tabular-nums}
+.col .rk small{display:block;font-size:.74rem;font-weight:500;letter-spacing:0;color:var(--ink-3);line-height:1.25}
+.col h3 a{color:var(--ink);text-decoration:none}.col h3 a::after{content:"";position:absolute;inset:0}.col:hover h3 a{text-decoration:underline}
+.col p{font-size:.9rem;color:var(--ink-2)}
+.col .nx{margin-top:8px;font-weight:600;font-size:.9rem;color:var(--ink)}
+.nx.hot{color:var(--hot)!important}.nx.warm{color:var(--warm)!important}.nx.past{color:var(--ink-3)!important;font-weight:500}
 
-/* ---------- college page ---------- */
-.crumbs{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:.88rem}
-.crumbs a{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration:none}
-.crumbs span{color:var(--ink-3)}
-.phead{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:end;padding-bottom:20px;border-bottom:1px solid var(--line)}
-.phead h2{font-size:2rem;font-weight:800}
-.phead .loc{display:flex;align-items:center;gap:6px;color:var(--ink-3);margin-top:4px}
-.phead .ranks{min-width:330px}
-.phead .rk{padding:10px 8px;background:var(--surface);border:1px solid var(--line)}
-.phead .rk b{font-size:1.45rem}
-.markbar{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.markbar .k{font:700 .7rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3)}
-@media (max-width:720px){.phead{grid-template-columns:1fr}.phead .ranks{min-width:0}}
-.sec{margin-top:30px}
-.sec>.sh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:12px}
-.sec>.sh .shi{width:32px;height:32px;border-radius:9px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
-.sec>.sh h3{font-size:1.25rem;font-weight:800;color:var(--title);flex:0 1 auto}
-@media (max-width:520px){.sec>.sh>span.aside{flex-basis:100%;margin-left:42px}}
-.sec>.sh .aside{margin-left:auto;font-size:.8rem;color:var(--ink-3)}
-.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
-.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r-sm)}
-table{border-collapse:collapse;width:100%;font-size:.88rem}
-th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal;min-width:180px}
-thead th{background:var(--sunk);font-weight:700;font-size:.76rem;color:var(--ink-2)}
-tbody tr:last-child td{border-bottom:0}
-tbody td:not(:first-child){font-family:var(--f-mono);font-weight:600;font-size:.86rem}
-@media (max-width:560px){th,td{padding:9px 10px}th:first-child,td:first-child{min-width:120px}}
-.linkrow{display:flex;flex-wrap:wrap;gap:8px}
-.lk{display:inline-flex;align-items:center;gap:7px;font-size:.84rem;font-weight:600;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;color:var(--link)}
-.lk:hover{border-color:var(--link);background:var(--sunk)}
-.foot{font-size:.78rem;color:var(--ink-3);margin-top:10px;display:flex;gap:6px;align-items:flex-start}
+/* detail pages */
+.dhead{margin-bottom:22px}
+.dhead .sub{color:var(--ink-2);margin-top:8px}
+.ranks{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px}
+.ranks div{display:flex;gap:7px;align-items:baseline}
+.ranks dt{font-size:.88rem;color:var(--ink-2)}.ranks dd{font-weight:700;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:32px;align-items:start}
+.two>aside{position:sticky;top:calc(var(--head) + 18px);display:grid;gap:14px}
+.two>header{grid-column:1/-1;margin-bottom:-8px}.two>div>.sec:first-child{margin-top:0}
+@media (max-width:960px){.two{grid-template-columns:1fr;gap:26px}.two>aside{position:static;order:1}.two>div{order:2}}
+.big{font-size:1.7rem;font-weight:750;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.big.hot,.bl.hot{color:var(--hot)}.big.warm,.bl.warm{color:var(--warm)}.big.past{color:var(--ink-3);text-decoration:line-through}
+.bl{font-weight:600;margin-top:3px}
+.dates{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;display:grid;gap:7px;font-size:.92rem}
+.dates li{display:flex;justify-content:space-between;gap:14px}.dates b{white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums}
+.dates .past{color:var(--ink-3);text-decoration:line-through}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.links a{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:11px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface);font-weight:600;font-size:.94rem;text-decoration:none;color:var(--link)}
+.links a:hover{border-color:var(--link)}.links .ic{color:var(--ink-3)}
+.tabs{position:sticky;top:var(--head);z-index:10;background:var(--bg);display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:26px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{border:0;background:none;padding:13px 12px;font-weight:600;font-size:.94rem;color:var(--ink-2);cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.tabs button:hover{color:var(--ink)}.tabs button[aria-current]{color:var(--accent-ink);border-color:var(--accent)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{padding:11px 16px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+thead th{border-top:0;font-size:.86rem;font-weight:600;color:var(--ink-2);background:var(--sunk)}
+tbody th{font-weight:500}
+td{font-variant-numeric:tabular-nums}
+.fee td{font-weight:600}
+.fee th:first-child{min-width:170px}
+.under{padding:12px 16px;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink-2)}
+.under a{margin-right:16px;font-weight:600}
+.list{display:grid;gap:10px}
+.list li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px}
+.list li>.ic{margin-top:3px;color:var(--ink-3)}
+details.fold{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+details.fold+details.fold{margin-top:10px}
+details.fold>summary{cursor:pointer;padding:15px 18px;font-weight:650;list-style:none;display:flex;gap:12px;align-items:center;justify-content:space-between}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary::after{content:"";width:9px;height:9px;border:solid var(--ink-3);border-width:0 2px 2px 0;transform:rotate(45deg);flex:none;margin-right:4px;transition:transform .15s}
+details.fold[open]>summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
+details.fold>div{padding:2px 18px 18px}
+details.fold>.rows,details.fold>.tw{padding:0;border-top:1px solid var(--line)}
+textarea.inp{min-height:110px;resize:vertical;line-height:1.5}
 
-.courses{display:grid;gap:14px}
-.course{display:grid;grid-template-columns:minmax(0,1fr) 290px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.course .main{padding:18px 20px;display:flex;flex-direction:column;gap:14px;min-width:0}
-.course .nm{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.course .nm h4{font-size:1.1rem;font-weight:700}
-.course .lbl{display:flex;align-items:center;gap:6px;font:700 .68rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:6px}
-ol.details{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
-ol.details a{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);font-weight:600;font-size:.88rem;background:var(--raised)}
-ol.details a:hover{border-color:var(--link);color:var(--link)}
-ol.details .num{font:700 .72rem var(--f-mono);color:var(--ink-3);width:20px;height:20px;border-radius:6px;background:var(--sunk);display:grid;place-items:center;flex:none}
-ol.details .ext{margin-left:auto;color:var(--ink-3)}
-.cnote{display:flex;gap:8px;align-items:flex-start;font-size:.86rem;color:var(--ink-2);background:var(--accent-soft);border-radius:var(--r-sm);padding:9px 12px}
-.cnote .ic{color:var(--accent);margin-top:2px}
-.track{background:var(--sunk);padding:18px;display:flex;flex-direction:column;gap:14px;border-left:1px solid var(--line)}
-.track .k{display:flex;align-items:center;gap:6px;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:5px}
-.dlbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);padding:12px}
-.dlbox.h-hot{border-color:var(--hot)} .dlbox.h-warm{border-color:var(--warm)}
-.dlbox .big{font:700 1.4rem/1.15 var(--f-mono)}
-.dlbox .big.gone{color:var(--ink-3);text-decoration:line-through}
-.dlbox .row2{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px;flex-wrap:wrap}
-.dlbox .others{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px;display:grid;gap:3px;font-size:.78rem;color:var(--ink-2)}
-.dlbox .others .gone{text-decoration:line-through;color:var(--ink-3)}
-.track .sel,.track input.date{width:100%}
-.appliedbox.on input.date{border-color:var(--ok);color:var(--ok)}
-@media (max-width:760px){.course{grid-template-columns:1fr}.track{border-left:0;border-top:1px solid var(--line)}}
+/* not confirmed */
+.nci{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:14px 18px;border-top:1px solid var(--line);align-items:center}
+.nci:first-child{border-top:0}
+.nci p{font-size:.92rem;color:var(--ink-2)}
+.nci .who{font-size:.92rem}
+@media (max-width:640px){.nci{grid-template-columns:1fr}.nci .btn{justify-self:start;margin-top:6px}}
+.diff{font-size:.88rem;margin-top:8px;display:grid;gap:4px}.diff del{color:var(--ink-3)}.diff ins{text-decoration:none;color:var(--ok)}
 
-.pages{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
-.pgroup h4{display:flex;align-items:center;gap:8px;font:700 .78rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);margin-bottom:10px}
-.pgroup h4 .ic{color:var(--accent)}
-.pgroup ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.pgroup a{display:flex;align-items:center;gap:8px;padding:8px 11px;border-radius:var(--r-sm);text-decoration:none;color:var(--ink);font-weight:500;font-size:.88rem;border:1px solid transparent}
-.pgroup a:hover{background:var(--sunk);border-color:var(--line);color:var(--link)}
-.pgroup a .ic{margin-left:auto;color:var(--ink-3)}
-.notes ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.notes li{display:flex;gap:10px;align-items:flex-start}
-.notes li span{min-width:0;overflow-wrap:anywhere}
-.notes li .ic{color:var(--accent);margin-top:3px}
-.notes li a{color:var(--link)}
-textarea.mynotes{width:100%;min-height:130px;resize:vertical;font:inherit;font-size:.92rem;line-height:1.55;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--raised);color:var(--ink)}
-.savestate{font-size:.78rem;color:var(--ink-3);margin-top:6px;display:flex;align-items:center;gap:6px}
-.savestate.ok{color:var(--ok)}
-footer.page{color:var(--ink-3);font-size:.78rem;padding-block:34px 44px;display:flex;gap:8px;align-items:flex-start}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* plan */
+.docs{display:grid;gap:2px}
+.docs label{display:flex;gap:12px;padding:8px 0;cursor:pointer;align-items:flex-start}
+.docs input{width:20px;height:20px;accent-color:var(--accent);margin:2px 0 0;flex:none}
+.docs input:checked+span{color:var(--ink-3);text-decoration:line-through}
+.docs .x{margin-left:auto}
+.addrow{display:flex;gap:8px;margin-top:10px}
+.prog{height:8px;border-radius:9px;background:var(--sunk);overflow:hidden;margin:4px 0 12px}.prog i{display:block;height:100%;background:var(--accent)}
 
-/* ---------- v3: parent tabs, sub-tabs, shortlist, scholarships ---------- */
-.subnav{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px;border-bottom:1px solid var(--line)}
-.subnav a{display:inline-flex;align-items:center;gap:7px;font:600 .88rem var(--f-body);color:var(--ink-2);text-decoration:none;padding:9px 12px;border-bottom:2px solid transparent;margin-bottom:-1px}
-.subnav a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--accent)}
-.subnav a .nb{font:700 .7rem var(--f-mono);background:var(--sunk);color:var(--ink-2);border-radius:999px;padding:1px 7px}
-.subnav a .nb.w{background:var(--warm-soft);color:var(--warm)}
-.summary.s3{grid-template-columns:1.35fr repeat(3,minmax(0,1fr))}
-@media (max-width:820px){.summary.s3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:460px){nav.views .lgt{display:none}.subnav a{padding:8px 8px;font-size:.84rem}}
-.t-short .tic{background:var(--warm-soft);color:var(--warm)}
-.starbtn{display:inline-flex;align-items:center;gap:6px;font:600 .8rem var(--f-body);color:var(--ink-2);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer;white-space:nowrap}
-.starbtn:hover{border-color:var(--line-2);color:var(--ink)}
-.starbtn[aria-pressed="true"]{background:var(--warm-soft);color:var(--warm);border-color:transparent}
-.starbtn[aria-pressed="true"] .ic{fill:currentColor}
-.starbtn.auto{background:var(--accent-soft);color:var(--accent);border-color:transparent}
-.starbtn.big{padding:9px 15px;font-size:.88rem}
-.hint{font-size:.78rem;color:var(--ink-3)}
-.intro{margin-top:14px;color:var(--ink-2);font-size:.9rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px;display:flex;gap:10px;align-items:flex-start}
-.intro .ic{color:var(--accent);margin-top:3px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{display:inline-flex;align-items:center;gap:5px;font:600 .74rem/1 var(--f-body);padding:5px 9px;border-radius:999px;background:var(--sunk);color:var(--ink-2);white-space:nowrap;text-decoration:none}
-a.chip{white-space:normal;max-width:100%;line-height:1.25;overflow-wrap:anywhere}
-a.chip:hover{color:var(--link)}
-.k-gov{background:var(--up-soft);color:var(--up)} .k-uni{background:var(--deg-m-soft);color:var(--deg-m)} .k-ext{background:var(--deg-p-soft);color:var(--deg-p)}
-.a-auto{background:var(--ok-soft);color:var(--ok)} .a-optin{background:var(--warm-soft);color:var(--warm)} .a-sep{background:var(--hot-soft);color:var(--hot)}
-.cov{display:inline-flex;align-items:baseline;gap:6px;font:800 1.05rem var(--f-display);color:var(--accent)}
-.cov small{font:700 .64rem var(--f-body);text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3)}
-.covbar{height:6px;border-radius:99px;background:var(--sunk);overflow:hidden;margin-top:6px}
-.covbar i{display:block;height:100%;background:var(--accent);border-radius:99px}
-.region{margin-top:26px}
-.region>h2{display:flex;align-items:center;gap:8px;font:700 .78rem var(--f-body);text-transform:uppercase;letter-spacing:.1em;color:var(--ink-3);margin-bottom:6px}
-.region>h2 .n{font:600 .72rem var(--f-mono);background:var(--sunk);padding:2px 7px;border-radius:6px;letter-spacing:0}
-.kindh{font:700 .72rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);margin:14px 2px 8px;display:flex;align-items:center;gap:7px}
-.scards{display:grid;gap:12px}
-.scard{display:grid;grid-template-columns:minmax(0,1fr) 250px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow)}
-.scard.on{border-color:color-mix(in srgb,var(--warm) 55%,var(--line))}
-.scard .main{padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.scard h4{font-size:1.06rem;font-weight:700}
-.scard h4 a{color:inherit;text-decoration:none}.scard h4 a:hover{text-decoration:underline;color:var(--link)}
-.scard .prov{font-size:.82rem;color:var(--ink-3);margin-top:2px}
-.scard .val{font-size:.9rem;color:var(--ink)}
-.scard .side{background:var(--sunk);padding:16px;display:flex;flex-direction:column;gap:12px;border-left:1px solid var(--line)}
-.scard .side .k{display:flex;align-items:center;gap:6px;font:700 .66rem var(--f-body);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:4px}
-.scard details{border-top:1px dashed var(--line);padding-top:8px}
-.scard summary{cursor:pointer;font:600 .84rem var(--f-body);color:var(--link)}
-.scard ul.el{margin:8px 0 0;padding-left:18px;font-size:.86rem;color:var(--ink-2);display:grid;gap:4px}
-.covtab{margin-top:10px}
-.covtab td,.covtab th{font-size:.8rem;padding:7px 10px}
-.applies{font-size:.84rem;color:var(--ink-2)}
-.applies a{font-weight:600}
-@media (max-width:760px){.scard{grid-template-columns:1fr}.scard .side{border-left:0;border-top:1px solid var(--line)}}
-.srow{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) 220px;gap:10px 18px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
-.srow:first-of-type{border-top:0}
-.srow .nm a{font-weight:600;color:var(--ink);text-decoration:none}.srow .nm a:hover{color:var(--link);text-decoration:underline}
-.srow .act{display:flex;flex-direction:column;gap:6px}
-@media (max-width:820px){.srow{grid-template-columns:1fr;gap:8px}.srow .act{flex-direction:row;flex-wrap:wrap;align-items:center}}
-.slist{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
-.colhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.sel.s-app{background-color:var(--ok-soft);color:var(--ok);border-color:transparent}
-.sel.s-pend{background-color:var(--up-soft);color:var(--up);border-color:transparent}
-.autonote{font-size:.78rem;color:var(--accent);display:flex;gap:6px;align-items:flex-start}
-.mark.m-short{border-color:transparent;background:var(--warm-soft);color:var(--warm)}
-.timing{display:grid;gap:6px;margin-top:8px;font-size:.88rem;line-height:1.45}.timing>div{display:flex;gap:8px;align-items:flex-start}.timing svg{flex:none;margin-top:3px;opacity:.75}
-.explain{margin:0 0 16px;padding:12px 14px;border:1px solid var(--line,#ddd);border-radius:12px;background:var(--card,transparent)}.explain summary{cursor:pointer;font-weight:600;display:flex;gap:8px;align-items:center}.explain ul{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:.92rem;line-height:1.5}
+/* search */
+dialog{border:0;padding:0;background:none;color:inherit;width:min(680px,100% - 24px);margin:9vh auto auto;max-height:80vh}
+dialog::backdrop{background:rgb(10 18 26/.5)}
+.sbox{background:var(--surface);border-radius:14px;box-shadow:var(--lift);overflow:hidden;display:flex;flex-direction:column;max-height:80vh}
+.sbox .top{display:flex;align-items:center;gap:10px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line)}
+.sbox .top input{flex:1;min-width:0;border:0;background:none;font-size:1.06rem;padding:8px 0;outline:none}
+.sres{overflow-y:auto;padding:8px}
+.sres h3{padding:10px 10px 4px;font-size:.86rem;color:var(--ink-3)}
+.sres a{display:block;padding:9px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600}
+.sres a small{display:block;font-weight:400;color:var(--ink-2);font-size:.88rem}
+.sres a:hover,.sres a:focus{background:var(--accent-soft);outline:none}
+.sres p{padding:18px 12px;color:var(--ink-2)}
+@media (max-width:640px){dialog{margin-top:12px;max-height:88vh}.sbox{max-height:86vh}}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:10px;display:flex;gap:16px;align-items:center;font-size:.94rem;font-weight:550;opacity:0;pointer-events:none;transition:.18s;z-index:50;max-width:calc(100% - 32px)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast a,.toast button{color:inherit;font-weight:700;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;white-space:nowrap}
+@media (max-width:960px){.toast{bottom:calc(82px + env(safe-area-inset-bottom))}}
+footer{border-top:1px solid var(--line);padding-block:22px 32px;color:var(--ink-2);font-size:.88rem}
+footer p{max-width:90ch}footer nav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:10px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{.bar,.nav,.tools,footer nav,.filters,.btns,.btn,.star,.toast,.tabs,.crumb,.more{display:none!important}body{background:#fff;color:#000;font-size:11pt;padding:0}.card,.rows{border-color:#bbb;break-inside:auto}.row,.col{break-inside:avoid}.two,.split{grid-template-columns:1fr}.two>aside{position:static}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></symbol>
-  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
-  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
-  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
-  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/></symbol>
-  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></symbol>
-  <symbol id="i-coin" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></symbol>
-  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></symbol>
-  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16.2 9.5"/></symbol>
-  <symbol id="i-hour" viewBox="0 0 24 24"><path d="M7 3h10M7 21h10"/><path d="M8 3c0 4.5 8 5 8 9s-8 4.5-8 9M16 3c0 4.5-8 5-8 9s8 4.5 8 9"/></symbol>
-  <symbol id="i-skip" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M6 18 18 6"/></symbol>
-  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-9-1 2-2 3-4 3 0-2 0-4-1-6-3 3-5 7-5 12a7 7 0 0 0 7 7z"/></symbol>
-  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14"/><path d="M21 3 14.5 21l-4.5-7-7-4.5z"/></symbol>
-  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.8-3.4 8-8 9-4.6-1-8-4.2-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
-  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M10.5 13.5 3 11l1.2-1.6 8 .6 4.3-4.3c.9-.9 2.6-1.3 3.2-.7s.2 2.3-.7 3.2L14.7 12.5l.6 8-1.6 1.2-2.5-7.5"/></symbol>
-  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 3M16 6h3a3 3 0 0 1-3 3M12 13v4M8.5 21h7M10 17h4v4h-4z"/></symbol>
-  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
-  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8S10.5 3.5 8 4.2 7.8 8 12 8zm0 0s1.5-4.5 4-3.8S16.2 8 12 8z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="m3.5 11 8.500-7 8.500 7"/><path d="M5.500 9.500V20h13V9.500M10 20v-6h4v6"/></symbol>
+<symbol id="i-uni" viewBox="0 0 24 24"><path d="M3 9.500 12 4l9 5.500zM4 20h16M6 10v7M10 10v7M14 10v7M18 10v7"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.500" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.500h14V12M12 8v12.500M12 8S10.500 3.500 8 4.200 7.800 8 12 8zm0 0s1.500-4.500 4-3.800S16.200 8 12 8z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.500 2.600 5.300 5.900.9-4.300 4.100 1 5.800L12 16.900l-5.200 2.700 1-5.800L3.500 9.700l5.900-.9z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4.500" width="18" height="16.500" rx="2.500"/><path d="M16 2.500v4M8 2.500v4M3 10h18"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.600v.2"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.500 2.700 2.700L16.200 9.500"/></symbol>
+<symbol id="i-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.500" fill="currentColor"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h13l-2.500 4L18 12H5"/></symbol>
+<symbol id="i-filter" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 16V5M7 9l5-5 5 5M5 20h14"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h11l4 4v12H4V5a1 1 0 0 1 1-1z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></symbol>
+<symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H4v-7h16v7h-3"/><path d="M7 14h10v6H7z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.500 13.200A8.500 8.500 0 1 1 10.800 3.500a6.600 6.600 0 0 0 9.700 9.700z"/></symbol>
 </svg>
-
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#short/colleges"><span class="logo"><svg class="ic"><use href="#i-cap"/></svg></span><span><h1>Master's 2027</h1><small id="meta">CS &amp; Data · Startup · Physics</small></span></a>
-    <div class="bar-right">
-      <nav class="views" aria-label="Sections">
-        <a href="#short/colleges" data-view="short"><svg class="ic sm"><use href="#i-star"/></svg>Shortlisted</a>
-        <a href="#courses/deadlines" data-view="courses"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges<span class="lgt">&amp; Courses</span></a>
-        <a href="#schol/all" data-view="schol"><svg class="ic sm"><use href="#i-gift"/></svg>Scholarships</a>
-      </nav>
-      <button class="iconbtn" id="themeBtn" type="button" aria-label="Switch theme" title="Switch theme"><svg class="ic lg"><use href="#i-moon"/></svg></button>
-    </div>
-  </div>
-</header>
-
-<main class="wrap">
-  <nav class="subnav" id="sub-short" aria-label="Shortlisted" hidden>
-    <a href="#short/colleges" data-sub="short/colleges"><svg class="ic sm"><use href="#i-cap"/></svg>Colleges<span class="nb" id="nShortC"></span></a>
-    <a href="#short/scholarships" data-sub="short/scholarships"><svg class="ic sm"><use href="#i-gift"/></svg>Scholarships<span class="nb" id="nShortS"></span></a>
-  </nav>
-  <nav class="subnav" id="sub-courses" aria-label="Colleges and courses" hidden>
-    <a href="#courses/deadlines" data-sub="courses/deadlines"><svg class="ic sm"><use href="#i-cal"/></svg>All deadlines</a>
-    <a href="#courses/colleges" data-sub="courses/colleges"><svg class="ic sm"><use href="#i-grid"/></svg>Colleges</a>
-    <a href="#courses/rankings" data-sub="courses/rankings"><svg class="ic sm"><use href="#i-trophy"/></svg>Rankings</a>
-    <a href="#courses/recheck" data-sub="courses/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nRecheck"></span></a>
-    <a href="report.html"><svg class="ic sm"><use href="#i-book"/></svg>Full report</a>
-  </nav>
-  <nav class="subnav" id="sub-schol" aria-label="Scholarships" hidden>
-    <a href="#schol/all" data-sub="schol/all"><svg class="ic sm"><use href="#i-gift"/></svg>All scholarships<span class="nb" id="nSchol"></span></a>
-    <a href="#schol/recheck" data-sub="schol/recheck"><svg class="ic sm"><use href="#i-clock"/></svg>Not published yet<span class="nb w" id="nSRecheck"></span></a>
-    <a href="report.html"><svg class="ic sm"><use href="#i-book"/></svg>Full report</a>
-  </nav>
-
-  <!-- Shortlisted > Colleges -->
-  <section id="v-short-colleges" hidden>
-    <div class="summary s3">
-      <div class="tile next t-next"><span class="tic"><svg class="ic lg"><use href="#i-flame"/></svg></span><span><span class="k">Next deadline</span><span class="v" id="cNext">–</span><span class="sub" id="cNextSub"></span></span></div>
-      <div class="tile t-short"><span class="tic"><svg class="ic lg"><use href="#i-star"/></svg></span><span><span class="k">Shortlisted</span><span class="v mono" id="cShort">–</span><span class="sub" id="cShortSub">courses</span></span></div>
-      <div class="tile t-pend"><span class="tic"><svg class="ic lg"><use href="#i-hour"/></svg></span><span><span class="k">To apply</span><span class="v mono" id="cPend">–</span><span class="sub" id="cPendSub">deadline still open</span></span></div>
-      <div class="tile t-app"><span class="tic"><svg class="ic lg"><use href="#i-check"/></svg></span><span><span class="k">Applied</span><span class="v mono" id="cApp">–</span><span class="sub">courses</span></span></div>
-    </div>
-    <div class="filters">
-      <label>Status<select class="sel" id="scStatus"><option value="">All shortlisted</option><option value="pend">To apply</option><option value="app">Applied</option></select></label>
-      <label>Sort by deadline<select class="sel" id="scSort"><option value="asc">Soonest first</option><option value="desc">Latest first</option></select></label>
-    </div>
-    <div class="count" id="scCount"></div>
-    <div id="shortColleges"></div>
-  </section>
-
-  <!-- Shortlisted > Scholarships -->
-  <section id="v-short-schol" hidden>
-    <div class="summary s3">
-      <div class="tile next t-next"><span class="tic"><svg class="ic lg"><use href="#i-flame"/></svg></span><span><span class="k">Next deadline</span><span class="v" id="sNext">–</span><span class="sub" id="sNextSub"></span></span></div>
-      <div class="tile t-short"><span class="tic"><svg class="ic lg"><use href="#i-star"/></svg></span><span><span class="k">Shortlisted</span><span class="v mono" id="sShort">–</span><span class="sub" id="sShortSub">scholarships</span></span></div>
-      <div class="tile t-pend"><span class="tic"><svg class="ic lg"><use href="#i-hour"/></svg></span><span><span class="k">To apply</span><span class="v mono" id="sPend">–</span><span class="sub">separate applications open</span></span></div>
-      <div class="tile t-app"><span class="tic"><svg class="ic lg"><use href="#i-check"/></svg></span><span><span class="k">Applied</span><span class="v mono" id="sApp">–</span><span class="sub">scholarships</span></span></div>
-    </div>
-    <div class="count" id="ssCount"></div>
-    <div id="shortSchol"></div>
-  </section>
-
-  <!-- Colleges & Courses -->
-  <section id="v-deadlines" hidden>
-    <div class="fbar" data-fbar="field" role="group" aria-label="Field of study"></div><div class="fbar fit" data-fbar="fit" role="group" aria-label="How well it fits"></div>
-    <div class="filters">
-      <label>College<select class="sel" id="fCollege"><option value="">All colleges</option></select></label>
-      <label>Country<select class="sel" id="fCountry"><option value="">All countries</option></select></label>
-      <label>Shortlist<select class="sel" id="fShort"><option value="">All courses</option><option value="y">Shortlisted</option><option value="n">Not shortlisted</option></select></label>
-      <label>Sort by deadline<select class="sel" id="fSort"><option value="asc">Soonest first</option><option value="desc">Latest first</option></select></label>
-      <button class="reset" type="button" id="fReset">Clear filters</button>
-    </div>
-    <div class="count" id="count"></div>
-    <div id="board"></div>
-  </section>
-  <section id="v-colleges" hidden><div class="fbar" data-fbar="field" role="group" aria-label="Field of study"></div><div class="fbar fit" data-fbar="fit" role="group" aria-label="How well it fits"></div><div id="cardsView"></div></section>
-  <section id="v-college" hidden><div id="detail"></div></section>
-  <section id="v-rankings" hidden><div class="fbar" data-fbar="rank" role="group" aria-label="Subject ranking"></div><div id="rankView"></div></section>
-  <section id="v-recheck" hidden><div id="recheckView"></div></section>
-
-  <!-- Scholarships -->
-  <section id="v-schol" hidden>
-    <div class="filters">
-      <label>Country / region<select class="sel" id="gRegion"><option value="">All</option></select></label>
-      <label>Type<select class="sel" id="gKind"><option value="">All types</option><option value="gov">Government</option><option value="uni">University / course</option><option value="ext">Other (trusts, foundations)</option></select></label>
-      <label>How you apply<select class="sel" id="gApply"><option value="">Any</option><option value="auto">Automatic with course application</option><option value="optin">Tick a box on course application</option><option value="separate">Separate application</option></select></label>
-      <label>College<select class="sel" id="gCollege"><option value="">All colleges</option></select></label>
-      <label>Shortlist<select class="sel" id="gShort"><option value="">All</option><option value="y">Shortlisted</option><option value="n">Not shortlisted</option></select></label>
-      <button class="reset" type="button" id="gReset">Clear filters</button>
-    </div>
-    <div class="count" id="gCount"></div>
-    <div id="scholView"></div>
-  </section>
-  <section id="v-scholone" hidden><div id="scholOne"></div></section>
-  <section id="v-srecheck" hidden><div id="srecheckView"></div></section>
-
-  <footer class="page"><svg class="ic sm"><use href="#i-info"/></svg><span id="srcnote"></span></footer>
-</main>
-
+<a class="skip" href="#app" onclick="event.preventDefault();var m=document.getElementById('app');m.focus();m.scrollIntoView()">Skip to content</a>
+<header class="bar"><div class="wrap">
+ <a class="brand" href="#home"><span><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></span>Master's 2027</a>
+ <nav class="nav" aria-label="Main">
+  <a href="#home" data-nav="home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>Home</a>
+  <a href="#courses" data-nav="courses"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg>Courses</a>
+  <a href="#colleges" data-nav="colleges"><svg class="ic" aria-hidden="true"><use href="#i-uni"/></svg>Colleges</a>
+  <a href="#scholarships" data-nav="scholarships"><svg class="ic" aria-hidden="true"><use href="#i-gift"/></svg>Scholarships</a>
+  <a href="#plan" data-nav="plan"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>My plan<span class="bubble" id="nPlan" hidden></span></a>
+  <a class="wide" href="#confirm" data-nav="confirm">Not confirmed<span class="bubble" id="nNc"></span></a>
+ </nav>
+ <div class="tools">
+  <button type="button" class="ib" data-act="search" aria-label="Search" title="Search (press /)"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></button>
+  <a class="ib nc" id="ncTop" href="#confirm" title="Not confirmed"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><i></i></a>
+  <button type="button" class="ib" id="theme" data-act="theme"></button>
+ </div>
+</div></header>
+<main class="wrap" id="app" tabindex="-1"><p class="muted">Loading courses and scholarships</p></main>
+<footer><div class="wrap"><nav aria-label="More"><a href="#guide">Guide</a><a href="#confirm">Not confirmed</a><a href="#plan">My plan</a></nav><p id="src"></p></div></footer>
+<dialog id="search" aria-label="Search"><div class="sbox"><div class="top"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><input id="sq" type="search" placeholder="Course, college or scholarship" aria-label="Search" autocomplete="off"><button type="button" class="ib" data-close aria-label="Close search"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button></div><div class="sres" id="sres"></div></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p class="wrap">This planner needs JavaScript.</p></noscript>
 <script>
 (function(){
 "use strict";
-const DEG={MSc:"Master of Science",MBA:"Master of Business Administration",MiM:"Masters in Management",MIM:"Master in Management",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught & research)",MRes:"Master of Research","SM+PhD":"Integrated master's + PhD","MS+PhD":"Integrated master's + PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science (ScM)",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",MAIML:"Master of Artificial Intelligence and Machine Learning","MHCI+D":"Master of Human-Computer Interaction + Design",PhD:"Doctorate (PhD)"};
-const degCls=d=>/PhD/.test(d)?"deg-p":d==="MRes"||d==="MPhil"?"deg-r":"deg-m";
+/* ---------- small helpers ---------- */
+const DEG={MSc:"Master of Science",MiM:"Masters in Management",MIM:"Master in Management",MS:"Master of Science",SM:"Master of Science",ME:"Master of Engineering",MComp:"Master of Computing",MTech:"Master of Technology",MPhil:"Master of Philosophy (taught and research)",MRes:"Master of Research","SM+PhD":"Integrated master's and PhD","MS+PhD":"Integrated master's and PhD",MSE:"Master of Science in Engineering",MEng:"Master of Engineering",MPS:"Master of Professional Studies",MIMS:"Master of Information Management & Systems",MIT:"Master of Information Technology",MDS:"Master of Data Science",MCS:"Master of Computer Science",MIS:"Master of Information Systems",MSWE:"Master of Software Engineering",MCyber:"Master of Cybersecurity",MMLCV:"Master of Machine Learning & Computer Vision",MADA:"Master of Applied Data Analytics",MEI:"Master of Electronic Information (professional degree)",MAI:"Master of Artificial Intelligence",MScAC:"Master of Science in Applied Computing",MCDS:"Master of Computational Data Science",MHCI:"Master of Human-Computer Interaction",MRSD:"Master of Robotic Systems Development",MSI:"Master of Science in Information",MI:"Master of Information",MInf:"Master of Informatics",ScM:"Master of Science",MDataSc:"Master of Data Science",MInfoTech:"Master of Information Technology",MProfStuds:"Master of Professional Studies",MIDS:"Master in Interdisciplinary Data Science",MDSI:"Master of Data Science and Innovation",MIxD:"Master of Interaction Design",MCT:"Master of Computer Technology",MAIML:"Master of Artificial Intelligence and Machine Learning","MHCI+D":"Master of Human-Computer Interaction + Design",PhD:"Doctorate (PhD)"};
+const $=(s,r)=>(r||document).querySelector(s),$$=(s,r)=>[...(r||document).querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
-const I=(id,cls)=>`<svg class="ic${cls?" "+cls:""}" aria-hidden="true"><use href="#${id}"/></svg>`;
-const EXT=(t,u,cls,inner)=>`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener noreferrer"${cls?` class="${cls}"`:""}>${inner||esc(t)}</a>`;
-const DAY=86400000;
-const today=(()=>{const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate())})();
+const safe=u=>/^https?:\/\//.test(u||"")?u:"#";
+const I=(id,s)=>`<svg class="ic${s?" s":""}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const out=(u,inner,cls)=>`<a href="${esc(safe(u))}" target="_blank" rel="noopener noreferrer"${cls?` class="${cls}"`:""}>${inner}</a>`;
+const DAY=864e5,now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const parse=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const fmt=(s,o)=>parse(s).toLocaleDateString("en-GB",o||{day:"numeric",month:"short",year:"numeric"});
 const daysTo=s=>Math.round((parse(s)-today)/DAY);
-const urg=d=>d<=7?"hot":d<=30?"warm":"up";
-const degBadge=d=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${I(/PhD/.test(d)?"i-book":"i-cap")}${esc(d)}</span>`;
-const plural=(n,w)=>`${n} ${w}${n===1?"":"s"}`;
-const $=id=>document.getElementById(id);
+const urg=n=>n<0?"past":n<=7?"hot":n<=30?"warm":"";
+const leftText=n=>n<0?"Closed":n===0?"Closes today":n===1?"1 day left":n+" days left";
+const plural=(n,w)=>`${n.toLocaleString("en-GB")} ${n===1?w:/[^aeiou]y$/.test(w)?w.slice(0,-1)+"ies":w+"s"}`;
+const uniq=a=>[...new Set(a)];
+const noteHtml=n=>esc(n).replace(/https?:\/\/[^\s<]+?(?=[).,;:]*(?:\s|$))/g,u=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0]}</a>`);
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/&/g," and ").replace(/[^a-z0-9+#]+/g," ").trim();
 
-/* ---------- storage (v3: shortlist + applied) ---------- */
-const KEY="ms27-v3";
-let S={courses:{},colleges:{},schol:{}};
+/* ---------- your plan: kept in this browser (same store as before, so nothing is lost) ---------- */
+const KEY="ms27-v3";let S={courses:{},colleges:{},schol:{}};
+const shape=v=>Object.assign({courses:{},colleges:{},schol:{},docs:{},myDocs:[]},v);
 function load(){
-  try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.courses){S=Object.assign({courses:{},colleges:{},schol:{}},v);return}}catch(e){}
+  try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.courses){S=shape(v);return}}catch(e){}
+  S=shape({});
   try{const old=JSON.parse(localStorage.getItem("ms27-v2")||"null");if(old&&old.courses){
     for(const [id,r] of Object.entries(old.courses)){const n={};if(r.status==="Applied"){n.short=true;n.status="Applied";n.applied=r.applied||""}else if(r.status==="Do not have to apply")n.short=false;if(Object.keys(n).length)S.courses[id]=n}
     for(const [id,r] of Object.entries(old.colleges||{})){const n={};if(r.notes)n.notes=r.notes;if(r.mark==="Applied")n.short=true;if(Object.keys(n).length)S.colleges[id]=n}
-    save()}}catch(e){}
-}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+    save()}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast("This browser didn't let me save. Download a backup from My plan.")}}
 load();
 
-let DATA=null,COURSES=[],SCH={updated:null,regions:[],scholarships:[]},SCHOLS=[];
+/* ---------- data ---------- */
+let DATA=null,COURSES=[],SCH={scholarships:[]},SCHOLS=[],UPD=null;const IDX={};
 const rec=(o,id)=>o[id]||{};
-/* course shortlist: own choice wins, else follows the college */
-const courseShort=c=>{const o=rec(S.courses,c.id).short;return o!==undefined?o:!!rec(S.colleges,c.college.id).short};
-const collegeShort=col=>!!rec(S.colleges,col.id).short||COURSES.some(c=>c.college===col&&courseShort(c));
-const applied=c=>rec(S.courses,c.id).status==="Applied";
-const appliedOn=c=>rec(S.courses,c.id).applied||"";
-const nextDl=c=>c.deadlines.filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
-const lastDl=c=>[...c.deadlines].sort((a,b)=>b.d.localeCompare(a.d))[0]||null;
-const keyDate=c=>{const n=nextDl(c)||lastDl(c);return n?n.d:"9999-12-31"};
-
-/* scholarships */
-const KIND={gov:"Government",uni:"University / course",ext:"Other (trust, foundation)"};
-const KINDC={gov:"k-gov",uni:"k-uni",ext:"k-ext"};
-const APPLY={auto:"Automatic with course application",optin:"Tick a box on course application",separate:"Separate application"};
-const APPLYS={auto:"Automatic",optin:"Tick-box",separate:"Separate application"};
-const APPLYC={auto:"a-auto",optin:"a-optin",separate:"a-sep"};
-/* a scholarship covers the CS & data courses in its scope unless its "fields" list adds others */
-const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f))&&(!c.schTodo||(s.fields||[]).length>1);
-/* startup, physics and moved courses in countries whose university awards are still to be researched */
-const schPend=c=>!(SCH.fieldsDone||[]).includes(c.college.country)&&(c.schTodo||!c.fields.includes("it"));
-const scopeCourses=s=>{const sc=s.scope||{};
-  if(sc.courses&&sc.courses.length)return COURSES.filter(c=>sc.courses.includes(c.id));
-  if(sc.colleges&&sc.colleges.length)return COURSES.filter(c=>sc.colleges.includes(c.college.id)&&inField(s,c));
-  if(sc.countries&&sc.countries.length)return COURSES.filter(c=>sc.countries.includes(c.college.country)&&inField(s,c));
-  return []};
-const scopeColleges=s=>{const sc=s.scope||{};
-  if(sc.colleges&&sc.colleges.length)return DATA.colleges.filter(c=>sc.colleges.includes(c.id));
-  if(sc.courses&&sc.courses.length)return DATA.colleges.filter(col=>col.courses.some(c=>sc.courses.includes(c.id)));
-  if(sc.countries&&sc.countries.length)return DATA.colleges.filter(c=>sc.countries.includes(c.country)&&(!c.courses.length||c.courses.some(k=>inField(s,k))));
-  return []};
-const autoShort=s=>(s.apply==="auto"||s.apply==="optin")&&scopeCourses(s).some(courseShort);
-const scholShort=s=>{const o=rec(S.schol,s.id).short;return o!==undefined?o:autoShort(s)};
-const sApplied=s=>rec(S.schol,s.id).status==="Applied";
-const sAppliedOn=s=>rec(S.schol,s.id).applied||"";
-const sNext=s=>(s.deadlines||[]).filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
-/* what stands in for the date when a scholarship has none */
-const noDl=s=>s.noDate||(s.apply==='auto'?'Same as the course deadline':s.apply==='optin'&&!(s.recheck||[]).length?'With your course application':(s.recheck||[]).length?'Not published yet':'No fixed date; see the details');
-const covRange=s=>{const p=(s.cover||[]).map(x=>x.pct).filter(x=>typeof x==="number");if(!p.length)return null;return [Math.min(...p),Math.max(...p)]};
-const covText=s=>{const r=covRange(s);if(!r)return "";return r[0]===r[1]?`${r[0]}%`:`${r[0]}–${r[1]}%`};
-const scholsFor=c=>SCHOLS.filter(s=>scopeCourses(s).includes(c));
-const scholsForCollege=col=>SCHOLS.filter(s=>scopeColleges(s).includes(col));
-
-/* ---------- fields ---------- */
-const FIELD={it:"CS & Data",biz:"Startup",phys:"Physics"};
-let FLD="",RFLD="biz";try{FLD=localStorage.getItem("ms27-field")||"";if(FLD&&!FIELD[FLD])FLD=""}catch(e){}
-const FIELDL={it:"Computer Science & Data",biz:"Startup & Entrepreneurship",phys:"Physics & Applied Physics"};
-/* how a course fits a CS B.Tech graduate with about one year of work */
-const FIT={yes:"Good match",test:"Test needed",ask:"Check first",no:"Not suitable"},FITORD=["yes","test","ask","no"];
-let FT="";try{FT=localStorage.getItem("ms27-fit")||"";if(FT&&!FIT[FT])FT=""}catch(e){}
+/* a course is in the plan by its own choice, or because its whole college was added */
+const cPlan=c=>{const o=rec(S.courses,c.id).short;return o!==undefined?o:!!rec(S.colleges,c.college.id).short};
+const STAT={"":"Not started",Preparing:"Preparing",Applied:"Applied",Offer:"Offer received",Rejected:"Not accepted"};
+const SSTAT={"":"Not started",Preparing:"Preparing",Applied:"Applied",Offer:"Awarded",Rejected:"Not awarded"};
+const statusOf=(k,id)=>rec(k==="course"?S.courses:S.schol,id).status||"";
+const done=(k,id)=>["Applied","Offer","Rejected"].includes(statusOf(k,id));
+const next=l=>(l||[]).filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.d))[0]||null;
+const last=l=>[...(l||[])].sort((a,b)=>b.d.localeCompare(a.d))[0]||null;
+const FIELD={it:"CS & Data",biz:"Startup",phys:"Physics"},FIELDL={it:"Computer science and data",biz:"Startup and entrepreneurship",phys:"Physics"};
+const FIT={yes:["Good match","ok"],test:["Test needed","info"],ask:["Check first","warm"],no:["Not suitable",""]};
+const FITX={yes:"The published degree rule accepts a CS B.Tech with about one year of work, and no compulsory test was found.",test:"Your degree fits, but you also need a test score such as GRE, GMAT or GATE.",ask:"There is a condition to settle with the college before you pay an application fee.",no:"It's closed to you, paused, or taught in another language."};
 const fitK=c=>(c.fit||{}).k||"yes";
-const fitB=c=>`<span class="fitb fit-${fitK(c)}">${FIT[fitK(c)]}</span>`;
-const hasF=c=>(!FLD||c.fields.includes(FLD))&&(!FT||fitK(c)===FT);
-const fBadge=(c,skip)=>c.fields.filter(f=>f!==skip).map(f=>`<span class="fbadge f-${f}">${esc(FIELD[f])}</span>`).join("");
-function renderFbars(){
-  const n=f=>COURSES.filter(c=>(!f||c.fields.includes(f))&&(!FT||fitK(c)===FT)).length,m=k=>COURSES.filter(c=>(!FLD||c.fields.includes(FLD))&&(!k||fitK(c)===k)).length;
-  document.querySelectorAll('[data-fbar="fit"]').forEach(el=>el.innerHTML=[["","Any fit"],...Object.entries(FIT)].map(([k,t])=>`<button type="button" data-fit="${k}" aria-pressed="${FT===k}">${esc(t)}<span class="n">${m(k)}</span></button>`).join(""));
-  document.querySelectorAll('[data-fbar="field"]').forEach(el=>el.innerHTML=[["","All fields"],...Object.entries(FIELD)].map(([k,t])=>`<button type="button" data-field="${k}" aria-pressed="${FLD===k}">${esc(t)}<span class="n">${n(k)}</span></button>`).join(""));
-  document.querySelectorAll('[data-fbar="rank"]').forEach(el=>el.innerHTML=["biz","phys"].map(k=>`<button type="button" data-rfield="${k}" aria-pressed="${RFLD===k}">${esc(FIELD[k])}</button>`).join(""))}
-function renderRankings(){
-  const top=(DATA.rankings||{})[RFLD]||[];
-  const src=RFLD==="biz"?["Business & Management Studies","https://www.topuniversities.com/university-subject-rankings/business-management-studies"]:["Physics & Astronomy","https://www.topuniversities.com/university-subject-rankings/physics-astronomy"];
-  $("rankView").innerHTML=`<div class="intro">${I("i-info")}<span>Top 100 in ${EXT(src[0],src[1])}, QS Rankings by Subject 2026. ${RFLD==="biz"?"QS has no startup ranking, so this is its closest one. Only startup, entrepreneurship and innovation courses are counted here; MBAs and general management degrees are left out.":"The count is the physics courses a CS graduate can apply to."}</span></div>
-  <div class="panel" style="margin-top:14px"><div class="tablewrap"><table class="rankt"><thead><tr><th>Rank</th><th>College</th><th>Country</th><th>Courses open to a CS graduate</th></tr></thead><tbody>${top.map(([rk,t,ct,id])=>{const c=id&&DATA.colleges.find(x=>x.id===id),k=c?COURSES.filter(x=>x.college===c&&x.fields.includes(RFLD)):[];const done=c&&(DATA.fieldDone||{})[RFLD]&&DATA.fieldDone[RFLD].includes(c.id),nf=((DATA.fieldNone||{})[RFLD]||{})[t];
-    return `<tr><td>${esc(rk)}</td><td>${c?`<a href="#college-${esc(c.id)}">${esc(t)}</a>`:esc(t)}</td><td>${esc(ct)}</td><td>${k.length?`<b>${plural(k.length,"course")}</b>${done?"":` <span class="hint">so far</span>`}`:done?"None found (see college notes)":nf?`None found: ${esc(nf[0])} (${EXT(nf[1],nf[2])})`:`<span class="hint">To be researched</span>`}</td></tr>`}).join("")}</tbody></table></div></div>`}
-document.addEventListener("click",e=>{const j=e.target.closest("[data-jump]");if(j){const t=$(j.dataset.jump);if(t)t.scrollIntoView({block:"start"});return}
-  const b=e.target.closest("[data-field],[data-rfield],[data-fit]");if(!b)return;
-  if(b.dataset.rfield){RFLD=b.dataset.rfield;renderFbars();renderRankings();return}
-  if(b.dataset.fit!==undefined){FT=b.dataset.fit;try{localStorage.setItem("ms27-fit",FT)}catch(e){}}
-  else{FLD=b.dataset.field;try{localStorage.setItem("ms27-field",FLD)}catch(e){}}renderFbars();renderBoard();renderCards()});
+const RANK={overall:"QS World",dsai:"Data Science & AI",cs:"Computer Science",biz:"Business",phys:"Physics"};
+const rnum=(col,k)=>{const m=/\d+/.exec((col.rank||{})[k]||"");return m?+m[0]:9999};
+const rtxt=(col,k)=>{const v=((col.rank||{})[k]||"").replace("=","");return /^\d/.test(v)?v:"–"};
+const dtype=c=>/PhD/.test(c.deg)?"phd":c.deg==="MRes"||c.deg==="MPhil"?"res":"tau";
+/* scholarships: which courses and colleges each one covers */
+const inField=(s,c)=>(s.fields||["it"]).some(f=>c.fields.includes(f))&&(!c.schTodo||(s.fields||[]).length>1);
+const scopeCourses=s=>{const x=s.scope||{};
+  if((x.courses||[]).length)return COURSES.filter(c=>x.courses.includes(c.id));
+  if((x.colleges||[]).length)return COURSES.filter(c=>x.colleges.includes(c.college.id)&&inField(s,c));
+  if((x.countries||[]).length)return COURSES.filter(c=>x.countries.includes(c.college.country)&&inField(s,c));return []};
+const scopeColleges=s=>{const x=s.scope||{};
+  if((x.colleges||[]).length)return DATA.colleges.filter(c=>x.colleges.includes(c.id));
+  if((x.courses||[]).length)return DATA.colleges.filter(c=>c.courses.some(k=>x.courses.includes(k.id)));
+  if((x.countries||[]).length)return DATA.colleges.filter(c=>x.countries.includes(c.country)&&(!c.courses.length||c.courses.some(k=>inField(s,k))));return []};
+const sAuto=s=>s.apply!=="separate"&&IDX.sc.get(s).some(cPlan);
+const sPlan=s=>{const o=rec(S.schol,s.id).short;return o!==undefined?o:sAuto(s)};
+const KIND={gov:"Government",uni:"University",ext:"Trust or foundation"};
+const APPLY={auto:"No extra form",optin:"Tick a box on the course form",separate:"Separate application"};
+const cover=(s,col)=>{let r=s.cover||[];if(col){const f=r.filter(x=>!x.college||x.college===col.id);if(f.length)r=f}const p=r.map(x=>x.pct).filter(x=>typeof x==="number");return p.length?[Math.min(...p),Math.max(...p)]:null};
+const coverT=r=>r?(r[0]===r[1]?r[0]+"%":r[0]+"–"+r[1]+"%"):"";
+const sWhen=s=>s.noDate||(s.apply==="auto"?"Same as the course deadline":s.apply==="optin"&&!(s.recheck||[]).length?"With your course application":(s.recheck||[]).length?"Not published yet":"No fixed date");
+/* everything that isn't confirmed, as one list */
+const ctry=r=>r==="United Kingdom"?"UK":r;
+function buildNC(){const L=[];
+  DATA.colleges.forEach(col=>(col.recheck||[]).forEach(r=>L.push({...r,kind:r.s||"pub",t:r.t||"date",who:col.name,href:"#college-"+col.id,country:col.country,plan:()=>COURSES.some(c=>c.college===col&&cPlan(c))})));
+  SCHOLS.forEach(s=>(s.recheck||[]).forEach(r=>L.push({...r,kind:r.s||"pub",t:"award",who:s.name,href:"#scholarship-"+s.id,country:ctry(s.region),plan:()=>sPlan(s)})));
+  COURSES.filter(c=>fitK(c)==="ask").forEach(c=>L.push({w:c.name,x:c.fit.w,u:(c.links[0]||{}).u,d:DATA.updated,kind:"ask",t:"course",who:c.college.name,href:"#course-"+c.id,country:c.college.country,plan:()=>cPlan(c)}));
+  SCHOLS.filter(s=>!s.closed&&!(s.recheck||[]).length&&/not published|isn't published/i.test(s.coverNote||"")).forEach(s=>L.push({w:s.name,x:s.coverNote,u:(s.links[0]||{}).u,d:SCH.updated,kind:"ask",t:"amount",who:s.provider||"",href:"#scholarship-"+s.id,country:ctry(s.region),plan:()=>sPlan(s)}));
+  return L}
+const hayOf=(...t)=>{let h=norm(t.join(" "));[["artificial intelligence","ai"],["machine learning","ml"],["computer science","cs"],["data science","ds"],["human computer interaction","hci"],["united kingdom","uk"],["united states","us"]].forEach(([a,b])=>{if(h.includes(a))h+=" "+b});return " "+h};
+const hit=(hay,q)=>norm(q).split(" ").filter(Boolean).every(w=>hay.includes(" "+w));
 
-/* ---------- shared bits ---------- */
-function dlPill(n,hasAny){
-  if(!n)return `<span class="pill p-past">${I("i-clock","sm")}${hasAny?"Deadline passed":"Not published yet"}</span>`;
-  const d=daysTo(n.d);return `<span class="pill p-${urg(d)}">${I("i-clock","sm")}${d===0?"Closes today":d===1?"1 day left":d+" days left"}</span>`}
-function coursePill(c){if(courseShort(c)&&applied(c))return `<span class="pill p-ok">${I("i-check","sm")}Applied</span>`;return dlPill(nextDl(c),c.deadlines.length)}
-function starBtn(kind,id,on,opts){opts=opts||{};
-  const lab=on?(opts.auto?"Auto-shortlisted":"Shortlisted"):"Shortlist";
-  return `<button type="button" class="starbtn${opts.big?" big":""}${on&&opts.auto?" auto":""}" data-star="${kind}" data-id="${esc(id)}" aria-pressed="${on}" title="${on?"Click to remove from your shortlist":"Add to your shortlist"}">${I("i-star","sm")}${lab}</button>`}
-function statusSel(kind,id,isApp){
-  return `<select class="sel ${isApp?"s-app":"s-pend"}" data-status="${kind}" data-id="${esc(id)}" aria-label="Application status"><option value=""${isApp?"":" selected"}>Not applied yet</option><option value="Applied"${isApp?" selected":""}>Applied</option></select>`}
-function dlRows(list){return list&&list.length?list.map(d=>{const past=daysTo(d.d)<0;return `<div class="dl${past?" gone":""}">${I("i-cal","sm")}<span class="lab">${esc(d.l)}</span><span class="dt">${esc(fmt(d.d))}</span></div>`}).join(""):""}
-function tilesNext(idV,idS,items){ /* items: [{label,sub,d}] */
-  const up=items.filter(x=>x.d).sort((a,b)=>a.d.localeCompare(b.d));
-  if(up.length){const x=up[0],d=daysTo(x.d);$(idV).textContent=`${x.label} · ${fmt(x.d,{day:"numeric",month:"short"})}`;$(idS).textContent=`${d===0?"Today":d===1?"Tomorrow":"In "+d+" days"} · ${x.sub}`}
-  else{$(idV).textContent="Nothing pending";$(idS).textContent=""}}
+/* ---------- shared pieces ---------- */
+const tag=(t,c)=>`<span class="tag${c?" "+c:""}">${esc(t)}</span>`;
+const leaf=(d,none)=>d?`<div class="leaf ${urg(daysTo(d.d))}"><i>${fmt(d.d,{month:"short"})}</i><b>${parse(d.d).getDate()}</b></div>`:`<div class="leaf none">${esc(none||"No date yet")}</div>`;
+const star=(k,id,on,name)=>`<button type="button" class="star" data-star="${k}" data-id="${esc(id)}" aria-pressed="${on}" aria-label="${on?"Remove from":"Add to"} My plan: ${esc(name)}" title="${on?"In My plan. Click to remove":"Add to My plan"}">${I("star")}</button>`;
+const planBtn=(k,id,on,cls)=>`<button type="button" class="btn ${on?"on":"pri"} ${cls||""}" data-star="${k}" data-id="${esc(id)}" aria-pressed="${on}">${I("star",1)}${on?"In My plan":k==="college"?"Add all courses to My plan":"Add to My plan"}</button>`;
+const statSel=(k,id)=>{const v=statusOf(k,id),M=k==="course"?STAT:SSTAT;return `<select class="sel st${v?" set":""}" data-status="${k}" data-id="${esc(id)}" aria-label="My status">${Object.entries(M).map(([a,t])=>`<option value="${a}"${a===v?" selected":""}>${t}</option>`).join("")}</select>`};
+const leftCell=(d,has,why)=>{if(!d)return `<div class="left">${has?"Closed":""}${!has&&why?`<small>${esc(why)}</small>`:""}</div>`;const n=daysTo(d.d);return `<div class="left ${urg(n)}">${leftText(n)}<small>${esc(d.l)}</small></div>`};
+function rowCourse(c,o){o=o||{};const d=next(c.deadlines),k=fitK(c),ns=IDX.cs.get(c).filter(s=>!s.closed).length;
+  const m=[k!=="yes"?tag(FIT[k][0],FIT[k][1]):"",c.fit&&c.fit.w&&k!=="yes"?`<span>${esc(c.fit.w)}</span>`:"",o.field!==false?c.fields.filter(f=>f!=="it").map(f=>tag(FIELD[f])).join(""):"",ns&&!o.brief?`<span>${plural(ns,"scholarship")}</span>`:""].filter(Boolean).join("");
+  return `<article class="row">${leaf(d||(c.deadlines.length?last(c.deadlines):null),/no closing|rolling/i.test(c.tag||"")?"Open":"No date yet")}
+   <div><h3><a href="#course-${esc(c.id)}">${esc(c.name)}</a></h3><p class="sub">${o.col===false?esc(DEG[c.deg]||c.deg):`${esc(c.college.name)}, ${esc(c.college.country)}${rnum(c.college,"overall")<9999?` <span class="nw">· QS ${esc(rtxt(c.college,"overall"))}</span>`:""}`}</p>${m?`<div class="meta">${m}</div>`:""}</div>
+   ${leftCell(d,c.deadlines.length,c.tag)}${star("course",c.id,cPlan(c),c.name)}</article>`}
+function rowSchol(s,col,o){o=o||{};const d=next(s.deadlines),r=cover(s,col);
+  return `<article class="row sch"><div class="pct">${r?`<b>${r[1]>100?"100%+":r[1]+"%"}</b><small>${r[0]!==r[1]?"of fees, at most":"of fees"}</small>`:`<small>Amount varies</small>`}</div>
+   <div><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><p class="sub">${esc(s.value||s.provider||"")}</p><div class="meta">${tag(KIND[s.kind])}<span>${APPLY[s.apply]}</span>${s.closed?tag("Closed for 2027"):""}${s.tag&&!o.brief?tag(s.tag,"info"):""}</div></div>
+   ${d?leftCell({d:d.d,l:fmt(d.d)},1):`<div class="left"><small>${s.closed||(s.deadlines||[]).length?"Closed":esc(sWhen(s))}</small></div>`}${star("schol",s.id,sPlan(s),s.name)}</article>`}
+const rows=h=>`<div class="card rows">${h}</div>`;
+const linkGrid=l=>`<div class="links">${l.map(x=>out(x.u,`<span>${esc(x.t)}</span>${I("ext",1)}`)).join("")}</div>`;
+const feeTable=(f,t)=>`<div class="card fee"${t?' style="margin-bottom:12px"':""}><div class="tw"><table>${t?`<caption class="sr">${esc(t)}</caption>`:""}<thead><tr>${f.cols.map(h=>`<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${f.rows.map(r=>`<tr>${r.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${f.foot||f.links.length?`<div class="under">${f.foot?`<p>${noteHtml(f.foot)}</p>`:""}${f.links.map(l=>out(l.u,`${esc(l.t)} ${I("ext",1)}`)).join(" ")}</div>`:""}</div>`;
+const ncItem=(r,o)=>`<article class="nci"><div><h3>${esc(r.w)}</h3>${o&&o.who?`<p class="who"><a href="${esc(r.href)}">${esc(r.who)}</a></p>`:""}<p>${r.x?esc(r.x)+(/[.?!]$/.test(r.x)?"":".")+" ":""}Checked ${fmt(r.d||DATA.updated,{day:"numeric",month:"short"})}.</p></div>${r.u?out(r.u,`Official page ${I("ext",1)}`,"btn sm"):""}</article>`;
+const crumb=(h,t)=>`<a class="crumb" href="${h}">${I("back",1)}${esc(t)}</a>`;
+const upFor=(t,id)=>UPD?(UPD.changed||[]).filter(x=>(x.where||[]).some(w=>w.t===t&&w.id===id)):[];
+const upNote=l=>l.length?`<div class="callout warm" style="margin-bottom:18px">${I("clock")}<div><b>An official page for this changed recently.</b> The weekly check noticed it on ${fmt(l[0].d)}. Open the page and compare before you rely on the details here: ${l.slice(0,3).map(x=>out(x.u,esc((x.where[0]||{}).p||"official page"))).join(", ")}.</div></div>`:"";
+/* ---------- filters live in the address, so Back and bookmarks work ---------- */
+const DEF={courses:{q:"",f:"",c:"",w:"open",fit:"ok",t:"",s:"due"},colleges:{q:"",f:"",c:"",r:"overall"},scholarships:{q:"",c:"",k:"",a:"",p:"",o:"open",s:"region"},confirm:{q:"",k:"pub",c:"",m:""},plan:{v:"all"}};
+let P={},SHOWN=60,PAGE="";
+const readQ=(pg,qs)=>{const p={...DEF[pg]};new URLSearchParams(qs||"").forEach((v,k)=>{if(k in p)p[k]=v});return p};
+const hashOf=(pg,p)=>{const u=new URLSearchParams();for(const k in DEF[pg])if(p[k]!==DEF[pg][k])u.set(k,p[k]);const s=u.toString();return "#"+pg+(s?"?"+s:"")};
+const opt=(v,t,cur)=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(t)}</option>`;
+const selF=(k,label,opts)=>`<div class="field"><label for="p-${k}">${label}</label><select class="sel${P[k]!==DEF[PAGE][k]?" set":""}" id="p-${k}" data-p="${k}">${opts.map(([v,t])=>opt(v,t,P[k])).join("")}</select></div>`;
+const segF=(k,opts,label,two)=>`<div class="seg${two?" g2":""}" role="group" aria-label="${label}">${opts.map(([v,t,n])=>`<button type="button" data-seg="${k}" data-v="${esc(v)}" aria-pressed="${P[k]===v}">${esc(t)}${n!==undefined?`<small>${n}</small>`:""}</button>`).join("")}</div>`;
+const findF=ph=>`<div class="find">${I("search")}<label class="sr" for="p-q">${ph}</label><input class="inp" id="p-q" type="search" data-p="q" value="${esc(P.q)}" placeholder="${ph}" autocomplete="off"></div>`;
+const nSet=()=>Object.keys(DEF[PAGE]).filter(k=>k!=="q"&&k!=="f"&&P[k]!==DEF[PAGE][k]).length;
+const panel=(top,grid)=>`<div class="card filters" id="fl"><div class="ftop">${top}<button type="button" class="btn fbtn" data-act="filters" aria-expanded="false">${I("filter",1)}Filters${nSet()?` (${nSet()})`:""}</button></div><div class="fgrid">${grid}</div></div>`;
+const clearB=()=>Object.keys(DEF[PAGE]).some(k=>P[k]!==DEF[PAGE][k])?`<button type="button" class="lnk" data-act="clear">Clear filters</button>`:"";
+const countries=l=>uniq(l).sort((a,b)=>a.localeCompare(b)).map(c=>[c,c]);
+const moreB=n=>n>SHOWN?`<div class="more"><button type="button" class="btn" data-act="more">Show ${Math.min(60,n-SHOWN)} more of ${n-SHOWN}</button></div>`:"";
+const csvB=(t)=>`<button type="button" class="lnk" data-act="csv">${I("down",1)}${t||"Download list"}</button>`;
 
-/* ---------- Shortlisted > Colleges ---------- */
-function renderShortColleges(){
-  const sc=COURSES.filter(courseShort);
-  const pend=sc.filter(c=>!applied(c)),open=pend.filter(nextDl),missed=pend.filter(c=>c.deadlines.length&&!nextDl(c)).length;
-  $("cShort").textContent=sc.length;$("cShortSub").textContent=`courses at ${plural(new Set(sc.map(c=>c.college)).size,"college")}`;
-  $("cPend").textContent=open.length;$("cPendSub").textContent=missed?`open · ${missed} missed`:"deadline still open";
-  $("cApp").textContent=sc.filter(applied).length;
-  tilesNext("cNext","cNextSub",open.map(c=>({label:c.college.short,sub:c.name,d:nextDl(c).d})));
-  $("nShortC").textContent=sc.length||"";
-  const fs=$("scStatus").value,dir=$("scSort").value==="desc"?-1:1;
-  const list=sc.filter(c=>!fs||(fs==="app"?applied(c):!applied(c)));
-  const el=$("shortColleges");
-  if(!sc.length){$("scCount").textContent="";el.innerHTML=`<div class="empty">${I("i-star")} Nothing shortlisted yet. Open <a href="#courses/colleges">Colleges &amp; Courses</a> and press <b>Shortlist</b> on a college or a course. Shortlisted courses and their deadlines appear here.</div>`;return}
-  const groups=groupByCollege(list,dir);
-  $("scCount").textContent=`${plural(list.length,"course")} at ${plural(groups.length,"college")}`;
-  el.innerHTML=groups.length?groups.map(g=>groupHtml(g,true)).join(""):`<div class="empty">No shortlisted courses with this status.</div>`;
-}
-function groupByCollege(cs,dir){
-  const by=new Map();cs.forEach(c=>{if(!by.has(c.college))by.set(c.college,[]);by.get(c.college).push(c)});
-  const groups=[...by].map(([col,list])=>{const open=c=>nextDl(c)?0:1;list.sort((a,b)=>open(a)-open(b)||dir*keyDate(a).localeCompare(keyDate(b))||a.name.localeCompare(b.name));
-    const up=list.filter(nextDl).map(c=>nextDl(c).d).sort();return {col,cs:list,key:up.length?(dir>0?up[0]:up[up.length-1]):null}});
-  groups.sort((a,b)=>(a.key?0:1)-(b.key?0:1)||(a.key&&b.key?dir*a.key.localeCompare(b.key):0)||a.col.name.localeCompare(b.col.name));
-  return groups}
-function groupHtml(g,inShort){
-  const col=g.col,up=g.cs.map(nextDl).filter(Boolean).sort((a,b)=>a.d.localeCompare(b.d))[0];
-  const nd=up?`<div class="nd"><div class="k">Next deadline</div><b class="d-${urg(daysTo(up.d))}">${esc(fmt(up.d))}</b></div>`:`<div class="nd"><div class="k">Next deadline</div><b class="d-past">None open</b></div>`;
-  const sch=inShort?scholsForCollege(col).filter(scholShort).length:0;
-  return `<article class="dgroup"><div class="dghead"><div class="who"><h3><a href="#college-${esc(col.id)}">${esc(col.name)}</a></h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${sch?` · <a href="#short/scholarships">${I("i-gift","sm")} ${plural(sch,"shortlisted scholarship")}</a>`:""}</div></div>${nd}</div>
-    ${g.cs.map(c=>crowHtml(c,inShort)).join("")}</article>`}
-function crowHtml(c,inShort){
-  const on=courseShort(c),first=c.links[0],ap=appliedOn(c);
-  const dls=c.deadlines.length?dlRows(c.deadlines):`<div class="dl"><span class="lab">${esc(c.tag||"Not published yet")}</span></div>`;
-  const nS=scholsFor(c).length;
-  return `<div class="crow">
-    <div class="cn">${degBadge(c.deg)}<div>${first?EXT(c.name,first.u):esc(c.name)}${fBadge(c)}${c.tag&&c.deadlines.length?` <span class="ctag">${esc(c.tag)}</span>`:""}${!inShort?`<div class="hint">${esc(c.college.short)}</div>`:""}<div class="fitw" style="margin-top:5px">${fitB(c)}${c.fit&&c.fit.w?`<span>${esc(c.fit.w)}</span>`:""}</div>${nS?`<div class="hint">${I("i-gift","sm")} ${plural(nS,"scholarship")} on this site</div>`:""}</div></div>
-    <div class="dlist">${dls}<div>${coursePill(c)}</div></div>
-    <div class="act">${starBtn("course",c.id,on)}${on?statusSel("course",c.id,applied(c)):""}${on&&applied(c)&&ap?`<span class="hint">Applied ${esc(fmt(ap))}</span>`:""}</div></div>`}
+/* ---------- Home ---------- */
+function vHome(){
+  const ok=COURSES.filter(c=>fitK(c)!=="no"&&next(c.deadlines)),soon=ok.map(c=>({c,n:daysTo(next(c.deadlines).d)})).filter(x=>x.n<=14).sort((a,b)=>a.n-b.n||rnum(a.c.college,"overall")-rnum(b.c.college,"overall"));
+  const ss=SCHOLS.filter(s=>!s.closed&&s.apply==="separate"&&next(s.deadlines)).sort((a,b)=>next(a.deadlines).d.localeCompare(next(b.deadlines).d));
+  const mine=planItems(),todo=mine.filter(x=>!x.done&&x.d),ap=mine.filter(x=>x.done).length,nc=IDX.nc.filter(x=>x.kind!=="ask").length;
+  const plan=mine.length?`<div class="card pad"><dl class="facts"><div><dt>in your plan</dt><dd>${mine.length}</dd></div><div><dt>still to apply</dt><dd>${todo.length}</dd></div><div><dt>applied</dt><dd>${ap}</dd></div></dl>${todo[0]?`<p style="margin-top:14px"><b>Next:</b> <a href="${todo[0].href}">${esc(todo[0].name)}</a><br><span class="muted">${esc(todo[0].who)}, ${fmt(todo[0].d.d)} (${leftText(daysTo(todo[0].d.d)).toLowerCase()})</span></p>`:""}<a class="btn pri full" style="margin-top:16px" href="#plan">Open My plan</a></div>`
+   :`<div class="card pad"><ol class="steps"><li><span><b>Find courses.</b> Filter by field, country and deadline.</span></li><li><span><b>Press the star</b> on the ones you like. They go into My plan with their dates.</span></li><li><span><b>Work through My plan.</b> Track each application, tick off documents and put the deadlines in your calendar.</span></li></ol><a class="btn pri full" style="margin-top:18px" href="#courses">Find courses</a></div>`;
+  return `<section class="hero"><h1>Find your master's for 2027, and the money for it</h1><p>${COURSES.length} courses at ${DATA.colleges.length} universities and ${SCHOLS.length} scholarships, checked for a computer science B.Tech graduate from India, with links to the official pages.</p>
+   <button type="button" class="bigfind" data-act="search">${I("search")}<span>Search a course, college or scholarship</span><kbd>/</kbd></button>
+   <div class="quick">${Object.keys(FIELD).map(f=>`<a href="${hashOf("courses",{...DEF.courses,f})}">${FIELDL[f]} (${ok.filter(c=>c.fields.includes(f)).length} open)</a>`).join("")}</div></section>
+  <div class="split"><div><section class="sec"><div class="sh"><h2>Courses closing in the next 14 days</h2><a class="lnk" href="${hashOf("courses",{...DEF.courses,w:"14"})}">See all ${soon.length}</a></div>${soon.length?rows(soon.slice(0,7).map(x=>rowCourse(x.c,{brief:1})).join("")):`<div class="card empty">Nothing closes in the next two weeks.</div>`}</section></div>
+  <div><section class="sec"><div class="sh"><h2>${mine.length?"My plan":"How it works"}</h2></div>${plan}</section>
+   <section class="sec"><div class="sh"><h2>Good to know</h2></div><ul class="card navlist">
+    <li><a href="#scholarships?s=due&a=separate"><span>Scholarships closing next<small>${ss.slice(0,2).map(s=>`${esc(s.name)}, ${fmt(next(s.deadlines).d,{day:"numeric",month:"short"})}`).join("; ")||"None with an open date"}</small></span></a></li>
+    <li><a href="#confirm"><span>Not confirmed yet<small>Dates, fees and rules to check again later</small></span><span class="bubble">${nc}</span></a></li>
+    <li><a href="#guide"><span>Guide<small>Match labels, when scholarship money arrives, part-time work</small></span></a></li></ul></section></div></div>`}
 
-/* ---------- Colleges & Courses > All deadlines ---------- */
-function renderBoard(){
-  const fc=$("fCollege").value,fco=$("fCountry").value,fs=$("fShort").value,dir=$("fSort").value==="desc"?-1:1;
-  const cs=COURSES.filter(c=>hasF(c)&&(!fc||c.college.id===fc)&&(!fco||c.college.country===fco)&&(!fs||(fs==="y")===courseShort(c)));
-  const groups=groupByCollege(cs,dir);
-  $("count").textContent=`${plural(cs.length,"course")} at ${plural(groups.length,"college")}`;
-  $("board").innerHTML=groups.length?groups.map(g=>groupHtml(g,true)).join(""):`<div class="empty">No courses match these filters. <button class="reset" type="button" data-reset="f">Clear filters</button></div>`}
+/* ---------- Courses ---------- */
+function listCourses(){const w=P.w;
+  return COURSES.filter(c=>{const d=next(c.deadlines),n=d?daysTo(d.d):null,k=fitK(c),open=d||!c.deadlines.length;
+    return (!P.f||c.fields.includes(P.f))&&(!P.c||c.college.country===P.c)&&(!P.t||dtype(c)===P.t)&&(P.fit==="all"||(P.fit==="ok"?k!=="no":k===P.fit))
+      &&(w==="all"||(w==="open"?open:w==="nodate"?!c.deadlines.length:w==="closed"?!open:n!==null&&n<=+w))&&(!P.q||hit(IDX.hc.get(c),P.q))})
+   .sort((a,b)=>{const x=next(a.deadlines),y=next(b.deadlines),r=rnum(a.college,"overall")-rnum(b.college,"overall");
+     return P.s==="rank"?r||a.college.name.localeCompare(b.college.name)||a.name.localeCompare(b.name):P.s==="name"?a.college.name.localeCompare(b.college.name)||a.name.localeCompare(b.name):(x?0:1)-(y?0:1)||(x&&y?x.d.localeCompare(y.d):0)||r||a.name.localeCompare(b.name)})}
+const grpDue=d=>{if(!d)return "No upcoming date";const n=daysTo(d.d);return n<=7?"Next 7 days":parse(d.d).toLocaleDateString("en-GB",{month:"long",year:"numeric"})};
+function grouped(list,key,row){const cnt=new Map();list.forEach(x=>cnt.set(key(x),(cnt.get(key(x))||0)+1));let g=null,h="",buf="";
+  list.slice(0,SHOWN).forEach(x=>{const k=key(x);if(k!==g){if(buf)h+=rows(buf);buf="";g=k;h+=`<div class="gh"><h2>${esc(k)}</h2><span>${cnt.get(k)}</span></div>`}buf+=row(x)});return h+(buf?rows(buf):"")+moreB(list.length)}
+function vCourses(){const cn=f=>COURSES.filter(c=>c.fields.includes(f)).length;
+  return `<div class="ph"><div><h1>Courses</h1><p>Sorted by what closes first. Press the star to add a course to My plan.</p></div></div>
+  ${panel(segF("f",[["","All"],...Object.keys(FIELD).map(f=>[f,FIELD[f]])],"Field")+findF("Search courses or colleges"),
+   selF("w","Deadline",[["open","Still open"],["7","Next 7 days"],["14","Next 14 days"],["30","Next 30 days"],["60","Next 60 days"],["nodate","No date given"],["closed","Closed"],["all","All"]])+selF("c","Country",[["","All countries"],...countries(COURSES.map(c=>c.college.country))])+selF("fit","Match",[["ok","All I can apply to"],["yes","Good match"],["test","Test needed"],["ask","Check first"],["no","Not suitable"],["all","Everything"]])+selF("t","Degree type",[["","All types"],["tau","Taught master's"],["res","Research (MRes, MPhil)"],["phd","Integrated with a PhD"]])+selF("s","Sort by",[["due","Deadline"],["rank","QS World ranking"],["name","College name"]]))}<div id="res"></div>`}
+vCourses.res=()=>{const l=listCourses();
+  return `<div class="resbar"><span><b>${plural(l.length,"course")}</b> at ${plural(uniq(l.map(c=>c.college)).length,"college")}</span><span class="btns">${clearB()}${l.length?csvB():""}</span></div>`+(l.length?(P.s==="due"?grouped(l,c=>grpDue(next(c.deadlines)),c=>rowCourse(c)):rows(l.slice(0,SHOWN).map(c=>rowCourse(c)).join(""))+moreB(l.length)):`<div class="card empty"><h3>No courses match</h3><p>Try a wider deadline or another country.</p></div>`)};
 
-/* ---------- Colleges cards ---------- */
-function renderCards(){
-  const shown=DATA.colleges.filter(c=>!FLD||c.courses.some(hasF)),countries=[...new Set(shown.map(c=>c.country))];
-  $("cardsView").innerHTML=`<div class="intro">${I("i-info")}<span>Open a college to see its fees, courses and scholarships. Press <b>Shortlist</b> on a college (all its courses) or on single courses; they then appear under <a href="#short/colleges">Shortlisted</a>. The fit labels are for a CS B.Tech graduate with about one year of work: <b>Good match</b> means the published degree rule accepts you and I found no compulsory test, <b>Test needed</b> means you also need a score such as GRE or GMAT, <b>Check first</b> means there's a condition to settle, and <b>Not suitable</b> means it's closed to you or taught in another language.</span></div>`+countries.map(ct=>{const cols=shown.filter(c=>c.country===ct);return `<section class="country"><h2>${I("i-pin","sm")}${esc(ct)}<span class="n">${cols.length}</span></h2><div class="cards">${cols.map(cardHtml).join("")}</div></section>`}).join("")}
-function ranksHtml(r){
-  const top=v=>/^=?\d+$/.test(v)&&parseInt(v.replace("=",""),10)<=10;
-  return `<div class="ranks"><div class="rk${top(r.overall)?" top":""}"><b>${esc(r.overall.replace("Not ranked","—"))}</b><span>QS World</span></div><div class="rk${top(r.dsai)?" top":""}"><b>${esc(r.dsai.replace("Not ranked","—"))}</b><span>Data Sci &amp; AI</span></div><div class="rk${top(r.cs)?" top":""}"><b>${esc(r.cs.replace("Not ranked","—"))}</b><span>CS &amp; IS</span></div>${[["biz","Business"],["phys","Physics"]].map(([k,t])=>`<div class="rk${top(r[k]||"")?" top":""}"><b>${esc((r[k]||"—").replace("Not ranked","—"))}</b><span>${t}</span></div>`).join("")}</div>`}
-function cardHtml(col){
-  const cs=COURSES.filter(c=>c.college===col&&hasF(c)),on=collegeShort(col),nsh=cs.filter(courseShort).length;
-  const live=cs.filter(c=>nextDl(c)).map(c=>({c,n:nextDl(c)})).sort((a,b)=>a.n.d.localeCompare(b.n.d));
-  let hero;
-  if(live.length){const {c,n}=live[0],d=daysTo(n.d),same=live.filter(x=>x.n.d===n.d).length;
-    hero=`<div class="hero h-${urg(d)}"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">${esc(fmt(n.d))}</div><div class="cn">${same>1?same+" courses":esc(c.name)}</div></div><div class="days d-${urg(d)}"><b>${d}</b><small>${d===1?"day left":"days left"}</small></div></div>`}
-  else hero=`<div class="hero"><div><div class="k">${I("i-cal","sm")}Next deadline</div><div class="dt">—</div><div class="cn">${!cs.length?"No master's to apply to":"No open deadline"}</div></div><div class="days d-past"><b>—</b></div></div>`;
-  const degs={};cs.forEach(c=>degs[c.deg]=(degs[c.deg]||0)+1);const ns=scholsForCollege(col).length;
-  return `<a class="ccard" href="#college-${esc(col.id)}">
-    <div class="hd"><div><h3>${esc(col.name)}</h3><div class="loc">${I("i-pin","sm")}${esc(col.city)}</div></div>${on?`<span class="mark m-short">${I("i-star","sm")}${nsh===cs.length||!cs.length?"Shortlisted":nsh+" shortlisted"}</span>`:""}</div>
-    ${ranksHtml(col.rank)}${hero}
-    <div class="ft"><div class="degs">${Object.entries(degs).map(([d,n])=>`<span class="deg ${degCls(d)}" title="${esc(DEG[d]||d)}">${esc(d)}${n>1?" ×"+n:""}</span>`).join("")}</div><span class="cnt">${cs.length?plural(cs.length,"course"):"No courses"}${ns?" · "+plural(ns,"scholarship"):""}</span></div></a>`}
+/* ---------- Colleges (rankings are the sort order here) ---------- */
+function vColleges(){return `<div class="ph"><div><h1>Colleges</h1><p>Choose a ranking to sort by. Open a college for its fees, courses and scholarships.</p></div></div>
+  ${panel(segF("f",[["","All"],...Object.keys(FIELD).map(f=>[f,FIELD[f]])],"Field")+findF("Search colleges or cities"),selF("r","Rank by (QS)",Object.entries(RANK))+selF("c","Country",[["","All countries"],...countries(DATA.colleges.map(c=>c.country))]))}<div id="res"></div>`}
+vColleges.res=()=>{const l=DATA.colleges.filter(c=>(!P.c||c.country===P.c)&&(!P.f||c.courses.some(k=>(k.fields||["it"]).includes(P.f)))&&(!P.q||hit(IDX.hl.get(c),P.q))).sort((a,b)=>rnum(a,P.r)-rnum(b,P.r)||rnum(a,"overall")-rnum(b,"overall")||a.name.localeCompare(b.name));
+  const none=(DATA.fieldNone||{})[P.r]||{},top=((DATA.rankings||{})[P.r]||[]).filter(([,t,,id])=>!id&&none[t]);
+  return `<div class="resbar"><span><b>${plural(l.length,"college")}</b>, by ${RANK[P.r]} rank</span><span>${clearB()}</span></div><div class="grid">${l.map(colCard).join("")}</div>${l.length?"":`<div class="card empty"><h3>No colleges match</h3><p>Try another country or field.</p></div>`}
+  ${top.length&&!P.q&&!P.c?`<details class="fold" style="margin-top:24px"><summary>${top.length} colleges in the ${RANK[P.r]} top 100 have no course you can enter</summary><div class="tw"><table><thead><tr><th>Rank</th><th>College</th><th>Why</th></tr></thead><tbody>${top.map(([rk,t,ct])=>`<tr><td>${esc(rk.replace("=",""))}</td><td>${esc(t)}<br><span class="muted small">${esc(ct)}</span></td><td>${esc(none[t][0])} ${out(none[t][2],esc(none[t][1]))}</td></tr>`).join("")}</tbody></table></div></details>`:""}`};
+function colCard(col){const cs=COURSES.filter(c=>c.college===col&&(!P.f||c.fields.includes(P.f))),op=cs.filter(c=>next(c.deadlines)||!c.deadlines.length&&fitK(c)!=="no"),n=cs.map(c=>next(c.deadlines)).filter(Boolean).sort((a,b)=>a.d.localeCompare(b.d))[0],pl=cs.filter(cPlan).length,ns=IDX.ls.get(col).filter(s=>!s.closed).length;
+  return `<article class="card col"><div class="rk">${esc(rtxt(col,P.r))}<small>${rnum(col,P.r)<9999?"QS rank":"Not ranked"}</small></div><h3><a href="#college-${esc(col.id)}">${esc(col.name)}</a></h3><p>${esc(col.city)}, ${esc(col.country)}</p>
+   <p>${cs.length?`${op.length} of ${plural(cs.length,"course")} open`:"No course you can enter"}${ns&&cs.length?`, ${plural(ns,"scholarship")}`:""}${pl?` · <b>${pl} in My plan</b>`:""}<span class="nx ${n?urg(daysTo(n.d)):"past"}" style="display:block">${n?`Next deadline ${fmt(n.d)}`:cs.length?(op.length?"No fixed deadline":"No open deadline"):""}</span></p></article>`}
 
-/* ---------- College page ---------- */
-const currentCollege=()=>{const m=location.hash.match(/^#college-([a-z0-9-]+)$/);return m&&DATA?DATA.colleges.find(c=>c.id===m[1]):null};
-const npItems=col=>{const it=(col.recheck||[]).slice();const have=new Set(it.map(x=>x.w));
-  if(!it.length)COURSES.filter(c=>c.college===col&&!c.deadlines.length&&!c.tag).forEach(c=>{const w=`${c.name}: application deadline`;if(!have.has(w))it.push({w,x:"No date on the official site yet",u:c.links[0]&&c.links[0].u})});return it};
-const npList=(its,day)=>`<ul>${its.map(r=>`<li>${I("i-clock","sm")}<span><span class="tagnp">Not published</span><span class="w">${esc(r.w)}</span><span class="x">${esc(r.x||"")} · checked ${esc(fmt(r.d||day||DATA.updated))}${r.u?` · ${EXT("",r.u,"",`Recheck on official page${I("i-ext","sm")}`)}`:""}</span></span></li>`).join("")}</ul>`;
-function npHtml(col){const its=npItems(col);if(!its.length)return"";
-  return `<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">Recheck later</span></div><div class="np">${npList(its)}</div></section>`}
-function renderRecheck(){if(!DATA)return;
-  const groups=DATA.colleges.map(col=>({col,its:npItems(col)})).filter(g=>g.its.length);const n=groups.reduce((a,g)=>a+g.its.length,0);
-  $("nRecheck").textContent=n||"";
-  $("recheckView").innerHTML=`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")} at ${plural(groups.length,"college")}</span></div>
-  <p class="rintro">These dates, fees and details weren't on the official sites, or I couldn't confirm them, on the date shown. Open each page again later to see if they're out.</p>
-  ${groups.map(g=>`<div class="rgroup"><h3><a href="#college-${esc(g.col.id)}">${esc(g.col.name)}</a></h3><div class="np">${npList(g.its)}</div></div>`).join("")}</section>`}
-const GICON={"Apply":"i-send","Requirements":"i-shield","Visa & Arrival":"i-plane","Arrival":"i-plane","Fees":"i-coin"};
-/* note text, with each address shown as a short link */
-const noteHtml=n=>esc(n).replace(/https?:\/\/[^\s<]+?(?=[).,;:]*(?:\s|$))/g,u=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0]}</a>`);
-function renderDetail(){
-  const col=currentCollege(),el=$("detail");
-  if(!col){el.innerHTML="";return}
-  const cs=COURSES.filter(x=>x.college===col),own=!!rec(S.colleges,col.id).short,my=rec(S.colleges,col.id).notes||"",ss=scholsForCollege(col);
-  el.innerHTML=`<div class="crumbs"><a href="#courses/colleges">${I("i-back","sm")}Colleges</a><span>/</span><span>${esc(col.country)}</span></div>
-  <div class="phead"><div><h2>${esc(col.name)}</h2><div class="loc">${I("i-pin","sm")}${esc(col.city)}, ${esc(col.country)}${col.route?` · <b>${esc(col.route)}</b>`:""}</div></div>${ranksHtml(col.rank)}
-    <div class="markbar">${cs.length?starBtn("college",col.id,own,{big:true}):""}<span class="hint">${cs.length?(own?"All courses here are shortlisted unless you remove one below.":"Shortlists every course here; you can also pick single courses below."):"No courses to shortlist."}</span></div></div>
-  ${(col.alert||[]).length?`<section class="sec"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Do This First</h3><span class="aside">For Indian graduates applying to ${esc(col.country)}</span></div><div class="panel notes"><ul>${col.alert.map(n=>`<li>${I("i-info","sm")}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
-  ${cs.length?`<div class="fjump">${Object.keys(FIELDL).map(f=>[f,cs.filter(c=>c.fields[0]===f).length]).filter(x=>x[1]).map(([f,n])=>`<button type="button" data-jump="f-${f}">${esc(FIELDL[f])} (${n})</button>`).join("")}</div>`:""}
-  ${npHtml(col)}
-  <section class="sec"><div class="sh"><span class="shi">${I("i-coin")}</span><h3>Fee Structure</h3></div><div class="panel">
-    <div class="tablewrap"><table><thead><tr>${col.fees.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${col.fees.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-    ${col.fees.links.length?`<div class="linkrow" style="margin-top:12px">${col.fees.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}
-    ${col.fees.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(col.fees.foot)}</span></div>`:""}</div>${(col.feesMore||[]).map(f=>`<div class="panel" style="margin-top:12px"><h4 style="margin-bottom:10px">${esc(f.title)}</h4><div class="tablewrap"><table><thead><tr>${f.cols.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${f.rows.map(row=>`<tr>${row.map(v=>`<td>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>${f.links.length?`<div class="linkrow" style="margin-top:12px">${f.links.map(l=>EXT(l.t,l.u,"lk",esc(l.t)+I("i-ext","sm"))).join("")}</div>`:""}${f.foot?`<div class="foot">${I("i-info","sm")}<span>${esc(f.foot)}</span></div>`:""}</div>`).join("")}</section>
-  <section class="sec"><div class="sh"><span class="shi">${I("i-cap")}</span><h3>Courses Offered</h3><span class="aside">${plural(cs.length,"course")}</span></div>${cs.length?`${fieldSecs(cs)}`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>No master's in these three fields is open to you here. See the notes below.</span></li></ul></div>`}</section>
-  <section class="sec"><div class="sh"><span class="shi">${I("i-gift")}</span><h3>Scholarships</h3><span class="aside">${ss.length?plural(ss.length,"scholarship"):""}</span></div>${ss.length?`<div class="slist">${ss.map(s=>srowHtml(s,col)).join("")}</div>`:`<div class="panel notes"><ul><li>${I("i-info","sm")}<span>${SCHOLS.length?"No scholarships on this site apply here yet.":"Scholarship research for this college hasn't been done yet."}</span></li></ul></div>`}${((SCH.checked||{})[col.id]||[]).length?`<div class="panel notes" style="margin-top:10px"><div class="lbl">${I("i-check","sm")}Checked on the official site</div><ul>${SCH.checked[col.id].map(x=>`<li>${I("i-info","sm")}<span>${esc(x.t)} ${EXT("",x.u,"",`Source${I("i-ext","sm")}`)}</span></li>`).join("")}</ul></div>`:""}</section>
-  ${col.pages&&col.pages.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-list")}</span><h3>Other Pages to Visit</h3></div><div class="panel"><div class="pages">${col.pages.map(g=>`<div class="pgroup"><h4>${I(GICON[g.cat]||"i-list")}${esc(g.cat)}</h4><ul>${g.items.map(l=>`<li>${EXT(l.t,l.u,"",esc(l.t)+I("i-ext","sm"))}</li>`).join("")}</ul></div>`).join("")}</div></div></section>`:""}
-  ${col.notes.length?`<section class="sec"><div class="sh"><span class="shi">${I("i-info")}</span><h3>Notes</h3><span class="aside">What I found on the official site</span></div><div class="panel notes"><ul>${col.notes.map(n=>`<li>${I("i-info","sm")}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
-  <section class="sec"><div class="sh"><span class="shi">${I("i-pen")}</span><h3>My Notes</h3></div><div class="panel"><label class="sr" for="mynotes">My notes for ${esc(col.name)}</label><textarea class="mynotes" id="mynotes" data-college="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references…">${esc(my)}</textarea><div class="savestate" id="savestate">${I("i-info","sm")}Saved in this browser as you type.</div></div></section>`}
-/* a course sits under its first field; badges show any other field it also counts for */
-function fieldSecs(cs){return Object.keys(FIELDL).map(f=>{const l=cs.filter(c=>c.fields[0]===f).sort((a,b)=>FITORD.indexOf(fitK(a))-FITORD.indexOf(fitK(b)));if(!l.length)return"";
-  return `<div class="fsec f-${f}" id="f-${f}"><div class="fh"><h4>${esc(FIELDL[f])}</h4><span class="hint">${FITORD.map(k=>[k,l.filter(c=>fitK(c)===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${FIT[k].toLowerCase()}`).join(" · ")}</span></div><div class="courses">${l.map(courseHtml).join("")}</div></div>`}).join("")}
-function courseHtml(c){
-  const on=courseShort(c),ap=appliedOn(c),n=nextDl(c),main=n||lastDl(c),ss=scholsFor(c);
-  let dl;
-  if(main){const d=daysTo(main.d);
-    dl=`<div class="dlbox${n?" h-"+urg(d):""}"><div class="k">${I("i-cal","sm")}${esc(main.l)}</div><div class="big${n?"":" gone"}">${esc(fmt(main.d))}</div><div class="row2">${coursePill(c)}<span class="k" style="margin:0">${esc(parse(main.d).toLocaleDateString("en-GB",{weekday:"long"}))}</span></div>
-      ${c.deadlines.length>1?`<div class="others">${c.deadlines.filter(x=>x!==main).map(x=>`<span class="${daysTo(x.d)<0?"gone":""}">${esc(x.l)}: <b class="mono">${esc(fmt(x.d))}</b></span>`).join("")}</div>`:""}</div>`}
-  else dl=`<div class="dlbox"><div class="k">${I("i-cal","sm")}Deadline</div><div class="big gone" style="font-size:1rem">${esc(c.tag||"Not published yet")}</div></div>`;
-  return `<article class="course" id="c-${esc(c.id)}">
-    <div class="main">
-      <div class="nm">${degBadge(c.deg)}<h4>${esc(c.name)}</h4>${fBadge(c,c.fields[0])}${c.tag&&c.deadlines.length?`<span class="ctag">${esc(c.tag)}</span>`:""}</div>
-      <div class="fitw">${fitB(c)}${c.fit&&c.fit.w?`<span>${esc(c.fit.w)}</span>`:""}</div>
-      <div><div class="lbl">${I("i-list","sm")}Details</div><ol class="details">${c.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol></div>
-      ${c.note?`<div class="cnote">${I("i-info","sm")}<span>${esc(c.note)}</span></div>`:""}
-      ${ss.length?`<div><div class="lbl">${I("i-gift","sm")}Scholarships for this course</div><div class="chips">${ss.map(s=>`<a class="chip" href="#scholarship-${esc(s.id)}">${esc(s.name)}${covText(s)?` · ${esc(covText(s))}`:""}</a>`).join("")}</div>${schPend(c)?`<div class="hint">These are the awards you can use anywhere. University awards for this course are still to be researched.</div>`:""}</div>`:""}
-    </div>
-    <div class="track">
-      ${dl}
-      <div><div class="k">${I("i-star","sm")}Shortlist</div>${starBtn("course",c.id,on)}</div>
-      ${on?`<div><div class="k">${I("i-flag","sm")}My status</div>${statusSel("course",c.id,applied(c))}</div>
-      <div class="appliedbox${ap?" on":""}"><label class="k" for="ad-${esc(c.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="ad-${esc(c.id)}" data-applied="course" data-id="${esc(c.id)}" value="${esc(ap)}"></div>`:""}
-    </div></article>`}
+/* ---------- One college ---------- */
+const tabBar=l=>`<nav class="tabs" aria-label="On this page">${l.map(([id,t],i)=>`<button type="button" data-jump="${id}"${i?"":' aria-current="true"'}>${t}</button>`).join("")}</nav>`;
+const alertBox=l=>l&&l.length?`<div class="callout warm" style="margin-bottom:22px">${I("flag")}<div><b>Do this first</b><ul class="list" style="margin-top:6px;gap:6px">${l.map(n=>`<li style="display:block">${noteHtml(n)}</li>`).join("")}</ul></div></div>`:"";
+function vCollege(col){const cs=COURSES.filter(c=>c.college===col),ss=IDX.ls.get(col),all=!!rec(S.colleges,col.id).short,ck=(SCH.checked||{})[col.id]||[],nc=col.recheck||[],open=ss.filter(s=>!s.closed),cl=ss.filter(s=>s.closed);
+  const srt=l=>[...l].sort((a,b)=>{const x=next(a.deadlines),y=next(b.deadlines);return (fitK(a)==="no")-(fitK(b)==="no")||(x?0:a.deadlines.length?2:1)-(y?0:b.deadlines.length?2:1)||(x&&y?x.d.localeCompare(y.d):0)||a.name.localeCompare(b.name)});
+  const fs=Object.keys(FIELD).map(f=>[f,cs.filter(c=>c.fields[0]===f)]).filter(x=>x[1].length);
+  return `${crumb(BACK.colleges||"#colleges","Colleges")}<header class="dhead ph" style="margin-bottom:20px"><div><h1 tabindex="-1">${esc(col.name)}</h1><p class="sub">${esc(col.city)}, ${esc(col.country)}${col.route?`. Apply through ${esc(col.route)}`:""}</p><dl class="ranks">${Object.entries(RANK).map(([k,t])=>`<div><dt>${t}</dt><dd>${esc(rtxt(col,k))}</dd></div>`).join("")}</dl></div>${cs.length?planBtn("college",col.id,all):""}</header>
+  ${tabBar([["s-courses","Courses"],["s-fees","Fees"],["s-schol","Scholarships"],...(nc.length?[["s-nc","Not confirmed"]]:[]),...((col.pages||[]).length?[["s-pages","How to apply"]]:[]),...(col.notes.length?[["s-notes","Notes"]]:[]),["s-my","My notes"]])}
+  ${upNote(upFor("college",col.id))}${alertBox(col.alert)}
+  <section class="sec" id="s-courses" style="margin-top:0">${fs.length?fs.map(([f,l],i)=>`<div class="gh"${i?"":' style="margin-top:0"'}><h2>${FIELDL[f]}</h2><span>${l.length}</span></div>${rows(srt(l).map(c=>rowCourse(c,{col:false})).join(""))}`).join(""):`<div class="card empty"><h3>No course you can enter here</h3><p>The notes below say why.</p></div>`}</section>
+  <section class="sec" id="s-fees"><div class="sh"><h2>Fees</h2></div>${feeTable(col.fees,"Fees")}${(col.feesMore||[]).map(f=>`<h3 style="margin:18px 2px 8px">${esc(f.title)}</h3>${feeTable(f,f.title)}`).join("")}</section>
+  <section class="sec" id="s-schol"><div class="sh"><h2>Scholarships</h2></div>${open.length?rows(open.sort(bySchol).map(s=>rowSchol(s,col)).join("")):`<div class="card empty">No scholarship on this site applies here.</div>`}${cl.length?`<details class="fold" style="margin-top:12px"><summary>Closed for 2027 (${cl.length})</summary><div class="rows">${cl.map(s=>rowSchol(s,col)).join("")}</div></details>`:""}${ck.length?`<ul class="list small muted" style="margin-top:14px">${ck.map(x=>`<li>${I("check",1)}<span>${esc(x.t)} ${out(x.u,"Source")}</span></li>`).join("")}</ul>`:""}</section>
+  ${nc.length?`<section class="sec" id="s-nc"><div class="sh"><h2>Not confirmed</h2><p>Not published yet, or not clear on the official page. Check it before you decide.</p></div><div class="card">${nc.map(r=>ncItem(r)).join("")}</div></section>`:""}
+  ${(col.pages||[]).length?`<section class="sec" id="s-pages"><div class="sh"><h2>How to apply</h2><p>Official pages for this college.</p></div>${col.pages.map(g=>`<h3 style="margin:14px 2px 8px">${esc(g.cat)}</h3>${linkGrid(g.items)}`).join("")}</section>`:""}
+  ${col.notes.length?`<section class="sec" id="s-notes"><div class="sh"><h2>Notes</h2><p>What the official pages say that doesn't fit in a table.</p></div><div class="card pad"><ul class="list">${col.notes.map(n=>`<li>${I("dot",1)}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
+  <section class="sec" id="s-my"><div class="sh"><h2>My notes</h2><p>Only you can see these. They're saved in this browser.</p></div><label class="sr" for="mn">My notes for ${esc(col.name)}</label><textarea class="inp" id="mn" data-note="college" data-id="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references">${esc(rec(S.colleges,col.id).notes||"")}</textarea></section>`}
 
+/* ---------- One course ---------- */
+function feesFor(c){const col=c.college,m=col.feesMore||[],f=c.fields[0];const stop=/^(msc|ms|meng|mres|master|masters|science|of|in|and|the|with|for|s)$/;
+  const w=norm(c.name).split(" ").filter(x=>x&&!stop.test(x)),sc=t=>{const h=" "+norm([t.title,...t.cols,...t.rows.map(r=>r[0])].join(" "))+" ";return w.filter(x=>h.includes(" "+x+" ")).length/(w.length||1)};
+  let best=null;const by=m.map(t=>[sc(t),t]).sort((a,b)=>b[0]-a[0])[0];
+  if(by&&by[0]>=.99&&by[0]>sc(col.fees))best=by[1];
+  if(!best&&f!=="it")best=m.find(t=>new RegExp(f==="biz"?"startup|digital course":"physics","i").test(t.title||""))||null;
+  best=best||col.fees;return [best,[col.fees,...m].filter(x=>x!==best)]}
+function vCourse(c){const col=c.college,d=next(c.deadlines),mn=d||last(c.deadlines),on=cPlan(c),k=fitK(c),[fee,rest]=feesFor(c),ss=IDX.cs.get(c),open=ss.filter(s=>!s.closed).sort(bySchol),R=rec(S.courses,c.id),nc=(col.recheck||[]);
+  const n=mn?daysTo(mn.d):0;
+  const box=mn?`<p class="muted small">${esc(d?mn.l:"Last date was")}</p><p class="big ${urg(n)}">${fmt(mn.d)}</p><p class="bl ${urg(n)}">${d?`${leftText(n)}, ${parse(mn.d).toLocaleDateString("en-GB",{weekday:"long"})}`:"Closed"}</p>${c.deadlines.length>1?`<ul class="dates">${c.deadlines.filter(x=>x!==mn).map(x=>`<li class="${daysTo(x.d)<0?"past":""}"><span>${esc(x.l)}</span><b>${fmt(x.d)}</b></li>`).join("")}</ul>`:""}`
+   :`<p class="muted small">Deadline</p><p class="bl" style="font-size:1.12rem">${esc(c.tag||"Not published yet")}</p>${c.tag?"":`<p class="small muted" style="margin-top:6px">It's on the <a href="#confirm">Not confirmed</a> list.</p>`}`;
+  return `${crumb("#college-"+col.id,col.name)}<div class="two"><header class="dhead"><h1 tabindex="-1">${esc(c.name)}</h1><p class="sub">${esc(DEG[c.deg]||c.deg)} at <a href="#college-${esc(col.id)}">${esc(col.name)}</a>, ${esc(col.city)}, ${esc(col.country)}</p><div class="btns" style="margin-top:12px;gap:8px">${c.fields.map(f=>tag(FIELDL[f])).join("")}${rnum(col,"overall")<9999?tag("QS World "+rtxt(col,"overall")):""}${c.tag&&c.deadlines.length?tag(c.tag,"warm"):""}</div></header><div>
+   ${upNote(upFor("course",c.id))}
+   <div class="callout ${k==="yes"?"":k==="no"?"hot":"warm"}" style="margin-bottom:22px">${I(k==="yes"?"check":"info")}<div><b>${FIT[k][0]}${c.fit&&c.fit.w?": "+esc(c.fit.w):""}</b><br>${FITX[k]}</div></div>
+   ${c.note?`<section class="sec"><div class="sh"><h2>About this course</h2></div><p>${noteHtml(c.note)}</p></section>`:""}
+   <section class="sec"><div class="sh"><h2>Official pages</h2></div>${linkGrid(c.links)}</section>
+   ${col.alert&&col.alert.length?`<section class="sec">${alertBox(col.alert)}</section>`:""}
+   <section class="sec"><div class="sh"><h2>Fees</h2></div>${feeTable(fee,"Fees")}${rest.length?`<details class="fold" style="margin-top:12px"><summary>Other fees at ${esc(col.short)}</summary><div>${rest.map(f=>`<h3 style="margin:12px 2px 8px">${esc(f.title||"General fees")}</h3>${feeTable(f,f.title||"General fees")}`).join("")}</div></details>`:""}</section>
+   <section class="sec"><div class="sh"><h2>Scholarships for this course</h2></div>${open.length?rows(open.slice(0,8).map(s=>rowSchol(s,col,{brief:1})).join(""))+(open.length>8?`<details class="fold" style="margin-top:12px"><summary>${open.length-8} more scholarships</summary><div class="rows">${open.slice(8).map(s=>rowSchol(s,col,{brief:1})).join("")}</div></details>`:""):`<div class="card empty">No scholarship on this site covers this course.</div>`}</section>
+   ${nc.length?`<section class="sec"><div class="sh"><h2>Not confirmed at ${esc(col.short)}</h2></div><div class="card">${nc.map(r=>ncItem(r)).join("")}</div></section>`:""}</div>
+  <aside><div class="card pad">${box}<div style="display:grid;gap:10px;margin-top:16px">${planBtn("course",c.id,on,"full")}${on&&d?`<button type="button" class="btn full" data-act="ics1" data-id="${esc(c.id)}">${I("cal",1)}Add dates to calendar</button>`:""}</div></div>
+   ${on?`<div class="card pad"><div class="field"><span class="flab">My status</span>${statSel("course",c.id)}</div>${done("course",c.id)?`<div class="field" style="margin-top:12px"><label for="ap">Applied on</label><input class="inp" id="ap" type="date" data-applied="course" data-id="${esc(c.id)}" value="${esc(R.applied||"")}"></div>`:""}<div class="field" style="margin-top:12px"><label for="cn">My notes</label><textarea class="inp" id="cn" data-note="course" data-id="${esc(c.id)}" placeholder="Anything to remember for this course">${esc(R.notes||"")}</textarea></div></div>`:""}</aside></div>`}
 /* ---------- Scholarships ---------- */
-function covBlock(s,col){
-  let rows=s.cover||[];if(col){const f=rows.filter(x=>!x.college||x.college===col.id);if(f.length)rows=f}
-  if(!rows.length)return `<div><div class="k">${I("i-coin","sm")}Covers</div><span class="hint">${esc(s.coverNote||"Coverage not worked out yet")}</span></div>`;
-  const ps=rows.map(x=>x.pct),lo=Math.min(...ps),hi=Math.max(...ps);
-  return `<div><div class="k">${I("i-coin","sm")}Covers of total fees</div><div class="cov">${lo===hi?lo:lo+"–"+hi}%<small>${lo!==hi?"varies by course":rows.length>1?"for each course":"of total fees"}</small></div><div class="covbar"><i style="width:${Math.min(100,hi)}%"></i></div></div>`}
-function covTable(s){const rows=s.cover||[];if(!rows.length)return"";
-  return `<div class="tablewrap covtab"><table><thead><tr><th>For</th><th>Total fees</th><th>Scholarship</th><th>Covers</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(x.for)}</td><td>${esc(x.fee)}</td><td>${esc(x.amount)}</td><td>${esc(x.pct)}%</td></tr>`).join("")}</tbody></table></div>`}
-function appliesHtml(s){const sc=s.scope||{};if(s.forText)return esc(s.forText);
-  if(sc.countries&&sc.countries.length&&!(sc.colleges||[]).length&&!(sc.courses||[]).length)return `All ${esc(sc.countries.join(", "))} universities on this site (${plural(scopeColleges(s).length,"college")})`;
-  const cols=scopeColleges(s);if(!cols.length)return "No college on this site";
-  const cs=(sc.courses||[]).length?scopeCourses(s):null;
-  return cols.map(col=>`<a href="#college-${esc(col.id)}">${esc(col.short)}</a>${cs?` (${cs.filter(c=>c.college===col).map(c=>esc(c.name)).join("; ")})`:""}`).join(", ")}
-function scardHtml(s,open){
-  const on=scholShort(s),auto=on&&rec(S.schol,s.id).short===undefined,n=sNext(s),ap=sAppliedOn(s);
-  return `<article class="scard${on?" on":""}" id="s-${esc(s.id)}">
-    <div class="main">
-      <div><h4><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h4><div class="prov">${esc(s.provider||"")}</div></div>
-      <div class="chips"><span class="chip ${KINDC[s.kind]||""}">${esc(KIND[s.kind]||s.kind)}</span><span class="chip ${APPLYC[s.apply]||""}">${esc(APPLY[s.apply]||s.apply)}</span>${s.closed?`<span class="ctag" style="margin:0">Closed for 2027</span>`:""}${s.tag?`<span class="ctag" style="margin:0">${esc(s.tag)}</span>`:""}</div>
-      ${s.value?`<div class="val">${I("i-trophy","sm")} ${esc(s.value)}</div>`:""}
-      <div class="applies">${I("i-cap","sm")} <b>Applies to:</b> ${appliesHtml(s)}</div>
-      ${s.when||s.paid?`<div class="timing"><div>${I("i-clock","sm")}<span><b>When you hear:</b> ${esc(s.when||"")}</span></div><div>${I("i-coin","sm")}<span><b>How it's paid:</b> ${esc(s.paid||"")}</span></div></div>`:""}
-      <details${open?" open":""}><summary>Eligibility, fees covered and official links</summary>
-        ${(s.elig||[]).length?`<ul class="el">${s.elig.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
-        ${covTable(s)}
-        ${(s.links||[]).length?`<ol class="details" style="margin-top:10px">${s.links.map((l,i)=>`<li>${EXT(l.t,l.u,"",`<span class="num">${i+1}</span>${esc(l.t)}<span class="ext">${I("i-ext","sm")}</span>`)}</li>`).join("")}</ol>`:""}
-        ${s.note?`<div class="cnote" style="margin-top:10px">${I("i-info","sm")}<span>${esc(s.note)}</span></div>`:""}
-        ${(s.recheck||[]).length?`<div class="np" style="margin-top:10px">${npList(s.recheck,SCH.updated)}</div>`:""}
-      </details>
-    </div>
-    <div class="side">
-      ${covBlock(s)}
-      <div><div class="k">${I("i-cal","sm")}Deadline</div>${(s.deadlines||[]).length?dlRows(s.deadlines):`<span class="hint">${esc(noDl(s))}</span>`}<div style="margin-top:6px">${(s.deadlines||[]).length||noDl(s)==="Not published yet"?dlPill(n,(s.deadlines||[]).length):""}</div></div>
-      <div><div class="k">${I("i-star","sm")}Shortlist</div>${starBtn("schol",s.id,on,{auto})}${auto?`<div class="autonote" style="margin-top:6px">${I("i-info","sm")}<span>Added because a course it covers is shortlisted.</span></div>`:""}</div>
-      ${on&&s.apply==="separate"?`<div><div class="k">${I("i-flag","sm")}My status</div>${statusSel("schol",s.id,sApplied(s))}</div><div class="appliedbox${ap?" on":""}"><label class="k" for="sd-${esc(s.id)}">${I("i-check","sm")}Applied on</label><input class="date" type="date" id="sd-${esc(s.id)}" data-applied="schol" data-id="${esc(s.id)}" value="${esc(ap)}"></div>`:""}
-    </div></article>`}
-const regionOrder=r=>{const i=(SCH.regions||[]).indexOf(r);return i<0?999:i};
-const kindOrder={gov:0,uni:1,ext:2};
-function filteredSchols(){
-  const r=$("gRegion").value,k=$("gKind").value,a=$("gApply").value,c=$("gCollege").value,sh=$("gShort").value;
-  return SCHOLS.filter(s=>(!r||s.region===r)&&(!k||s.kind===k)&&(!a||s.apply===a)&&(!c||scopeColleges(s).some(x=>x.id===c))&&(!sh||(sh==="y")===scholShort(s)))}
-function renderSchol(){
-  $("nSchol").textContent=SCHOLS.length||"";
-  if(!SCHOLS.length){$("gCount").textContent="";$("scholView").innerHTML=`<div class="empty">${I("i-gift")} Scholarship research hasn't started yet. Scholarships will be added country by country: government scholarships first, then university and course scholarships, each with eligibility, deadlines, official links and the share of total fees it covers.</div>`;return}
-  const list=filteredSchols();
-  {const cn=list.filter(s=>s.closed).length;$("gCount").textContent=plural(list.length,"scholarship")+(cn?`, ${cn} closed for 2027`:"")}
-  const regions=[...new Set(list.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b)||a.localeCompare(b));
-  $("scholView").innerHTML=`<details class="explain"><summary>${I("i-info","sm")}When does scholarship money reach you?</summary><ul><li><b>Fee discounts and tuition waivers</b> (most university awards) are decided before or with your offer and are simply taken off your tuition bill when you enrol. You pay the reduced fee; the deposit is often still due in full.</li><li><b>Separate-application awards</b> are usually decided after their own deadline, which is often after you get the admission offer but before the course starts. Some (e.g. Durham, Leeds, Manchester) announce results in rounds; check each card.</li><li><b>Stipends and living allowances</b> are paid to you only after you arrive and enrol, usually monthly, often into a local bank account.</li><li><b>Loan scholarships</b> (Indian trusts) are approved before you travel and repaid later. <b>Assistantships</b> pay a salary while you work and waive tuition only for the terms you hold the post.</li><li>For your visa, an award confirmed before your CAS/I-20/offer letter can reduce the funds you must show, so the early-decision awards matter most.</li></ul></details>`+((SCH.work||[]).length?`<details class="explain"><summary>${I("i-coin","sm")}Part-time work allowed on a student visa</summary><ul>${SCH.work.map(w=>`<li><b>${esc(w.r)}:</b> ${esc(w.x)} ${EXT("",w.u,"",`Official page${I("i-ext","sm")}`)}</li>`).join("")}</ul></details>`:"")+((SCH.notForYou||[]).length?`<details class="explain"><summary>${I("i-check","sm")}Checked - not open to you</summary><ul>${SCH.notForYou.map(w=>`<li><b>${esc(w.n)}:</b> ${esc(w.x)} ${EXT("",w.u,"",`Source${I("i-ext","sm")}`)}</li>`).join("")}</ul></details>`:"")+(list.length?regions.map(rg=>{const rs=list.filter(s=>s.region===rg);
-    return `<section class="region"><h2>${I("i-pin","sm")}${esc(rg)}<span class="n">${rs.length}</span></h2>${["gov","uni","ext"].map(k=>{const ks=rs.filter(s=>s.kind===k&&!s.closed).sort((a,b)=>{const x=sNext(a),y=sNext(b);return (x?0:1)-(y?0:1)||(x&&y?x.d.localeCompare(y.d):0)||a.name.localeCompare(b.name)});
-      return ks.length?`<div class="kindh">${I(k==="gov"?"i-flag":k==="uni"?"i-cap":"i-trophy","sm")}${esc(KIND[k])} scholarships</div><div class="scards">${ks.map(s=>scardHtml(s)).join("")}</div>`:""}).join("")}${(cl=>cl.length?`<details class="explain" style="margin-top:14px"><summary>${I("i-clock","sm")}Closed for 2027 (${cl.length})</summary><p class="hint" style="margin:8px 0">The round for autumn 2027 is over. Kept for reference in case you apply a year later.</p><div class="scards">${cl.map(s=>scardHtml(s)).join("")}</div></details>`:"")(rs.filter(s=>s.closed))}</section>`}).join(""):`<div class="empty">No scholarships match these filters. <button class="reset" type="button" data-reset="g">Clear filters</button></div>`)}
-function renderScholOne(){const m=location.hash.match(/^#scholarship-([a-z0-9-]+)$/),s=m&&SCHOLS.find(x=>x.id===m[1]);
-  $("scholOne").innerHTML=s?`<div class="crumbs"><a href="#schol/all">${I("i-back","sm")}Scholarships</a><span>/</span><span>${esc(s.region)}</span></div><div class="scards" style="margin-top:12px">${scardHtml(s,true)}</div>`:""}
-function srowHtml(s,col){
-  const on=scholShort(s),n=sNext(s);
-  return `<div class="srow"><div class="nm"><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a><div class="chips" style="margin-top:5px"><span class="chip ${KINDC[s.kind]||""}">${esc(KIND[s.kind]||"")}</span><span class="chip ${APPLYC[s.apply]||""}">${esc(APPLYS[s.apply]||"")}</span>${s.closed?`<span class="ctag" style="margin:0">Closed for 2027</span>`:""}</div></div>
-    <div class="dlist">${covBlock(s,col)}${(s.deadlines||[]).length?dlRows(s.deadlines)+`<div>${on&&s.apply==="separate"&&sApplied(s)?`<span class="pill p-ok">${I("i-check","sm")}Applied${sAppliedOn(s)?" "+esc(fmt(sAppliedOn(s))):""}</span>`:dlPill(n,true)}</div>`:`<div class="dl"><span class="lab">${esc(noDl(s))}</span></div>`}</div>
-    <div class="act">${starBtn("schol",s.id,on,{auto:on&&rec(S.schol,s.id).short===undefined})}${on&&s.apply==="separate"?statusSel("schol",s.id,sApplied(s)):""}</div></div>`}
-function renderShortSchol(){
-  const sh=SCHOLS.filter(scholShort),sep=sh.filter(s=>s.apply==="separate");
-  $("nShortS").textContent=sh.length||"";$("sShort").textContent=sh.length;
-  $("sShortSub").textContent=sh.length?`${sh.filter(s=>s.apply!=="separate").length} come with course applications`:"scholarships";
-  const open=sep.filter(s=>!sApplied(s)&&sNext(s));$("sPend").textContent=open.length;$("sApp").textContent=sep.filter(sApplied).length;
-  tilesNext("sNext","sNextSub",open.map(s=>({label:s.name,sub:s.region,d:sNext(s).d})));
-  const el=$("shortSchol");
-  if(!sh.length){$("ssCount").textContent="";el.innerHTML=`<div class="empty">${I("i-star")} No scholarships shortlisted yet. Shortlist them in <a href="#schol/all">Scholarships</a>. Scholarships that come automatically with a course application are added here as soon as you shortlist that course.</div>`;return}
-  $("ssCount").textContent=plural(sh.length,"scholarship");
-  const regions=[...new Set(sh.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b));
-  el.innerHTML=regions.map(rg=>{const rs=sh.filter(s=>s.region===rg).sort((a,b)=>kindOrder[a.kind]-kindOrder[b.kind]||((sNext(a)||{d:"9"}).d).localeCompare((sNext(b)||{d:"9"}).d));
-    return `<article class="dgroup"><div class="dghead"><div class="who"><h3>${esc(rg)}</h3><div class="loc">${plural(rs.length,"scholarship")}</div></div></div>${rs.map(s=>srowHtml(s)).join("")}</article>`}).join("")}
-function renderSRecheck(){
-  const its=SCHOLS.filter(s=>(s.recheck||[]).length);const n=its.reduce((a,s)=>a+s.recheck.length,0);$("nSRecheck").textContent=n||"";
-  $("srecheckView").innerHTML=!SCHOLS.length?`<div class="empty">Nothing yet: scholarship research hasn't started.</div>`:`<section class="sec" style="margin-top:6px"><div class="sh"><span class="shi">${I("i-clock")}</span><h3>Not Published Yet</h3><span class="aside">${plural(n,"item")}</span></div>
-  <p class="rintro">Scholarship dates and details that weren't on the official sites when last checked.</p>
-  ${its.map(s=>`<div class="rgroup"><h3><a href="#scholarship-${esc(s.id)}">${esc(s.name)}</a></h3><div class="np">${npList(s.recheck,SCH.updated)}</div></div>`).join("")}</section>`}
+const bySchol=(a,b)=>((cover(b)||[0,0])[1]-(cover(a)||[0,0])[1])||((next(a.deadlines)||{d:"9"}).d).localeCompare((next(b.deadlines)||{d:"9"}).d)||a.name.localeCompare(b.name);
+const regI=r=>{const i=(SCH.regions||[]).indexOf(r);return i<0?999:i};
+function listSchols(){return SCHOLS.filter(s=>{const r=cover(s);return (P.o==="all"||(P.o==="open"?!s.closed:P.o==="closed"?s.closed:sPlan(s)||IDX.sc.get(s).some(cPlan)))&&(!P.c||s.region===P.c)&&(!P.k||s.kind===P.k)&&(!P.a||s.apply===P.a)&&(!P.p||(r&&r[1]>=+P.p))&&(!P.q||hit(IDX.hs.get(s),P.q))})
+  .sort((a,b)=>{const x=next(a.deadlines),y=next(b.deadlines),d=(x?0:1)-(y?0:1)||(x&&y?x.d.localeCompare(y.d):0);return P.s==="due"?d||bySchol(a,b):P.s==="pct"?bySchol(a,b):regI(a.region)-regI(b.region)||d||bySchol(a,b)})}
+function vScholarships(){return `<div class="ph"><div><h1>Scholarships</h1><p>The percentage is how much of the total course fees an award covers. Some arrive only after you enrol: see <a href="#guide">when the money reaches you</a>.</p></div></div>
+  ${panel(findF("Search scholarships, colleges or funders")+segF("a",[["","All"],["auto","No extra form"],["optin","Tick-box"],["separate","Separate form"]],"How you apply",1),
+   selF("c","Country",[["","All countries"],...SCH.regions.filter(r=>SCHOLS.some(s=>s.region===r)).map(r=>[r,r])])+selF("k","Who gives it",[["","Anyone"],...Object.entries(KIND)])+selF("p","Covers at least",[["","Any amount"],["25","25% of fees"],["50","50% of fees"],["100","All fees"]])+selF("o","Show",[["open","Open for 2027"],["mine","For courses in My plan"],["closed","Closed for 2027"],["all","All"]])+selF("s","Sort by",[["region","Country"],["due","Deadline"],["pct","Share of fees covered"]]))}<div id="res"></div>`}
+vScholarships.res=()=>{const l=listSchols();return `<div class="resbar"><b>${plural(l.length,"scholarship")}</b><span class="btns">${clearB()}${l.length?csvB():""}</span></div>`+(l.length?(P.s==="region"?grouped(l,s=>s.region,s=>rowSchol(s)):rows(l.slice(0,SHOWN).map(s=>rowSchol(s)).join(""))+moreB(l.length)):`<div class="card empty"><h3>No scholarships match</h3><p>Try another country or a smaller share of fees.</p></div>`)};
+function vScholarship(s){const d=next(s.deadlines),mn=d||last(s.deadlines),on=sPlan(s),auto=on&&rec(S.schol,s.id).short===undefined,r=cover(s),R=rec(S.schol,s.id),cols=scopeColleges(s),cs=IDX.sc.get(s),n=mn?daysTo(mn.d):0,wide=(s.scope.countries||[]).length&&!(s.scope.colleges||[]).length&&!(s.scope.courses||[]).length;
+  return `${crumb(BACK.scholarships||"#scholarships","Scholarships")}<div class="two"><header class="dhead"><h1 tabindex="-1">${esc(s.name)}</h1><p class="sub">${esc(s.provider||"")}${s.provider?". ":""}${esc(s.region)}</p><div class="btns" style="margin-top:12px;gap:8px">${tag(KIND[s.kind])}${tag(APPLY[s.apply],s.apply==="separate"?"info":"ok")}${s.closed?tag("Closed for 2027","hot"):""}${s.tag?tag(s.tag,"info"):""}</div></header><div>
+   ${upNote(upFor("schol",s.id))}
+   <div class="callout" style="margin-bottom:22px">${I("gift")}<div><b>${esc(s.value||"See the official page")}</b>${s.coverNote?`<br>${esc(s.coverNote)}`:""}</div></div>
+   ${(s.elig||[]).length?`<section class="sec"><div class="sh"><h2>Who can get it</h2></div><ul class="list">${s.elig.map(x=>`<li>${I("check",1)}<span>${noteHtml(x)}</span></li>`).join("")}</ul></section>`:""}
+   ${s.note?`<section class="sec"><div class="sh"><h2>Good to know</h2></div><p>${noteHtml(s.note)}</p></section>`:""}
+   <section class="sec"><div class="sh"><h2>Official pages</h2></div>${linkGrid(s.links||[])}</section>
+   <section class="sec"><div class="sh"><h2>Where you can use it</h2></div>${s.forText?`<p>${esc(s.forText)}</p>`:wide?`<p>All ${esc(s.scope.countries.join(", "))} universities on this site (${plural(cols.length,"college")}, ${plural(cs.length,"course")}).</p>`:cs.length?rows(cs.slice(0,12).map(c=>rowCourse(c,{brief:1})).join(""))+(cs.length>12?`<details class="fold" style="margin-top:12px"><summary>${cs.length-12} more courses</summary><div class="rows">${cs.slice(12).map(c=>rowCourse(c,{brief:1})).join("")}</div></details>`:""):`<p>${cols.map(c=>`<a href="#college-${esc(c.id)}">${esc(c.name)}</a>`).join(", ")||"No course on this site"}</p>`}</section>
+   ${(s.cover||[]).length?`<section class="sec"><div class="sh"><h2>How much of the fees it covers</h2></div><div class="card tw"><table><thead><tr><th>For</th><th>Total fees</th><th>Scholarship</th><th>Covers</th></tr></thead><tbody>${s.cover.map(x=>`<tr><td>${esc(x.for)}</td><td>${esc(x.fee)}</td><td>${esc(x.amount)}</td><td><b>${esc(x.pct)}%</b></td></tr>`).join("")}</tbody></table></div></section>`:""}
+   ${(s.recheck||[]).length?`<section class="sec"><div class="sh"><h2>Not confirmed</h2></div><div class="card">${s.recheck.map(x=>ncItem(x)).join("")}</div></section>`:""}</div>
+  <aside><div class="card pad">${mn?`<p class="muted small">${esc(d?mn.l:"Last date was")}</p><p class="big ${urg(n)}">${fmt(mn.d)}</p><p class="bl ${urg(n)}">${d?leftText(n):"Closed"}</p>${s.deadlines.length>1?`<ul class="dates">${s.deadlines.filter(x=>x!==mn).map(x=>`<li class="${daysTo(x.d)<0?"past":""}"><span>${esc(x.l)}</span><b>${fmt(x.d)}</b></li>`).join("")}</ul>`:""}`:`<p class="muted small">Deadline</p><p class="bl" style="font-size:1.12rem">${esc(sWhen(s))}</p>`}
+    <div style="margin-top:16px">${planBtn("schol",s.id,on,"full")}</div>${auto?`<p class="small muted" style="margin-top:8px">It's in your plan because it comes with a course you added.</p>`:""}</div>
+   ${on&&s.apply==="separate"?`<div class="card pad"><div class="field"><span class="flab">My status</span>${statSel("schol",s.id)}</div>${done("schol",s.id)?`<div class="field" style="margin-top:12px"><label for="ap">Applied on</label><input class="inp" id="ap" type="date" data-applied="schol" data-id="${esc(s.id)}" value="${esc(R.applied||"")}"></div>`:""}</div>`:""}
+   <div class="card pad">${r?`<p class="muted small">Covers of total fees</p><p class="big">${coverT(r)}</p>`:""}${s.when?`<p class="muted small" style="margin-top:${r?14:0}px">When you hear</p><p class="small">${esc(s.when)}</p>`:""}${s.paid?`<p class="muted small" style="margin-top:14px">How it's paid</p><p class="small">${esc(s.paid)}</p>`:""}</div></aside></div>`}
 
-function renderAll(keep){const y=window.scrollY;
-  renderShortColleges();renderShortSchol();renderFbars();renderBoard();renderCards();renderRankings();renderDetail();renderRecheck();renderSchol();renderScholOne();renderSRecheck();
-  if(keep!==false)window.scrollTo(0,y)}
+/* ---------- My plan ---------- */
+const DOCS=[["passport","Passport, valid for the whole course"],["degree","Degree certificate and all marksheets"],["cv","CV (one or two pages)"],["sop","Statement of purpose, adapted for each course"],["lor","Two or three recommendation letters"],["eng","English test score (IELTS or TOEFL)"],["gre","GRE, GMAT or GATE score, if a course needs it"],["money","Proof of funds for the visa"]];
+function planItems(){const L=[];
+  COURSES.filter(cPlan).forEach(c=>L.push({k:"course",id:c.id,name:c.name,who:c.college.name+", "+c.college.country,href:"#course-"+c.id,d:next(c.deadlines),has:c.deadlines.length,past:last(c.deadlines),why:c.tag||"Date not published yet",done:done("course",c.id),o:c}));
+  SCHOLS.filter(s=>s.apply==="separate"&&sPlan(s)).forEach(s=>L.push({k:"schol",id:s.id,name:s.name,who:"Scholarship, "+s.region,href:"#scholarship-"+s.id,d:next(s.deadlines),has:(s.deadlines||[]).length,past:last(s.deadlines),why:sWhen(s),done:done("schol",s.id),o:s}));
+  return L.sort((a,b)=>(a.d?0:1)-(b.d?0:1)||(a.d&&b.d?a.d.d.localeCompare(b.d.d):0)||a.name.localeCompare(b.name))}
+const planWhen=x=>{const a=rec(x.k==="course"?S.courses:S.schol,x.id).applied;return x.done?(a?`<span>Applied ${fmt(a)}</span>`:""):x.d?`<b class="bl ${urg(daysTo(x.d.d))}" style="margin:0">${leftText(daysTo(x.d.d))}</b><span>${esc(x.d.l)}</span>`:`<span>${esc(x.has?"The last date has passed":x.why)}</span>`};
+const planRow=x=>`<article class="row plan">${leaf(x.d||x.past,/no closing|rolling|open now/i.test(x.why)?"Open":"No date yet")}<div><h3><a href="${x.href}">${esc(x.name)}</a></h3><p class="sub">${esc(x.who)}</p><div class="meta">${planWhen(x)}</div></div>${statSel(x.k,x.id)}${star(x.k,x.id,true,x.name)}</article>`;
+function vPlan(){const all=planItems();
+  const tools=`<div class="card"><ul class="navlist"><li><a href="#" data-act="ics"><span>${I("cal",1)} Add my deadlines to a calendar<small>One file for Google, Apple or Outlook, with reminders 7 days and 1 day before</small></span></a></li><li><a href="#" data-act="csv"><span>${I("down",1)} Download my plan as a spreadsheet</span></a></li><li><a href="#" data-act="print"><span>${I("print",1)} Print my plan</span></a></li><li><a href="#" data-act="backup"><span>${I("save",1)} Save a backup<small>Your plan lives only in this browser. A backup lets you move it to your phone.</small></span></a></li><li><a href="#" data-act="restore"><span>${I("up",1)} Restore a backup</span></a></li></ul></div><input type="file" id="bk" accept=".json,application/json" hidden>`;
+  const nd=DOCS.filter(([k])=>S.docs[k]).length+S.myDocs.filter(d=>d.done).length,tot=DOCS.length+S.myDocs.length;
+  const docs=`<section class="sec"><div class="sh"><h2>Documents</h2><span class="muted small">${nd} of ${tot} ready</span></div><div class="card pad"><div class="prog"><i style="width:${Math.round(nd/tot*100)}%"></i></div><div class="docs">${DOCS.map(([k,t])=>`<label><input type="checkbox" data-doc="${k}"${S.docs[k]?" checked":""}><span>${t}</span></label>`).join("")}${S.myDocs.map((d,i)=>`<label><input type="checkbox" data-mydoc="${i}"${d.done?" checked":""}><span>${esc(d.t)}</span><button type="button" class="lnk x" data-act="deldoc" data-i="${i}" aria-label="Remove ${esc(d.t)}">Remove</button></label>`).join("")}</div><form class="addrow" data-form="doc"><label class="sr" for="nd">Add your own item</label><input class="inp" id="nd" maxlength="120" placeholder="Add your own item"><button class="btn">Add</button></form></div></section>`;
+  if(!all.length&&!SCHOLS.some(sPlan))return `<div class="ph"><div><h1>My plan</h1><p>Your shortlist, deadlines and documents in one place.</p></div></div><div class="card empty"><h2>Nothing here yet</h2><p>Press the star next to a course or scholarship and it appears here with its deadline.</p><div class="btns"><a class="btn pri" href="#courses">Find courses</a><a class="btn" href="#scholarships">Find scholarships</a><button type="button" class="btn" data-act="restore">Restore a backup</button></div></div><input type="file" id="bk" accept=".json,application/json" hidden>${docs}`;
+  const L=all.filter(x=>P.v==="all"||P.v==="table"||x.k===P.v),todo=L.filter(x=>!x.done&&x.d),nod=L.filter(x=>!x.done&&!x.d&&!(x.has)),mis=L.filter(x=>!x.done&&!x.d&&x.has),dn=L.filter(x=>x.done);
+  const block=(t,l,p)=>l.length?`<div class="gh"><h2>${t}</h2><span>${l.length}</span></div>${p?`<p class="muted small" style="margin:-4px 2px 10px">${p}</p>`:""}${rows(l.map(planRow).join(""))}`:"";
+  const pc=COURSES.filter(cPlan),com=SCHOLS.filter(s=>s.apply!=="separate"&&sPlan(s)).sort(bySchol),tests=pc.filter(c=>fitK(c)!=="yes"&&c.fit.w&&!done("course",c.id)&&(next(c.deadlines)||!c.deadlines.length)),steps=uniq(pc.map(c=>c.college.country)).map(ct=>[ct,uniq(pc.filter(c=>c.college.country===ct).flatMap(c=>c.college.alert||[]))]).filter(x=>x[1].length);
+  const off=all.filter(x=>statusOf(x.k,x.id)==="Offer").length;
+  const table=()=>`<div class="card tw"><table><thead><tr><th>Course</th><th>QS</th><th>Next deadline</th><th>Match</th><th>Best scholarship</th><th>Status</th></tr></thead><tbody>${all.filter(x=>x.k==="course").map(x=>{const c=x.o,b=IDX.cs.get(c).filter(s=>!s.closed&&cover(s,c.college)).sort((p,q)=>cover(q,c.college)[1]-cover(p,c.college)[1])[0];return `<tr><td style="min-width:220px"><a href="${x.href}"><b>${esc(c.name)}</b></a><br><span class="muted small">${esc(x.who)}</span></td><td>${esc(rtxt(c.college,"overall"))}</td><td style="white-space:nowrap">${x.d?fmt(x.d.d):esc(x.has?"Closed":x.why)}</td><td>${tag(FIT[fitK(c)][0],FIT[fitK(c)][1])}</td><td>${b?`<a href="#scholarship-${esc(b.id)}">${esc(b.name)}</a>, up to ${cover(b,c.college)[1]}%`:"None with a known amount"}</td><td>${STAT[statusOf("course",c.id)]}</td></tr>`}).join("")}</tbody></table></div>`;
+  return `<div class="ph"><div><h1>My plan</h1></div></div><div class="card pad" style="margin-bottom:22px"><dl class="facts"><div><dt>in your plan</dt><dd>${all.length}</dd></div><div><dt>still to apply</dt><dd>${all.filter(x=>!x.done&&x.d).length}</dd></div><div><dt>applied</dt><dd>${all.filter(x=>x.done).length}</dd></div><div><dt>${off===1?"offer":"offers"}</dt><dd>${off}</dd></div></dl></div>
+  ${segF("v",[["all","Everything"],["course","Courses"],["schol","Scholarships"],["table","Compare courses"]],"Show",1)}
+  <div class="split${P.v==="table"?" one":""}" style="margin-top:4px"><div>${P.v==="table"?`<div style="margin-top:20px">${table()}</div>`:(block("To apply",todo)+block("No date yet",nod,"These have no published date, or stay open until they're full.")+block("Applied",dn)+block("Deadline passed",mis)||`<div class="card empty" style="margin-top:20px">Nothing of this kind in your plan yet.</div>`)}
+   ${com.length&&P.v!=="course"&&P.v!=="table"?`<details class="fold" style="margin-top:24px"><summary>${plural(com.length,"scholarship")} you're considered for when you apply to these courses</summary><div class="rows">${com.map(s=>rowSchol(s,null,{brief:1})).join("")}</div></details>`:""}</div>
+  <div>${tests.length?`<section class="sec"><div class="sh"><h2>Settle before you apply</h2></div><div class="card pad"><ul class="list">${uniq(tests.map(c=>c.fit.w)).map(w=>`<li>${I("info",1)}<span><b>${esc(w)}</b><br>${tests.filter(c=>c.fit.w===w).map(c=>`<a href="#course-${esc(c.id)}">${esc(c.name)}</a>, ${esc(c.college.short)}`).join("<br>")}</span></li>`).join("")}</ul></div></section>`:""}
+   ${steps.length?`<section class="sec"><div class="sh"><h2>Country steps</h2></div>${steps.map(([ct,l])=>`<details class="fold"><summary>${esc(ct)}</summary><div><ul class="list">${l.map(x=>`<li>${I("flag",1)}<span>${noteHtml(x)}</span></li>`).join("")}</ul></div></details>`).join("")}</section>`:""}
+   ${docs}<section class="sec"><div class="sh"><h2>Take it with you</h2></div>${tools}</section></div></div>`}
+
+/* ---------- Not confirmed ---------- */
+const wObj=w=>w.t==="course"?COURSES.find(c=>c.id===w.id):w.t==="college"?DATA.colleges.find(c=>c.id===w.id):w.t==="schol"?SCHOLS.find(s=>s.id===w.id):null;
+const wCtry=w=>{const o=wObj(w);return !o?"":w.t==="course"?o.college.country:w.t==="college"?o.country:ctry(o.region)};
+const wPlan=w=>{const o=wObj(w);return !!o&&(w.t==="course"?cPlan(o):w.t==="college"?COURSES.some(c=>c.college===o&&cPlan(c)):sPlan(o))};
+const NCK={pub:["Not published yet","The college or funder hasn't put these out for 2027 yet. Look again later."],conf:["Couldn't confirm","The official page is unclear, gives no year, or didn't open. Read it yourself before you rely on it."],ask:["Ask the college","Questions only the college can settle, and scholarships whose amount is never published."],chg:["Changed pages","Official pages where the Monday check saw a date, fee or rule change. Compare them with this site."]};
+function vConfirm(){const n=k=>IDX.nc.filter(x=>x.kind===k).length,ch=(UPD&&UPD.changed||[]).length;
+  return `<div class="ph"><div><h1>Not confirmed</h1><p>Everything on this site that still needs another look. All other details were read on an official page; colleges were last checked on ${fmt(DATA.updated)}.</p></div></div>
+  <div class="card pad" style="margin-bottom:18px"><p><b>Automatic check, every Monday.</b> ${UPD?`Last run ${fmt(UPD.checked)}: ${UPD.pages.toLocaleString("en-GB")} official pages looked at, ${ch} with a changed date, fee or rule in the last four weeks, ${(UPD.broken||[]).length} broken links.`:"The first results appear here after the next run."} It points out changes; the details here are only edited after someone reads the page.</p></div>
+  ${panel(segF("k",Object.entries(NCK).map(([k,[t]])=>[k,t,k==="chg"?ch:n(k)]),"Kind",1),`<div>${findF("Search").replace('class="find"','class="find" style="margin-top:26px"')}</div>`+selF("c","Country",[["","All countries"],...countries(IDX.nc.map(x=>x.country))])+selF("m","Show",[["","Everything"],["y","Only what's in My plan"]]))}<div id="res"></div>`}
+vConfirm.res=()=>{const T={date:"Dates and application guides",rule:"Entry rules",fee:"Fees",award:"Scholarships",course:"Course conditions to settle",amount:"Scholarship amounts that aren't published"};
+  if(P.k==="chg"){const l=(UPD&&UPD.changed||[]).filter(x=>(!P.q||hit(hayOf(...x.where.map(w=>w.l)),P.q))&&(!P.c||x.where.some(w=>wCtry(w)===P.c))&&(!P.m||x.where.some(wPlan))),br=UPD&&UPD.broken||[];
+    return `<p class="muted" style="margin:0 2px 14px">${NCK.chg[1]}</p>${l.length?`<div class="card">${l.slice(0,SHOWN).map(x=>`<article class="nci"><div><h3>${esc((x.where[0]||{}).l||"Official page")}</h3>${x.np?`<p>${tag("May answer a not-confirmed item","ok")}</p>`:""}<p>Noticed ${fmt(x.d)}${x.where.length>1?`, also used for ${plural(x.where.length-1,"other entry")}`:""}. ${(x.where[0]||{}).id?`<a href="#${x.where[0].t==="schol"?"scholarship":x.where[0].t}-${esc(x.where[0].id)}">See it here</a>`:""}</p><div class="diff">${(x.before||[]).slice(0,3).map(t=>`<div><del>${esc(t)}</del></div>`).join("")}${(x.now||[]).slice(0,3).map(t=>`<div><ins>${esc(t)}</ins></div>`).join("")}</div></div>${out(x.u,`Official page ${I("ext",1)}`,"btn sm")}</article>`).join("")}</div>${moreB(l.length)}`:`<div class="card empty"><h3>No changes to look at</h3><p>${UPD?"The last check found no new date, fee or rule.":"The next check runs on Monday."}</p></div>`}${br.length?`<details class="fold" style="margin-top:16px"><summary>Links that didn't open in the last check (${br.length})</summary><div><ul class="list">${br.map(b=>`<li>${I("info",1)}<span>${esc((b.where[0]||{}).l||"")} ${out(b.u,"Open the page")}</span></li>`).join("")}</ul></div></details>`:""}`}
+  const l=IDX.nc.filter(x=>x.kind===P.k&&(!P.c||x.country===P.c)&&(!P.m||x.plan())&&(!P.q||hit(hayOf(x.who,x.w,x.x,x.country),P.q)));
+  return `<div class="resbar"><span class="muted">${NCK[P.k][1]}</span><span>${clearB()}</span></div>`+(l.length?Object.keys(T).map(t=>{const g=l.filter(x=>x.t===t).sort((a,b)=>a.who.localeCompare(b.who));if(!g.length)return"";const h=`<div class="card">${g.map(x=>ncItem(x,{who:1})).join("")}</div>`;
+    return `<div class="gh"><h2>${T[t]}</h2><span>${g.length}</span></div>${g.length>12?`<div class="card">${g.slice(0,8).map(x=>ncItem(x,{who:1})).join("")}</div><details class="fold" style="margin-top:10px"><summary>${g.length-8} more</summary><div class="rows" style="padding:0">${g.slice(8).map(x=>ncItem(x,{who:1})).join("")}</div></details>`:h}`}).join(""):`<div class="card empty"><h3>Nothing here</h3><p>No open points match these filters.</p></div>`)};
+
+/* ---------- Guide ---------- */
+function vGuide(){const f=(t,b,o)=>`<details class="fold"${o?" open":""}><summary>${t}</summary><div>${b}</div></details>`;
+  return `<div class="ph"><div><h1>Guide</h1><p>How to read this site, and the rules that affect your money.</p></div></div>
+  ${f("What the match labels mean",`<ul class="list">${Object.keys(FIT).map(k=>`<li style="display:block">${tag(FIT[k][0],FIT[k][1])} ${FITX[k]}</li>`).join("")}</ul>`,1)}
+  ${f("When scholarship money reaches you",`<ul class="list"><li style="display:block"><b>Fee discounts and tuition waivers</b> (most university awards) are decided before or with your offer and taken off your bill when you enrol. The deposit is often still due in full.</li><li style="display:block"><b>Awards with their own form</b> are usually decided after their own deadline: often after your admission offer, but before the course starts.</li><li style="display:block"><b>Stipends and living allowances</b> reach you only after you arrive and enrol, usually every month and often into a local bank account.</li><li style="display:block"><b>Loan scholarships</b> from Indian trusts are approved before you travel and repaid later.</li><li style="display:block"><b>Assistantships</b> pay a salary while you work and waive tuition only for the terms you hold the post.</li><li style="display:block">An award confirmed before your visa papers (CAS, I-20 or offer letter) can lower the funds you must show, so awards decided early matter most.</li></ul>`)}
+  ${(SCH.work||[]).length?f("Part-time work on a student visa",`<ul class="list">${SCH.work.map(w=>`<li style="display:block"><b>${esc(w.r)}:</b> ${esc(w.x)} ${out(w.u,"Official page")}</li>`).join("")}</ul>`):""}
+  ${(SCH.notForYou||[]).length?f(`Scholarships checked and left out (${SCH.notForYou.length})`,`<p class="muted" style="margin-bottom:10px">Well-known awards you might look for. You can't get these, so they aren't in the list.</p><ul class="list">${SCH.notForYou.map(w=>`<li style="display:block"><b>${esc(w.n)}:</b> ${esc(w.x)} ${out(w.u,"Source")}</li>`).join("")}</ul>`):""}
+  ${f("Where the information comes from",`<p>Deadlines, fees, entry rules and scholarship details come only from official websites. ${esc(DATA.rankNote)} The site covers startup and entrepreneurship master's, computer science and data, and physics; MBAs are left out. Colleges were last checked on ${fmt(DATA.updated)} and scholarships on ${fmt(SCH.updated||DATA.updated)}.</p><p style="margin-top:10px">Your plan, notes and ticks are saved only in this browser. Clearing its data deletes them, so save a backup from <a href="#plan">My plan</a>.</p>`)}`}
+/* ---------- search ---------- */
+const dlg=$("#search"),sIn=$("#sq"),sOut=$("#sres");
+function openSearch(){dlg.showModal();sIn.select();doSearch()}
+function doSearch(){const q=sIn.value.trim();if(!DATA)return;
+  if(!q){sOut.innerHTML=`<p>Type a course, college, city or scholarship. For example: <b>data science germany</b>, <b>ETH</b> or <b>Chevening</b>.</p>`;return}
+  const nc=norm(q),pre=t=>norm(t).startsWith(nc)?0:1,cl=DATA.colleges.filter(c=>hit(IDX.hl.get(c),q)).sort((a,b)=>pre(a.short)-pre(b.short)||rnum(a,"overall")-rnum(b,"overall")),cs=COURSES.filter(c=>hit(IDX.hc.get(c),q)).sort((a,b)=>(next(a.deadlines)?0:1)-(next(b.deadlines)?0:1)||rnum(a.college,"overall")-rnum(b.college,"overall")),ss=SCHOLS.filter(s=>hit(IDX.hs.get(s),q)).sort((a,b)=>(a.closed?1:0)-(b.closed?1:0)||pre(a.name)-pre(b.name));
+  const g=(t,l,f,pg)=>l.length?`<h3>${t}</h3>${l.slice(0,6).map(f).join("")}${l.length>6?`<a href="${hashOf(pg,{...DEF[pg],q,...(pg==="courses"?{w:"all",fit:"all"}:pg==="scholarships"?{o:"all"}:{})})}">Show all ${l.length}</a>`:""}`:"";
+  sOut.innerHTML=g("Colleges",cl,c=>`<a href="#college-${esc(c.id)}">${esc(c.name)}<small>${esc(c.city)}, ${esc(c.country)}</small></a>`,"colleges")+g("Courses",cs,c=>{const d=next(c.deadlines);return `<a href="#course-${esc(c.id)}">${esc(c.name)}<small>${esc(c.college.name)}${d?`, closes ${fmt(d.d)}`:""}</small></a>`},"courses")+g("Scholarships",ss,s=>`<a href="#scholarship-${esc(s.id)}">${esc(s.name)}<small>${esc(s.region)}${s.closed?", closed for 2027":""}</small></a>`,"scholarships")||`<p>Nothing found for "${esc(q)}". Try fewer words.</p>`}
+sIn.addEventListener("input",doSearch);
+dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest("a,[data-close]"))dlg.close()});
+dlg.addEventListener("keydown",e=>{const l=$$("a",sOut),i=l.indexOf(document.activeElement);
+  if(e.key==="ArrowDown"){e.preventDefault();(l[i+1]||l[0]||sIn).focus()}else if(e.key==="ArrowUp"){e.preventDefault();(i>0?l[i-1]:sIn).focus()}else if(e.key==="Enter"&&document.activeElement===sIn&&l[0]){e.preventDefault();l[0].click()}});
+document.addEventListener("keydown",e=>{if((e.key==="/"&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)||(e.key==="k"&&(e.ctrlKey||e.metaKey)))&&!dlg.open){e.preventDefault();openSearch()}});
+
+/* ---------- toast ---------- */
+let tT=null,undo=null;
+function toast(t,act){const el=$("#toast");undo=act&&act.undo||null;el.innerHTML=`<span>${esc(t)}</span>${undo?`<button type="button" data-act="undo">Undo</button>`:""}${act&&act.href?`<a href="${act.href}">${esc(act.t)}</a>`:""}`;el.classList.add("show");clearTimeout(tT);tT=setTimeout(()=>el.classList.remove("show"),5000)}
+
+/* ---------- downloads ---------- */
+function dl(name,type,text){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+const cell=v=>{let s=String(v??"");if(/^[=+\-@\t]/.test(s))s="'"+s;return `"${s.replace(/"/g,'""')}"`};
+const csv=(n,head,l)=>dl(n,"text/csv;charset=utf-8","\ufeff"+[head,...l].map(r=>r.map(cell).join(",")).join("\r\n"));
+const cCsv=l=>[["Course","Degree","College","City","Country","QS World rank","Field","Match","Condition","Next deadline","All dates","Fees page","Scholarships","Official page","My status"],l.map(c=>{const d=next(c.deadlines);return [c.name,c.deg,c.college.name,c.college.city,c.college.country,rtxt(c.college,"overall"),c.fields.map(f=>FIELD[f]).join(" / "),FIT[fitK(c)][0],(c.fit||{}).w||"",d?d.d:c.deadlines.length?"Closed":c.tag||"Not published yet",c.deadlines.map(x=>x.l+": "+x.d).join("; "),(c.college.fees.links[0]||{}).u||"",IDX.cs.get(c).filter(s=>!s.closed).length,(c.links[0]||{}).u||"",cPlan(c)?STAT[statusOf("course",c.id)]:""]})];
+const sCsv=l=>[["Scholarship","Funder","Country","Type","How you apply","Value","Covers of fees","Next deadline","All dates","Official page","My status"],l.map(s=>{const d=next(s.deadlines);return [s.name,s.provider||"",s.region,KIND[s.kind],APPLY[s.apply],s.value||"",coverT(cover(s)),d?d.d:s.closed?"Closed for 2027":sWhen(s),(s.deadlines||[]).map(x=>x.l+": "+x.d).join("; "),(s.links[0]||{}).u||"",sPlan(s)?SSTAT[statusOf("schol",s.id)]:""]})];
+function doCsv(){if(PAGE==="scholarships")csv("scholarships-2027.csv",...sCsv(listSchols()));else if(PAGE==="courses")csv("masters-courses-2027.csv",...cCsv(listCourses()));
+  else{const it=planItems();csv("my-plan-2027.csv",["Type","Name","Where","Next deadline","Status","Applied on","Official page"],it.map(x=>[x.k==="course"?"Course":"Scholarship",x.name,x.who,x.d?x.d.d:x.has?"Closed":x.why,(x.k==="course"?STAT:SSTAT)[statusOf(x.k,x.id)],rec(x.k==="course"?S.courses:S.schol,x.id).applied||"",(x.o.links[0]||{}).u||""]))}}
+function doIcs(items){const X=s=>String(s).replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\n/g,"\\n"),D=d=>d.replace(/-/g,""),st=new Date().toISOString().replace(/[-:]|\.\d+/g,"");let n=0;
+  const fold=l=>{const o=[];let b=l;while(new TextEncoder().encode(b).length>73){let k=Math.min(70,b.length);while(new TextEncoder().encode(b.slice(0,k)).length>73)k--;o.push(b.slice(0,k));b=" "+b.slice(k)}o.push(b);return o.join("\r\n")};
+  const ev=items.flatMap(x=>(x.o.deadlines||[]).filter(d=>daysTo(d.d)>=0).map(d=>{n++;const e=parse(d.d);e.setDate(e.getDate()+1);
+    return ["BEGIN:VEVENT",`UID:${x.id}-${D(d.d)}-${n}@masters-2027`,`DTSTAMP:${st}`,`DTSTART;VALUE=DATE:${D(d.d)}`,`DTEND;VALUE=DATE:${D(iso(e))}`,`SUMMARY:${X(x.name+" ("+(x.k==="course"?x.o.college.short:"scholarship")+"): "+d.l)}`,`DESCRIPTION:${X("Check the exact time on the official page: "+((x.o.links[0]||{}).u||""))}`,...[7,1].flatMap(k=>["BEGIN:VALARM","ACTION:DISPLAY",`DESCRIPTION:${X(x.name)} closes in ${k} ${k===1?"day":"days"}`,`TRIGGER:-P${k}D`,"END:VALARM"]),"END:VEVENT"].map(fold).join("\r\n")}));
+  if(!n){toast("There are no upcoming dates to add.");return}
+  dl("masters-2027-deadlines.ics","text/calendar;charset=utf-8",["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Masters 2027 planner//EN","CALSCALE:GREGORIAN",...ev,"END:VCALENDAR"].join("\r\n")+"\r\n");toast(`${plural(n,"date")} saved. Open the file to add ${n===1?"it":"them"} to your calendar.`)}
+function restore(file){const r=new FileReader();r.onload=()=>{try{const v=JSON.parse(r.result),o=x=>x&&typeof x==="object"&&!Array.isArray(x);if(!o(v)||!o(v.courses)||!o(v.colleges)||!o(v.schol))throw 0;const old=JSON.stringify(S);
+    const n=shape({});for(const k of ["courses","colleges","schol"])for(const [id,x] of Object.entries(v[k]))if(o(x)){const y={};for(const f of ["short","status","applied","notes"])if(["string","boolean"].includes(typeof x[f]))y[f]=x[f];if(y.applied&&!/^\d{4}-\d\d-\d\d$/.test(y.applied))delete y.applied;n[k][id]=y}
+    for(const [d] of DOCS)if(v.docs&&v.docs[d]===true)n.docs[d]=true;if(Array.isArray(v.myDocs))n.myDocs=v.myDocs.filter(o).slice(0,60).map(d=>({t:String(d.t||"").slice(0,120),done:!!d.done})).filter(d=>d.t);
+    S=n;save();render();toast("Backup restored.",{undo:()=>{S=JSON.parse(old);save();render()}})}catch(e){toast("That file isn't a backup from this site.")}};r.readAsText(file)}
+
+/* ---------- drawing and moving between pages ---------- */
+const app=$("#app"),PAGES={home:vHome,courses:vCourses,colleges:vColleges,scholarships:vScholarships,plan:vPlan,confirm:vConfirm,guide:vGuide};
+const TITLE={home:"Home",courses:"Courses",colleges:"Colleges",scholarships:"Scholarships",plan:"My plan",confirm:"Not confirmed",guide:"Guide"};
+const OLD={"short/colleges":"plan","short/scholarships":"plan?v=schol","courses/deadlines":"courses","deadlines":"courses","courses/colleges":"colleges","courses/rankings":"colleges?r=biz","courses/recheck":"confirm","recheck":"confirm","schol/all":"scholarships","schol/recheck":"confirm"};
+const POS={},BACK={};let CUR="",VIEW=null,OBJ=null;
+function render(o){o=o||{};if(!VIEW)return;const y=scrollY,act=document.activeElement,keep=act&&app.contains(act)&&(act.dataset.star?`[data-star="${act.dataset.star}"][data-id="${act.dataset.id}"]`:act.dataset.seg?`[data-seg="${act.dataset.seg}"][data-v="${act.dataset.v}"]`:act.dataset.p?`[data-p="${act.dataset.p}"]`:act.dataset.status?`[data-status="${act.dataset.status}"][data-id="${act.dataset.id}"]`:act.dataset.doc?`[data-doc="${act.dataset.doc}"]`:act.dataset.mydoc?`[data-mydoc="${act.dataset.mydoc}"]`:"");
+  if(o.part&&$("#res"))$("#res").innerHTML=VIEW.res();else{const op=$("#fl")&&$("#fl").classList.contains("open");app.innerHTML=VIEW(OBJ);if($("#res"))$("#res").innerHTML=VIEW.res();if(op){$("#fl").classList.add("open");$(".fbtn").setAttribute("aria-expanded","true")}}
+  const n=planItems().length;$("#nPlan").textContent=n||"";$("#nPlan").hidden=!n;
+  if(!o.fresh){scrollTo(0,y);if(keep){const e=$(keep,app);if(e)e.focus({preventScroll:true})}}}
+function setP(k,v){P[k]=v;SHOWN=60;const h=hashOf(PAGE,P);history.replaceState(null,"",h);CUR=h;if(["courses","colleges","scholarships"].includes(PAGE))BACK[PAGE]=h}
+function route(first){if(!DATA)return;const raw=location.hash.replace(/^#/,"");let [key,qs]=raw.split("?");
+  if(OLD[key]!==undefined){location.replace("#"+OLD[key]);return}
+  key=key||"home";const m=key.match(/^(college|course|scholarship)-([A-Za-z0-9-]+)$/);let nav=key;
+  if(CUR&&CUR!==location.hash)POS[CUR]=[POS.now||0,SHOWN];
+  if(m){OBJ=m[1]==="college"?DATA.colleges.find(c=>c.id===m[2]):m[1]==="course"?COURSES.find(c=>c.id===m[2]):SCHOLS.find(s=>s.id===m[2]);if(!OBJ){location.replace("#home");return}
+    VIEW={college:vCollege,course:vCourse,scholarship:vScholarship}[m[1]];PAGE="one";P={};nav={college:"colleges",course:"courses",scholarship:"scholarships"}[m[1]];document.title=(m[1]==="course"?OBJ.name+", "+OBJ.college.short:OBJ.name)+" | Master's 2027"}
+  else if(PAGES[key]){PAGE=key;OBJ=null;VIEW=PAGES[key];P=readQ(key,qs);document.title=TITLE[key]+" | Master's 2027";if(["courses","colleges","scholarships"].includes(key))BACK[key]=location.hash}
+  else{location.replace("#home");return}
+  CUR=location.hash;const back=BACKING&&POS[CUR];SHOWN=back?back[1]:60;
+  $$("[data-nav]").forEach(a=>{if(a.dataset.nav===nav)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+  render({fresh:1});scrollTo(0,back?back[0]:0);POS.now=back?back[0]:0;
+  if(!first&&!back){const h=$("h1",app);if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}BACKING=false}
+let BACKING=false;history.scrollRestoration="manual";
+addEventListener("popstate",()=>{BACKING=true});
+document.addEventListener("click",e=>{if(e.target.closest('a[href^="#"]'))setTimeout(()=>{BACKING=false},0)},true);
+addEventListener("scroll",()=>{POS.now=scrollY;spy()},{passive:true});
+addEventListener("hashchange",()=>{const link=LINK;LINK=false;if(link)BACKING=false;route()});
+let LINK=false;document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(a&&!a.dataset.act){LINK=a.getAttribute("href")!==location.hash;if(!LINK)scrollTo(0,0)}},true);
+function spy(){const t=$(".tabs");if(!t)return;const b=$$("button",t);let c=b[0];b.forEach(x=>{const s=$("#"+x.dataset.jump);if(s&&s.getBoundingClientRect().top<150)c=x});if(innerHeight+scrollY>=document.documentElement.scrollHeight-4&&scrollY>0)c=b[b.length-1];
+  if(!c.hasAttribute("aria-current")){b.forEach(x=>x.removeAttribute("aria-current"));c.setAttribute("aria-current","true");t.scrollTo({left:c.offsetLeft-40})}}
 
 /* ---------- events ---------- */
+function toggleStar(b){const k=b.dataset.star,id=b.dataset.id,on=b.getAttribute("aria-pressed")==="true",old=JSON.stringify(S);
+  if(k==="college"){S.colleges[id]={...S.colleges[id],short:!on};if(on)COURSES.filter(c=>c.college.id===id).forEach(c=>{if(S.courses[c.id])delete S.courses[c.id].short})}
+  else if(k==="course"){const c=COURSES.find(x=>x.id===id),r={...S.courses[id]},all=!!rec(S.colleges,c.college.id).short;if(!on){if(all)delete r.short;else r.short=true}else r.short=false;S.courses[id]=r}
+  else{const s=SCHOLS.find(x=>x.id===id),r={...S.schol[id]};if(!on){if(sAuto(s))delete r.short;else r.short=true}else r.short=false;S.schol[id]=r}
+  save();const list=["courses","scholarships","colleges"].includes(PAGE);render({part:list});
+  toast(on?"Removed from My plan.":k==="college"?"All courses added to My plan.":"Added to My plan.",on?{undo:()=>{S=JSON.parse(old);save();render({part:list})}}:{href:"#plan",t:"Open My plan"})}
 document.addEventListener("click",e=>{
-  const st=e.target.closest("[data-star]");
-  if(st){e.preventDefault();const k=st.dataset.star,id=st.dataset.id,on=st.getAttribute("aria-pressed")==="true";
-    if(k==="college"){S.colleges[id]=Object.assign({},S.colleges[id],{short:!on});
-      if(on)COURSES.filter(c=>c.college.id===id).forEach(c=>{if(S.courses[c.id])delete S.courses[c.id].short})}
-    else if(k==="course"){const c=COURSES.find(x=>x.id===id);const r=Object.assign({},S.courses[id]);
-      const followsCollege=!!rec(S.colleges,c.college.id).short;
-      if(!on){if(followsCollege)delete r.short;else r.short=true}else r.short=false;S.courses[id]=r}
-    else if(k==="schol"){const s=SCHOLS.find(x=>x.id===id);const r=Object.assign({},S.schol[id]);
-      if(!on){if(autoShort(s))delete r.short;else r.short=true}else r.short=false;S.schol[id]=r}
-    save();renderAll();return}
-  const rs=e.target.closest("[data-reset]");
-  if(rs||e.target.closest("#fReset")){["fCollege","fCountry","fShort"].forEach(id=>$(id).value="");$("fSort").value="asc";FLD="";FT="";try{localStorage.removeItem("ms27-field");localStorage.removeItem("ms27-fit")}catch(e){}renderFbars();renderBoard();renderCards()}
-  if(rs&&rs.dataset.reset==="g"||e.target.closest("#gReset")){["gRegion","gKind","gApply","gCollege","gShort"].forEach(id=>$(id).value="");renderSchol()}
-});
-document.addEventListener("change",e=>{
-  const s=e.target.closest("select[data-status]");
-  if(s){const store=s.dataset.status==="course"?S.courses:S.schol,id=s.dataset.id;const r=Object.assign({},store[id],{status:s.value});
-    if(s.value==="Applied"&&!r.applied)r.applied=iso(today);store[id]=r;save();renderAll();return}
-  const d=e.target.closest("input[data-applied]");
-  if(d){const store=d.dataset.applied==="course"?S.courses:S.schol;store[d.dataset.id]=Object.assign({},store[d.dataset.id],{applied:d.value});save();renderAll()}
-});
-let noteTimer=null;
-document.addEventListener("input",e=>{const t=e.target.closest("textarea[data-college]");if(!t)return;
-  clearTimeout(noteTimer);const id=t.dataset.college,v=t.value;
-  noteTimer=setTimeout(()=>{S.colleges[id]=Object.assign({},S.colleges[id],{notes:v});save();const ss=$("savestate");if(ss){ss.className="savestate ok";ss.innerHTML=I("i-check","sm")+"Saved"}},400)});
-["fCollege","fCountry","fShort","fSort"].forEach(id=>$(id).addEventListener("change",renderBoard));
-["scStatus","scSort"].forEach(id=>$(id).addEventListener("change",renderShortColleges));
-["gRegion","gKind","gApply","gCollege","gShort"].forEach(id=>$(id).addEventListener("change",renderSchol));
+  const st=e.target.closest("[data-star]");if(st){toggleStar(st);return}
+  const sg=e.target.closest("[data-seg]");if(sg){setP(sg.dataset.seg,sg.dataset.v);render();return}
+  const j=e.target.closest("[data-jump]");if(j){const t=$("#"+j.dataset.jump);if(t)t.scrollIntoView();return}
+  const a=e.target.closest("[data-act]");if(!a)return;const x=a.dataset.act;if(a.tagName==="A")e.preventDefault();
+  if(x==="search")openSearch();
+  else if(x==="more"){SHOWN+=60;render({part:1})}
+  else if(x==="clear"){P={...DEF[PAGE]};setP("q","");render()}
+  else if(x==="filters"){const o=$("#fl").classList.toggle("open");a.setAttribute("aria-expanded",o)}
+  else if(x==="csv")doCsv();else if(x==="ics")doIcs(planItems().filter(i=>!i.done));
+  else if(x==="ics1"){const c=COURSES.find(c=>c.id===a.dataset.id);doIcs([{k:"course",id:c.id,name:c.name,o:c}])}
+  else if(x==="print")print();
+  else if(x==="backup"){dl(`masters-2027-backup-${iso(today)}.json`,"application/json",JSON.stringify(S,null,1));toast("Backup saved to your downloads.")}
+  else if(x==="restore")$("#bk").click();
+  else if(x==="undo"){const u=undo;undo=null;$("#toast").classList.remove("show");if(u)u()}
+  else if(x==="deldoc"){e.preventDefault();S.myDocs.splice(+a.dataset.i,1);save();render()}
+  else if(x==="theme"){const n=isDark()?"light":"dark";document.documentElement.dataset.theme=n;try{localStorage.setItem("ms27-theme",n)}catch(_){}paintTheme()}});
+document.addEventListener("submit",e=>{if(e.target.dataset.form!=="doc")return;e.preventDefault();const v=$("#nd").value.trim();if(v){S.myDocs.push({t:v,done:false});save();render();$("#nd").focus()}});
+let qT=null;
+document.addEventListener("input",e=>{const t=e.target;
+  if(t.dataset.p==="q"){clearTimeout(qT);qT=setTimeout(()=>{setP("q",t.value);render({part:1})},140)}
+  else if(t.dataset.note){const o=t.dataset.note==="course"?S.courses:S.colleges;o[t.dataset.id]={...o[t.dataset.id],notes:t.value};save()}});
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.id==="bk"){if(t.files[0])restore(t.files[0]);t.value="";return}
+  if(t.dataset.p&&t.dataset.p!=="q"){setP(t.dataset.p,t.value);render();return}
+  if(t.dataset.status){const o=t.dataset.status==="course"?S.courses:S.schol,r={...o[t.dataset.id],status:t.value};if(["Applied","Offer","Rejected"].includes(t.value)){if(!r.applied&&t.value==="Applied")r.applied=iso(today)}else delete r.applied;o[t.dataset.id]=r;save();render();return}
+  if(t.dataset.applied){const o=t.dataset.applied==="course"?S.courses:S.schol;o[t.dataset.id]={...o[t.dataset.id],applied:t.value};save();return}
+  if(t.dataset.doc){S.docs[t.dataset.doc]=t.checked;save();render();return}
+  if(t.dataset.mydoc){S.myDocs[+t.dataset.mydoc].done=t.checked;save();render()}});
+addEventListener("storage",e=>{if(e.key===KEY){load();render()}});
 
-/* theme */
-const root=document.documentElement,themeBtn=$("themeBtn");
-const isDark=()=>root.getAttribute("data-theme")==="dark"||(root.getAttribute("data-theme")!=="light"&&matchMedia("(prefers-color-scheme: dark)").matches);
-function paintThemeBtn(){const d=isDark();themeBtn.innerHTML=I(d?"i-sun":"i-moon","lg");themeBtn.setAttribute("aria-label",d?"Switch to day mode":"Switch to night mode");themeBtn.title=d?"Day mode":"Night mode"}
-themeBtn.addEventListener("click",()=>{const next=isDark()?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("ms27-theme",next)}catch(e){}paintThemeBtn()});
-matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",paintThemeBtn);
-paintThemeBtn();
+/* ---------- light and dark ---------- */
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+function paintTheme(){const b=$("#theme"),d=isDark(),t=d?"Switch to light mode":"Switch to dark mode";b.innerHTML=I(d?"sun":"moon");b.setAttribute("aria-label",t);b.title=t}
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paintTheme);paintTheme();
 
-/* routing */
-const VIEWS={"short/colleges":"v-short-colleges","short/scholarships":"v-short-schol","courses/deadlines":"v-deadlines","courses/colleges":"v-colleges","courses/rankings":"v-rankings","courses/recheck":"v-recheck","schol/all":"v-schol","schol/recheck":"v-srecheck"};
-const OLD={"#deadlines":"courses/deadlines","#colleges":"courses/colleges","#recheck":"courses/recheck","":"short/colleges","#":"short/colleges"};
-function route(){
-  let h=location.hash;if(OLD[h]!==undefined){location.replace("#"+OLD[h]);return}
-  let key=h.slice(1),sec;
-  if(/^college-/.test(key)){sec="v-college";key="courses/colleges"}
-  else if(/^scholarship-/.test(key)){sec="v-scholone";key="schol/all"}
-  else if(VIEWS[key])sec=VIEWS[key];else{location.replace("#short/colleges");return}
-  Object.values(VIEWS).concat(["v-college","v-scholone"]).forEach(v=>$(v).hidden=v!==sec);
-  const top=key.split("/")[0];
-  ["short","courses","schol"].forEach(t=>$("sub-"+t).hidden=t!==top);
-  document.querySelectorAll("nav.views a").forEach(a=>{if(a.dataset.view===top)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  document.querySelectorAll(".subnav a").forEach(a=>{if(a.dataset.sub===key&&!/^#(college|scholarship)-/.test(h))a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  if(sec==="v-college"){if(DATA&&!currentCollege()){location.replace("#courses/colleges");return}renderDetail()}
-  if(sec==="v-scholone"){renderScholOne();if(DATA&&!$("scholOne").innerHTML){location.replace("#schol/all");return}}
-  window.scrollTo(0,0)}
-window.addEventListener("hashchange",route);
-
-Promise.all([
-  fetch("colleges.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error("colleges "+r.status);return r.json()}),
-  fetch("scholarships.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null)
-]).then(([d,sd])=>{
-  DATA=d;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({fields:["it"]},c,{college:col})));
-  if(sd&&Array.isArray(sd.scholarships)){SCH=sd;SCHOLS=sd.scholarships}
-  $("meta").textContent=`CS & Data · Startup · Physics`;
-  $("srcnote").textContent=`${d.rankNote} Admission details, deadlines, fees and scholarship details come only from official websites (colleges checked ${fmt(d.updated)}${SCH.updated?`, scholarships updated ${fmt(SCH.updated)}`:""}). Your shortlist, application dates and notes are saved in this browser.`;
-  const fc=$("fCollege"),gc=$("gCollege");d.colleges.forEach(c=>{const o=`<option value="${esc(c.id)}">${esc(c.name)}</option>`;fc.insertAdjacentHTML("beforeend",o);gc.insertAdjacentHTML("beforeend",o)});
-  [...new Set(d.colleges.map(c=>c.country))].forEach(c=>$("fCountry").insertAdjacentHTML("beforeend",`<option>${esc(c)}</option>`));
-  [...new Set(SCHOLS.map(s=>s.region))].sort((a,b)=>regionOrder(a)-regionOrder(b)).forEach(r=>$("gRegion").insertAdjacentHTML("beforeend",`<option>${esc(r)}</option>`));
-  route();renderAll(false);
-}).catch(e=>{$("shortColleges").innerHTML=`<div class="empty">The data didn't load (${esc(e.message)}). Reload the page to try again.</div>`;route()});
+/* ---------- start ---------- */
+const get=(u,must)=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).catch(e=>{if(must)throw e;return null});
+Promise.all([get("colleges.json",1),get("scholarships.json",1),get("updates.json")]).then(([d,s,u])=>{
+  DATA=d;SCH=s;SCHOLS=s.scholarships;UPD=u&&u.checked?u:null;COURSES=d.colleges.flatMap(col=>col.courses.map(c=>Object.assign({fields:["it"]},c,{college:col})));
+  IDX.sc=new Map(SCHOLS.map(x=>[x,scopeCourses(x)]));IDX.cs=new Map(COURSES.map(c=>[c,[]]));IDX.sc.forEach((l,x)=>l.forEach(c=>IDX.cs.get(c).push(x)));
+  IDX.ls=new Map(d.colleges.map(c=>[c,[]]));SCHOLS.forEach(x=>scopeColleges(x).forEach(c=>IDX.ls.get(c).push(x)));
+  const ini=c=>(c.name.match(/\b[A-Z]/g)||[]).join("");
+  IDX.hl=new Map(d.colleges.map(c=>[c,hayOf(c.name,c.short,ini(c),c.city,c.country)]));
+  IDX.hc=new Map(COURSES.map(c=>[c,hayOf(c.name,c.deg,c.fields.map(f=>FIELDL[f]).join(" "))+IDX.hl.get(c.college)]));
+  IDX.hs=new Map(SCHOLS.map(x=>[x,hayOf(x.name,x.provider,x.region,...scopeColleges(x).slice(0,12).map(c=>c.name+" "+c.short))]));
+  IDX.nc=buildNC();const n=IDX.nc.filter(x=>x.kind!=="ask").length;$("#nNc").textContent=n;$("#ncTop").setAttribute("aria-label",`Not confirmed: ${n} items`);
+  $("#src").textContent=`Details come only from official websites. Colleges checked ${fmt(d.updated)}, scholarships ${fmt(s.updated)}. ${d.rankNote}`;
+  route(true)}).catch(e=>{console.error(e);app.innerHTML=`<div class="card empty"><h2>The data didn't load</h2><p>Check your connection and reload the page.</p><div class="btns"><button class="btn pri" onclick="location.reload()">Reload</button></div></div>`});
 })();
 </script>
 </body>
-
 </html>

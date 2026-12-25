@@ -16,10 +16,11 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -29,16 +30,17 @@ jobs:
       - name: Check official pages
         id: run
         run: |
-          python monitor/check.py | tee monitor/out.txt
-          grep -q "ATTENTION=true" monitor/out.txt && echo "attention=true" >> "$GITHUB_OUTPUT" || echo "attention=false" >> "$GITHUB_OUTPUT"
-          rm monitor/out.txt
+          python monitor/check.py | tee "$RUNNER_TEMP/out.txt"
+          grep -q "ATTENTION=true" "$RUNNER_TEMP/out.txt" && echo "attention=true" >> "$GITHUB_OUTPUT" || echo "attention=false" >> "$GITHUB_OUTPUT"
+          cp monitor/issue.md "$RUNNER_TEMP/issue.md" && rm monitor/issue.md
 
-      - name: Save fingerprints
+      - name: Publish the results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add monitor/state.json monitor/report.md
+          git add updates.json monitor/state.json monitor/report.md
           git diff --cached --quiet || git commit -m "Weekly page check $(date -u +%Y-%m-%d)"
+          git pull --rebase
           git push
 
       - name: Open an issue when something changed
@@ -47,4 +49,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TITLE="Official pages changed - $(date -u '+%d %b %Y')"
-          gh issue create --title "$TITLE" --body-file monitor/report.md --label "page-check" || gh issue create --title "$TITLE" --body-file monitor/report.md
+          gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md" --label "page-check" || gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/issue.md"

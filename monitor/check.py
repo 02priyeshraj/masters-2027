@@ -1,143 +1,173 @@
-"""Weekly check of every official page linked on the site.
+"""Weekly check of every official page the site links to: colleges, courses, fees, scholarships and open points.
 
-For each URL in colleges.json it fetches the page (or the #section the link points to),
-keeps only the lines that matter for admissions (dates, fees, deadlines, test scores,
-requirements) and compares a fingerprint with last week's. It never edits the site data.
-
-Writes monitor/state.json (fingerprints) and monitor/report.md (what changed).
-Exit code is always 0; the workflow decides whether to open an issue.
-"""
-import hashlib, json, re, sys, time, pathlib
+For each address it keeps only the lines that carry a date, a fee or an entry rule and compares them with last week's.
+It never edits the site's facts. It writes
+  updates.json        what the site shows under "Not confirmed > Changed pages" (changes stay for four weeks)
+  monitor/state.json  last week's lines
+  monitor/report.md   the full report, and monitor/issue.md, a version short enough for a GitHub issue
+LIMIT=50 python monitor/check.py  checks only the first 50 pages and writes to monitor/try/ (for testing)."""
+import datetime as dt, hashlib, json, os, pathlib, re, sys, threading, time
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import urlsplit
 import requests
 from bs4 import BeautifulSoup
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-STATE = ROOT / "monitor" / "state.json"
-REPORT = ROOT / "monitor" / "report.md"
-UA = "Mozilla/5.0 (compatible; masters-2027-link-check; +https://02priyeshraj.github.io/masters-2027/)"
-KEY = re.compile(r"(?i)deadline|closes?|closing|open(s|ing)? on|round|intake|fee|tuition|deposit|cost|"
-                 r"ielts|toefl|gre\b|gmat|gate\b|english|requirement|minimum|first.class|2:1|cgpa|gpa|"
-                 r"[£$€]\s?\d|chf\s?\d|s\$\s?\d|\b20(2[6-9])\b|january|february|march|april|may|june|july|"
-                 r"august|september|october|november|december")
-# a line that is only today's date (some pages print it), which would otherwise change every week
-import datetime as _dt
-_t = _dt.date.today()
-BAREDATE = re.compile(r"(?i)^\W*0?%d\s+%s[a-z]*\s+%d\W*$" % (_t.day, _t.strftime("%b"), _t.year))
-NOISE = re.compile(r"(?i)cookie|©|copyright|last (updated|modified)|skip to|javascript")
+LIMIT = int(os.environ.get("LIMIT", "0"))
+OUT = ROOT / "monitor" / "try" if LIMIT else ROOT / "monitor"
+UPDATES = OUT / "updates.json" if LIMIT else ROOT / "updates.json"
+STATE = OUT / "state.json"
+TODAY = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).date()
+KEEP_DAYS = 28
+# a plain browser name: nothing about the site or its owner is sent to the pages
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0 Safari/537.36", "Accept-Language": "en"}
+MONTH = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
+FACT = re.compile(r"(?i)\b\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?%s\b|\b%s\s+\d{1,2}\b|\b\d{1,2}[./-]\d{1,2}[./-]20\d\d|\b20(?:27|28)\b|(?:[£$€¥₹]|\b(?:chf|eur|usd|gbp|sek|dkk|rmb|cny|krw|twd|hkd|aud|cad|sar|inr|jpy|myr|rm|hk\$|s\$))\s?\d[\d,. ]{2,}|\b\d[\d,.]{3,}\s?(?:€|eur|chf|sek|dkk|krw|won|yen)|\b(?:ielts|toefl|gre|gmat|gate|cgpa|gpa)\b.{0,60}\d" % (MONTH, MONTH))
+WORD = re.compile(r"(?i)deadline|clos(?:e|es|ing)\b|apply|application|admission|intake|round\b|tuition|\bfees?\b|deposit|scholarship|award|stipend|ielts|toefl|\bgre\b|gmat|\bgate\b|gpa|minimum|requirement|eligib|semester|start date")
+NOISE = re.compile(r"(?i)cookie|©|copyright|last (?:updated|modified)|webinar|seminar|workshop|newsletter|open day|info(?:rmation)? session|posted on|published on|read more|press release|event\b")
+COUNT = re.compile(r"(?i)\b\d+\s+(?:days?|hours?|weeks?)\s+(?:remaining|left|to go|ago)\b")
+NEW = re.compile(r"2027\s?[-–/]\s?(?:20)?28|(?i:(?:fall|autumn|september|october|spring|summer|winter)\s+(?:semester\s+)?202[78])")
+HOST = defaultdict(lambda: threading.Semaphore(2))   # at most two requests at a time to one site
 
 
-def relevant_text(html, anchor):
+def facts(html, anchor):
     soup = BeautifulSoup(html, "html.parser")
-    for t in soup(["script", "style", "noscript", "svg", "nav", "footer", "header"]):
+    for t in soup(["script", "style", "noscript", "svg", "nav", "footer", "header", "template"]):
         t.decompose()
     node = soup
     if anchor:
         el = soup.find(id=anchor)
-        if el is None:
-            return None, "section #%s not found" % anchor
-        node = el.parent if el.name in ("a", "span") and el.parent else el
-    lines = [re.sub(r"\s+", " ", l).strip() for l in node.get_text("\n").split("\n")]
-    keep = [l for l in lines if l and len(l) < 400 and KEY.search(l) and not NOISE.search(l) and not BAREDATE.match(l)]
-    return "\n".join(dict.fromkeys(keep)), None
+        if el is not None:
+            node = el.parent if el.name in ("a", "span") and el.parent else el
+    ls = [COUNT.sub("", re.sub(r"\s+", " ", l)).strip() for l in node.get_text("\n").split("\n")]
+    ls = [l for l in ls if l and len(l) < 500]
+    out = []
+    for i, l in enumerate(ls):
+        if not FACT.search(l) or NOISE.search(l):
+            continue
+        if WORD.search(l):
+            out.append(l)
+        else:   # a table puts the label and the value on separate lines
+            lab = next((p for p in reversed(ls[max(0, i - 2):i]) if WORD.search(p) and not NOISE.search(p)), None)
+            if lab:
+                out.append(lab[:120] + ": " + l)
+    return list(dict.fromkeys(out))[:80]
 
 
-def check(url):
+def fetch(url):
     page, _, anchor = url.partition("#")
-    for attempt in range(2):
-        try:
-            r = requests.get(page, headers={"User-Agent": UA}, timeout=40, allow_redirects=True)
-            break
-        except requests.RequestException as e:
-            if attempt:
-                return url, {"status": "broken", "why": type(e).__name__}
-            time.sleep(3)
-    if r.status_code in (401, 403, 429) or "Just a moment" in r.text[:3000]:
-        return url, {"status": "blocked", "why": "HTTP %d" % r.status_code}
+    with HOST[urlsplit(page).netloc]:
+        for attempt in (0, 1):
+            try:
+                r = requests.get(page, headers=UA, timeout=35)
+                break
+            except requests.RequestException as e:
+                if attempt:
+                    return {"status": "broken", "why": type(e).__name__}
+                time.sleep(4)
+    if r.status_code in (401, 403, 405, 406, 429, 503) or "Just a moment" in r.text[:3000]:
+        return {"status": "blocked", "why": "HTTP %d" % r.status_code}
     if r.status_code >= 400:
-        return url, {"status": "broken", "why": "HTTP %d" % r.status_code}
-    ctype = r.headers.get("content-type", "")
-    if "pdf" in ctype or page.lower().endswith(".pdf"):
-        return url, {"status": "ok", "hash": hashlib.sha256(r.content).hexdigest()[:16], "kind": "pdf"}
-    text, err = relevant_text(r.text, anchor)
-    if err:
-        return url, {"status": "broken", "why": err}
-    if not text.strip():
-        return url, {"status": "blocked", "why": "page came back empty (likely bot protection)"}
-    return url, {"status": "ok", "hash": hashlib.sha256(text.encode()).hexdigest()[:16], "lines": text.split("\n")[:60],
-                 "moved": r.url if r.url.split("#")[0] != page else None}
+        return {"status": "broken", "why": "HTTP %d" % r.status_code}
+    if "pdf" in r.headers.get("content-type", "") or page.lower().endswith(".pdf"):
+        return {"status": "ok", "pdf": hashlib.sha256(r.content).hexdigest()[:16], "lines": []}
+    return {"status": "ok", "lines": facts(r.content, "" if anchor.startswith(":~") or "=" in anchor else anchor)}
 
 
 def collect():
-    data = json.loads((ROOT / "colleges.json").read_text(encoding="utf8"))
-    where = {}
-    for col in data["colleges"]:
-        def add(u, label):
-            where.setdefault(u, []).append(label)
-        for c in col["courses"]:
-            for l in c["links"]:
-                add(l["u"], "%s · %s · %s" % (col["short"], c["name"], l["t"]))
-        for l in col["fees"]["links"]:
-            add(l["u"], "%s · Fees · %s" % (col["short"], l["t"]))
-        for g in col.get("pages", []):
+    where, open_ = defaultdict(list), set()
+    d = json.loads((ROOT / "colleges.json").read_text(encoding="utf8"))
+    s = json.loads((ROOT / "scholarships.json").read_text(encoding="utf8"))
+
+    def add(u, t, i, l, p):
+        w = {"t": t, "id": i, "l": l, "p": p}
+        if u.startswith("http") and w not in where[u]:
+            where[u].append(w)
+    for c in d["colleges"]:
+        for x in c["courses"]:
+            for l in x["links"]:
+                add(l["u"], "course", x["id"], x["name"] + ", " + c["short"], l["t"])
+        for f in [c["fees"]] + c.get("feesMore", []):
+            for l in f["links"]:
+                add(l["u"], "college", c["id"], c["short"] + ", fees", l["t"])
+        for r in c.get("recheck", []):
+            add(r["u"], "college", c["id"], c["short"] + ", not confirmed", r["w"]); open_.add(r["u"])
+        for g in c.get("pages", []):
             for l in g["items"]:
-                add(l["u"], "%s · %s · %s" % (col["short"], g["cat"], l["t"]))
-    return where
+                add(l["u"], "college", c["id"], c["short"] + ", " + g["cat"].lower(), l["t"])
+    for x in s["scholarships"]:
+        for l in x["links"]:
+            add(l["u"], "schol", x["id"], x["name"], l["t"])
+        for r in x.get("recheck", []):
+            add(r["u"], "schol", x["id"], x["name"], r["w"]); open_.add(r["u"])
+    for w in s.get("work", []):
+        add(w["u"], "guide", "", "Part-time work, " + w["r"], "Official page")
+    return dict(where), open_
 
 
 def main():
-    where = collect()
+    where, open_ = collect()
+    urls = sorted(where)[:LIMIT] if LIMIT else sorted(where)
+    OUT.mkdir(exist_ok=True)
     old = json.loads(STATE.read_text(encoding="utf8")) if STATE.exists() else {}
-    with ThreadPoolExecutor(8) as ex:
-        results = dict(ex.map(check, sorted(where)))
-    changed, broken, blocked, moved = [], [], [], []
-    new_state = {}
-    for url, res in results.items():
-        prev = old.get(url, {})
-        if res["status"] == "ok":
-            final = res.get("moved") or ""
-            new_state[url] = {"hash": res["hash"], "lines": res.get("lines", []), "final": final}
-            if prev.get("hash") and prev.get("lines") and prev["hash"] != res["hash"]:
-                before, after = set(prev.get("lines", [])), set(res.get("lines", []))
-                changed.append((url, sorted(before - after)[:6], sorted(after - before)[:6]))
-            if prev.get("hash") and prev.get("final", "") != final:
-                moved.append((url, final or "(no longer redirects)"))
-        else:
-            if prev:
-                new_state[url] = prev  # keep last good fingerprint
-            (blocked if res["status"] == "blocked" else broken).append((url, res["why"]))
+    first = old.get("v") != 2
+    old = {} if first else old["pages"]
+    with ThreadPoolExecutor(16) as ex:
+        res = dict(zip(urls, ex.map(fetch, urls)))
+        suspects = [u for u, r in res.items() if r["status"] == "ok" and "lines" in old.get(u, {}) and (r["lines"] != old[u]["lines"] or r.get("pdf") != old[u].get("pdf"))]
+        again = dict(zip(suspects, ex.map(fetch, suspects)))   # read twice: pages that shuffle their content don't count
+    state, changed, broken, blocked = {}, [], [], []
+    for u, r in res.items():
+        p = old.get(u, {})
+        if r["status"] != "ok":
+            n = p.get("miss", 0) + 1 if r["status"] == "broken" else 0
+            state[u] = {**p, "miss": n} if n else p
+            (broken if r["status"] == "broken" else blocked).append({"u": u, "why": r["why"], "n": n, "where": where[u][:6]})
+            continue
+        state[u] = {k: v for k, v in r.items() if k != "status"}
+        if u in again:
+            a = again[u]
+            if a["status"] != "ok" or a["lines"] != r["lines"] or a.get("pdf") != r.get("pdf"):
+                state[u] = p
+                continue
+            gone = [l for l in p["lines"] if l not in r["lines"]]; came = [l for l in r["lines"] if l not in p["lines"]]
+            if r.get("pdf") != p.get("pdf"):
+                came = ["The PDF was replaced with a new version."]
+            if gone or came:
+                changed.append({"u": u, "d": TODAY.isoformat(), "before": [l[:220] for l in gone[:4]], "now": [l[:220] for l in came[:4]],
+                                "np": u in open_ and any(NEW.search(l) for l in came), "where": where[u][:6]})
+    changed.sort(key=lambda x: (not x["np"], not x["now"], x["where"][0]["l"]))
+    prev = json.loads(UPDATES.read_text(encoding="utf8")) if UPDATES.exists() else {}
+    seen = {x["u"] for x in changed}
+    kept = [x for x in prev.get("changed", []) if x["u"] not in seen and x["u"] in where and (TODAY - dt.date.fromisoformat(x["d"])).days < KEEP_DAYS]
+    dead = [x for x in broken if x["n"] >= 2]   # two weeks in a row, so a short outage doesn't count
+    UPDATES.write_text(json.dumps({"checked": TODAY.isoformat(), "pages": len(res), "blocked": len(blocked), "changed": changed + kept,
+                                   "broken": [{k: x[k] for k in ("u", "why", "where")} for x in dead]}, ensure_ascii=False, indent=0), encoding="utf8")
+    STATE.write_text(json.dumps({"v": 2, "pages": state}, indent=0, ensure_ascii=False, sort_keys=True), encoding="utf8")
 
-    first_run = not old
-    out = ["# Weekly page check", "",
-           "Checked %d official pages. %d changed, %d broken, %d could not be checked (site blocks automated requests)." %
-           (len(results), len(changed), len(broken), len(blocked)), ""]
-    if first_run:
-        out += ["First run: fingerprints saved. Changes will be reported from next week.", ""]
-
-    def label(u):
-        return "; ".join(where[u][:3]) + (" (+%d more)" % (len(where[u]) - 3) if len(where[u]) > 3 else "")
-
-    if changed:
-        out += ["## Changed (deadline, fee or requirement wording differs from last week)", ""]
-        for u, gone, came in changed:
-            out.append("- **%s**  \n  %s" % (label(u), u))
-            for l in gone:
-                out.append("  - before: `%s`" % l[:200].replace("`", "'"))
-            for l in came:
-                out.append("  - now: `%s`" % l[:200].replace("`", "'"))
-        out.append("")
+    q = lambda t: "`" + t.replace("`", "'") + "`"
+    head = ["# Weekly page check, %s" % TODAY.strftime("%d %b %Y"), "", "%d official pages: %d with a changed date, fee or rule, %d that didn't open, %d that refuse automatic checks." % (len(res), len(changed), len(broken), len(blocked)), "",
+            "The site shows these under Not confirmed > Changed pages. Read the official page before changing a detail.", ""]
+    if first:
+        head += ["First run in this format: this week's lines were saved, and changes are reported from the next run.", ""]
+    body = []
+    for x in changed:
+        body.append("- **%s** (%s)%s  \n  %s" % (x["where"][0]["l"], x["where"][0]["p"], " **may answer a not-confirmed item**" if x["np"] else "", x["u"]))
+        body += ["  - before: " + q(l) for l in x["before"]] + ["  - now: " + q(l) for l in x["now"]]
     if broken:
-        out += ["## Broken links", ""] + ["- **%s** — %s  \n  %s" % (label(u), why, u) for u, why in broken] + [""]
-    if moved:
-        out += ["## Redirected (page moved)", ""] + ["- **%s**  \n  %s → %s" % (label(u), u, to) for u, to in moved] + [""]
-    if blocked:
-        out += ["## Could not check (site blocks automated requests)", ""] + ["- %s — %s" % (u, why) for u, why in blocked] + [""]
-
-    STATE.write_text(json.dumps(new_state, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf8")
-    REPORT.write_text("\n".join(out), encoding="utf8")
-    attention = bool(changed or broken or moved) and not first_run
-    print("ATTENTION=%s" % ("true" if attention else "false"))
-    print("\n".join(out[:4]))
+        body += ["", "## Didn't open", ""] + ["- %s: %s, %d in a row  \n  %s" % (x["where"][0]["l"], x["why"], x["n"], x["u"]) for x in broken]
+    full = "\n".join(head + body + ["", "## Refused the automatic check", ""] + ["- %s (%s)" % (x["u"], x["why"]) for x in blocked]) + "\n"
+    (OUT / "report.md").write_text(full, encoding="utf8")
+    short = "\n".join(head)
+    for l in body:
+        if len(short) + len(l) > 55000:   # GitHub refuses an issue longer than 65,536 characters
+            short += "\n\nThe rest is in monitor/report.md."
+            break
+        short += "\n" + l
+    (OUT / "issue.md").write_text(short + "\n", encoding="utf8")
+    print("ATTENTION=%s" % ("true" if (changed or dead) and not first else "false"))
+    print(head[2])
 
 
 if __name__ == "__main__":

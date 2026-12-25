@@ -1818,7 +1818,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate"
+"u": "https://registrar.mit.edu/registration-academics/tuition-fees/graduate",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -2066,7 +2069,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates"
+"u": "https://studentservices.stanford.edu/tuition-rates/2026-2027-graduate-and-professional-tuition-rates",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -2300,7 +2306,10 @@
 {
 "w": "2027-28 cost of attendance (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://gsas.harvard.edu/apply/cost-attendance-2026-2027"
+"u": "https://gsas.harvard.edu/apply/cost-attendance-2026-2027",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -5551,7 +5560,10 @@
 {
 "w": "MSc Computer Engineering: January 2028 intake dates",
 "x": "NUS shows 'To be advised'; applications open around July 2027",
-"u": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/application-period/"
+"u": "https://cde.nus.edu.sg/graduate/graduate-programmes-by-coursework/application-period/",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -6560,7 +6572,10 @@
 {
 "w": "Which CCDS courses take a January intake",
 "x": "Ask CCDS or recheck the course pages",
-"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide",
+"s": "conf",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -6747,7 +6762,10 @@
 {
 "w": "Official 2027 tuition list for science master's",
 "x": "The list says science fees come after approval; the 2027 CS guide already gives RMB 50,000 a year",
-"u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf"
+"u": "https://isd.pku.edu.cn/userfiles/editor/202610231703556996.pdf",
+"s": "conf",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -7344,7 +7362,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring/summer",
-"u": "https://srfs.upenn.edu/costs-budgeting/seas"
+"u": "https://srfs.upenn.edu/costs-budgeting/seas",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -7740,7 +7761,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+"u": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -7892,7 +7916,16 @@
 "Physics: Applied Physics has a one-year master's, but applications closed on 15 December for autumn 2027 (https://engineering.yale.edu/apply).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Yale says tuition will rise in later years",
+"u": "https://gsas.yale.edu/resources/graduate-financial-aid/tuition-and-fees",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -8774,7 +8807,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/"
+"u": "https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -9090,7 +9126,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in summer",
-"u": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/"
+"u": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -10262,7 +10301,9 @@
 "w": "UChicago Master of Engineering tuition for 2027-28",
 "x": "2026-27 rate shown",
 "u": "https://bursar.uchicago.edu/tuition-and-fees",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -10613,7 +10654,10 @@
 {
 "w": "MSc Information Engineering (Heilbronn) tuition",
 "x": "Its page gives only the €97 semester fee and points to the general tuition page",
-"u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc"
+"u": "https://www.tum.de/en/studies/degree-programs/detail/information-engineering-master-of-science-msc",
+"s": "conf",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -10817,7 +10861,9 @@
 "w": "Fudan Physics tuition",
 "x": "Fudan only gives a range for all courses, RMB 50,000 to 458,000 a year; ask the Department of Physics",
 "u": "https://iso.fudan.edu.cn/_upload/article/files/50/31/d35c9ec34ba4947e598663df37f3/f0b08a5f-5f2f-48ae-8bde-564e281a24f9.pdf",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
 }
 ],
 "pages": [
@@ -11454,7 +11500,17 @@
 "w": "ANU Quantum Technology: is there a July 2027 start?",
 "x": "Not on the course page. ANU's closing date for February 2027 was 15 December, so July or 2028 would be next",
 "u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "conf",
+"t": "date"
+},
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. ANU calls the Business Information Systems fee indicative.",
+"u": "https://programsandcourses.anu.edu.au/2027/program/NSCQT",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
 }
 ],
 "pages": [
@@ -11729,7 +11785,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/graduate-fees"
+"u": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/graduate-fees",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -11989,7 +12048,16 @@
 "Startup & analytics: the Master of Business Analytics has stopped taking applications for 2027; dates for 2028 come out by 31 March 2027 (https://www.monash.edu/study/courses/find-a-course/business-analytics-b6022).",
 "Monash doesn't publish closing dates for international applicants, and courses can close early, so apply as soon as you can."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. This is about the Business Information Systems fee.",
+"u": "https://www.monash.edu/study/courses/find-a-course/business-information-systems-c6003",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -12329,7 +12397,10 @@
 {
 "w": "Fees for a September 2027 start",
 "x": "Posted later in the cycle",
-"u": "https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/"
+"u": "https://gradstudies.engineering.utoronto.ca/prospective-students/money-matters/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -13033,7 +13104,18 @@
 {
 "w": "Dauphine Year 1 (Computer Science) 2027 application dates",
 "x": "Last year: 17 Feb-16 Mar",
-"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
+},
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "The non-EU exemption is also decided each year",
+"u": "https://dauphine.psl.eu/formations/scolarite/droits-et-tarifs",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -14465,13 +14547,18 @@
 {
 "w": "Fall 2027 international graduate guide and dates",
 "x": "Expected early March 2027 window",
-"u": "https://en.snu.ac.kr/admission/graduate/application"
+"u": "https://en.snu.ac.kr/admission/graduate/application",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "Seoul National University autumn 2027 graduate guide",
 "x": "Only the spring 2027 guide is out; check then for Physics",
 "u": "https://en.snu.ac.kr/admission/graduate/application",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "date"
 }
 ],
 "pages": [
@@ -14684,7 +14771,10 @@
 {
 "w": "AY2028 summer entrance exam guidelines",
 "x": "Applications expected late May-early June 2027",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -15293,7 +15383,16 @@
 "Left out: Robotics (Electrical & Electronic Engineering), the social, urban, environmental and health Data Science pathways, Statistics and Computational Linguistics.",
 "Physics: this is the only taught physics master's open to other subjects; Medical Physics in Cancer Radiation Therapy needs a physics-related degree."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "MSc Nuclear Science & Technology: closing date and whether a computer science degree counts",
+"x": "The course page gives no closing date and only says \"a relevant science or engineering discipline\"",
+"u": "https://www.manchester.ac.uk/study/masters/courses/list/02275/msc-nuclear-science-and-technology/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -15860,13 +15959,26 @@
 {
 "w": "Detailed Fall 2027 admission guideline",
 "x": "Comes out in March 2027 (window 6-13 Apr)",
-"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do"
+"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "Yonsei tuition for Fall 2027",
 "x": "Spring 2026 rates shown; Yonsei's site didn't open on 25 December, so they couldn't be checked again",
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+},
+{
+"w": "Whether the computing and AI master's are fully taught in English",
+"x": "The guide doesn't say; ask the department",
+"u": "https://computing.yonsei.ac.kr/eng/eng2_2_a.php",
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
 }
 ],
 "pages": [
@@ -16215,7 +16327,16 @@
 "Left out: Financial Engineering, Electrical Engineering, the online/CVN degrees and the CS@CU Bridge programme.",
 "Physics: Philosophical Foundations of Physics is left out; it needs earlier physics and philosophy courses (https://www.gsas.columbia.edu/content/philosophical-foundations-physics)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Columbia marks the 2026-27 figures as estimates",
+"u": "https://bulletin.columbia.edu/columbia-engineering/graduate-studies/graduate-tuition-fees-payments/",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -16464,7 +16585,10 @@
 {
 "w": "2027-28 fees (2026-27 shown)",
 "x": "Indexed to inflation each year",
-"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -16747,7 +16871,16 @@
 "Left out: MS Electrical Engineering, MS Robotics (Mechanical Engineering), MS Information Technology and the online School of Professional Studies programmes.",
 "Physics: Applied Physics only takes PhD students; there's no separate master's (https://appliedphysics.northwestern.edu/apply-to-phd/faqs.html)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Set each summer",
+"u": "https://www.northwestern.edu/sfs/tuition/graduate/tgs.html",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -16996,7 +17129,16 @@
 "Physics: the MSc only takes physics, astronomy, maths, engineering physics and electrical engineering graduates (https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-graduate-and-postdoctoral-studies/degree-programs/physics).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. UBC says tuition usually rises 2-5% a year.",
+"u": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/master-of-science-computer-science",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -17245,7 +17387,16 @@
 "Startup: a 2.5-year Master in Business Analytics & Innovation also takes applications until 28 February 2027, but its page gives no degree rules, so it isn't listed (http://en.som.zju.edu.cn/programs/baigtam.aspx).",
 "Physics: the master's is only on Zhejiang's Chinese-taught list for 2027 (https://iczu.zju.edu.cn/admissionsen/95467/list.htm)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. This is about the startup master's.",
+"u": "http://en.som.zju.edu.cn/programs/piegl.aspx",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -17458,7 +17609,16 @@
 "Physics: Applied Physics and Sustainable Energy Technology aren't listed; I couldn't find a page that says they accept a CS degree.",
 "Physics: Quantum Information Science & Technology is left out; it takes computer science graduates, but only with at least 5 credits of quantum mechanics or quantum information (https://www.tudelft.nl/en/education/programmes/masters/qist/msc-quantum-information-science-technology/admission-application)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Applied Physics and Sustainable Energy Technology: do they accept a computer science degree?",
+"x": "I couldn't find a page that says so, so neither course is listed",
+"u": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -17644,7 +17804,16 @@
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site.",
 "Physics: the Master of Quantum Science & Technology is left out; it needs upper-division courses in both quantum mechanics and electromagnetism (https://qst.ucla.edu/faq.html)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "UCLA marks the 2026-27 figures as estimates",
+"u": "https://internationalcenter.ucla.edu/Estimated_Program_Fees",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -18408,7 +18577,9 @@
 "w": "MEng AI Engineering (ECE) tuition",
 "x": "New course for Fall 2027; its rate isn't out",
 "u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -19058,18 +19229,34 @@
 {
 "w": "SK Global Scholarship 2027 guide and dates",
 "x": "Expected around March 2027",
-"u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html"
+"u": "https://graduate2.korea.ac.kr/scholarship/skscholarships.html",
+"s": "pub",
+"t": "award",
+"d": "2026-12-25"
 },
 {
 "w": "Next regular international round (2028 entry)",
 "x": "Expected around September 2027",
-"u": "https://graduate2.korea.ac.kr/admission/schedule.html"
+"u": "https://graduate2.korea.ac.kr/admission/schedule.html",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "Physics for international students",
 "x": "Look for the fall 2027 graduate guide and check if the physics department accepts a computer science degree.",
 "u": "https://graduate2.korea.ac.kr/admission/guide.html",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
+},
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "2026 rates shown",
+"u": "https://graduate2.korea.ac.kr/admission/tuition.html",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -19334,7 +19521,16 @@
 "Left out: TIGP AI of Things (PhD only) and electrical engineering institutes.",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Set by the Office of Academic Affairs each year",
+"u": "https://admissions.ntu.edu.tw/fees-scholarships/tuition-fees/",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -20085,7 +20281,16 @@
 "Left out: Product Management (business school), Learning Engineering, Automated Science, Computational Biology, the online MSE, MS Mobile & IoT (bicoastal) and Heinz College's other Information Systems Management tracks.",
 "Startup & analytics: the Integrated Innovation Institute's scholarships are only for US citizens and eligible residents."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Set each year; rates vary by course",
+"u": "https://www.cmu.edu/sfs/tuition/graduate/scs.html",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Requirements",
@@ -20396,7 +20601,10 @@
 {
 "w": "October 2027 intake application window",
 "x": "AI master's admits only in Sep/Oct",
-"u": "https://study.um.edu.my/how-to-apply"
+"u": "https://study.um.edu.my/how-to-apply",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -20818,7 +21026,10 @@
 {
 "w": "Spärck AI scholarship 2027 round",
 "x": "Reopens in early 2027",
-"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-artificial-intelligence/"
+"u": "https://www.bristol.ac.uk/study/postgraduate/taught/msc-artificial-intelligence/",
+"s": "pub",
+"t": "award",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -21293,7 +21504,16 @@
 "Physics: Tandon's Applied Physics MS is left out. Its page no longer opens, and the department now lists only the Quantum Science & Technology master's (https://engineering.nyu.edu/academics/departments/applied-physics).",
 "Physics: the MS Physics is left out; you must show you know electromagnetism, classical and quantum mechanics and statistical physics (https://as.nyu.edu/departments/physics/programs/graduate/physics-graduate-admissions-faq.html)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "2026-27 rates shown",
+"u": "https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -21392,6 +21612,10 @@
 {
 "t": "Admission Requirements",
 "u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_52364422/toelatingsvoorwaarden"
+},
+{
+"t": "Deadline for Your Nationality",
+"u": "https://icts.kuleuven.be/apps/tuitionfees/application-windows"
 }
 ],
 "note": "2 years (120 ECTS), six specialisations. Needs an engineering or CS bachelor's with strong maths; GRE required for non-EEA degrees, plus a key-data summary and a self-test.",
@@ -21454,6 +21678,10 @@
 {
 "t": "Admission Requirements (GRE/GMAT, English)",
 "u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898/toelatingsvoorwaarden"
+},
+{
+"t": "Deadline for Your Nationality",
+"u": "https://icts.kuleuven.be/apps/tuitionfees/application-windows"
 }
 ],
 "note": "2 years (120 ECTS), run by the Leuven Statistics Research Centre. Tracks: Theoretical Statistics & Data Science, Biometrics, Social/Behavioural/Educational Sciences, Business, Industry, and the European Master of Official Statistics. Needs a bachelor's with at least two introductory statistics courses, English course descriptions of your maths/stats courses, and a GRE (Quant 164+, Verbal 152+, AWA 3.5) or GMAT; a short online interview is possible.",
@@ -21482,6 +21710,10 @@
 {
 "t": "Admission Requirements",
 "u": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53845474/toelatingsvoorwaarden"
+},
+{
+"t": "Deadline for Your Nationality",
+"u": "https://icts.kuleuven.be/apps/tuitionfees/application-windows"
 }
 ],
 "note": "Aimed at quantitative and IT graduates, but it also expects 36 ECTS of economics and business, 24 of quantitative methods and 27 of information systems, so compare your transcript first. Needs a GMAT Focus score of 585 (81 on the quantitative part) or a GRE of 165 on the quantitative part.",
@@ -22572,13 +22804,18 @@
 {
 "w": "Project-based MS cycles 2 and 3 dates",
 "x": "Shown as TBD on KFUPM's calculator",
-"u": "https://ms.kfupm.edu.sa/"
+"u": "https://ms.kfupm.edu.sa/",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "KFUPM MS in Quantum Computing: open for 2027-28?",
 "x": "All of KFUPM's computing project courses are marked closed until applications start on 3 January; check then",
 "u": "https://ms.kfupm.edu.sa/",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "rule"
 }
 ],
 "pages": [
@@ -22811,7 +23048,10 @@
 {
 "w": "August 2027 entrance exam guidelines (April 2028 entry)",
 "x": "Usually posted in May; IST and Systems Science selection is changing from the 2027 summer exam",
-"u": "https://www.i.kyoto-u.ac.jp/en/admission/"
+"u": "https://www.i.kyoto-u.ac.jp/en/admission/",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -23144,7 +23384,16 @@
 "Physics: the Physics department's own master's names no degree subject, but it works through an adviser you should find first, and a CS graduate would need physics courses.",
 "Startup: the K-School Master of Entrepreneurship & Innovation isn't listed; its application pages ask for a Korean resident number and look meant for people working in Korea."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. This is the electrical engineering department's figure for students who pay for themselves.",
+"u": "https://ee.kaist.ac.kr/en/admission-08/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -23421,12 +23670,18 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in spring",
-"u": "https://sfs.brown.edu/tuition-and-fees/graduate"
+"u": "https://sfs.brown.edu/tuition-and-fees/graduate",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 },
 {
 "w": "Application fee for on-campus master's",
 "x": "The FAQ says there is a fee but gives no amount",
-"u": "https://masters.brown.edu/admissions/masters-programs-faq"
+"u": "https://masters.brown.edu/admissions/masters-programs-faq",
+"s": "conf",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -24491,7 +24746,10 @@
 {
 "w": "Joint MSc DS & AI (IIT Madras): 2027 application dates and entrance exam",
 "x": "Last round: 12 January to 28 February 2026, test later, results in June. 2027 dates aren't up yet",
-"u": "https://admissions.ge.iitm.ac.in/iitm-birmingham-dsai"
+"u": "https://admissions.ge.iitm.ac.in/iitm-birmingham-dsai",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -24996,13 +25254,18 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Duke confirms tuition each May",
-"u": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipend-schedule/"
+"u": "https://gradschool.duke.edu/financial-support/tuition-fees-and-phd-stipend-schedule/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 },
 {
 "w": "Duke business analytics (MQM) tuition for 2027",
 "x": "Fuqua shows US$87,800 for the July 2026 start; the 2027 figure isn't out",
 "u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/tuition-costs",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -25226,7 +25489,18 @@
 {
 "w": "Lund University Global Scholarship 2027 round",
 "x": "Usually opens in early February (2026 deadline: 16 Feb)",
-"u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship"
+"u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
+"s": "pub",
+"t": "award",
+"d": "2026-12-25"
+},
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. This is about the entrepreneurship master's.",
+"u": "https://www.lunduniversity.lu.se/study/entrepreneurship-and-innovation-masters-programme-one-year-EAGEI",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
 }
 ],
 "pages": [
@@ -25483,7 +25757,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Check the catalog tuition tables",
-"u": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tables-tuition-for-fall-and-spring/"
+"u": "https://catalog.utexas.edu/general-information/registration-tuition-and-fees/tuition-and-fees/tables-tuition-for-fall-and-spring/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -25724,7 +26001,10 @@
 {
 "w": "2027-28 fee exemption policy for non-EU students",
 "x": "2026-27 policy charged everyone €255",
-"u": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees"
+"u": "https://www.sorbonne-universite.fr/en/education/study-sorbonne-university/enrolment-procedures-and-tuition-fees",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -25810,6 +26090,10 @@
 {
 "t": "MCS Programme Overview",
 "u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs"
+},
+{
+"t": "Application Deadlines",
+"u": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines"
 }
 ],
 "note": "Coursework-only, 32 credit hours, no GRE; as little as three semesters. Self-supporting from Fall 2027, so new MCS students can't hold tuition-waiver assistantships. Also starts in spring (deadline 15 Oct).",
@@ -25835,6 +26119,10 @@
 {
 "t": "MCS in Chicago",
 "u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/chicago-master-computer-science"
+},
+{
+"t": "Application Deadlines",
+"u": "https://siebelschool.illinois.edu/admissions/graduate/application-deadlines"
 }
 ],
 "note": "Same degree taught in downtown Chicago, mostly hybrid classes.",
@@ -25984,7 +26272,10 @@
 {
 "w": "Self-supporting MCS tuition from Fall 2027",
 "x": "The 2026-27 engineering and computing rate is shown; the new MCS rate isn't out",
-"u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees"
+"u": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs/tuition-fees",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -26488,18 +26779,26 @@
 {
 "w": "International Master's Scholarship 2027 deadlines",
 "x": "Last year: 25 / 31 March",
-"u": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+"u": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program",
+"s": "pub",
+"t": "award",
+"d": "2026-12-25"
 },
 {
 "w": "2027-28 exemption from the non-EU differentiated fee",
 "x": "To be announced",
-"u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees"
+"u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 },
 {
 "w": "Paris-Saclay national master's fee for 2026-27",
 "x": "2025-26 fee shown; the page says the new one is coming soon",
 "u": "https://www.universite-paris-saclay.fr/en/admission/tuition-fees",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [
@@ -27310,7 +27609,16 @@
 "Physics: only Medical Radiation Physics was found. It needs an aligned physics or engineering degree (https://adelaide.edu.au/study/degrees/master-of-science-medical-radiation-physics/).",
 "There's no closing date for most international applicants. Adelaide says to apply at least three months before the start, so by about late April for July 2027 (https://ask.adelaideuni.edu.au/app/answers/detail/a_id/4179/~/when-is-the-last-date-to-apply)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. Adelaide says fees change every year.",
+"u": "https://adelaide.edu.au/content/dam/adelaideuniversity/documents/study/pdfs/au-international-student-guide.pdf",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -27914,7 +28222,10 @@
 {
 "w": "2027-28 tuition rates (2026-27 shown)",
 "x": "Usually posted in summer",
-"u": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+"u": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -28715,7 +29026,10 @@
 {
 "w": "Next intake (2028 cycle) registration dates",
 "x": "2027 cycle closed in August 2026",
-"u": "https://datamininguba.com.ar/datamining/academico/"
+"u": "https://datamininguba.com.ar/datamining/academico/",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -29019,6 +29333,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.uni-heidelberg.de/en/study/management-of-studies/key-dates-deadlines/application-deadlines-for-the-1st-semester-of-the-masters-degree-programmes"
 }
 ],
 "note": "Taught in English, 4 semesters, builds on a CS bachelor's; specialisations such as data analysis, distributed systems and information systems. Admission-restricted; winter window 1 Feb-15 Mar (summer: 1 Aug-15 Sep of the previous year).",
@@ -29288,7 +29606,24 @@
 "Startup & analytics: also open to science or engineering graduates but not listed: FinTech, Financial Risk Management, Digital Supply Chain, International Business & Digital Transformation, and Cybersecurity Management, which is taught in Bhopal and Milan (https://www.gsom.polimi.it/en/course/master-cybersecurity-management).",
 "Startup & analytics: Strategic Management takes engineers but starts on 22 February 2027, too soon for a student visa (https://www.gsom.polimi.it/en/course/master-strategic-management)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "The university's fee is for 2026/27; the business school's fees are already for 2027",
+"u": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+},
+{
+"w": "International Master in Innovation & Entrepreneurship: is the fee €26,000 or €25,000?",
+"x": "The course page gives both figures",
+"u": "https://www.gsom.polimi.it/en/course/international-master-innovation-entrepreneurship",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -29379,6 +29714,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uts.edu.au/courses/master-of-artificial-intelligence"
+},
+{
+"t": "Application Dates",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
 }
 ],
 "note": "4 sessions (2 years), February or July start. Bachelor's in IT, electrical/electronic engineering or maths with 75% of subjects passed.",
@@ -29404,6 +29743,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uts.edu.au/courses/master-of-cybersecurity"
+},
+{
+"t": "Application Dates",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
 }
 ],
 "note": "3 sessions; bachelor's in IT or electrical/electronic engineering with 75% of subjects passed.",
@@ -29429,6 +29772,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uts.edu.au/courses/master-of-data-science-and-innovation"
+},
+{
+"t": "Application Dates",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
 }
 ],
 "note": "4 sessions; any bachelor's with GPA 4/7 (or a relevant discipline).",
@@ -29454,6 +29801,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uts.edu.au/courses/master-of-interaction-design"
+},
+{
+"t": "Application Dates",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
 }
 ],
 "note": "3 sessions; bachelor's with 75% of subjects passed.",
@@ -29486,6 +29837,10 @@
 {
 "t": "2027 International Fees & Entry Table (PDF)",
 "u": "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-postgraduate-course-summary-table.pdf"
+},
+{
+"t": "Application Dates",
+"u": "https://www.uts.edu.au/for-students/admissions-entry/application-dates"
 }
 ],
 "note": "Same entry rule as Management. IELTS 6.5 with 6.0 in writing. Three sessions.",
@@ -29914,12 +30269,18 @@
 {
 "w": "Confirm the 2027 self-funded window (page gives 1 Mar-20 May with no year)",
 "x": "Expected March-May 2027",
-"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20250126/i308471.html"
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20250126/i308471.html",
+"s": "conf",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "Master's in AI: 2027 application window",
 "x": "Not on the programme page",
-"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20241113/i301655.html"
+"u": "https://hwxy.nju.edu.cn/English/StudyatNJU/Admissions/DegreeProgramsTaughtinEnglish/20241113/i301655.html",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -30096,7 +30457,7 @@
 ],
 [
 "Tuition",
-"See the programme page"
+"€8,700 a semester"
 ]
 ],
 "links": [
@@ -30691,7 +31052,16 @@
 "Left out: the Professional Master's in CSE, MS in AI & ML for Engineering (professional), the HCDE MS and Statistics.",
 "Physics: the MS in Physics takes computer science graduates but is part-time, so students who need an F-1 or J-1 visa can't apply (https://www.physicsmasters.uw.edu/admissions)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "The data science master's says to plan for about 5% more in autumn 2027",
+"u": "https://www.washington.edu/datasciencemasters/tuitionfinancialaid/",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -31077,9 +31447,12 @@
 ],
 "recheck": [
 {
-"w": "Graduate tuition",
+"w": "Graduate tuition for 2027-28",
 "x": "2027-28 tuition rates (2026-27 shown)",
-"u": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/"
+"u": "https://www.bu.edu/cas/admissions/ma-ms/tuition-mandatory-fees/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -31219,7 +31592,10 @@
 {
 "w": "ITSCE application guide for April 2028 entry (selection changes announced)",
 "x": "Selection is planned for June 2027; guide not out yet, so check from spring 2027",
-"u": "https://www.ist.osaka-u.ac.jp/english/examinees/"
+"u": "https://www.ist.osaka-u.ac.jp/english/examinees/",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -31382,7 +31758,10 @@
 {
 "w": "Fall 2027 international tuition",
 "x": "Fee page shows rates for Fall 2026-Summer 2027 admits",
-"u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/tuition-fees/instructional-fees-international.html"
+"u": "https://www.ualberta.ca/en/graduate-studies/fees-funding/tuition-fees/instructional-fees-international.html",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -31548,13 +31927,26 @@
 {
 "w": "IGP(C) Fall 2027 application dates",
 "x": "Usually mid-January to early April; the 2027 dates aren't out",
-"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c"
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c",
+"s": "pub",
+"t": "date",
+"d": "2026-12-25"
 },
 {
 "w": "Physics master's in English, IGP(C), for autumn 2027",
 "x": "The next call opens in January 2027 and usually runs to early April; check then whether a CS degree qualifies",
 "u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering/igp-c",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "rule"
+},
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. Science Tokyo says its fees can change.",
+"u": "https://admissions.isct.ac.jp/en/013/graduate/programs/science-and-engineering",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
 }
 ],
 "pages": [
@@ -32335,7 +32727,18 @@
 {
 "w": "Fall 2027 dates and GRE rule: read again when Zurich's site is back",
 "x": "The site didn't answer on 24 December, so the 1 January to 28 February window and the GRE rule come from search copies of its own pages",
-"u": "https://www.uzh.ch/en/studies/application/deadlines.html"
+"u": "https://www.uzh.ch/en/studies/application/deadlines.html",
+"s": "conf",
+"t": "date",
+"d": "2026-12-25"
+},
+{
+"w": "Semester fees (CHF 720 + 100 + 59)",
+"x": "Zurich's site still didn't open on 25 December, so the fee couldn't be read again",
+"u": "https://www.uzh.ch/en/studies/application/fees.html",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
 }
 ],
 "pages": [
@@ -32520,9 +32923,12 @@
 ],
 "recheck": [
 {
-"w": "Graduate tuition and fees",
+"w": "Graduate tuition and fees for 2027-28",
 "x": "2027-28 tuition rates (2026-27 shown)",
-"u": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+"u": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/",
+"s": "pub",
+"t": "fee",
+"d": "2026-12-25"
 }
 ],
 "pages": [
@@ -32747,7 +33153,16 @@
 "Physics: Applied Mathematics & Theoretical Physics is left out because it wants a degree with strong physics content.",
 "UCD shuts a course to non-EU applicants once it's full, without notice: Advanced AI closed on 18 December 2026. Apply early."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Ireland's student work hours",
+"x": "The immigration page asks for a human check, so it couldn't be read again on 25 December",
+"u": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
+}
+],
 "pages": [
 {
 "cat": "Apply",
@@ -32901,7 +33316,16 @@
 "notes": [
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year.",
+"u": "https://ic.ustc.edu.cn/?abroad=75",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -32967,7 +33391,16 @@
 "notes": [
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year.",
+"u": "https://www.hec.ca/en/programs/masters/master-user-experience",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -33049,7 +33482,16 @@
 "notes": [
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "Rates from spring 2026 shown",
+"u": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -33133,7 +33575,16 @@
 "foot": ""
 },
 "notes": [],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. Arizona State calls it an estimate.",
+"u": "https://wpcarey.asu.edu/masters-programs/entrepreneurship",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -33207,7 +33658,16 @@
 "notes": [
 "SSE gives several half-fee waivers and a few full-fee waivers to non-EU students. You apply inside the course application, so also by 15 January (https://www.hhs.se/education/information/scholarships/)."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year.",
+"u": "https://www.hhs.se/education/information/tuition-and-fees/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -33675,7 +34135,16 @@
 "foot": ""
 },
 "notes": [],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year. Texas A&M says the amount can change.",
+"u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -33851,7 +34320,9 @@
 "w": "USC Marshall tuition for 2026-27 or later",
 "x": "Marshall's page still shows the 2025-26 rate",
 "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/tuition",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [],
@@ -34145,7 +34616,16 @@
 "Physics: the Physics & Astronomy application page covers its PhD programme (closed 15 December), and Applied Physics has no separate master's (https://appliedphysics.rice.edu/prospective-students/overview).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "2026-27 rates shown",
+"u": "https://profms.rice.edu/tuition",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -34311,7 +34791,16 @@
 "Left out: Information Systems (needs 25 ECTS of business and 5 of microeconomics as well as 30 of IT), Management of Innovation (90 ECTS of business and economics), Bioentrepreneurship (biology), and Organisational Innovation & Entrepreneurship and Strategic Design & Entrepreneurship (30 ECTS in areas that don't include IT).",
 "Startup & analytics: CBS's other masters are left out; they need business credits in your bachelor's."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year.",
+"u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -34489,7 +34978,16 @@
 "Physics: the physics department has no separate master's (https://www.colorado.edu/physics/graduate-application-information/graduate-application-faqs).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "2026-27 rates shown",
+"u": "https://www.colorado.edu/bursar/costs/graduate-costs/professional-masters/professional-masters-engineering",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
@@ -34689,7 +35187,9 @@
 "w": "Arizona graduate tuition for 2027-28",
 "x": "2026-27 estimate shown",
 "u": "https://financialaid.arizona.edu/cost/graduate-professional",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": []
@@ -34861,7 +35361,9 @@
 "w": "Maryland MS Quantum Computing fees",
 "x": "2027-28 rates (2026-27 shown)",
 "u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": []
@@ -34946,7 +35448,17 @@
 "w": "IISc MTech application dates for 2027-28",
 "x": "The 2027-28 notice isn't out; last year applications opened on 11 February",
 "u": "https://www.iisc.ac.in/admissions/m-tech-m-des/",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "date"
+},
+{
+"w": "2027-28 tuition and fees (2026-27 shown)",
+"x": "IISc says charges rise 5% a year",
+"u": "https://www.iisc.ac.in/admissions/fees-and-scholarships/",
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": []
@@ -35070,7 +35582,9 @@
 "w": "Waterloo international master's tuition",
 "x": "Rates from fall 2027 (winter 2027 shown)",
 "u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international",
-"d": "2026-12-25"
+"d": "2026-12-25",
+"s": "pub",
+"t": "fee"
 }
 ],
 "pages": [],
@@ -35240,7 +35754,16 @@
 "Physics: the physics MS and MA are only for PhD students. Medical Physics needs upper-level physics courses (https://guide.wisc.edu/graduate/medical-physics/medical-physics-ms/medical-physics-accelerated-program-ms/).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Which year the fee is for",
+"x": "The official page shows a fee without a year.",
+"u": "https://www.physics.wisc.edu/graduate/msqc-program/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "fee"
+}
+],
 "pages": []
 },
 {
