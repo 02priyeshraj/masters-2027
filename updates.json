@@ -1,7 +1,88 @@
 {
-"checked": "2026-12-25",
-"pages": 2123,
+"checked": "2026-12-28",
+"pages": 2124,
 "blocked": 222,
-"changed": [],
+"changed": [
+{
+"u": "https://ms.kfupm.edu.sa/",
+"d": "2026-12-28",
+"before": [
+"IELTS score of 6+ or TOEFL score of 70+ or Duolingo score of 105+. Waived for KFUPM graduates and Graduates from English Speaking Countries (USA, Canada, UK, Australia, New Zealand)"
+],
+"now": [
+"IELTS 6.0+, TOEFL 70+, or Duolingo 105+. Waived for KFUPM graduates and graduates from English-speaking countries (USA, Canada, UK, Australia, New Zealand, Ireland, and South Africa)"
+],
+"np": false,
+"where": [
+{
+"t": "course",
+"id": "kf-mxqc",
+"l": "MS in Quantum Computing (project-based, Computer Engineering), KFUPM",
+"p": "2027-28 Application Dates"
+},
+{
+"t": "college",
+"id": "kfupm",
+"l": "KFUPM, not confirmed",
+"p": "Project-based MS cycles 2 and 3 dates"
+},
+{
+"t": "college",
+"id": "kfupm",
+"l": "KFUPM, not confirmed",
+"p": "KFUPM MS in Quantum Computing: open for 2027-28?"
+},
+{
+"t": "college",
+"id": "kfupm",
+"l": "KFUPM, apply",
+"p": "Project-based MS Programmes"
+}
+]
+},
+{
+"u": "http://gsai.kaist.ac.kr/",
+"d": "2026-12-28",
+"before": [],
+"now": [
+"Dormitory Move-in Guide for Spring Semester 2027 – Seoul Campus (Department of Management Engineering & MBA Program, Kim Jaechul Graduate School of AI)",
+"Spring 2027 Dormitory Application and Assignment(ME and MBA, Kim Jaechul Graduate School of AI) Only regular degree-seeking students…"
+],
+"np": false,
+"where": [
+{
+"t": "course",
+"id": "kaist-gsai",
+"l": "MS, Kim Jaechul Graduate School of AI, KAIST",
+"p": "Graduate School of AI"
+}
+]
+},
+{
+"u": "https://master-radmep.org/scholarships/",
+"d": "2026-12-28",
+"before": [
+"EMJM Scholarship: 1400€/month",
+"Reduced tuition fees for selected students: 1000€",
+"2026-2027 (2 semesters)",
+"2026-2027 (2 semesters): 4,500 €"
+],
+"now": [
+"Explore Erasmus Mundus scholarships, partial participation fee waivers and self-funded study options for the RADMEP+ 2027–2029 intake.",
+"Erasmus Mundus Scholarship: €1,400 per month",
+"Reduced participation fees for selected students: €1,000 per year",
+"Standard participation fees without a fee waiver: €4,500 per year"
+],
+"np": false,
+"where": [
+{
+"t": "schol",
+"id": "em-radmep",
+"l": "RADMEP+ - Radiation Effects on Electronics and Photonics (Erasmus Mundus)",
+"p": "Scholarships"
+}
+]
+}
+],
 "broken": []
 }

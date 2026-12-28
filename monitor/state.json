@@ -18,6 +18,8 @@
 },
 "http://gsai.kaist.ac.kr/": {
 "lines": [
+"Dormitory Move-in Guide for Spring Semester 2027 – Seoul Campus (Department of Management Engineering & MBA Program, Kim Jaechul Graduate School of AI)",
+"Spring 2027 Dormitory Application and Assignment(ME and MBA, Kim Jaechul Graduate School of AI) Only regular degree-seeking students…",
 "Spring 2027 Readmission Application Schedule and Procedures (Application Documents Must Arrive by December 11, 2026)",
 "KAIST GSAI OPEN FACULTY POSITIONS (Application Period: OCT 2 – OCT 23, 2026 (KST))",
 "The application deadline for Spring 2027 MS, MS/PhD, and PhD admissions to KAIST Kim Jaechul Graduate School of AI and KAIST-KIST-AI Robotics Graduate Program is approaching!",
@@ -1237,6 +1239,7 @@
 "lines": []
 },
 "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/": {},
+"https://ece.engin.umich.edu/academics/graduate/": {},
 "https://ece.illinois.edu/admissions/graduate/meng-degree": {
 "lines": [
 "Apply by November 1 for Spring 2027. Apply by May 1 for Fall 2027.",
@@ -1370,8 +1373,16 @@
 "covers the costs of the Tuition Fees of your second year of study. In this case, you will be required to pay a deposit of €750 to secure your place, and subsequently pay the normal tuition fees for year 1 of the programme. However, you will be exempted from paying Tuition Fees in the second year of the programme."
 ]
 },
-"https://eminent-master.eu/application-requirement/": {},
-"https://eminent-master.eu/scholarships/": {},
+"https://eminent-master.eu/application-requirement/": {
+"lines": [
+"Good command of English language skills: upper B2 level validated by a certification issued by a test-centre (no online home tests) i.e. TOEFL iBT (minimum score 93/minimum 4.5 with no individual score under 4.5), IELTS Academic (minimum score 6.5 with no individual score under 6), PTE Academic (minimum score 63), Cambridge English Qualifications (minimum score 178) or Oxford test of English Advanced (minimum score 137)."
+]
+},
+"https://eminent-master.eu/scholarships/": {
+"lines": [
+"is awarded for a period of up to two years and provides financial support for travel and living expenses through a monthly payment of 1,400€. Continuation of the scholarship is subject to the successful completion of the first two semesters, with an average grade of at least 2.7 according to the German grading system."
+]
+},
 "https://emlds.fcsh.unl.pt/for-students/emjm-scholarships/": {
 "lines": [
 "Scholarship 1,400 €/month for 24 months;",
@@ -3144,14 +3155,20 @@
 },
 "https://master-radmep.org/scholarships/": {
 "lines": [
-"EMJM Scholarship: 1400€/month",
-"Reduced tuition fees for selected students: 1000€",
-"2026-2027 (2 semesters)",
-"2026-2027 (2 semesters): 4,500 €",
-"2026-2027 (2 semesters): 9,000 €",
-"2027-2028 (2 semesters)",
-"2027-2028 (2 semesters): 4,500 €",
-"2027-2028 (2 semesters): 9,000 €"
+"Explore Erasmus Mundus scholarships, partial participation fee waivers and self-funded study options for the RADMEP+ 2027–2029 intake.",
+"Erasmus Mundus Scholarship: €1,400 per month",
+"Reduced participation fees for selected students: €1,000 per year",
+"Standard participation fees without a fee waiver: €4,500 per year",
+"The EU funding allocation for the four intakes starting in 2026, 2027, 2028 and 2029 comprises 50 regular scholarships and up to 20 additional scholarships for specific regions defined by the European Commission (Regions 3, 5, 6, 7, 8, 9, 10 and 11). These targeted scholarships follow separate allocation rules. These figures refer to the overall funding allocation across the four intakes, not to the number of scholarships available for any single intake.",
+"The table below gives the participation fees for the 2027–2029 intake (two academic years, 120 ECTS). Fees depend on the funding awarded and whether the applicant is a national of an EU Member State or another country.",
+"EU national — partial fee waiver: €1,000",
+"EU national — partial fee waiver: €2,000",
+"Non-EU national — partial fee waiver: €2,000",
+"Non-EU national — partial fee waiver: €4,000",
+"EU national — self-funded without fee waiver: €4,500",
+"EU national — self-funded without fee waiver: €9,000",
+"Non-EU national — self-funded without fee waiver: €9,000",
+"Non-EU national — self-funded without fee waiver: €18,000"
 ]
 },
 "https://master.cds.hku.hk/?p=6729": {
@@ -3715,7 +3732,7 @@
 "https://ms.kfupm.edu.sa/": {
 "lines": [
 "GPA of 2.5+ out of 4.0 or equivalent",
-"IELTS score of 6+ or TOEFL score of 70+ or Duolingo score of 105+. Waived for KFUPM graduates and Graduates from English Speaking Countries (USA, Canada, UK, Australia, New Zealand)",
+"IELTS 6.0+, TOEFL 70+, or Duolingo 105+. Waived for KFUPM graduates and graduates from English-speaking countries (USA, Canada, UK, Australia, New Zealand, Ireland, and South Africa)",
 "Non-refundable processing fee of SAR 100 + VAT",
 "Subscribe to Admission Updates: First Cycle for (2027-2028) academic year",
 "Opening Online Application: Feb 2027",
@@ -4318,7 +4335,8 @@
 ]
 },
 "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#admission-requirements": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#indicative-fees": {
 "lines": [
@@ -4326,7 +4344,8 @@
 ]
 },
 "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#program-requirements": {
-"lines": []
+"lines": [],
+"miss": 1
 },
 "https://programsandcourses.anu.edu.au/2027/program/MADAN": {
 "lines": [
@@ -5477,8 +5496,8 @@
 },
 "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science": {
 "lines": [
-"MSc | 1 year | Start date: September 2027",
 "MSc | 2 years | Start date: September 2027",
+"MSc | 1 year | Start date: September 2027",
 "Apply now: 20 January 2027: Introduction to postgraduate study",
 "The scholarships have two selection rounds. The deadline for the first selection round is 1 April 2027, 11:59pm (UK Time), and the deadline for the second selection round is 1 June 2027, 11:59pm (UK Time).",
 "The University is offering an international scholarship for the most academically gifted postgraduate taught (PGT) masters students applying from India. These awards, which cover £5,000 towards tuition fees for PGT masters students studying on campus will be tenable for the first year of study only.",
@@ -6697,7 +6716,8 @@
 "We charge an annual tuition fee. Fees for 2027 entry are above.",
 "At Birmingham, we believe in removing all barriers to education, so all of our talented students can achieve their full potential. That's why we've made more than £10.5 million in scholarships available for international students coming to study at Birmingham.",
 "Standard requirements for: 27 August 2027"
-]
+],
+"miss": 1
 },
 "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc": {
 "lines": [
@@ -12937,20 +12957,135 @@
 "We will assess all scholarship applications before making any awards. You may be offered a scholarship of either 50% or 100% of tuition fees. We will contact you by the end of May 2027 to confirm the outcome of your application."
 ]
 },
-"https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/business-analytics-and-ai-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cyberphysical-systems-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cybersecurity.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/entrepreneurship-innovation-and-management-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/human-computer-interaction-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/industrial-management-and-information-systems.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/machine-learning-in-science-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/quantum-science-and-technology-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/sustainable-energy-and-entrepreneurship-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html#qualification-modules-tabs": {},
-"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html": {},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html": {
+"lines": [
+"International students who are planning to start a full-time postgraduate taught course will be required to pay a tuition fee deposit of £4,500 as part of the visa process.",
+"Applications for 2027/28 entry",
+"Course start date:: 27 September 2027",
+"International student application deadline:: 9 August 2027",
+"UK student application deadline:: 31 August 2027"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/business-analytics-and-ai-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £17,400",
+". You will need to have confirmed your place and paid your CAS deposit by 30 April 2027.",
+"At the University of Nottingham, we are offering scholarships worth £3,000 to students starting their studies with us in 2027. If you are lucky enough to secure a place with us, the process is easy and no further scholarship application is required.",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,000"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cyberphysical-systems-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,800"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cybersecurity.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,800"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/entrepreneurship-innovation-and-management-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £17,400",
+". You will need to have confirmed your place and paid your CAS deposit by 30 April 2027.",
+"At the University of Nottingham, we are offering scholarships worth £3,000 to students starting their studies with us in 2027. If you are lucky enough to secure a place with us, the process is easy and no further scholarship application is required.",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £31,700"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/human-computer-interaction-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,800"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/industrial-management-and-information-systems.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £17,400",
+". You will need to have confirmed your place and paid your CAS deposit by 30 April 2027.",
+"At the University of Nottingham, we are offering scholarships worth £3,000 to students starting their studies with us in 2027. If you are lucky enough to secure a place with us, the process is easy and no further scholarship application is required.",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,000"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/machine-learning-in-science-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £13,800",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,000"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/quantum-science-and-technology-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £26,900"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/sustainable-energy-and-entrepreneurship-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £13,000",
+"As a student on this course, you may factor some additional costs into your budget, alongside your tuition fees and living expenses. You should be able to access most of the books you’ll need through our libraries, though you may wish to purchase your own copies or more specific titles which could cost up to £100 per year.",
+"As a student on this course, you may factor some additional costs into your budget, alongside your tuition fees and livi: In addition to this you may spend up to £100 on printing and other consumables. Please note that these figures are approximate and subject to change.",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,000"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Graduate with a Computer Science or Artificial Intelligence award: We’re ranked in the top 20 in the UK for computer science (Complete University Guide 2027)",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,800"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £28,700"
+]
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html#qualification-modules-tabs": {
+"lines": []
+},
+"https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html": {
+"lines": [
+"Start date: September 2027",
+"Tuition fees 2027/28",
+"Tuition fees 2027/28: £14,600",
+"All candidates are considered on an individual basis and we accept a broad range of qualifications. The entrance requirements below apply to 2027 entry.",
+"Tuition fees 2027/28: £34,800"
+]
+},
 "https://www.nottingham.ac.uk/studywithus/international-applicants/scholarships-funding-finance/international-postgraduate-scholarships.aspx": {
 "lines": [
 "At the University of Nottingham, we are offering scholarships worth £3,000 to students starting their studies with us in 2027.",

@@ -1,93 +1,53 @@
-# Weekly page check, 25 Dec 2026
+# Weekly page check, 28 Dec 2026
 
-2123 official pages: 1 with a changed date, fee or rule, 36 that didn't open, 199 that refuse automatic checks.
+2124 official pages: 3 with a changed date, fee or rule, 3 that didn't open, 222 that can't be read automatically.
 
 The site shows these under Not confirmed > Changed pages. Read the official page before changing a detail.
 
-- **U of T, apply** (SGS Online Application)  
-  https://admissions.sgs.utoronto.ca/apply/
-  - now: `The University of Toronto will be closed Thursday, December 24, 2026, and reopens at 8:45 am (EST) on January 6, 2027. You may complete applications and submit documents; however, staff will not be available to answer qu`
+- **MS in Quantum Computing (project-based, Computer Engineering), KFUPM** (2027-28 Application Dates)  
+  https://ms.kfupm.edu.sa/
+  - before: `IELTS score of 6+ or TOEFL score of 70+ or Duolingo score of 105+. Waived for KFUPM graduates and Graduates from English Speaking Countries (USA, Canada, UK, Australia, New Zealand)`
+  - now: `IELTS 6.0+, TOEFL 70+, or Duolingo 105+. Waived for KFUPM graduates and graduates from English-speaking countries (USA, Canada, UK, Australia, New Zealand, Ireland, and South Africa)`
+- **MS, Kim Jaechul Graduate School of AI, KAIST** (Graduate School of AI)  
+  http://gsai.kaist.ac.kr/
+  - now: `Dormitory Move-in Guide for Spring Semester 2027 – Seoul Campus (Department of Management Engineering & MBA Program, Kim Jaechul Graduate School of AI)`
+  - now: `Spring 2027 Dormitory Application and Assignment(ME and MBA, Kim Jaechul Graduate School of AI) Only regular degree-seeking students…`
+- **RADMEP+ - Radiation Effects on Electronics and Photonics (Erasmus Mundus)** (Scholarships)  
+  https://master-radmep.org/scholarships/
+  - before: `EMJM Scholarship: 1400€/month`
+  - before: `Reduced tuition fees for selected students: 1000€`
+  - before: `2026-2027 (2 semesters)`
+  - before: `2026-2027 (2 semesters): 4,500 €`
+  - now: `Explore Erasmus Mundus scholarships, partial participation fee waivers and self-funded study options for the RADMEP+ 2027–2029 intake.`
+  - now: `Erasmus Mundus Scholarship: €1,400 per month`
+  - now: `Reduced participation fees for selected students: €1,000 per year`
+  - now: `Standard participation fees without a fee waiver: €4,500 per year`
 
 ## Didn't open
 
-- KAIST, requirements: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility
-- KAIST, apply: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/intl-graduate/Admission/Notice
-- KAIST, apply: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines
-- Global Korea Scholarship (Graduate): ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS
-- KAIST, fees: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship
-- MS, Business & Technology Management, KAIST: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0
-- KAIST, apply: ConnectTimeout, 1 in a row  
-  https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0
-- MS, AI Computing (KAIST AI College), KAIST: ConnectTimeout, 1 in a row  
-  https://aicollege.kaist.ac.kr/aic
-- MS, AI Systems (KAIST AI College), KAIST: ConnectTimeout, 1 in a row  
-  https://aicollege.kaist.ac.kr/ais
-- Chinese Government Scholarship (Chinese University Program, Type B): HTTP 412, 2 in a row  
-  https://campuschina.org/content/details3_74776.html
-- KAIST, fees: ConnectTimeout, 1 in a row  
-  https://ee.kaist.ac.kr/en/admission-08/
-- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 2 in a row  
-  https://ekalyan.cgg.gov.in/Faqs.do
-- Jharkhand Backward Classes Post-Matric Scholarship: ConnectTimeout, 2 in a row  
-  https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf
-- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 2 in a row  
-  https://eminent-master.eu/application-requirement/
-- EMINENT - Embedded Intelligence and Nanosystems (Erasmus Mundus): SSLError, 2 in a row  
-  https://eminent-master.eu/scholarships/
-- PSL, apply: SSLError, 2 in a row  
-  https://espacecandidature.psl.eu/s/login/?language=en_US
-- Yonsei, fees: ConnectTimeout, 2 in a row  
-  https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf
-- Yonsei, not confirmed: ConnectTimeout, 2 in a row  
-  https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do
-- Yonsei, apply: ConnectTimeout, 2 in a row  
-  https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do
-- Yonsei International Student Companion Scholarship: ConnectTimeout, 2 in a row  
-  https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do
-- Guruji Student Credit Card (Jharkhand): ConnectTimeout, 2 in a row  
-  https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf
-- Sorbonne, apply: SSLError, 2 in a row  
-  https://pastel.diplomatie.gouv.fr/etudesenfrance
-- Master's in Privacy Engineering and AI Governance, CMU: ConnectionError, 1 in a row  
-  https://privacy.cs.cmu.edu/masters/index.html
-- MS Statistics and Data Science (Graduate School), Yonsei: ConnectTimeout, 2 in a row  
-  https://stat.yonsei.ac.kr/
-- Part-time work, Canada: ReadTimeout, 2 in a row  
-  https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html
-- UZH, requirements: ConnectTimeout, 2 in a row  
-  https://www.ifi.uzh.ch/en/studies/msc.html
-- MSc Informatics - Artificial Intelligence, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html
-- MSc Informatics - Data Science, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html
-- MSc Informatics - Human-Centered Computing, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html
-- MSc Informatics - Software Systems, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html
-- MSc Informatics - Information Systems, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html
-- MSc Informatics - Information Systems, UZH: ConnectTimeout, 2 in a row  
-  https://www.oec.uzh.ch/en/studies/admission/master/it.html
-- UZH, not confirmed: ConnectTimeout, 2 in a row  
-  https://www.uzh.ch/en/studies/application/deadlines.html
-- UZH, fees: ConnectTimeout, 2 in a row  
-  https://www.uzh.ch/en/studies/application/fees.html
-- Western Australian Premier's University Scholarship: ReadTimeout, 1 in a row  
-  https://www.wa.gov.au/government/publications/western-australian-premiers-university-scholarship-semester-1-2027-application-information
-- Western Australian Premier's University Scholarship: ReadTimeout, 1 in a row  
-  https://www.wa.gov.au/system/files/2026-11/western_australian_premiers_university_scholarship_guidelines_2027.pdf
+- Master of Computing (Advanced), ANU: HTTP 502, 1 in a row  
+  https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#admission-requirements
+- Master of Computing (Advanced), ANU: HTTP 502, 1 in a row  
+  https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#program-requirements
+- MSc Sustainable Innovation & Entrepreneurship, Birmingham: HTTP 500, 1 in a row  
+  https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/sustainable-innovation-and-entrepreneurship-msc?location=India
 
-## Refused the automatic check
+## Couldn't be read automatically
 
 - http://ipcv.eu/ (HTTP 403)
+- https://admission.kaist.ac.kr/intl-graduate/Admission/Eligibility (ConnectTimeout)
+- https://admission.kaist.ac.kr/intl-graduate/Admission/Notice (ConnectTimeout)
+- https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines (ConnectTimeout)
+- https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/GKS (ConnectTimeout)
+- https://admission.kaist.ac.kr/intl-graduate/FinancialSupport/Scholarship/KAISTScholarship (ConnectTimeout)
+- https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0 (ConnectTimeout)
+- https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0 (ConnectTimeout)
 - https://admissions.ge.iitm.ac.in/iitm-birmingham-dsai (HTTP 403)
+- https://aicollege.kaist.ac.kr/aic (ConnectTimeout)
+- https://aicollege.kaist.ac.kr/ais (ConnectTimeout)
+- https://btm.kaist.ac.kr/ (ConnectTimeout)
 - https://bursar.cornell.edu/students-parents/tuition-rates-and-fees (HTTP 403)
+- https://campuschina.org/content/details3_74776.html (HTTP 412)
 - https://carey.jhu.edu/admissions/deadlines (HTTP 403)
 - https://carey.jhu.edu/admissions/financial-aid/institutional-aid (HTTP 403)
 - https://carey.jhu.edu/admissions/financial-aid/prospective-international-students (HTTP 403)
@@ -107,11 +67,18 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2025/11/Guidelines-ISEL-Scheme-wef-01-Oct-2017.pdf (HTTP 403)
 - https://durwo6bhtjtqt.cloudfront.net/wp-content/uploads/2025/11/RICfor-ISSC.pdf (HTTP 403)
 - https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/ (HTTP 403)
+- https://ece.engin.umich.edu/academics/graduate/ (HTTP 403)
+- https://ee.kaist.ac.kr/en/admission-08/ (ConnectTimeout)
+- https://ekalyan.cgg.gov.in/Faqs.do (ConnectTimeout)
+- https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf (ConnectTimeout)
 - https://engineering.jhu.edu/admissions/graduate-admissions/full-time-programs/how-to-apply/ (HTTP 403)
 - https://engineering.jhu.edu/ams/academics/graduate-studies/admissions-requirements-and-criteria/ (HTTP 403)
 - https://engineering.jhu.edu/ams/academics/graduate-studies/masters-data-science/ (HTTP 403)
 - https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/ (HTTP 403)
 - https://engineering.jhu.edu/education/graduate-studies/funding-masters-phd/cost-of-attendance/ (HTTP 403)
+- https://espacecandidature.psl.eu/s/login/?language=en_US (SSLError)
+- https://gdi.kaist.ac.kr/boards/view/board_notice_en/12609 (ConnectTimeout)
+- https://gdi.kaist.ac.kr/pages/sub/sub_030101 (ConnectTimeout)
 - https://global.upenn.edu/isss/home/prospective/new/ (HTTP 403)
 - https://gradschool.cornell.edu/admissions/application-steps/apply-now/ (HTTP 403)
 - https://gradschool.cornell.edu/admissions/application-steps/required-tests/english-language-proficiency-requirement-2/ (HTTP 403)
@@ -123,6 +90,10 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://gradschool.princeton.edu/admission-onboarding/prepare/gre (HTTP 403)
 - https://gradschool.princeton.edu/admission-onboarding/prepare/statement-financial-resources (HTTP 403)
 - https://gradschool.princeton.edu/financial-support/financial-support-model/funding-calendar-university-rates-costs (HTTP 403)
+- https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf (ConnectTimeout)
+- https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do (ConnectTimeout)
+- https://graduate.yonsei.ac.kr/graduate_en/admission/forein_schedule.do (ConnectTimeout)
+- https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do (ConnectTimeout)
 - https://gsas.harvard.edu/apply (HTTP 403)
 - https://gsas.harvard.edu/apply/applying-degree-programs (HTTP 403)
 - https://gsas.harvard.edu/apply/applying-degree-programs/english-proficiency (HTTP 403)
@@ -132,6 +103,7 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://gsas.nyu.edu/admissions/arc.html (HTTP 405)
 - https://gsas.nyu.edu/admissions/arc/programs/computer-science.html (HTTP 405)
 - https://gsas.nyu.edu/admissions/financial-aid/tuition-fees.html (HTTP 405)
+- https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf (ConnectTimeout)
 - https://ieor.columbia.edu/graduate-programs-timelines (HTTP 403)
 - https://ieor.columbia.edu/masters-admissions-faqs (HTTP 403)
 - https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/ (HTTP 403)
@@ -146,6 +118,7 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://oge.mit.edu/graduate-admissions/applications/procedures/ (HTTP 403)
 - https://oge.mit.edu/programs/electrical-engineering-and-computer-science/ (HTTP 403)
 - https://ois.jhu.edu/ (HTTP 403)
+- https://pastel.diplomatie.gouv.fr/etudesenfrance (SSLError)
 - https://profms.rice.edu/application-deadlines (HTTP 406)
 - https://profms.rice.edu/application-requirements (HTTP 406)
 - https://profms.rice.edu/faqs (HTTP 406)
@@ -153,12 +126,15 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://profms.rice.edu/programs/space-studies (HTTP 406)
 - https://profms.rice.edu/tuition (HTTP 406)
 - https://quantum.engineering.columbia.edu/content/admissions (HTTP 403)
+- https://quantum.kaist.ac.kr/english/complete-master (ConnectTimeout)
+- https://quantum.kaist.ac.kr/english/faq (ConnectTimeout)
 - https://ro.umich.edu/tuition-residency/tuition-fees?year=147&school=93&term_type=75&level=84 (HTTP 403)
 - https://scholarships.unimelb.edu.au/awards/engineering-and-it-graduate-scholarship (HTTP 403)
 - https://scholarships.unimelb.edu.au/awards/melbourne-international-excellence-scholarship-graduate (HTTP 403)
 - https://scholarships.unimelb.edu.au/awards/melbourne-international-graduate-scholarship (HTTP 403)
 - https://scholarships.unimelb.edu.au/eligible-countries/_nocache (HTTP 403)
 - https://srfs.upenn.edu/costs-budgeting/seas (HTTP 403)
+- https://stat.yonsei.ac.kr/ (ConnectTimeout)
 - https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships/india (HTTP 403)
 - https://study.unimelb.edu.au/find/courses/graduate/master-of-business-analytics/entry-requirements/ (HTTP 403)
 - https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/ (HTTP 403)
@@ -193,6 +169,7 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/offers-and-enrolments (HTTP 403)
 - https://vectorinstitute.ai/research-talent/students/ai-masters-programs/ (HTTP 403)
 - https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/ (HTTP 403)
+- https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html (ReadTimeout)
 - https://www.clsp.jhu.edu/human-language-technology-masters/ (HTTP 403)
 - https://www.dosje.gov.in/scheme-documents/guidelines-of-scheme-of-interest-subsidy-on-educational-loan-for-overseas-studies-for-obcs-and-ebcs-revised-w-e-f-01-10-2017/ (HTTP 403)
 - https://www.engin.umich.edu/admissions/graduate-professional/deadlines/ (HTTP 403)
@@ -202,6 +179,7 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/graduate-funding-opportunities (HTTP 403)
 - https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements (HTTP 403)
 - https://www.engineering.columbia.edu/admissions-aid/graduate-funding-opportunities/graduate-fellowships/graduate-fellowship-engineering (HTTP 403)
+- https://www.ifi.uzh.ch/en/studies/msc.html (ConnectTimeout)
 - https://www.in.emb-japan.go.jp/Education/Research_Student.html (HTTP 403)
 - https://www.inde.campusfrance.org/charpak-master-s-scholarship (HTTP 403)
 - https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/ (HTTP 403)
@@ -227,22 +205,14 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://www.monash.edu/study/how-to-apply/application-process/international-students (HTTP 403)
 - https://www.monash.edu/study/how-to-apply/application-process/international-students/after-you-apply/accept-your-offer (HTTP 403)
 - https://www.monash.edu/study/how-to-apply/application-process/international-students/applying-through-an-education-agent (HTTP 403)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/business-analytics-and-ai-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cyberphysical-systems-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/cybersecurity.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/entrepreneurship-innovation-and-management-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/human-computer-interaction-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/industrial-management-and-information-systems.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/machine-learning-in-science-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/quantum-science-and-technology-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/sustainable-energy-and-entrepreneurship-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/advanced-computer-science-artificial-intelligence-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-analytics-and-ai-msc.html#qualification-modules-tabs (HTTP 503)
-- https://www.nottingham.ac.uk/study/postgraduate-taught/courses/data-science-msc.html (HTTP 503)
 - https://www.nyu.edu/content/dam/nyu/bursar/documents/2026-2027%20Tuition%20and%20Fees.pdf (HTTP 405)
 - https://www.nyu.edu/students/student-information-and-resources/bills-payments-and-refunds/tuition-and-fees.html (HTTP 405)
+- https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html (ConnectTimeout)
+- https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html (ConnectTimeout)
+- https://www.oec.uzh.ch/en/academic-programs/master/it/hcc.html (ConnectTimeout)
+- https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html (ConnectTimeout)
+- https://www.oec.uzh.ch/en/studies/admission/master/faq-master-admission.html (ConnectTimeout)
+- https://www.oec.uzh.ch/en/studies/admission/master/it.html (ConnectTimeout)
 - https://www.ox.ac.uk/admissions/graduate/application-guide (HTTP 403)
 - https://www.ox.ac.uk/admissions/graduate/application-guide/qualifications-experience-languages-funding/english-language-proficiency (HTTP 403)
 - https://www.ox.ac.uk/admissions/graduate/application-guide/references (HTTP 403)
@@ -284,3 +254,5 @@ The site shows these under Not confirmed > Changed pages. Read the official page
 - https://www.tudelft.nl/en/education/programmes/masters/mot/mot/application-and-admission/non-dutch-bsc-degree (HTTP 403)
 - https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/scholarships (HTTP 403)
 - https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances (HTTP 403)
+- https://www.uzh.ch/en/studies/application/deadlines.html (ConnectTimeout)
+- https://www.uzh.ch/en/studies/application/fees.html (ConnectTimeout)
