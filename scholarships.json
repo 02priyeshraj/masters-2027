@@ -7076,15 +7076,23 @@
      "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1923"
     }
    ],
-   "note": "The Term 2 2027 round is open (1 Dec 2026 to 26 Feb 2027) and includes this scholarship. UNSW limits which conditional offers count, so read its rules first. You need a course offer by the closing date, and UNSW stops taking Commerce applications from India for Term 2 on 25 Feb, so apply for the course well before. Data Science & Decisions also has a Term 3 intake.",
+   "note": "The Term 2 2027 round is open (1 Dec 2026 to 26 Feb 2027) and includes this scholarship. Aim for an unconditional offer by then: UNSW's round page accepts some conditional ones, but its FAQ doesn't. You need a course offer by the closing date, and UNSW stops taking Commerce applications from India for Term 2 on 25 Feb, so apply for the course well before. Data Science & Decisions also has a Term 3 intake.",
    "recheck": [
     {
+     "w": "Whether a conditional course offer is enough",
+     "x": "The Term 2 2027 page accepts some conditional offers, but not ones still waiting on English or Genuine Student checks. UNSW's FAQ (September 2025) asks for an unconditional offer.",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/2017",
+     "s": "conf",
+     "t": "rule",
+     "d": "2026-12-29"
+    },
+    {
      "w": "Term 3 2027 round",
-     "x": "Not published yet.",
+     "x": "UNSW's FAQ gives 1 April to 18 June as the usual Term 3 period; the 2027 round isn't published yet.",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
-     "d": "2026-12-25",
      "s": "pub",
-     "t": "award"
+     "t": "award",
+     "d": "2026-12-29"
     }
    ],
    "fields": [
@@ -15032,7 +15040,7 @@
     }
    ],
    "elig": [
-    "International students with an offer for an eligible Business School degree.",
+    "International students with an offer for an eligible Business School degree by the round's closing date. Aim for an unconditional one.",
     "Chosen on academic merit, leadership, activities outside class and your reasons for choosing UNSW."
    ],
    "links": [
@@ -15043,8 +15051,16 @@
    ],
    "recheck": [
     {
+     "w": "Whether a conditional course offer is enough",
+     "x": "The Term 2 2027 page accepts some conditional offers, but not ones still waiting on English or Genuine Student checks. UNSW's FAQ (September 2025) asks for an unconditional offer.",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/2017",
+     "s": "conf",
+     "t": "rule",
+     "d": "2026-12-29"
+    },
+    {
      "w": "Whether it's offered for Term 3 2027",
-     "x": "The Term 2 2027 round includes it; the Term 3 round isn't published yet.",
+     "x": "The Term 2 2027 round includes it. UNSW's FAQ gives 1 April to 18 June as the usual Term 3 period; the 2027 round isn't published yet.",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
      "s": "pub",
      "t": "award",
