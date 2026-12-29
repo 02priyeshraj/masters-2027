@@ -7069,23 +7069,15 @@
     },
     {
      "t": "Term 2 2027 round",
-     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027"
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/2017"
     },
     {
      "t": "Term 2 2026 round (last year's rules)",
      "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1923"
     }
    ],
-   "note": "The Term 2 2027 round is open (1 Dec 2026 to 26 Feb 2027). You need a course offer by the closing date, and UNSW stops taking Commerce applications from India for Term 2 on 25 Feb, so apply for the course well before. Data Science & Decisions also has a Term 3 intake.",
+   "note": "The Term 2 2027 round is open (1 Dec 2026 to 26 Feb 2027) and includes this scholarship. UNSW limits which conditional offers count, so read its rules first. You need a course offer by the closing date, and UNSW stops taking Commerce applications from India for Term 2 on 25 Feb, so apply for the course well before. Data Science & Decisions also has a Term 3 intake.",
    "recheck": [
-    {
-     "w": "Which awards are in the Term 2 2027 round",
-     "x": "UNSW's page gives only the dates so far. Last year's Term 2 round included this scholarship.",
-     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
-    },
     {
      "w": "Term 3 2027 round",
      "x": "Not published yet.",
@@ -15033,6 +15025,10 @@
     {
      "l": "Term 1 2027 round closed",
      "d": "2026-10-30"
+    },
+    {
+     "l": "Term 2 2027 round closes",
+     "d": "2027-02-26"
     }
    ],
    "elig": [
@@ -15041,18 +15037,18 @@
    ],
    "links": [
     {
-     "t": "UNSW scholarships, Term 1 2027 (value and rules)",
-     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/1988"
+     "t": "UNSW scholarships, Term 2 2027 (value and rules)",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/id/2017"
     }
    ],
    "recheck": [
     {
-     "w": "Whether it's offered for Term 2 or Term 3 2027",
-     "x": "Only the Term 1 2027 round names it, and that has closed.",
-     "u": "https://www.scholarships.unsw.edu.au/unsw-scholarships-international-students-commencing-term-2-2027",
-     "d": "2026-12-25",
-     "s": "conf",
-     "t": "award"
+     "w": "Whether it's offered for Term 3 2027",
+     "x": "The Term 2 2027 round includes it; the Term 3 round isn't published yet.",
+     "u": "https://www.scholarships.unsw.edu.au/scholarships/search",
+     "s": "pub",
+     "t": "award",
+     "d": "2026-12-29"
     }
    ],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
