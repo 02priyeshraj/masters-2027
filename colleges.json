@@ -14612,8 +14612,12 @@
 "u": "https://www.i.u-tokyo.ac.jp/edu/course/cs/admission_e.shtml"
 },
 {
-"t": "AY2027 Exam Overview (PDF)",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+"t": "Department Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/cs/cs_admission_guide2027_en.pdf"
+},
+{
+"t": "School Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
 }
 ],
 "note": "Summer entrance exam only: mathematics, TOEFL score and computer-science papers.",
@@ -14636,11 +14640,15 @@
 "u": "https://www.i.u-tokyo.ac.jp/edu/course/mi/admission_e.shtml"
 },
 {
-"t": "AY2027 Exam Overview (PDF)",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+"t": "Department Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/mi/upload/mi-2027-e.pdf"
+},
+{
+"t": "School Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
 }
 ],
-"note": "Optimisation, statistics/ML theory and algorithms. Summer exam; you choose Mathematical Informatics or Information Physics & Computing as the specialised subject.",
+"note": "Optimisation, statistics/ML theory and algorithms. Summer exam only. From the 2027 exam the only specialised paper is Mathematical Informatics.",
 "fields": [
 "it"
 ],
@@ -14665,11 +14673,15 @@
 "u": "https://www.i.u-tokyo.ac.jp/edu/course/ipc/admissions_e.shtml"
 },
 {
-"t": "AY2027 Exam Overview (PDF)",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+"t": "Department Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ipc/pdf/system2027e.pdf"
+},
+{
+"t": "School Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
 }
 ],
-"note": "Computational science, signal processing and systems. Holds both summer and winter exams.",
+"note": "Computational science, signal processing and systems. From the summer 2027 exam the only specialised paper is the department's own; in 2026 you answered two of signal processing, electronic circuits and control. The winter exam has no written paper, only an oral, and takes few people.",
 "fields": [
 "it"
 ],
@@ -14689,8 +14701,12 @@
 "u": "https://www.i.u-tokyo.ac.jp/edu/course/ice/admission_e.shtml"
 },
 {
-"t": "AY2027 Exam Overview (PDF)",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+"t": "Department Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ice/pdf/ice2027-guide-e.pdf"
+},
+{
+"t": "School Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
 }
 ],
 "note": "Networks, distributed systems, media and communication. Master's entry is by the summer exam only (no winter exam).",
@@ -14718,11 +14734,15 @@
 "u": "https://www.i.u-tokyo.ac.jp/edu/course/ci/admission_e.shtml"
 },
 {
-"t": "AY2027 Exam Overview (PDF)",
-"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_overview_e.pdf"
+"t": "Department Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/course/ci/2026/2027admin-guide-en.pdf"
+},
+{
+"t": "School Admission Guide, AY2027 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2027_ag_m_e.pdf"
 }
 ],
-"note": "Systems, HCI, graphics and creative computing. Summer and winter exams; summer applicants can take the CS, Mathematical Informatics or IPC subject papers.",
+"note": "Systems, HCI, graphics and creative computing. Summer and winter exams. In the summer 2027 exam you pick one paper: Creative Informatics, Computer Science or Mathematical Informatics.",
 "fields": [
 "it"
 ],
@@ -14761,8 +14781,8 @@
 },
 "notes": [
 "Admission is by entrance examination. The AY2027 summer exam applications closed 4 Jun 2026; the winter exam (IPC and Creative Informatics only, for October 2027 entry) closed 17 Nov 2026.",
-"Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; entry is April 2028, or October 2027 in some departments.",
-"All applicants must send an official TOEFL score. For the AY2028 summer exam it must be from a test taken on or after 1 September 2025; Tokyo confirms the rules in late April 2027. Most IST lectures have been taught in English since April 2026.",
+"Next chance: the AY2028 summer exam. Applications are expected in late May-early June 2027 (2026's window was 29 May-4 Jun), with written exams in August; the new guides are due in late April 2027. Entry is April 2028. Some departments allow October 2027, but Tokyo says a new student visa can't be ready in time for early entry.",
+"All applicants must send an official TOEFL iBT score (MyBest isn't accepted). For the AY2028 summer exam the test must be on or after 1 September 2025, you need the score before you apply, and it must reach Tokyo by 24 June 2027. Tokyo confirms these rules in late April 2027. Most IST lectures have been taught in English since April 2026.",
 "Left out: Mechano-Informatics (robotics/mechanical) and other UTokyo graduate schools' programmes.",
 "Physics: the English-taught physics course (GSGC) closed on 22 December 2026 for October 2027 (https://www.phys.s.u-tokyo.ac.jp/en/%E5%9B%BA%E5%AE%9A%E3%83%9A%E3%83%BC%E3%82%B8/462/).",
 "Startup: the English-taught Technology Management for Innovation course closed on 31 October 2026 for October 2027 (https://www.t.u-tokyo.ac.jp/hubfs/admission/2026/international-admission/III%E3%80%90G30%E3%80%91%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf)."
@@ -14770,7 +14790,7 @@
 "recheck": [
 {
 "w": "AY2028 summer entrance exam guidelines",
-"x": "Applications expected late May-early June 2027",
+"x": "Guides due late April 2027; applications expected late May-early June 2027",
 "u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
 "s": "pub",
 "t": "date",
@@ -14784,6 +14804,10 @@
 {
 "t": "IST Master's & Doctoral Admissions",
 "u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
+},
+{
+"t": "TOEFL Rules for the 2027 Exams, AY2028 (PDF)",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/2028toeflguidelines_e.pdf.pdf"
 },
 {
 "t": "Past Entrance Exams",
@@ -23304,8 +23328,8 @@
 ],
 "links": [
 {
-"t": "International Admission Guide (PDF)",
-"u": "https://admission.kaist.ac.kr/wz/api/board/44/2237/download/0"
+"t": "Fall 2027 Application Guide (PDF)",
+"u": "https://admission.kaist.ac.kr/wz/api/board/44/2279/download/0"
 },
 {
 "t": "Department Site",
