@@ -1811,7 +1811,7 @@
 },
 "notes": [
 "MIT has no standalone master's in CS, Data Science or AI open to outside applicants for 2027. EECS admits to the doctoral programme, and every student earns the SM along the way.",
-"The EECS admissions page labels its 1 Dec 2026 deadline as for 'September 2026' entry; MIT's graduate office lists the deadline as 1 December, so treat it as the Fall 2027 deadline.",
+"The EECS admissions page labelled its 1 Dec 2026 deadline as for 'September 2026' entry, but MIT's graduate office lists 1 December too, so Fall 2027 is closed.",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
 "recheck": [
@@ -1957,13 +1957,13 @@
 "u": "https://statistics.stanford.edu/msadmissions/ms-admissions-faq"
 }
 ],
-"note": "The department says it offers no financial aid or scholarships for the MS.",
+"note": "The GRE General Test is compulsory and the GMAT isn't accepted. The department says it offers no financial aid or scholarships for the MS.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -2298,7 +2298,7 @@
 },
 "notes": [
 "SEAS master's students cannot get financial aid from SEAS; plan for loans, savings or outside scholarships.",
-"Fall entry only with one deadline (1 Dec 2026) and no late applications. Harvard accepts up to three applications to different programmes per year.",
+"Fall entry only, with one deadline (1 Dec 2026, now passed) and no late applications. Harvard accepts up to three applications to different programmes per year.",
 "Physics: Harvard has no master's in Applied Physics you can apply to; you can only earn one on the way to a PhD (https://seas.harvard.edu/applied-physics/graduate-program). An earlier version of this page listed it by mistake.",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
@@ -2933,7 +2933,7 @@
 ],
 "deadlines": [
 {
-"l": "Next deadline",
+"l": "Round deadline",
 "d": "2027-01-06"
 }
 ],
@@ -3413,7 +3413,7 @@
 "u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs/finance"
 }
 ],
-"note": "Applications by 8 Dec can be interviewed in January; later ones are interviewed in April.",
+"note": "The 8 Dec date for a January interview has passed; later applications are interviewed in April.",
 "fields": [
 "it"
 ],
@@ -3698,7 +3698,7 @@
 "foot": "From each course's fee calculator, overseas status."
 },
 "notes": [
-"Applying by the course funding deadline (8 Dec 2026; 6 Jan 2027 for Scientific Computing) is what puts you in the Cambridge scholarship competitions, including Gates Cambridge.",
+"Applying by the course funding deadline (8 Dec 2026, now passed; 6 Jan 2027 for Scientific Computing) is what puts you in the Cambridge scholarship competitions, including Gates Cambridge.",
 "Left out: MPhil Ethics of AI, Data and Algorithms (philosophy) and other subject-specific MPhils.",
 "Physics: MPhil Scientific Computing (run by the Physics department) and MPhil Data Intensive Science accept a science or technology degree, so they count as physics options too.",
 "Physics left out: MASt Physics (expects a First in physics with quantum, condensed matter, statistical physics and electrodynamics), MASt Theoretical Physics (first in maths, physics or similar), MASt Astrophysics (Part III maths level) and MPhil Astronomy (physics, maths or astronomy degree).",
@@ -5007,7 +5007,7 @@
 "foot": "Foreign students pay the threefold fee group from autumn 2025."
 },
 "notes": [
-"Bachelor's degrees from outside Switzerland can only apply in the 1-30 Nov 2026 window (11:59 AM CET). There is no spring entry, and late or incomplete files are not processed.",
+"Bachelor's degrees from outside Switzerland could only apply in the 1-30 Nov 2026 window, which has closed. There is no spring entry, and late or incomplete files are not processed.",
 "ETH says applicants from India below the published minimum average have no prospect of success.",
 "The ETH Excellence Scholarship (ESOP) has to be applied for in this same November window.",
 "Physics: MSc Quantum Engineering and MSc Physics are left out for 2027. The window closed on 30 Nov 2026, and Quantum Engineering expects 110 credits of electrical engineering and physics background.",
@@ -5302,13 +5302,13 @@
 "u": "https://services-iss.nus.edu.sg/Runtime/Runtime/Form/MTechCourseFee/?MTechTitle=Master%20of%20Technology%20in%20Artificial%20Intelligence%20Systems"
 }
 ],
-"note": "NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters.",
+"note": "Overseas applicants must send a GRE score, or the application isn't processed; 320 with 3.5 in writing is recommended. NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -5335,13 +5335,13 @@
 "u": "https://services-iss.nus.edu.sg/Runtime/Runtime/Form/MTechCourseFee/?MTechTitle=Master%20of%20Technology%20in%20Software%20Engineering"
 }
 ],
-"note": "NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters.",
+"note": "Overseas applicants must send a GRE score, or the application isn't processed; 320 with 3.5 in writing is recommended. NUS-ISS offers places first-come, first-served and interviews applicants, so applying early matters.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -5491,10 +5491,10 @@
 "u": "https://www.comp.nus.edu.sg/programmes/pg/mdft/application/"
 }
 ],
-"note": "Run by the computing school. Takes a bachelor's in computing. IELTS 6.0 or TOEFL 90. The admissions page asks for a GRE or GMAT score, while the FAQ says it's optional but helpful.",
+"note": "Run by the computing school. Takes a bachelor's in computing. IELTS 6.0 or TOEFL 90. The admissions page asks for a GRE of 320 with 3.5 in writing or a GMAT of 650, or GATE for Indian degrees. The FAQ says a score is optional but helpful, so plan on sending one.",
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE, GMAT or GATE score asked for"
 }
 }
 ],
@@ -5564,6 +5564,14 @@
 "s": "pub",
 "t": "date",
 "d": "2026-12-25"
+},
+{
+"w": "MSc Digital FinTech: is a GRE, GMAT or GATE score compulsory?",
+"x": "The admission requirements page asks for one; the FAQ on the same site says it's optional but helpful",
+"u": "https://www.comp.nus.edu.sg/programmes/pg/mdft/admissions/",
+"d": "2026-12-25",
+"s": "conf",
+"t": "rule"
 }
 ],
 "pages": [
@@ -7015,7 +7023,7 @@
 "foot": "Both courses are 2 years full-time."
 },
 "notes": [
-"If you want a Chinese Government Scholarship, apply in Round 1 (by 15 Dec 2026); Shenzhen recommends finishing scholarship applications by December 2026.",
+"The Chinese Government Scholarship was only for Round 1, which closed on 15 Dec 2026; Shenzhen also wanted scholarship applications finished by December.",
 "Overseas degrees must be authenticated by CSCSE before Tsinghua's 2027 registration date, or the admission is cancelled.",
 "Left out: the English-taught master's in Electronic Information (electrical engineering), and Shenzhen's AI for Science, AI for Material Engineering, Interactive Media, Low-Altitude Information Technology and Smart Logistics programmes.",
 "Physics: the Department of Physics only offers doctorates to international students in 2027 (https://yz.tsinghua.edu.cn/en/info/1014/1150.htm).",
@@ -7569,7 +7577,7 @@
 "u": "https://stat.cornell.edu/master-professional-studies-applied-statistics/apply"
 }
 ],
-"note": "International applicants for Spring are advised to apply by 1 Dec 2026. Includes a video interview; a $1,000 deposit secures a place.",
+"note": "For a spring start, international applicants were advised to apply by 1 Dec 2026, so aim for autumn. Includes a video interview; a $1,000 deposit secures a place.",
 "fields": [
 "it"
 ],
@@ -7754,7 +7762,7 @@
 "Cornell Tech names India among the countries whose English-medium bachelor's degrees exempt you from TOEFL/IELTS; the medium of instruction must show on your transcript or the college website. The Ithaca courses follow the Graduate School's English rules, so check those before booking a test.",
 "Cornell is not ranked in the QS Data Science & AI table.",
 "Left out: Cornell Tech's MEng Data Science & Decision Analytics (focused on business decisions) and the online AI master's.",
-"Physics: the MS in Applied Physics is left out; it expects a lot of undergraduate physics and usually closes on 15 December (https://www.duffield.cornell.edu/aep/ms-phd-admission-requirements/).",
+"Physics: the MS in Applied Physics is left out; it expects a lot of undergraduate physics and usually closes on 15 December each year (https://www.duffield.cornell.edu/aep/ms-phd-admission-requirements/).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
 ],
 "recheck": [
@@ -7796,11 +7804,19 @@
 ],
 "rows": [
 [
+"Tuition, whole programme (2026-27)",
+"US$89,864"
+],
+[
 "Application fee",
 "US$105"
 ]
 ],
 "links": [
+{
+"t": "Cornell Tuition Rates",
+"u": "https://bursar.cornell.edu/students-parents/tuition-rates-and-fees"
+},
 {
 "t": "Application Guide",
 "u": "https://business.cornell.edu/admissions/graduate/msba/application-guide/"
@@ -8695,12 +8711,8 @@
 "d": "2027-02-10"
 },
 {
-"l": "Round 4",
+"l": "Round 4 (last if you need a visa)",
 "d": "2027-03-10"
-},
-{
-"l": "Round 5",
-"d": "2027-04-14"
 }
 ],
 "links": [
@@ -8717,7 +8729,7 @@
 "u": "https://carey.jhu.edu/admissions/deadlines"
 }
 ],
-"note": "For recent graduates who want AI and business together. Nine months in Washington, D.C. GMAT or GRE is optional.",
+"note": "For recent graduates who want AI and business together. Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -8740,12 +8752,8 @@
 "d": "2027-02-10"
 },
 {
-"l": "Round 4",
+"l": "Round 4 (last if you need a visa)",
 "d": "2027-03-10"
-},
-{
-"l": "Round 5",
-"d": "2027-04-14"
 }
 ],
 "links": [
@@ -8762,7 +8770,7 @@
 "u": "https://carey.jhu.edu/admissions/deadlines"
 }
 ],
-"note": "Nine months in Washington, D.C. GMAT or GRE is optional.",
+"note": "Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -9079,10 +9087,10 @@
 "u": "https://analytics.berkeley.edu/faq/"
 }
 ],
-"note": "Strongly recommends one course each in statistics and linear algebra, and one programming language. No minimum GRE score and no work experience needed. The deadline is very close.",
+"note": "Strongly recommends one course each in statistics and linear algebra, and one programming language. The GRE is compulsory unless you have a University of California degree, but there is no minimum score. No work experience needed. The deadline is very close.",
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 }
 ],
@@ -9470,9 +9478,9 @@
 "foot": "Master's degrees are 4 semesters (120 ECTS). The tripled rate applies to foreigners who come to Switzerland to study."
 },
 "notes": [
-"You can apply to only one EPFL master's per year. The December window (closes 15 Dec 2026) is advised if you need a visa; decisions come in late March. The second window runs 16 Dec 2026-31 Mar 2027.",
+"You can apply to only one EPFL master's per year. The December window advised for visa applicants closed on 15 Dec 2026. The second window runs until 31 Mar 2027, so apply early in it.",
 "TOEFL/GRE scores are welcome but not compulsory; you need three referees, who upload their letters within a week of the deadline.",
-"The EPFL Master Excellence Fellowship (CHF 10,000 per semester) is only open to applications submitted by 15 Dec 2026.",
+"The EPFL Master Excellence Fellowship (CHF 10,000 per semester) was only open to applications submitted by 15 Dec 2026, so it's closed for 2027.",
 "Left out: Financial Engineering, Digital Humanities, Statistics, Robotics (microengineering) and Communication Systems (no longer listed).",
 "Physics: Applied Physics, Physics and Nuclear Engineering aren't listed; their pages don't say they accept a CS degree."
 ],
@@ -10850,7 +10858,7 @@
 "foot": "Fudan says final tuition is subject to enrolment pricing."
 },
 "notes": [
-"Round 1 closes 10 Dec 2026 and is the only round for the Chinese Government and Shanghai Government scholarships. Round 2 runs 1-31 Mar 2027.",
+"Round 1 closed on 10 Dec 2026 and was the only round for the Chinese Government and Shanghai Government scholarships. Round 2 runs 1-31 Mar 2027.",
 "Both courses ask for IELTS 6.5 (each band 6.0+); Fudan waives English tests if your degree was taught and assessed entirely in English.",
 "Your Indian degree must be authenticated by CSCSE (China's Ministry of Education); this is checked at registration.",
 "Fudan's other English-taught master's are in non-computing fields.",
@@ -10921,7 +10929,7 @@
 "u": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science"
 }
 ],
-"note": "Not accepting MSE applications for Fall 2027. The PhD (closes 15 Dec 2026) is still open.",
+"note": "Not accepting MSE applications for Fall 2027. The PhD round closed on 15 December.",
 "tag": "Admission paused",
 "fields": [
 "it"
@@ -10985,7 +10993,7 @@
 "foot": "Rates as listed by the Graduate School for the current year."
 },
 "notes": [
-"Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, so the ECE MEng (deadline 21 Dec 2026) is the only computing master's open.",
+"Princeton has no standalone master's in data science or AI. Its CS MSE is paused for Fall 2027, and the ECE MEng closed on 21 Dec 2026, so no computing master's is open now.",
 "Left out: the ORFE master's (operations research & financial engineering).",
 "Physics: PhD only; there's no separate master's (https://phy.princeton.edu/academics/graduate-program/graduate-admissions).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
@@ -11490,7 +11498,7 @@
 "foot": "Based on a full-time load of 48 units a year; fees rise each year."
 },
 "notes": [
-"ANU closes Semester 1 2027 applications on 15 Dec 2026 and Semester 2 2027 on 15 May 2027. These dates are university-wide; the course pages do not say which courses take a July start, so check before planning on Semester 2.",
+"ANU closed Semester 1 2027 applications on 15 Dec 2026; Semester 2 2027 closes on 15 May 2027. These dates are university-wide; the course pages do not say which courses take a July start, so check before planning on Semester 2.",
 "ANU converts every grade to its 7-point GPA scale and ranks applicants, so meeting the minimum does not guarantee a place.",
 "Left out: the standard Master of Computing (for non-computing graduates), Applied Cybernetics and Statistical Data Analysis.",
 "Physics: Astronomy & Astrophysics counts computer science as a related subject but also needs two second-year physics courses and a second-year maths course (https://programsandcourses.anu.edu.au/program/nscaa)."
@@ -11776,7 +11784,7 @@
 "foot": "Based on 30 credits over Fall and Winter. Non-thesis figures are for international students starting in Fall 2026; 2027-28 rates not published yet."
 },
 "notes": [
-"All three courses close on 15 Dec 2026 for Fall 2027 international applicants.",
+"The computer science courses closed on 15 Dec 2026 for Fall 2027 international applicants.",
 "Left out: MSc CS Bioinformatics and the general Electrical Engineering master's.",
 "Physics: the MSc considers graduates of other subjects, sometimes with extra courses first, but closed on 15 December for autumn 2027. International applications for a January start close on 15 July (https://www.physics.mcgill.ca/grads/application.html).",
 "Startup: no startup or entrepreneurship master's here fits a CS graduate. MBAs and general management degrees aren't listed on this site."
@@ -12435,7 +12443,7 @@
 "items": [
 {
 "t": "Centre for International Experience",
-"u": "https://studentlife.utoronto.ca/department/centre-for-international-experience/"
+"u": "https://internationalexperience.utoronto.ca/"
 }
 ]
 }
@@ -13093,7 +13101,7 @@
 },
 "notes": [
 "Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
-"The PSL PhD Track deadline is 14 Dec 2026 and it is fully funded; the master's routes are not funded.",
+"The PSL PhD Track, which is fully funded, closed on 14 Dec 2026; the master's routes are not funded.",
 "Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks.",
 "Physics: the Quantum Engineering master's is left out; it needs an excellent physics background.",
@@ -14000,7 +14008,7 @@
 "foot": "Tuition is listed per year in SJTU's 2027 English-taught master's catalogue. Scholarship holders may have some or all of it covered."
 },
 "notes": [
-"Deadlines depend on funding: Chinese Government Scholarship 15 Dec 2026 (first round) and 15 Feb 2027 (final); Shanghai Government and SJTU scholarships 31 Mar 2027; self-funded 31 May 2027. Entry is September 2027.",
+"Deadlines depend on funding: Chinese Government Scholarship 15 Feb 2027 (the first round closed on 15 Dec 2026); Shanghai Government and SJTU scholarships 31 Mar 2027; self-funded 31 May 2027. Entry is September 2027.",
 "English: IELTS 6.0 (5.5 each), TOEFL iBT 85 (old scale) or GRE 320; India is not on SJTU's list of English-speaking countries, so Indian applicants need a test score.",
 "Master's applicants must be non-Chinese citizens holding a bachelor's equivalent to a Chinese bachelor's degree.",
 "Left out: the SJTU Paris Elite Institute programmes (taught in French) and Global College's EE, ICE and control majors.",
@@ -15402,7 +15410,7 @@
 },
 "notes": [
 "India (CS department courses): at least 65% or a First Class with Distinction (depending on the institution) in a BE/BTech/BSc Eng. Manchester prefers applicants from high-ranking institutions.",
-"CS department stages: 6 Nov 2026 (passed), 1 Jan, 26 Feb and 21 May 2027. Data Science & AI stages: 6 Dec 2026, 1 Mar, 4 May and 4 Jul 2027. Offers are made throughout, so apply early.",
+"CS department stages: 6 Nov 2026 (passed), 1 Jan, 26 Feb and 21 May 2027. Data Science & AI stages: 6 Dec 2026 (passed), 1 Mar, 4 May and 4 Jul 2027. Offers are made throughout, so apply early.",
 "Submit only one application to the Department of Computer Science; you can hold only one offer there. English: IELTS 7.0 with no skill below 6.5.",
 "Left out: Robotics (Electrical & Electronic Engineering), the social, urban, environmental and health Data Science pathways, Statistics and Computational Linguistics.",
 "Physics: this is the only taught physics master's open to other subjects; Medical Physics in Cancer Radiation Therapy needs a physics-related degree."
@@ -15643,7 +15651,7 @@
 "u": "https://study.uq.edu.au/study-options/programs/master-data-science-5660#how-to-apply"
 }
 ],
-"note": "1.5 years with a relevant degree (CS, IT, IS, maths, engineering...) that included 3 maths, 2 statistics and 4 CS courses; otherwise 2 years. Needs GPA 5.0/7.",
+"note": "1.5 years with a relevant degree (CS, IT, IS, maths, engineering and similar) that included 3 maths, 2 statistics and 4 CS courses; otherwise 2 years. Needs GPA 5.0/7.",
 "fields": [
 "it"
 ],
@@ -16273,7 +16281,7 @@
 "u": "https://bulletin.columbia.edu/columbia-engineering/academic-departments-programs/electrical-engineering/graduate-programs/quantum-science-and-technology-ms/"
 }
 ],
-"note": "One of the most open physics-side options: asks for an undergraduate degree in any STEM field. A GPA of 3.5 or more is recommended, not required.",
+"note": "One of the most open physics-side options: asks for an undergraduate degree in any STEM field. A GPA of 3.5 or more and a strong GRE score are listed as signs of a good application, but neither is compulsory.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -17147,7 +17155,7 @@
 "foot": "Figures are UBC's first-year tuition for international students; UBC reviews fees each year."
 },
 "notes": [
-"Deadlines: MEng ECE 12 Dec 2026, MSc CS 15 Dec 2026 (transcripts 16 Dec, references 15 Jan), Master of Data Science 31 Jan 2027.",
+"The MEng ECE closed on 12 Dec 2026 and the MSc CS on 15 Dec 2026 (its references are due by 15 Jan). The Master of Data Science closes on 31 Jan 2027.",
 "UBC's minimum is usually a B+ average (76% at UBC); check the international credentials list for India.",
 "Left out: MASc ECE (research), Master of Engineering Leadership and the Statistics MSc.",
 "Physics: the MSc only takes physics, astronomy, maths, engineering physics and electrical engineering graduates (https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-graduate-and-postdoctoral-studies/degree-programs/physics).",
@@ -17613,7 +17621,7 @@
 "€26,479 a year"
 ],
 [
-"First payment for non-EU MSc students (2026/27 example: tuition €25,633 + €14,200 IND living-cost amount + permit €254 + housing fee €285)",
+"First payment for non-EU MSc students (2026/27 example): tuition €25,633 + living-cost amount €14,200. Permit (€254) and housing (€285) fees are taken from the €14,200 and the rest comes back to you",
 "€39,833"
 ]
 ],
@@ -17820,7 +17828,7 @@
 "foot": "UCLA's estimate; final fees are set by the Registrar each year."
 },
 "notes": [
-"Both MS programmes close on 15 Dec 2026, so this is one of the most urgent deadlines in this batch.",
+"The CS and ECE master's both closed on 15 Dec 2026.",
 "English: TOEFL iBT 87 (4.5 on the scale used from 21 Jan 2026) or IELTS Academic 7.0; exempt only if your degree is from a country where English is the sole language of instruction. Admits below TOEFL 100 (5.0) / IELTS 7.5 must take UCLA's ESL placement exam on arrival.",
 "Left out: Master of Applied Statistics & Data Science (part-time evening programme for working professionals), MS Statistics, the online Master of Engineering, and Data Science in Health/Biomedicine.",
 "UCLA's one-year professional Master of Engineering (with AI and data science areas) also closed on 1 Dec 2026 for Fall 2027; its own website was unreachable when checked, so it isn't listed as a course.",
@@ -19646,9 +19654,13 @@
 {
 "t": "Course Details",
 "u": "https://www.csd.cmu.edu/academics/masters/ms-in-computer-science"
+},
+{
+"t": "Admission Requirements",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 ],
-"note": "School of Computer Science (SCS). 3-4 semesters; the Applied Study option includes a required internship. 2025: 154 admitted of 1,289 applicants (12%); GRE Quant 25-75th 168-170; median salary $145,000.",
+"note": "School of Computer Science (SCS). The GRE is strongly recommended; without it, explain why in your statement. 3-4 semesters; the Applied Study option includes a required internship. 2025: 154 admitted of 1,289 applicants (12%); GRE Quant 25-75th 168-170; median salary $145,000.",
 "fields": [
 "it"
 ],
@@ -19677,13 +19689,13 @@
 "u": "https://ml.cmu.edu/academics/primary-ms-machine-learning-masters"
 }
 ],
-"note": "Machine Learning Department; 3 semesters, Applied Study option with a required internship. 2025: 185 of 1,122 admitted (16%); GRE Quant 168-170; median salary $165,000.",
+"note": "Machine Learning Department; the GRE is optional for August 2027. 3 semesters, Applied Study option with a required internship. 2025: 185 of 1,122 admitted (16%); GRE Quant 168-170; median salary $165,000.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "test",
-"w": "GRE score needed"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -19706,7 +19718,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/mcds.html"
 }
 ],
-"note": "Language Technologies Institute; 3-4 semesters with a required internship. 2025: 145 of 481 admitted (30%); GRE Quant 168-170; median salary $149,250.",
+"note": "Language Technologies Institute; GRE required (less than five years old). 3-4 semesters with a required internship. 2025: 145 of 481 admitted (30%); GRE Quant 168-170; median salary $149,250.",
 "fields": [
 "it"
 ],
@@ -19735,7 +19747,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/msaii.html"
 }
 ],
-"note": "LTI; 4 semesters with a required internship. 2025: 58 of 526 admitted (11%); GRE Quant 165-170; median salary $149,000.",
+"note": "LTI; GRE required. 4 semesters with a required internship. 2025: 58 of 526 admitted (11%); GRE Quant 165-170; median salary $149,000.",
 "fields": [
 "it",
 "biz"
@@ -19765,7 +19777,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/miis.html"
 }
 ],
-"note": "LTI; 3-4 semesters with a required internship. 2025: 61 of 264 admitted (23%); GRE Quant 168-170; median salary $154,000.",
+"note": "LTI; GRE required (less than five years old). 3-4 semesters with a required internship. 2025: 61 of 264 admitted (23%); GRE Quant 168-170; median salary $154,000.",
 "fields": [
 "it"
 ],
@@ -19794,7 +19806,7 @@
 "u": "https://lti.cmu.edu/academics/masters-programs/mlt.html"
 }
 ],
-"note": "LTI's research master's in NLP and language technologies; 4 semesters. CMU's table lists 183 applicants for 2025 with very few admitted.",
+"note": "LTI's research master's in NLP and language technologies; GRE optional. 4 semesters. CMU's table lists 183 applicants for 2025 with very few admitted.",
 "fields": [
 "it"
 ],
@@ -19821,9 +19833,13 @@
 {
 "t": "Course Details",
 "u": "https://www.ri.cmu.edu/education/graduate/mscv/"
+},
+{
+"t": "How to Apply",
+"u": "https://www.ri.cmu.edu/education/graduate/mscv/apply"
 }
 ],
-"note": "Robotics Institute (part of SCS); 3 semesters with a required internship. 2025: 103 of 199 admitted (52%); GRE Quant 167-170; median salary $153,500.",
+"note": "Robotics Institute (part of SCS); GRE required. 3 semesters with a required internship. 2025: 103 of 199 admitted (52%); GRE Quant 167-170; median salary $153,500.",
 "fields": [
 "it"
 ],
@@ -19860,13 +19876,13 @@
 "u": "https://www.ri.cmu.edu/education/graduate/msr/tuition"
 }
 ],
-"note": "Robotics Institute (part of SCS); research master's, 4 semesters. 2025: 155 of 396 admitted (39%); GRE Quant 167-170; median salary $133,500.",
+"note": "Robotics Institute (part of SCS); GRE optional; research master's, 4 semesters. 2025: 155 of 396 admitted (39%); GRE Quant 167-170; median salary $133,500.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "test",
-"w": "GRE score needed"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -19887,9 +19903,13 @@
 {
 "t": "Course Details",
 "u": "https://mrsd.ri.cmu.edu/"
+},
+{
+"t": "How to Apply",
+"u": "https://mrsd.ri.cmu.edu/apply/"
 }
 ],
-"note": "Robotics Institute professional master's; 4 semesters with a required internship. 2025: 101 of 182 admitted (55%); GRE Quant 166-170; median salary $150,000.",
+"note": "Robotics Institute professional master's; GRE required. 4 semesters with a required internship. 2025: 101 of 182 admitted (55%); GRE Quant 166-170; median salary $150,000.",
 "fields": [
 "it"
 ],
@@ -19916,15 +19936,19 @@
 {
 "t": "Course Details",
 "u": "https://mse.s3d.cmu.edu/applicants/mse-as/index.html"
+},
+{
+"t": "How to Apply",
+"u": "https://mse.s3d.cmu.edu/applicants/mse-as/apply.html"
 }
 ],
-"note": "Software and Societal Systems Department; 4 semesters. No early (discounted-fee) deadline for MSE. 2025: 56 of 93 admitted (60%); GRE Quant 167-170; median salary $140,000.",
+"note": "Software and Societal Systems Department; GRE optional. 4 semesters. No early (discounted-fee) deadline for MSE. 2025: 56 of 93 admitted (60%); GRE Quant 167-170; median salary $140,000.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "test",
-"w": "GRE score needed"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -19945,15 +19969,19 @@
 {
 "t": "Course Details",
 "u": "https://privacy.cs.cmu.edu/masters/index.html"
+},
+{
+"t": "Admission Requirements",
+"u": "https://privacy.cs.cmu.edu/masters/admissions/index.html"
 }
 ],
-"note": "S3D; 3 semesters, Applied Study option has a required internship. 2025: 18 of 29 admitted (62%); GRE Quant 169-170.",
+"note": "S3D; GRE optional. 3 semesters, Applied Study option has a required internship. 2025: 18 of 29 admitted (62%); GRE Quant 169-170.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "test",
-"w": "GRE score needed"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -19970,15 +19998,19 @@
 {
 "t": "Course Details",
 "u": "https://www.hcii.cmu.edu/academics/mhci"
+},
+{
+"t": "Admission Requirements",
+"u": "https://www.hcii.cmu.edu/academics/mhci/admissions"
 }
 ],
-"note": "HCI Institute; its own application and a single 15 Jan deadline. 3 semesters. 2025: 112 of 501 admitted (22%); GRE Quant 167-170; median salary $125,000.",
+"note": "HCI Institute; GRE optional; its own application and a single 15 Jan deadline. 3 semesters. 2025: 112 of 501 admitted (22%); GRE Quant 167-170; median salary $125,000.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "test",
-"w": "GRE score needed"
+"k": "yes",
+"w": ""
 }
 },
 {
@@ -20165,10 +20197,10 @@
 "u": "https://www.cmu.edu/sfs/tuition/graduate/etim.html"
 }
 ],
-"note": "Welcomes engineering and computer science graduates. On its own this degree starts in January and takes a calendar year, so it would be January 2028. For autumn 2027, look at the AI engineering version (MSAIE-ETIM): it names computer science and closes on 31 January 2027.",
+"note": "The GRE is compulsory. Welcomes engineering and computer science graduates. On its own this degree starts in January and takes a calendar year, so it would be January 2028. For autumn 2027, look at the AI engineering version (MSAIE-ETIM): it names computer science and closes on 31 January 2027.",
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -20308,7 +20340,7 @@
 },
 "notes": [
 "SCS master's: early deadline 18 Nov 2026 (passed, gave the $80 fee) and final deadline 9 Dec 2026, 3 pm EST; MHCI 15 Jan 2027. You can apply to any number of SCS master's (fee per programme).",
-"ECE MS: early review 15 Dec 2026, submission deadline 15 Jan 2027. INI: priority 1 Dec 2026 (passed), final 29 Jan 2027.",
+"ECE MS: early review 15 Dec 2026 (passed), submission deadline 15 Jan 2027. INI: priority 1 Dec 2026 (passed), final 29 Jan 2027.",
 "Many SCS programmes now require an internship (MSCS/MS ML Applied Study, MCDS, MIIS, MSAII, MSCV, MRSD, Privacy Applied, MSE Applied).",
 "Left out: Product Management (business school), Learning Engineering, Automated Science, Computational Biology, the online MSE, MS Mobile & IoT (bicoastal) and Heinz College's other Information Systems Management tracks.",
 "Startup & analytics: the Integrated Innovation Institute's scholarships are only for US citizens and eligible residents."
@@ -21722,7 +21754,7 @@
 ],
 "fit": {
 "k": "test",
-"w": "GRE score needed"
+"w": "GMAT or GRE score needed"
 }
 },
 {
@@ -22131,7 +22163,7 @@
 "foot": "Open the 'Faculty of Science' section on the fee page for these rates."
 },
 "notes": [
-"Non-EU/EEA deadline for the six UvA-run programmes: 31 Jan 2027 (23:59 CET); the joint Computer Science master's follows VU's 1 Apr 2027 deadline (VU advised 1 Dec 2026 to be considered for its scholarships). Applying for a UvA scholarship means an earlier deadline.",
+"Non-EU/EEA deadline for the six UvA-run programmes: 31 Jan 2027 (23:59 CET); the joint Computer Science master's follows VU's 1 Apr 2027 deadline (VU's advised date for its scholarships, 1 Dec 2026, has passed). Applying for a UvA scholarship means an earlier deadline.",
 "UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
 "Left out: Logic, Behavioural/Cultural data programmes and the business-school data science master's.",
 "Startup & analytics: Data Science & Business Analytics is left out; it needs a business analytics, econometrics or closely related degree with econometrics and operations research (https://www.uva.nl/en/masters/masters-programmes/data-science-and-business-analytics/application-and-admission/international-applicants).",
@@ -22564,13 +22596,13 @@
 "u": "https://ics.kfupm.edu.sa/academics/graduate-programs/thesis-based/m.s.-in-computer-science"
 }
 ],
-"note": "Funded route: applicants with a GPA of 3.0/4 or more can be admitted with a full KFUPM scholarship (stipend, free housing, air tickets, medical care, no tuition).",
+"note": "A GRE General score is on the required list. Funded route: applicants with a GPA of 3.0/4 or more can be admitted with a full KFUPM scholarship (stipend, free housing, air tickets, medical care, no tuition).",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -22589,13 +22621,13 @@
 "u": "https://bulletin.kfupm.edu.sa/program?program_id=136&title=master-of-science-in-computer-engineering"
 }
 ],
-"note": "Depth areas: Computer Networks & Cybersecurity, Digital Systems & High-Performance Computing, or Computing Systems & Applications. GPA 3.0/4.",
+"note": "Every applicant has to send a GRE score. Depth areas: Computer Networks & Cybersecurity, Digital Systems & High-Performance Computing, or Computing Systems & Applications. GPA 3.0/4.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
 }
 },
 {
@@ -22824,7 +22856,7 @@
 "foot": "Project-based figures are from KFUPM's calculator for an international, non-KFUPM applicant in cycle 1, after its 25% international and 25% early-bird discounts."
 },
 "notes": [
-"Two routes: the thesis MS (apply 1 Nov-15 Dec 2026; scholarship needs GPA 3.0/4) or a paid project-based MS (cycle 1, 3 Jan-7 Feb 2027 per the fee calculator; the CGIS apply page says 10 Feb, so aim for 7 Feb).",
+"Two routes: the thesis MS (closed on 15 Dec 2026; scholarship needs GPA 3.0/4) or a paid project-based MS (cycle 1, 3 Jan-7 Feb 2027 per the fee calculator; the CGIS apply page says 10 Feb, so aim for 7 Feb).",
 "English: TOEFL iBT 70, IELTS 6.0 or Duolingo 105 for both routes; two recommendation letters. Project-based applications also need a 2-minute video and a one-page statement of purpose.",
 "KFUPM also offers a direct PhD from a bachelor's (GPA 3.0, TOEFL 80 / IELTS 6.5) with a full scholarship for the first four of five years.",
 "The ICS department also lists thesis MS programmes in Software Engineering and Security & Information Assurance, but KFUPM's graduate bulletin lists only CS and Computer Engineering; check before applying.",
@@ -23069,8 +23101,8 @@
 "foot": "MEXT (Japanese Government) scholars don't pay the admission fee or tuition."
 },
 "notes": [
-"The February 2027 round (October 2027 entry, plus a supplementary round for April 2027) takes online applications 9-22 Dec 2026 until 5 pm JST; documents go by trackable mail in the same window. Results: 17 Feb 2027.",
-"Overseas graduates must first complete Kyoto University's AAO educational-background check; register well before 22 Dec 2026.",
+"The February 2027 round (October 2027 entry, plus a supplementary round for April 2027) took online applications until 22 Dec 2026, so it has closed. Results: 17 Feb 2027.",
+"Overseas graduates must first complete Kyoto University's AAO educational-background check, so register early for the next round.",
 "Exams are in person in Kyoto on 8-10 Feb 2027. English is scored only from TOEFL iBT or TOEIC L&R (no IELTS), taken within two years and uploaded by the deadline.",
 "Left out: Advanced Mathematical Sciences, Applied Mathematics and Physics, and Systems Science.",
 "Physics: the Graduate School of Science says its master's isn't taught in English, so it's left out.",
@@ -25763,7 +25795,7 @@
 [
 "Application fee (international)",
 "$90",
-""
+"$90"
 ]
 ],
 "links": [
@@ -26980,7 +27012,7 @@
 "foot": "Annual fee for 48 credit points; both degrees are 96 points in total."
 },
 "notes": [
-"India is on UWA's list of countries with earlier deadlines: 21 Dec 2026 for Semester 1 2027 and 17 May 2027 for Semester 2.",
+"India is on UWA's list of countries with earlier deadlines: 21 Dec 2026 for Semester 1 2027 (passed) and 17 May 2027 for Semester 2.",
 "English: IELTS 6.5 overall with no band below 6.0.",
 "Left out: the Master of Professional Engineering (Software).",
 "Physics: the Master of Physics, including its Quantum Technology & Computing specialisation, is left out; it needs a bachelor's in physics (https://www.uwa.edu.au/study/courses/master-of-physics).",
@@ -28012,7 +28044,7 @@
 "foot": "The fee and deposit are on each programme page."
 },
 "notes": [
-"Glasgow decides in rounds: apply by 17 Dec 2026 for a decision by 3 Mar 2027, by 4 Feb 2027 for 8 Apr, and so on to the last round (8 Jul 2027). You can apply to each programme only once a year.",
+"Glasgow decides in rounds: the 17 Dec 2026 round has closed; apply by 4 Feb 2027 for a decision by 8 Apr, and so on to the last round (8 Jul 2027). You can apply to each programme only once a year.",
 "World Changers India Excellence Award: for Indian students with a First-class equivalent (typically 85%+) and an offer for September 2027; apply by 31 Mar 2027 (11:45 am UK), results by 14 Apr. All four courses here are eligible.",
 "English: IELTS 6.5 overall with writing 6.5 and others at least 6.0 (or writing 6.0 and others at least 6.5).",
 "Left out: Software Development (conversion), Data Analytics (statistics), Robotics & AI, Computer Systems Engineering, Geospatial Data Science & AI and Urban Analytics.",
@@ -28125,7 +28157,7 @@
 "u": "https://cse.ucsd.edu/graduate/admissions"
 }
 ],
-"note": "Fall 2027 application closes 16 Dec 2026, 11:59 pm PST. GRE not required. You may apply to the MS or the PhD, not both.",
+"note": "Fall 2027 applications closed on 16 Dec 2026. GRE not required. You may apply to the MS or the PhD, not both.",
 "fields": [
 "it"
 ],
@@ -28693,8 +28725,8 @@
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-computer-science-msc"
 },
 {
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
+"t": "Application Dates",
+"u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in a relevant subject (CS, AI, computer engineering, data science, cyber, IS, EE and similar).",
@@ -28722,8 +28754,8 @@
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc"
 },
 {
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
+"t": "Application Dates",
+"u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject with at least one maths and one programming module.",
@@ -28751,8 +28783,8 @@
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/cybersecurity-and-artificial-intelligence-msc"
 },
 {
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
+"t": "Application Dates",
+"u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in computer applications, CS, cybersecurity or software engineering.",
@@ -28780,8 +28812,8 @@
 "u": "https://sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc"
 },
 {
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
+"t": "Application Dates",
+"u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. Run by the Information School, which describes it as a flexible conversion course open to STEM and non-STEM graduates, so it starts from the basics.",
@@ -28814,10 +28846,6 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
-},
-{
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. IELTS 6.5 with 6.0 in each part.",
@@ -28847,10 +28875,6 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
-},
-{
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "Fintech for graduates of any subject, 2:1. IELTS 6.5 with 6.0 in each part.",
@@ -28880,10 +28904,6 @@
 {
 "t": "Application Dates",
 "u": "https://www.sheffield.ac.uk/postgraduate/deadlines"
-},
-{
-"t": "Application Deadlines",
-"u": "https://sheffield.ac.uk/postgraduate/deadlines"
 }
 ],
 "note": "2:1 in any subject. How organisations choose and run technology. IELTS 6.5 with 6.0 in each part.",
@@ -29270,7 +29290,7 @@
 "foot": "Fees are on each course page and rise with inflation each year."
 },
 "notes": [
-"Inspiring Excellence Scholarship (self-funded internationals, 1-year MSc): rounds close 7 Dec 2026, 15 Mar 2027 and 1 May 2027 (23:59 GMT); results 18 Dec, 29 Mar and 15 May.",
+"Inspiring Excellence Scholarship (self-funded internationals, 1-year MSc): the remaining rounds close 15 Mar 2027 and 1 May 2027 (23:59 GMT); results 29 Mar and 15 May.",
 "GREAT Scholarship for India: apply for an eligible course with all documents by midnight GMT on 7 Mar 2027 and hold an unconditional offer by 18 Apr 2027.",
 "The course pages don't give a closing date; Durham's admissions policy asks international applicants to apply at least 8 weeks before the start.",
 "Left out: Applied AI & Data Science (for any degree subject), the domain data-science MScs, Computational FinTech, and AI for Engineering.",
@@ -30536,7 +30556,7 @@
 "u": "https://www.eecs.psu.edu/students/graduate/eecs-how-to-apply-cse.aspx"
 }
 ],
-"note": "Application and all documents by 20 Dec 2026. CV, statement of purpose, three letters; GRE optional for MS. TOEFL iBT 80 (speaking 19) or IELTS.",
+"note": "Closed on 20 Dec 2026. CV, statement of purpose, three letters; GRE optional for MS. TOEFL iBT 80 (speaking 19) or IELTS.",
 "fields": [
 "it"
 ],
@@ -30916,12 +30936,8 @@
 ],
 "deadlines": [
 {
-"l": "Round 2",
+"l": "Round 2 (last if you need a visa)",
 "d": "2027-01-19"
-},
-{
-"l": "Round 3",
-"d": "2027-02-23"
 }
 ],
 "links": [
@@ -30938,7 +30954,7 @@
 "u": "https://foster.uw.edu/academics/degree-programs/master-of-science-in-entrepreneurship/"
 }
 ],
-"note": "A direct startup degree in Seattle, open to any four-year bachelor's with a GPA of 3.0 over the last two years. No GMAT or GRE, and the current class has between 0 and 10 years of work. Needs two essays, a 90-second video and two letters. Starts 21 June 2027.",
+"note": "A direct startup degree in Seattle, open to any four-year bachelor's with a GPA of 3.0 over the last two years. No GMAT or GRE, and the current class has between 0 and 10 years of work. Needs two essays, a 90-second video and two letters. Starts 21 June 2027. Round 3 is only for people who already hold a valid visa.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -31704,6 +31720,10 @@
 {
 "t": "Multimedia Programme",
 "u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/multimedia.html"
+},
+{
+"t": "Fall 2027 Deadlines",
+"u": "https://www.ualberta.ca/en/computing-science/graduate-studies/programs-and-admissions/applications-and-admissions/index.html"
 }
 ],
 "note": "Course-based with two terms at a partner organisation or R&D group (partners in the EU and US). Window 1 Oct 2026-31 Jan 2027.",
@@ -35860,10 +35880,10 @@
 "u": "https://www.esade.edu/master-of-science/en/program/masters-in-innovation-entrepreneurship/fees-and-financing"
 }
 ],
-"note": "Esade aims its management master's mainly at business graduates, but other backgrounds can apply to this one; you may have to take its Business Integration Path pre-programme first. Aimed at people with two years' experience or less.",
+"note": "Needs the GMAT, the GRE or Esade's own admission test. Esade aims its management master's mainly at business graduates, but other backgrounds can apply to this one; you may have to take its Business Integration Path pre-programme first. Aimed at people with two years' experience or less.",
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GMAT, GRE or the school's own test needed"
 }
 }
 ],
@@ -36002,19 +36022,19 @@
 ],
 "deadlines": [
 {
-"l": "Next deadline",
+"l": "Round deadline",
 "d": "2027-01-10"
 },
 {
-"l": "Following deadline",
+"l": "Round deadline",
 "d": "2027-02-14"
 },
 {
-"l": "Following deadline",
+"l": "Round deadline",
 "d": "2027-03-07"
 },
 {
-"l": "Following deadline",
+"l": "Round deadline",
 "d": "2027-04-11"
 },
 {

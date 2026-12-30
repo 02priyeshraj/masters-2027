@@ -2238,7 +2238,7 @@
     }
    ],
    "elig": [
-    "Tick the excellence-fellowship box in the master's application; it must be paid and validated by 15 Dec 2026. Reference letters are due by 31 January.",
+    "Tick the excellence-fellowship box in the master's application; it had to be paid and validated by 15 Dec 2026. Reference letters are due by 31 January.",
     "Can't be combined with other substantial scholarships; selected candidates are told in late March.",
     "Renewed for year 2 with at least 50 ECTS and an average of 5.0/6."
    ],
@@ -2631,7 +2631,7 @@
    ],
    "elig": [
     "Aged 29 or under; nominated by the French university, you can't apply directly.",
-    "Each university sets an earlier internal deadline (Sorbonne: 23 Nov 2026; Sorbonne also needs 15/20 average). Results from 12 Apr 2027.",
+    "Each university sets an earlier internal deadline (Sorbonne's was 23 Nov 2026; Sorbonne also needs 15/20 average). Results from 12 Apr 2027.",
     "Can't be combined with another French government scholarship.",
     "QMI at IP Paris: its Eiffel applications are closed for 2027-28. emlyon may put forward Data Science & AI Strategy applicants; its own deadline is in December each year."
    ],
@@ -2884,7 +2884,7 @@
    "elig": [
     "Excellent international applicant (roughly top 10% of your class) to a 2-year regular TU Delft MSc.",
     "16 awards, two per faculty. Aged 35 or under when the course starts.",
-    "Complete MSc application, scholarship form and reference letter by 1 Dec 23:59 CET; results by end of March."
+    "The MSc application, scholarship form and reference letter were due by 1 Dec 2026; results by end of March."
    ],
    "links": [
     {
@@ -2997,7 +2997,7 @@
    ],
    "elig": [
     "Non-EU/EEA passport, GPA equivalent to a Dutch 8, admitted (conditionally) to a full-time English master's at VU.",
-    "VU advises applying for the programme by 1 Dec 2026; results mid-March 2027. One programme only."
+    "VU advised applying for the programme by 1 Dec 2026; results mid-March 2027. One programme only."
    ],
    "links": [
     {
@@ -8058,7 +8058,7 @@
     }
    ],
    "elig": [
-    "Applications complete by 15 December are considered automatically, and your admission letter states any funding.",
+    "Applications complete by 15 Dec 2026 were considered automatically, and your admission letter states any funding.",
     "If you start without funding, you can still apply for teaching posts at McGill, usually from your second term."
    ],
    "links": [
@@ -8541,7 +8541,7 @@
    "coverNote": "Tuition + salary when appointed",
    "deadlines": [],
    "elig": [
-    "Apply for a Fall start by the 1 December priority date; funding offers by 1 March. Many find posts after arriving.",
+    "The priority date for a Fall start was 1 December; funding offers by 1 March. Many find posts after arriving.",
     "The MS Software Engineering can't hold tuition-remission posts."
    ],
    "links": [
@@ -8721,7 +8721,7 @@
     ]
    },
    "apply": "separate",
-   "value": "Up to $220,000 with no collateral and no co-signer; master's loans from 11.01%",
+   "value": "Up to $220,000 with no collateral and no co-signer; master's loans from 11.03%",
    "coverNote": "Private loan; Fall 2027 waitlist open",
    "elig": [
     "International students at universities Prodigy supports - check your school and course on its site.",
@@ -12092,12 +12092,8 @@
      "d": "2027-02-10"
     },
     {
-     "l": "Round 4",
+     "l": "Round 4 (last if you need a visa)",
      "d": "2027-03-10"
-    },
-    {
-     "l": "Round 5",
-     "d": "2027-04-14"
     }
    ],
    "elig": [
@@ -13421,19 +13417,20 @@
   {
    "id": "sg-nus-scale",
    "region": "Singapore",
-   "name": "NUS SCALE Global Graduate Fellowship (Venture Creation)",
+   "name": "NUS SCALE Global Graduate Fellowship",
    "provider": "NUS School of Continuing and Lifelong Education",
    "kind": "uni",
    "scope": {
     "courses": [
-     "nus-vc"
+     "nus-vc",
+     "nus-aii"
     ]
    },
    "apply": "optin",
    "value": "Up to 40% off tuition for the first 40 units, over at most three semesters",
    "cover": [
     {
-     "for": "NUS: MSc Venture Creation (up to)",
+     "for": "NUS: MSc Venture Creation; MSc Artificial Intelligence & Innovation (up to)",
      "college": "nus",
      "fee": "Tuition",
      "amount": "40% of tuition",
@@ -15813,21 +15810,21 @@
     ]
    },
    "apply": "optin",
-   "value": "C$17,500 for one year (Rotman's page says about C$21,000)",
+   "value": "C$21,000 for one year",
    "cover": [
     {
      "for": "U of T: Rotman Master of Management Analytics",
      "college": "toronto",
      "fee": "C$85,000 (2026 fee)",
-     "amount": "C$17,500",
-     "pct": 21
+     "amount": "C$21,000",
+     "pct": 25
     },
     {
      "for": "U of T: MSc in Applied Computing (MScAC)",
      "college": "toronto",
      "fee": "about C$90,050 (whole programme)",
-     "amount": "C$17,500",
-     "pct": 19
+     "amount": "C$21,000",
+     "pct": 23
     }
    ],
    "deadlines": [
@@ -15847,16 +15844,12 @@
    ],
    "links": [
     {
-     "t": "Eligibility and dates",
+     "t": "Award value, eligibility and dates",
      "u": "https://vectorinstitute.ai/research-talent/students/scholarships/information-for-prospective-students/"
     },
     {
      "t": "Recognised universities",
      "u": "https://vectorinstitute.ai/research-talent/students/ai-masters-programs/"
-    },
-    {
-     "t": "Award value (U of T)",
-     "u": "https://ihpme.utoronto.ca/award/vector-scholarship-in-ai/"
     }
    ],
    "note": "Open to master's courses across Ontario, so Ivey and Waterloo applicants with an AI-focused plan can ask too.",
@@ -17150,6 +17143,10 @@
      "u": "https://eminent-master.eu/application-requirement/"
     },
     {
+     "t": "Important dates",
+     "u": "https://eminent-master.eu/important-dates/"
+    },
+    {
      "t": "Scholarships",
      "u": "https://eminent-master.eu/scholarships/"
     }
@@ -17555,8 +17552,8 @@
    "value": "All tuition and participation costs plus €1,400 a month for up to 24 months",
    "deadlines": [
     {
-     "l": "Applications close",
-     "d": "2027-01-15"
+     "l": "Applications close (extended)",
+     "d": "2027-01-31"
     }
    ],
    "elig": [
