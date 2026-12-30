@@ -392,7 +392,7 @@ const next=l=>(l||[]).filter(d=>daysTo(d.d)>=0).sort((a,b)=>a.d.localeCompare(b.
 const last=l=>[...(l||[])].sort((a,b)=>b.d.localeCompare(a.d))[0]||null;
 const FIELD={it:"CS & Data",biz:"Startup",phys:"Physics"},FIELDL={it:"Computer science and data",biz:"Startup and entrepreneurship",phys:"Physics"};
 const FIT={yes:["Good match","ok"],test:["Test needed","info"],ask:["Check first","warm"],no:["Not suitable",""]};
-const FITX={yes:"The published degree rule accepts a CS B.Tech with about one year of work, and no compulsory test was found.",test:"Your degree fits, but you also need a test score such as GRE, GMAT or GATE.",ask:"There is a condition to settle with the college before you pay an application fee.",no:"It's closed to you, paused, or taught in another language."};
+const FITX={yes:"The published degree rule accepts a CS B.Tech with about one year of work, and no compulsory GRE, GMAT, GATE or entrance exam was found. English tests are separate, so check that rule too.",test:"Your degree fits, but you also have to sit an entrance exam or send a score such as the GRE, GMAT or GATE.",ask:"There is a condition to settle with the college before you pay an application fee.",no:"It's closed to you, paused, or taught in another language."};
 const fitK=c=>(c.fit||{}).k||"yes";
 const RANK={overall:"QS World",dsai:"Data Science & AI",cs:"Computer Science",biz:"Business",phys:"Physics"};
 const rnum=(col,k)=>{const m=/\d+/.exec((col.rank||{})[k]||"");return m?+m[0]:9999};
