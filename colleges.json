@@ -8794,9 +8794,13 @@
 {
 "t": "Application Rounds (Carey)",
 "u": "https://carey.jhu.edu/admissions/deadlines"
+},
+{
+"t": "International Applicants",
+"u": "https://carey.jhu.edu/admissions/international-applicants"
 }
 ],
-"note": "For recent graduates who want AI and business together. Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised.",
+"note": "For recent graduates who want AI and business together. Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised. Carey also lists 12- and 15-month versions, which cost more. You can apply to only one Carey master's per round. You need two essays, one recommendation and a recorded video interview. Carey prefers IELTS 7.0 or TOEFL 100, and you're exempt if English was the only teaching language of your degree.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -8835,9 +8839,13 @@
 {
 "t": "Application Rounds (Carey)",
 "u": "https://carey.jhu.edu/admissions/deadlines"
+},
+{
+"t": "International Applicants",
+"u": "https://carey.jhu.edu/admissions/international-applicants"
 }
 ],
-"note": "Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised.",
+"note": "Nine months in Washington, D.C. GMAT or GRE is optional. Round 5 is closed to anyone who needs a new F-1 visa, and Round 3 or earlier is advised. Carey also lists 12- and 15-month versions, which cost more. You can apply to only one Carey master's per round. You need two essays, one recommendation and a recorded video interview. Carey prefers IELTS 7.0 or TOEFL 100, and you're exempt if English was the only teaching language of your degree.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -8921,8 +8929,20 @@
 ],
 "rows": [
 [
-"Information Systems & AI; Business Analytics & AI",
-"US$78,500 each (30 credits), not yet final"
+"Information Systems & AI; Business Analytics & AI (9 months, 30 credits)",
+"US$78,500 each, not yet final"
+],
+[
+"The same courses, 12 months (2026-27)",
+"US$94,500 each"
+],
+[
+"The same courses, 15 months (2026-27)",
+"US$99,750 each"
+],
+[
+"Carey matriculation fee (once)",
+"US$1,000"
 ],
 [
 "Carey application fee",
@@ -16078,13 +16098,13 @@
 "u": "https://computing.yonsei.ac.kr/eng/eng2_2_a.php"
 }
 ],
-"note": "College of Computing. Interview is face to face; date set by the department.",
+"note": "College of Computing. Interview is face to face; date set by the department. Not fully taught in English: Yonsei says the share of English classes varies by major, so ask the department first.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "ask",
+"w": "Not fully taught in English"
 }
 },
 {
@@ -16103,13 +16123,13 @@
 "u": "https://computing.yonsei.ac.kr/eng/eng2_2_b.php"
 }
 ],
-"note": "College of Computing. The Fall 2026 guide set the interview for mid-May, face to face.",
+"note": "College of Computing. The Fall 2026 guide set the interview for mid-May, face to face. Not fully taught in English: Yonsei says the share of English classes varies by major, so ask the department first.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "ask",
+"w": "Not fully taught in English"
 }
 },
 {
@@ -16128,20 +16148,20 @@
 "u": "https://stat.yonsei.ac.kr/"
 }
 ],
-"note": "Master's tracks in Statistics or Data Science. Lower tuition than the computing departments.",
+"note": "Master's tracks in Statistics or Data Science. Lower tuition than the computing departments. Not fully taught in English: Yonsei says the share of English classes varies by major, so ask the department first.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "ask",
+"w": "Not fully taught in English"
 }
 }
 ],
 "fees": {
 "cols": [
 "Department",
-"Tuition per semester (Spring 2026 rate)",
+"Tuition per semester (2026 rate)",
 "Entrance fee (first semester only)"
 ],
 "rows": [
@@ -16163,15 +16183,19 @@
 ],
 "links": [
 {
+"t": "2026 Graduate Tuition, International Students (PDF)",
+"u": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee2.pdf"
+},
+{
 "t": "Fall 2026 Admissions Guideline for International Students (PDF; section 6)",
 "u": "https://graduate.yonsei.ac.kr/_res/graduate/etc/s_f_guide_2026-2_e.pdf"
 }
 ],
-"foot": "Yonsei says the fees are for Spring 2026 and subject to change. A master's is normally four semesters."
+"foot": "Yonsei's 2026 rates for international students. Small extra fees come to about KRW 39,000 a semester. A master's is normally four semesters."
 },
 "notes": [
 "The Fall 2027 window is 6-13 Apr (Yonsei's page prints the year as 2026, but the weekdays match 2027); interviews mid-May, results 4 Jun 2027. The detailed Fall 2027 guideline comes out in March 2027.",
-"Language for these departments: TOEFL iBT 71, IELTS 5.5, TOEIC 750 or TEPS 285, or Korean TOPIK level 3 (substitutions allowed per the guideline). The guide doesn't say courses are fully English-taught; check with the department.",
+"Language for these departments: TOEFL iBT 71, IELTS 5.5, TOEIC 750 or TEPS 285, or Korean TOPIK level 3 (substitutions allowed per the guideline). The Graduate School isn't fully English-taught: Yonsei says the share of English classes varies by major (https://www.yonsei.ac.kr/en_sc/2245/subview.do).",
 "Applicants for the international track must show funds of at least KRW 22 million.",
 "Left out: Electrical and Electronic Engineering (EE-focused) and other departments.",
 "Physics: left out; the department's oral exam covers mechanics, electromagnetism, quantum mechanics and statistical mechanics (https://physics.yonsei.ac.kr/en/graduate_school/entrance).",
@@ -16188,16 +16212,16 @@
 },
 {
 "w": "Yonsei tuition for Fall 2027",
-"x": "Spring 2026 rates shown; Yonsei's site didn't open on 25 December, so they couldn't be checked again",
-"u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
+"x": "2026 rates shown",
+"u": "https://www.yonsei.ac.kr/en_sc/2256/subview.do",
 "d": "2026-12-25",
-"s": "conf",
+"s": "pub",
 "t": "fee"
 },
 {
-"w": "Whether the computing and AI master's are fully taught in English",
-"x": "The guide doesn't say; ask the department",
-"u": "https://computing.yonsei.ac.kr/eng/eng2_2_a.php",
+"w": "How much of each course is taught in English",
+"x": "Yonsei says it varies by major and gives no figure; ask the department",
+"u": "https://www.yonsei.ac.kr/en_sc/2245/subview.do",
 "d": "2026-12-25",
 "s": "conf",
 "t": "rule"
@@ -18691,7 +18715,7 @@
 "u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply/"
 }
 ],
-"note": "Includes computer engineering areas. Statement of purpose 1-3 pages plus a 1-page personal statement. (A Winter 2027 MS round closed 15 Sep 2026.)",
+"note": "Includes computer engineering areas. Statement of purpose 1-3 pages plus a 1-page personal statement. (A Winter 2027 MS round closed 15 Sep 2026.) The department gives no funding to master's students at admission.",
 "fields": [
 "it"
 ],
@@ -18776,15 +18800,56 @@
 {
 "t": "MEng Application Deadlines",
 "u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/"
+},
+{
+"t": "AI MEng, ECE Concentration",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/about-the-meng-in-artificial-intelligence-ece-concentration/"
+},
+{
+"t": "How to Apply & GRE Rule",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply-for-meng/"
 }
 ],
-"note": "New 30-credit professional MEng; on-campus programmes launch Fall 2027 (the ECE concentration is on-campus only). Covers AI and ML fundamentals, AI applied in the discipline and electives. Applications go through the College of Engineering; the 15 January date is from Industrial & Operations Engineering's deadlines page for MEng and AI courses.",
+"note": "New 30-credit professional MEng, on campus from Fall 2027. For now it has one track, Autonomous Systems & Control; more tracks are expected in late February. The GRE is required if your bachelor's is from outside the US. Needs three recommendation letters (at least two from teachers) and a GPA report made with the Scholaro calculator. The college's deadlines page gives 15 January for this department's master's courses but says MEng dates can differ.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "test",
+"w": "GRE score needed"
+}
+},
+{
+"id": "um-ece-meng",
+"name": "MEng Electrical & Computer Engineering (Data Science & Machine Learning)",
+"deg": "MEng",
+"deadlines": [
+{
+"l": "Fall 2027 deadline (see note)",
+"d": "2027-01-15"
+}
+],
+"links": [
+{
+"t": "About the MEng",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/about-the-master-of-engineering-meng-program/"
+},
+{
+"t": "How to Apply & GRE Rule",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply-for-meng/"
+},
+{
+"t": "Michigan Engineering Deadlines",
+"u": "https://www.engin.umich.edu/admissions/graduate-professional/deadlines/"
+}
+],
+"note": "A 26-credit professional degree that can take two semesters. Other tracks: autonomous systems, and chips (microelectronics). The GRE is required if your bachelor's is from outside the US. Needs three recommendation letters (at least two from teachers) and a GPA report made with the Scholaro calculator. The college's deadlines page gives 15 January for this department's master's courses but says MEng dates can differ.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "test",
+"w": "GRE score needed"
 }
 }
 ],
@@ -18797,6 +18862,10 @@
 [
 "CSE MS, ECE MS (College of Engineering, Rackham rate)",
 "$33,467"
+],
+[
+"MEng courses (College of Engineering rate, not Rackham)",
+"$34,019"
 ],
 [
 "Master of Science in Information (School of Information)",
@@ -18828,29 +18897,28 @@
 "foot": "From the Registrar's official tuition search; a master's is usually 3-4 terms."
 },
 "notes": [
-"All four close on 15 Jan 2027 for Fall 2027 (confirmed on the CSE and ECE pages and Michigan Engineering's deadlines page).",
-"Apply through Rackham Graduate School (MSI through UMSI's own process). Supporting materials should arrive by the deadline.",
+"The master's courses close on 15 Jan 2027 for Fall 2027 (Data Science takes applications until 15 March). Michigan Engineering's deadlines page says MEng dates can differ.",
+"Apply through Rackham Graduate School (the MEng courses through the College of Engineering, and Information through its own school). Supporting materials should arrive by the deadline.",
 "Left out: Robotics (separate department), the online Master of Applied Data Science, Applied Statistics, Health Data Science and Survey Data Science.",
 "Physics: PhD only; there's no separate master's (https://lsa.umich.edu/physics/graduate-students/program-details.html).",
-"Startup: Michigan's Master of Entrepreneurship no longer takes students.",
-"AI Engineering's 15 January date comes from the deadlines page Industrial & Operations Engineering keeps for its MEng and AI courses. The electrical and computer engineering pages give no date of their own."
+"Startup: Michigan's Master of Entrepreneurship no longer takes students."
 ],
 "recheck": [
 {
 "w": "MEng AI Engineering (ECE) tuition",
-"x": "New course for Fall 2027; its rate isn't out",
+"x": "New course for Fall 2027; the college's general 2026-27 rate is shown",
 "u": "https://ioe.engin.umich.edu/graduate/masters-programs/program-information/masters-application-deadlines/",
 "d": "2026-12-25",
 "s": "pub",
 "t": "fee"
 },
 {
-"w": "MEng AI Engineering: does the 15 January date apply to the Electrical & Computer Engineering course?",
-"x": "The date is on Industrial & Operations Engineering's page for MEng and AI courses; the department that runs this course couldn't be read",
-"u": "https://ece.engin.umich.edu/academics/graduate/",
+"w": "Electrical & Computer Engineering MEng courses (AI, Data Science & Machine Learning): is 15 January the closing date?",
+"x": "The college gives 15 January for the department's master's courses but says MEng dates can differ; the department's MEng page shows no date",
+"u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/apply-for-grad/apply-for-meng/",
 "s": "conf",
 "t": "date",
-"d": "2026-12-25"
+"d": "2026-12-31"
 }
 ],
 "pages": [
@@ -31217,7 +31285,172 @@
 "u": "https://bulletins.psu.edu/graduate/programs/majors/artificial-intelligence/"
 }
 ],
-"note": "30 credits with a two-semester thesis. Hybrid seven-week courses (in person and online) that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Great Valley is Penn State's graduate campus near Philadelphia, separate from University Park.",
+"note": "30 credits with a two-semester thesis. Hybrid seven-week courses (in person and online) that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Great Valley is Penn State's graduate campus near Philadelphia, separate from University Park. Takes two years full-time. Needs three maths and two programming courses; low-cost online prep courses cover any gap. Asks for a GPA of 3.0, and TOEFL 4.5 (new scale, speaking 3.5) or IELTS 6.5.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "yes",
+"w": ""
+}
+},
+{
+"id": "psu-gv-mai",
+"name": "Master of Artificial Intelligence, AI Engineering (Great Valley)",
+"deg": "MAI",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/master-artificial-intelligence"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "Admission Rules (Bulletin)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/artificial-intelligence/"
+}
+],
+"note": "30 credits, 18 months full-time, ending in a capstone project. The coding-heavy, job-focused sister of the MS in AI. Needs three maths and two programming courses. No GRE. Hybrid seven-week courses that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Asks for a GPA of 3.0 in your last two years, two recommendation letters, and TOEFL 4.5 (new scale) or IELTS 6.5.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "yes",
+"w": ""
+}
+},
+{
+"id": "psu-gv-mda",
+"name": "Master of Data Analytics (Great Valley)",
+"deg": "MDA",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/data-analytics"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "Admission Rules (Bulletin)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/data-analytics/"
+}
+],
+"note": "About 18 months full-time, ending in a capstone project; there's a Big Data Systems option. Most students already have some work experience. No GRE. Hybrid seven-week courses that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Asks for a GPA of 3.0 in your last two years, two recommendation letters, and TOEFL 4.5 (new scale) or IELTS 6.5.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "yes",
+"w": ""
+}
+},
+{
+"id": "psu-gv-msda",
+"name": "MS Data Analytics (Great Valley)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/data-analytics"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "Admission Rules (Bulletin)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/data-analytics/"
+}
+],
+"note": "The research version: about two years full-time with a thesis, aimed at recent graduates. A GRE or GMAT score is required. Hybrid seven-week courses that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Asks for a GPA of 3.0 in your last two years, two recommendation letters, and TOEFL 4.5 (new scale) or IELTS 6.5.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "test",
+"w": "GMAT or GRE score needed"
+}
+},
+{
+"id": "psu-gv-mse",
+"name": "Master of Software Engineering (Great Valley)",
+"deg": "MSE",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/software-engineering"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "Admission Rules (Bulletin)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/software-engineering/"
+}
+],
+"note": "36 credits, 18 months full-time, ending in a capstone project. Expects operating systems, programming languages, data structures and algorithms. No GRE. Hybrid seven-week courses that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Asks for two recommendation letters, and TOEFL 4.5 (new scale) or IELTS 6.5.",
+"fields": [
+"it"
+],
+"fit": {
+"k": "yes",
+"w": ""
+}
+},
+{
+"id": "psu-gv-is",
+"name": "MS Information Science (Great Valley)",
+"deg": "MS",
+"deadlines": [
+{
+"l": "F-1 applicants: Fall 2027 deadline",
+"d": "2027-04-30"
+}
+],
+"links": [
+{
+"t": "Programme Page",
+"u": "https://greatvalley.psu.edu/academics/masters-degrees/information-science"
+},
+{
+"t": "Great Valley Application Deadlines",
+"u": "https://greatvalley.psu.edu/admission/application-deadlines"
+},
+{
+"t": "Admission Rules (Bulletin)",
+"u": "https://bulletins.psu.edu/graduate/programs/majors/information-science/"
+}
+],
+"note": "33 credits, 18 months full-time: IT systems, security, big data and enterprise IT, ending in a research paper. GRE is optional. Hybrid seven-week courses that meet F-1 visa rules; F-1 students start in fall only and must study full-time. Asks for a GPA of 3.0, and TOEFL 4.5 (new scale) or IELTS 6.5.",
 "fields": [
 "it"
 ],
@@ -31275,12 +31508,16 @@
 "$2,193"
 ],
 [
-"Great Valley campus (AI master's)",
+"Great Valley campus (AI, data analytics, software and information science)",
 "$49,736 a year ($24,868 per semester)"
 ],
 [
 "Great Valley, per credit",
 "$2,072"
+],
+[
+"Great Valley student fee",
+"$80 a semester"
 ],
 [
 "Application fee",
@@ -31299,12 +31536,16 @@
 {
 "t": "Application Fee",
 "u": "https://gradschool.psu.edu/faqs/how-much-is-the-application-fee"
+},
+{
+"t": "Great Valley Tuition & Fees",
+"u": "https://greatvalley.psu.edu/tuition/tuition-and-fees"
 }
 ],
 "foot": "Penn State has already published its Fall 2027 rates."
 },
 "notes": [
-"Left out: World Campus online degrees, the Harrisburg campus CS master's and Electrical Engineering.",
+"Left out: World Campus online degrees, the Harrisburg campus CS master's, Electrical Engineering, and Great Valley's business, systems engineering and engineering management degrees.",
 "Physics: PhD only; Penn State doesn't admit students for a separate master's (https://science.psu.edu/physics/graduate/frequently-asked-questions)."
 ],
 "recheck": [],
@@ -33790,16 +34031,7 @@
 "Physics: Applied Mathematics & Theoretical Physics is left out because it wants a degree with strong physics content.",
 "UCD shuts a course to non-EU applicants once it's full, without notice: Advanced AI closed on 18 December 2026. Apply early."
 ],
-"recheck": [
-{
-"w": "Ireland's student work hours",
-"x": "The immigration page asks for a human check, so it couldn't be read again on 25 December",
-"u": "https://www.irishimmigration.ie/coming-to-study-in-ireland/frequently-asked-questions-for-students/",
-"d": "2026-12-25",
-"s": "conf",
-"t": "rule"
-}
-],
+"recheck": [],
 "pages": [
 {
 "cat": "Apply",

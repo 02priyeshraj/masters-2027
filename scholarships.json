@@ -8485,12 +8485,17 @@
    "deadlines": [],
    "elig": [
     "MS admission comes with no funding; incoming students may be offered posts from their application, current students apply twice a year.",
+    "Electrical & Computer Engineering says new students very rarely get a teaching post in their first year; PhD students come first.",
     "Michigan advises MS students to be ready to fund the whole degree."
    ],
    "links": [
     {
      "t": "CSE graduate funding",
      "u": "https://cse.engin.umich.edu/academics/graduate/admissions/funding/"
+    },
+    {
+     "t": "ECE financial aid",
+     "u": "https://ece.engin.umich.edu/academics/graduate-programs/prospective-grad-students/financial-aid-info/"
     }
    ],
    "tag": "Assistantship (job)",
@@ -11426,6 +11431,7 @@
      "um-ds",
      "um-msi",
      "um-aieng",
+     "um-ece-meng",
      "cmu-mscs",
      "cmu-msml",
      "cmu-mcds",
@@ -11479,6 +11485,11 @@
      "psu-inf",
      "psu-cyber",
      "psu-gv-ai",
+     "psu-gv-mai",
+     "psu-gv-mda",
+     "psu-gv-msda",
+     "psu-gv-mse",
+     "psu-gv-is",
      "uw-msds",
      "uw-msim",
      "uw-clms",
@@ -12116,7 +12127,7 @@
    ],
    "cover": [],
    "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
+   "when": "With your admission decision.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
@@ -13292,6 +13303,146 @@
    "recheck": [],
    "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
    "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
+  },
+  {
+   "id": "psu-gv-musser",
+   "region": "USA",
+   "name": "Musser Fellowship in Entrepreneurial Studies (Penn State Great Valley)",
+   "provider": "Penn State Great Valley",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psu-gv-ai",
+     "psu-gv-mai",
+     "psu-gv-mda",
+     "psu-gv-msda",
+     "psu-gv-mse",
+     "psu-gv-is"
+    ]
+   },
+   "apply": "separate",
+   "value": "$25,000 for the first year, off tuition and fees; any unused part is refunded to you",
+   "cover": [
+    {
+     "for": "Penn State: all six Great Valley courses",
+     "college": "pennstate",
+     "fee": "$49,736 a year",
+     "amount": "$25,000",
+     "pct": 50
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "New students apply by",
+     "d": "2027-06-01"
+    }
+   ],
+   "elig": [
+    "For new full-time students who want to start a business or lead a startup; international students can apply.",
+    "Take 12 credits each semester, keep a 3.5 GPA, and work with faculty and the Great Valley LaunchBox.",
+    "Students who have finished 12 credits can apply for one of up to 10 awards of $5,000 (by 15 May)."
+   ],
+   "links": [
+    {
+     "t": "Scholarships for international students",
+     "u": "https://greatvalley.psu.edu/international-students/scholarships"
+    },
+    {
+     "t": "Musser Fellowship",
+     "u": "https://greatvalley.psu.edu/financial-aid/scholarships/musser-fellowship-entrepreneurial-studies"
+    }
+   ],
+   "note": "The page gives 1 June without a year; 2027 is the next one.",
+   "recheck": [],
+   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+  },
+  {
+   "id": "psu-gv-chancellor",
+   "region": "USA",
+   "name": "Chancellor's Scholarship (Penn State Great Valley)",
+   "provider": "Penn State Great Valley",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psu-gv-ai",
+     "psu-gv-mai",
+     "psu-gv-mda",
+     "psu-gv-msda",
+     "psu-gv-mse",
+     "psu-gv-is"
+    ]
+   },
+   "apply": "auto",
+   "value": "$12,000 for the first year, half in autumn and half in spring",
+   "cover": [
+    {
+     "for": "Penn State: all six Great Valley courses",
+     "college": "pennstate",
+     "fee": "$49,736 a year",
+     "amount": "$12,000",
+     "pct": 24
+    }
+   ],
+   "deadlines": [
+    {
+     "l": "Admission deadline for F-1 applicants (earlier is better)",
+     "d": "2027-04-30"
+    }
+   ],
+   "elig": [
+    "Say on the admission form that you'll study full-time and you're considered; there's no separate form.",
+    "Merit-based. Take 12 credits in each of the first two semesters and keep a 3.25 GPA."
+   ],
+   "links": [
+    {
+     "t": "Scholarships for new applicants",
+     "u": "https://greatvalley.psu.edu/financial-aid/scholarships/new-program-applicants"
+    },
+    {
+     "t": "Scholarships for international students",
+     "u": "https://greatvalley.psu.edu/international-students/scholarships"
+    }
+   ],
+   "recheck": [],
+   "when": "With your formal offer of admission.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "asst-psu-gv",
+   "region": "USA",
+   "name": "Penn State Great Valley research assistant jobs",
+   "provider": "Pennsylvania State University",
+   "kind": "uni",
+   "scope": {
+    "courses": [
+     "psu-gv-ai",
+     "psu-gv-mai",
+     "psu-gv-mda",
+     "psu-gv-msda",
+     "psu-gv-mse",
+     "psu-gv-is"
+    ]
+   },
+   "apply": "separate",
+   "value": "Part-time, paid by the hour; no tuition waiver is mentioned",
+   "coverNote": "Hourly pay (rate not published)",
+   "deadlines": [],
+   "elig": [
+    "For enrolled Great Valley master's students, on faculty research projects.",
+    "Jobs are posted on Penn State's job site; apply once you're a student."
+   ],
+   "links": [
+    {
+     "t": "Part-time research assistant positions",
+     "u": "https://greatvalley.psu.edu/financial-aid/research-assistants"
+    }
+   ],
+   "tag": "Assistantship (job)",
+   "cover": [],
+   "recheck": [],
+   "when": "After you enrol: apply to the jobs posted for Great Valley students.",
+   "paid": "Wages for the hours you work, paid while you're a student."
   },
   {
    "id": "psu-sedi-fund",
