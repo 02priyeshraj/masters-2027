@@ -2933,8 +2933,16 @@
 ],
 "deadlines": [
 {
-"l": "Round deadline",
+"l": "Round 2 closes",
 "d": "2027-01-06"
+},
+{
+"l": "Round 3 closes",
+"d": "2027-03-10"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-04-28"
 }
 ],
 "links": [
@@ -3062,12 +3070,20 @@
 [
 "Deposit after an offer",
 "£7,000"
+],
+[
+"Application fee",
+"£125"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Innovation, Entrepreneurship & Management",
 "u": "https://www.imperial.ac.uk/business-school/study/masters/innovation-entrepreneurship-management/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/application-process/application-fee/"
 }
 ],
 "foot": ""
@@ -3082,12 +3098,20 @@
 [
 "MSc Business Analytics & AI",
 "£51,000"
+],
+[
+"Application fee",
+"£125"
 ]
 ],
 "links": [
 {
 "t": "Course Page",
 "u": "https://www.imperial.ac.uk/business-school/study/masters/business-analytics/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.imperial.ac.uk/study/apply/postgraduate-taught/application-process/application-fee/"
 }
 ],
 "foot": ""
@@ -4019,7 +4043,7 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/data-science-msc#fees-funding"
 }
 ],
-"note": "Asks for one reference only; the other UCL courses here ask for two.",
+"note": "Asks for one reference only.",
 "fields": [
 "it"
 ],
@@ -4056,7 +4080,7 @@
 "u": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/software-systems-engineering-msc#fees-funding"
 }
 ],
-"note": "Its entry section says only 'Other requirements: Minimum of 2 years' without saying of what; ask the department before applying.",
+"note": "",
 "fields": [
 "it"
 ],
@@ -4207,7 +4231,8 @@
 "fit": {
 "k": "yes",
 "w": ""
-}
+},
+"note": "Normally needs a first-class bachelor's in science, engineering or a related subject."
 },
 {
 "id": "ucl-integrated-machine-learning-systems-msc",
@@ -6153,6 +6178,10 @@
 {
 "t": "Fees",
 "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence#additionaiInformation"
+},
+{
+"t": "Closing Dates (all courses)",
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
 }
 ],
 "note": "One year full-time. A Python bridging course is provided for students who need it.",
@@ -6186,6 +6215,10 @@
 {
 "t": "Fees",
 "u": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-data-science-(msds)#additionaiInformation"
+},
+{
+"t": "Closing Dates (all courses)",
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
 }
 ],
 "fields": [
@@ -6292,6 +6325,10 @@
 {
 "t": "Fees",
 "u": "https://www.ntu.edu.sg/computing/admissions/graduate-programmes/master-of-computing-in-applied-ai-(mcaai)"
+},
+{
+"t": "Closing Dates (all courses)",
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
 }
 ],
 "note": "Designed for working professionals from any discipline, so it is less technical than MSAI.",
@@ -6358,6 +6395,10 @@
 {
 "t": "Programme FAQ",
 "u": "https://www.ntu.edu.sg/eee/eee-students/graduate/frequently-asked-questions"
+},
+{
+"t": "Closing Dates (all courses)",
+"u": "https://www.ntu.edu.sg/admissions/graduate/cwadmissionguide"
 }
 ],
 "note": "Electrical & Electronic Engineering school; machine learning is a core part of the course.",
@@ -7916,12 +7957,20 @@
 [
 "Yale Health hospital cover (12 months)",
 "$3,764"
+],
+[
+"Application fee",
+"$105"
 ]
 ],
 "links": [
 {
 "t": "GSAS Tuition & Fees",
 "u": "https://gsas.yale.edu/resources/graduate-financial-aid/tuition-and-fees"
+},
+{
+"t": "Application Fee",
+"u": "https://gsas.yale.edu/admissions/phdmasters-application-process"
 }
 ],
 "foot": "Yale expects tuition to rise in later years."
@@ -8254,6 +8303,11 @@
 "MSc Adv. Studies in Statistics & Data Science",
 "HK$231,000 per year",
 "1 year"
+],
+[
+"Application fee",
+"HK$500 per course (business courses set their own)",
+"-"
 ]
 ],
 "links": [
@@ -8403,6 +8457,10 @@
 {
 "t": "AI Specialisation",
 "u": "https://www.handbook.unsw.edu.au/postgraduate/specialisations/current/COMPLS"
+},
+{
+"t": "International Closing Dates",
+"u": "https://www.unsw.edu.au/study/international-students/admissions-info"
 }
 ],
 "note": "2 years; specialise in up to two of AI, Database Systems, Cyber Security Engineering, IT and Internetworking. A cognate (IT/CS) bachelor's with 65% average gives standard entry; prior study can shorten the course.",
@@ -8436,6 +8494,10 @@
 {
 "t": "Handbook (structure)",
 "u": "https://www.handbook.unsw.edu.au/postgraduate/programs/2027/8959"
+},
+{
+"t": "International Closing Dates",
+"u": "https://www.unsw.edu.au/study/international-students/admissions-info"
 }
 ],
 "note": "2 years, Term 1 and Term 3 intakes only. Pick the Computational Data Science specialisation; the others lean to business, behaviour or statistics. Assumes multivariable calculus and linear algebra.",
@@ -8501,6 +8563,11 @@
 "Master of Data Science & Decisions",
 "A$65,000",
 "A$134,000"
+],
+[
+"Application fee",
+"A$150",
+"-"
 ]
 ],
 "links": [
@@ -9232,6 +9299,10 @@
 {
 "t": "Study Plan (PDF)",
 "u": "https://www.epfl.ch/education/master/wp-content/uploads/2018/09/IC_INFO_MA-1.pdf"
+},
+{
+"t": "Application Windows",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
 }
 ],
 "note": "2 years (120 ECTS). Specialisations include AI & Data Science, Computer Systems, Foundations of Computing and Cyber Security.",
@@ -9269,6 +9340,10 @@
 {
 "t": "Study Plan (PDF)",
 "u": "https://www.epfl.ch/education/master/wp-content/uploads/2018/08/IC_DS_MA-1.pdf"
+},
+{
+"t": "Application Windows",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
 }
 ],
 "note": "2 years (120 ECTS). Expects calculus, discrete maths, linear algebra, probability, algorithms, data structures and databases.",
@@ -9306,6 +9381,10 @@
 {
 "t": "Study Plan (PDF)",
 "u": "https://www.epfl.ch/education/master/wp-content/uploads/2019/09/IC_CS_MA.pdf"
+},
+{
+"t": "Application Windows",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
 }
 ],
 "note": "Joint EPFL-ETH degree; also listed under ETH Zürich. EPFL lets you apply to only one master's per year.",
@@ -9343,6 +9422,10 @@
 {
 "t": "Study Plan (PDF)",
 "u": "https://www.epfl.ch/education/master/wp-content/uploads/2022/02/SB_CSE_MA-1.pdf"
+},
+{
+"t": "Application Windows",
+"u": "https://www.epfl.ch/education/admission/admission-2/master-admission-criteria-application/online-application/"
 }
 ],
 "note": "High-performance computing, numerical methods and modelling; asks for excellent maths and programming.",
@@ -9593,9 +9676,13 @@
 {
 "t": "How to Apply & Key Dates",
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/how-to-apply/"
+},
+{
+"t": "Entry Requirements (2027 Handbook)",
+"u": "https://handbook.unimelb.edu.au/2027/courses/mc-cs/entry-participation-requirements"
 }
 ],
-"note": "2 years. Needs a computer science bachelor's with a 75% weighted average and at least 25 points of university maths or statistics.",
+"note": "2 years. Needs a computer science bachelor's with a 75% weighted average and at least 25 points of university maths or statistics. On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fields": [
 "it"
 ],
@@ -9630,9 +9717,13 @@
 {
 "t": "How to Apply & Key Dates",
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/how-to-apply/"
+},
+{
+"t": "Entry Requirements (2027 Handbook)",
+"u": "https://handbook.unimelb.edu.au/2027/courses/mc-datasc/entry-participation-requirements"
 }
 ],
-"note": "2 years, March intake only, no deferral. Needs a 65% average, a programming subject, Calculus 2 and Linear Algebra (or equivalents).",
+"note": "2 years, March intake only, no deferral. Needs a 65% average, a programming subject, Calculus 2 and Linear Algebra (or equivalents). On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fields": [
 "it"
 ],
@@ -9673,7 +9764,7 @@
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-technology/how-to-apply/"
 }
 ],
-"note": "2 years, or 1-1.5 years with relevant prior study (check entry points). Specialisations include AI, Computing, Cyber Security, Distributed Computing and HCI.",
+"note": "2 years, or 1-1.5 years with relevant prior study (check entry points). Specialisations include AI, Computing, Cyber Security, Distributed Computing and HCI. On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fields": [
 "it"
 ],
@@ -9712,9 +9803,13 @@
 {
 "t": "How to Apply & Key Dates",
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-software-engineering/how-to-apply/"
+},
+{
+"t": "Entry Requirements (2027 Handbook)",
+"u": "https://handbook.unimelb.edu.au/2027/courses/mc-softeng/entry-participation-requirements"
 }
 ],
-"note": "3 years, or 2 years with relevant prior study. Needs 25 points each of university maths and programming.",
+"note": "3 years, or 2 years with relevant prior study. Needs 25 points each of university maths and programming. On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fields": [
 "it"
 ],
@@ -9755,7 +9850,7 @@
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/how-to-apply/"
 }
 ],
-"note": "2 years, or 1-1.5 years with relevant prior study. Open to any bachelor's with a 65% average.",
+"note": "2 years, or 1-1.5 years with relevant prior study. Open to any bachelor's with a 65% average. On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fields": [
 "it"
 ],
@@ -9799,7 +9894,7 @@
 "u": "https://study.unimelb.edu.au/find/courses/graduate/master-of-management-entrepreneurship-and-innovation/fees/"
 }
 ],
-"note": "For graduates of any discipline who want to start a venture or lead innovation. Two years full-time. For March 2027, check with Melbourne that there's time for a student visa.",
+"note": "For graduates of any discipline who want to start a venture or lead innovation. Two years full-time. For March 2027, check with Melbourne that there's time for a student visa. On the How to Apply page, choose \"International students\"; the 12 February date is for domestic applicants.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -9862,12 +9957,21 @@
 "Master of Information Systems",
 "A$68,480",
 "1-2 years"
+],
+[
+"Application fee",
+"A$154",
+"-"
 ]
 ],
 "links": [
 {
 "t": "International Fees & Payments",
 "u": "https://study.unimelb.edu.au/how-to-apply/graduate-coursework-study/international-applications/fees-and-payments"
+},
+{
+"t": "Application Fee",
+"u": "https://study.unimelb.edu.au/how-to-apply/fees/application-fee"
 }
 ],
 "foot": "From each course's Fees tab (choose 'International students'); the indicative total course fee is shown there too."
@@ -11215,12 +11319,21 @@
 "Master of Engineering (Software)",
 "A$60,800",
 "1.5 years"
+],
+[
+"Application fee",
+"A$150 (covers a year of applications)",
+"-"
 ]
 ],
 "links": [
 {
 "t": "How to Apply (International)",
 "u": "https://www.sydney.edu.au/study/applying/how-to-apply/international-students.html"
+},
+{
+"t": "Application Fee",
+"u": "https://www.sydney.edu.au/study/fees-and-loans/other-costs.html"
 }
 ],
 "foot": "Sydney labels these 'estimate only'; each course page links to the full fee details."
@@ -11298,6 +11411,10 @@
 {
 "t": "Programme Requirements",
 "u": "https://programsandcourses.anu.edu.au/2027/program/7722XVCOMP#program-requirements"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "note": "2 years with a research project. Needs a cognate bachelor's with GPA 6/7 (or honours with 5/7); you must keep a 6/7 GPA or move to the standard Master of Computing.",
@@ -11339,6 +11456,10 @@
 {
 "t": "Programme Requirements",
 "u": "https://programsandcourses.anu.edu.au/2027/program/MMLCV#program-requirements"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "note": "2 years; needs a cognate bachelor's with GPA 5/7. Ends with a team or research project.",
@@ -11380,6 +11501,10 @@
 {
 "t": "Programme Requirements",
 "u": "https://programsandcourses.anu.edu.au/2027/program/MADAN#program-requirements"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "note": "1.5 years; statistics, computing and applied research methods. Any bachelor's with GPA 5/7.",
@@ -11428,6 +11553,10 @@
 {
 "t": "Course Page, Requirements & Fees",
 "u": "https://programsandcourses.anu.edu.au/program/mbins"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "note": "Technology with management. Needs a GPA of 5.0 out of 7 on ANU's scale. Two years, with some credit possible for a related degree. The page's semester 1 closing date looks like a mistake, so confirm it with ANU.",
@@ -11457,6 +11586,10 @@
 {
 "t": "2027 Course Rules & Fee",
 "u": "https://programsandcourses.anu.edu.au/2027/program/MEINV"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "note": "Two years, starting in either semester. Any bachelor's with a GPA of 5.0 out of 7.0.",
@@ -11487,12 +11620,21 @@
 "Master of Applied Data Analytics",
 "A$57,640",
 "1.5 years"
+],
+[
+"Application fee",
+"A$150 per application",
+"-"
 ]
 ],
 "links": [
 {
 "t": "Fees & Payments",
 "u": "https://www.anu.edu.au/students/program-administration/fees-payments"
+},
+{
+"t": "Application Fee",
+"u": "https://study.anu.edu.au/apply/international-applications"
 }
 ],
 "foot": "Based on a full-time load of 48 units a year; fees rise each year."
@@ -11773,12 +11915,21 @@
 "Extra for MEng (non-thesis computing lab)",
 "-",
 "C$256.58"
+],
+[
+"Application fee",
+"C$143.82",
+"C$143.82"
 ]
 ],
 "links": [
 {
 "t": "Graduate Fee Calculator",
 "u": "https://www.mcgill.ca/student-accounts/tuition-charges/fallwinter-term-tuition-and-fees/graduate-fees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.mcgill.ca/desautels/programs/mma/inperson/admissions"
 }
 ],
 "foot": "Based on 30 credits over Fall and Winter. Non-thesis figures are for international students starting in Fall 2026; 2027-28 rates not published yet."
@@ -12000,7 +12151,7 @@
 "links": [
 {
 "t": "Course Page, Requirements & Fees",
-"u": "https://www.monash.edu/study/courses/find-a-course/business-information-systems-c6003"
+"u": "https://www.monash.edu/study/courses/find-a-course/business-information-systems-c6003?international=true"
 }
 ],
 "note": "Technology with management. Takes any bachelor's with a credit (60%) average. A degree that covered programming, databases and systems analysis can cut it from two years to one and a half. Starts in February or July. IELTS 6.5 with 6.0 in each part.",
@@ -12037,12 +12188,21 @@
 "Master of Cybersecurity",
 "A$60,040",
 "1.5-2 years"
+],
+[
+"Application fee",
+"A$125",
+"-"
 ]
 ],
 "links": [
 {
 "t": "Course Fees & Study Costs",
 "u": "https://www.monash.edu/study/fees-scholarships/fees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.monash.edu/admissions/apply/online"
 }
 ],
 "foot": "Monash says fees are subject to change each year. Each course page's Applications and Fees section shows the 2027 figure."
@@ -12376,6 +12536,11 @@
 "Master of Information",
 "C$46,080 a year",
 "2026-27 (C$47,460 planned for 2027-28)"
+],
+[
+"Application fee",
+"C$135 (Computer Science, Information); C$130 (MMI); C$195 (Management Analytics)",
+"-"
 ]
 ],
 "links": [
@@ -12390,6 +12555,10 @@
 {
 "t": "U of T Tuition Fee Report 2026-27 (PDF; MI in Table D4)",
 "u": "https://planningandbudget.utoronto.ca/wp-content/uploads/2026/04/2026-27-Tuition-Fee-Report_FINAL.pdf"
+},
+{
+"t": "Application Fee",
+"u": "https://web.cs.toronto.edu/graduate/how-to-apply"
 }
 ],
 "foot": "Fees for a September 2027 start will be posted later and are likely to be a few percent higher."
@@ -13894,6 +14063,10 @@
 {
 "t": "2027 Master's Programmes in English (PDF)",
 "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+},
+{
+"t": "2027 Admission Guide (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
 }
 ],
 "note": "2.5 years at the Minhang campus. Research fields include computer systems, software and theory, computer applications, and advanced architecture & chips.",
@@ -13935,6 +14108,10 @@
 {
 "t": "2027 Master's Programmes in English (PDF)",
 "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+},
+{
+"t": "2027 Admission Guide (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
 }
 ],
 "note": "2.5 years, taught in English by SJTU's Global College (which also runs EE, ICE and control programmes). Higher fee than the School of Computer Science route.",
@@ -13971,6 +14148,10 @@
 {
 "t": "2027 Master's Programmes in English (PDF)",
 "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/e5089f10e617b8423efcd1beb77d99ad.pdf"
+},
+{
+"t": "2027 Admission Guide (PDF)",
+"u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
 }
 ],
 "note": "A research master's in physics or astronomy. The rules ask for a bachelor's and name no subject, but expect to show physics knowledge, so contact a professor first. IELTS 6.0 or TOEFL 85. Three years. Shanghai Government and university scholarships close on 31 March.",
@@ -15773,12 +15954,21 @@
 "Master of Cyber Security",
 "A$60,952",
 "1.5-2 years"
+],
+[
+"Application fee",
+"A$150",
+"-"
 ]
 ],
 "links": [
 {
 "t": "Postgraduate Coursework Fees & Financial Support",
 "u": "https://study.uq.edu.au/admissions/postgraduate-coursework/review-fees-and-financial-support"
+},
+{
+"t": "Application Fee",
+"u": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application"
 }
 ],
 "foot": "UQ says fees vary with study load and are reviewed each year."
@@ -16341,7 +16531,7 @@
 ],
 [
 "Application fee",
-"$85 (non-refundable)"
+"$85 (Engineering); $150 (Technology Management)"
 ]
 ],
 "links": [
@@ -16435,6 +16625,10 @@
 {
 "t": "Computer Science Programme",
 "u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program"
+},
+{
+"t": "Application Sessions",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
 }
 ],
 "note": "2 years, taught in English: ML, logic, big-data systems and databases, then advanced ML, NLP, vision and robotics. Also leads to the Interaction, Graphics & Design track.",
@@ -16468,6 +16662,10 @@
 {
 "t": "Course Details (Cybersecurity)",
 "u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-cybersecurity"
+},
+{
+"t": "Application Sessions",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
 }
 ],
 "note": "2 years. The same Year 1 also leads to the Cyber-Physical Systems and Computer Science for Networks tracks.",
@@ -16501,6 +16699,10 @@
 {
 "t": "Course Details",
 "u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/applied-mathematics-and-statistics-program/masters-data-science"
+},
+{
+"t": "Application Sessions",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
 }
 ],
 "note": "Year 1 in Applied Mathematics & Statistics, Year 2 in Data Science. Maths-heavy.",
@@ -16530,6 +16732,10 @@
 {
 "t": "PhD Track: Computer Science",
 "u": "https://www.ip-paris.fr/en/education/phd-track/phd-track-computer-science"
+},
+{
+"t": "Application Sessions",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
 }
 ],
 "note": "5 years (2-year master's + 3-year PhD), taught in English, open to holders of a CS or maths bachelor's. Reduced fees (€255 a year) and excellence scholarships for the best candidates.",
@@ -16570,6 +16776,10 @@
 {
 "t": "Course Details & Year 1 Requirements",
 "u": "https://www.ip-paris.fr/en/education/graduate-programs/masters-science/computer-science-program/masters-quantum-mathematics-computer-science"
+},
+{
+"t": "Application Sessions",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
 }
 ],
 "note": "Quantum computing from the computer science and maths side. Year 1 takes a bachelor's in computer science and teaches the foundations, and you can apply without any quantum course. IP Paris tells people with four-year degrees to apply for Year 1, not Year 2. Two years, all in English. No physics of atoms, light or electrons.",
@@ -18302,12 +18512,21 @@
 "MSc Blockchain Technology",
 "HK$14,500",
 "HK$435,000"
+],
+[
+"Application fee",
+"HK$600",
+"-"
 ]
 ],
 "links": [
 {
 "t": "Taught Postgraduate Programmes (Sept 2027 entry)",
 "u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate"
+},
+{
+"t": "Application Fee",
+"u": "https://www.polyu.edu.hk/study/pg/taught-postgraduate/frequently-asked-questions-tpg"
 }
 ],
 "foot": "Each programme needs 31 credits; the 1-credit Academic Integrity and Ethics subject is free."
@@ -18487,8 +18706,12 @@
 "deg": "MS",
 "deadlines": [
 {
-"l": "Fall 2027 deadline",
+"l": "Priority deadline",
 "d": "2027-01-15"
+},
+{
+"l": "Final deadline",
+"d": "2027-03-15"
 }
 ],
 "links": [
@@ -18497,7 +18720,7 @@
 "u": "https://lsa.umich.edu/stats/masters_students/prospective-masters-students/data-science-masters-application.html"
 }
 ],
-"note": "Fall only (no winter admission). Programme code 02279; you must list prerequisite courses and upload their syllabi.",
+"note": "Fall only (no winter admission). Programme code 02279; you must list prerequisite courses and upload their syllabi. Apply by 15 January to be considered for funding. Two recommendation letters.",
 "fields": [
 "it"
 ],
@@ -18586,12 +18809,20 @@
 [
 "Mandatory fees (every term)",
 "$246.89"
+],
+[
+"Application fee",
+"$90 (international)"
 ]
 ],
 "links": [
 {
 "t": "Tuition & Fees Search, Engineering Graduate 2026-27 (Registrar)",
 "u": "https://ro.umich.edu/tuition-residency/tuition-fees?year=147&school=93&term_type=75&level=84"
+},
+{
+"t": "Application Fee",
+"u": "https://rackham.umich.edu/admissions/applying/application-fee-and-payment/"
 }
 ],
 "foot": "From the Registrar's official tuition search; a master's is usually 3-4 terms."
@@ -19032,12 +19263,20 @@
 [
 "MSc Computer and Information Engineering",
 "HK$9,300"
+],
+[
+"Application fee",
+"HK$600 per course"
 ]
 ],
 "links": [
 {
 "t": "Taught Master's Programme List",
 "u": "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/list"
+},
+{
+"t": "Application Fee",
+"u": "https://www.cityu.edu.hk/pg/taught-postgraduate-programmes/apply-now"
 }
 ],
 "foot": "Each course's fee link shows the official per-credit rate; the rate stays fixed for your whole study."
@@ -19362,6 +19601,10 @@
 {
 "t": "Department of CSIE",
 "u": "https://www.csie.ntu.edu.tw/"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
 }
 ],
 "note": "NTU's 2027 brochure marks the master's route for international students as English-taught. About 150 master's students are admitted a year across all routes.",
@@ -19391,6 +19634,10 @@
 {
 "t": "Graduate Institute of Networking & Multimedia",
 "u": "https://www.inm.ntu.edu.tw/main.php?lang=en"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
 }
 ],
 "note": "Graduate Institute of Networking & Multimedia (College of EECS). NTU's 2027 brochure marks the master's route for international students as English-taught; the institute's website opens in Chinese.",
@@ -19420,6 +19667,10 @@
 {
 "t": "Data Science Degree Program",
 "u": "https://ds.ntu.edu.tw/"
+},
+{
+"t": "International Applications & Dates",
+"u": "https://admissions.ntu.edu.tw/apply/degree-students/international-students/"
 }
 ],
 "note": "College of EECS. NTU's 2027 brochure marks this master's as Chinese-taught (Chinese-taught programmes ask for at least CEFR A2 Chinese).",
@@ -20002,6 +20253,10 @@
 {
 "t": "Admission Requirements",
 "u": "https://www.hcii.cmu.edu/academics/mhci/admissions"
+},
+{
+"t": "Graduate Admissions & Deadlines",
+"u": "https://www.cs.cmu.edu/education/graduate-admissions"
 }
 ],
 "note": "HCI Institute; GRE optional; its own application and a single 15 Jan deadline. 3 semesters. 2025: 112 of 501 admitted (22%); GRE Quant 167-170; median salary $125,000.",
@@ -20035,6 +20290,10 @@
 {
 "t": "Concentrations",
 "u": "https://www.ece.cmu.edu/academics/ms-ece/concentrations.html"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.ece.cmu.edu/admissions/graduate-application-deadlines.html"
 }
 ],
 "note": "College of Engineering; Standard or Advanced Study programme, Pittsburgh or Silicon Valley.",
@@ -20068,6 +20327,10 @@
 {
 "t": "Requirements",
 "u": "https://www.ece.cmu.edu/academics/ms-ai/requirements.html"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.ece.cmu.edu/admissions/graduate-application-deadlines.html"
 }
 ],
 "note": "ECE's AI engineering master's.",
@@ -20097,6 +20360,10 @@
 {
 "t": "Course Details",
 "u": "https://www.cmu.edu/ini/academics/msis/index.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.cmu.edu/ini/admissions/howtoapply.html"
 }
 ],
 "note": "Information Networking Institute; 3- or 4-semester options (Standard/Applied/Advanced). GRE not used for Fall 2027; IELTS 7 minimum.",
@@ -20126,6 +20393,10 @@
 {
 "t": "Course Details",
 "u": "https://www.cmu.edu/ini/academics/msin/index.html"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.cmu.edu/ini/admissions/howtoapply.html"
 }
 ],
 "note": "Information Networking Institute; same study options and requirements as MSIS.",
@@ -20504,6 +20775,10 @@
 {
 "t": "Course Details",
 "u": "https://fsktm.um.edu.my/master-of-data-science-coursework"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "note": "42 credits incl. a 10-credit research project. Intakes in March and October.",
@@ -20529,6 +20804,10 @@
 {
 "t": "Course Details",
 "u": "https://fsktm.um.edu.my/master-of-cyber-security-coursework"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "note": "43 credits incl. a 10-credit research project.",
@@ -20554,6 +20833,10 @@
 {
 "t": "Course Details",
 "u": "https://fsktm.um.edu.my/master-of-computer-science-applied-computing-mixed-mode"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "note": "Mixed mode (coursework + research), 42 credits. Intakes in March and October.",
@@ -20579,6 +20862,10 @@
 {
 "t": "Course Details",
 "u": "https://fsktm.um.edu.my/master-of-software-engineering-software-technology-mixed-mode"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "note": "Mixed mode, 42 credits; same fee as the Applied Computing MCS.",
@@ -20611,6 +20898,10 @@
 {
 "t": "Faculty of Science Page",
 "u": "https://fs.um.edu.my/master-of-science-in-applied-physics"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "note": "Takes engineering degrees as well as physics, with a CGPA of 3.0 out of 4. IELTS 6.0. Starts in October or March.",
@@ -20644,13 +20935,17 @@
 ],
 [
 "Application fee (international)",
-"RM 300"
+"RM 500"
 ]
 ],
 "links": [
 {
 "t": "FSKTM Postgraduate Fees, International 2026/2027 (PDF)",
 "u": "https://fsktm.um.edu.my/fsktm/doc/postgraduate/fees/Fees_PG_NC.pdf"
+},
+{
+"t": "Application Fee",
+"u": "https://study.um.edu.my/how-to-apply"
 }
 ],
 "foot": "Totals assume the minimum study period; 6% service tax and accommodation are extra."
@@ -20669,6 +20964,14 @@
 "s": "pub",
 "t": "date",
 "d": "2026-12-25"
+},
+{
+"w": "Application fee: RM 500 or RM 300?",
+"x": "The university's how-to-apply page says RM 500 for international applicants; an older faculty document says RM 300",
+"u": "https://study.um.edu.my/how-to-apply",
+"s": "conf",
+"t": "fee",
+"d": "2026-12-31"
 }
 ],
 "pages": [
@@ -21804,12 +22107,20 @@
 [
 "Tuition, Master of Statistics and Data Science",
 "€11,889.40 a year"
+],
+[
+"Application fee",
+"€120"
 ]
 ],
 "links": [
 {
 "t": "Tuition Fee Calculator",
 "u": "https://icts.kuleuven.be/apps/tuitionfees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.kuleuven.be/english/apply/requested-documents/application-fee"
 }
 ],
 "foot": "From KU Leuven's official calculator (60-credit year); recalculated from mid-March on your actual credits."
@@ -21874,9 +22185,13 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "2 years (120 EC), very competitive; no pre-master.",
+"note": "2 years (120 EC), very competitive; no pre-master. At most 200 places, ranked on grades, projects and more. Needs a 2:1 or a GPA of 3.0, 12 credits (EC) each of computer science and programming, and 6 each of calculus, linear algebra, and probability and statistics. Results come after mid-May.",
 "fields": [
 "it"
 ],
@@ -21903,9 +22218,13 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "1 year (60 EC).",
+"note": "1 year (60 EC). Needs a 2:1 and set credits (EC): programming 12, and 6 each in databases or algorithms, statistics, maths and academic skills.",
 "fields": [
 "it"
 ],
@@ -21932,9 +22251,13 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/software-engineering/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/software-engineering/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "1 year (60 EC).",
+"note": "1 year (60 EC). You may be asked for a questionnaire, a cognitive test and an interview.",
 "fields": [
 "it"
 ],
@@ -21961,9 +22284,13 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/security-and-network-engineering/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/security-and-network-engineering/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "Intensive 1 year (60 EC), hands-on projects with companies and institutes.",
+"note": "Intensive 1 year (60 EC), hands-on projects with companies and institutes. You sit a full-day entry exam (discrete maths, Unix, networking, academic English) and have an interview.",
 "fields": [
 "it"
 ],
@@ -21990,15 +22317,19 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/information-studies-human-computer-interaction/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/information-studies-human-computer-interaction/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "1 year (60 EC).",
+"note": "1 year (60 EC). Needs a 2:1 and set credits (EC), including 6 in human-computer interaction or interaction design.",
 "fields": [
 "it"
 ],
 "fit": {
-"k": "yes",
-"w": ""
+"k": "ask",
+"w": "Needs 6 credits of design or HCI courses"
 }
 },
 {
@@ -22019,9 +22350,13 @@
 {
 "t": "Application & Admission",
 "u": "https://www.uva.nl/en/masters/masters-programmes/computational-science/application-and-admission"
+},
+{
+"t": "Requirements & Deadline (international)",
+"u": "https://www.uva.nl/en/masters/masters-programmes/computational-science/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
-"note": "2 years (120 EC).",
+"note": "2 years (120 EC). Needs 5 credits (EC) of programming and at least 15 of calculus, linear algebra, probability and statistics. A 2:1 is advised.",
 "fields": [
 "it"
 ],
@@ -22152,12 +22487,20 @@
 [
 "Computer Science (joint VU/UvA)",
 "€24,970"
+],
+[
+"Application fee",
+"€100"
 ]
 ],
 "links": [
 {
 "t": "Tuition Fees (UvA)",
 "u": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.uva.nl/en/masters/masters-programmes/artificial-intelligence/application-and-admission/international-prior-education-foldout-menu"
 }
 ],
 "foot": "Open the 'Faculty of Science' section on the fee page for these rates."
@@ -22973,6 +23316,10 @@
 {
 "t": "Application Groups (PDF)",
 "u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_IST.pdf"
+},
+{
+"t": "Application Guide & Exam Dates (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-10-en.pdf"
 }
 ],
 "note": "Taught fully in English. Selection: document screening (100), oral exam (200: a 5-minute presentation on A4 paper sheets, then Q&A in English) and English score (100). Statement of up to two A4 pages, written without generative AI.",
@@ -23002,6 +23349,14 @@
 {
 "t": "Course Page",
 "u": "https://www.i.kyoto-u.ac.jp/en/course/soc/"
+},
+{
+"t": "Application Groups (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_SOC.pdf"
+},
+{
+"t": "Application Guide & Exam Dates (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-10-en.pdf"
 }
 ],
 "note": "Written exams on fundamentals of informatics and a specialised subject (the computer-science option covers AI, databases, networks, algorithms and more), then an oral exam on 9 Feb.",
@@ -23031,6 +23386,14 @@
 {
 "t": "Course Page",
 "u": "https://www.i.kyoto-u.ac.jp/en/course/cce/"
+},
+{
+"t": "Application Groups (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_CCE.pdf"
+},
+{
+"t": "Application Guide & Exam Dates (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-10-en.pdf"
 }
 ],
 "note": "Written exam on calculus, linear algebra, logic circuits and information theory (questions in Japanese and English) plus an oral exam in Japanese or English; may screen documents first (results by 25 Jan).",
@@ -23060,6 +23423,10 @@
 {
 "t": "Application Groups (PDF)",
 "u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/ag_DS.pdf"
+},
+{
+"t": "Application Guide & Exam Dates (PDF)",
+"u": "https://www.i.kyoto-u.ac.jp/assets/pdf/admission/application/master-r9-10-en.pdf"
 }
 ],
 "note": "Maths questions are in Japanese only (answers may be in English), and the oral exam also checks Japanese communication skills.",
@@ -23180,6 +23547,10 @@
 {
 "t": "School of Computing",
 "u": "http://cs.kaist.ac.kr"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "KAIST strongly recommends finding a prospective advisor before applying; name them on the form if you already have one.",
@@ -23205,6 +23576,10 @@
 {
 "t": "Graduate School of AI",
 "u": "http://gsai.kaist.ac.kr/"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "Areas include machine learning and AI applied to healthcare, driving, manufacturing and security.",
@@ -23230,6 +23605,10 @@
 {
 "t": "Graduate School of Data Science",
 "u": "https://gsds.kaist.ac.kr/"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "Data science, big data, knowledge engineering, data mining and HCI.",
@@ -23255,6 +23634,10 @@
 {
 "t": "Graduate School of Information Security",
 "u": "http://gsis.kaist.ac.kr"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "Cryptography, software, network and systems security.",
@@ -23280,6 +23663,10 @@
 {
 "t": "AI Computing",
 "u": "https://aicollege.kaist.ac.kr/aic"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "New AI College department: ML theory, generative and agentic AI, vision, NLP, AI systems/MLOps, software engineering and security for AI.",
@@ -23305,6 +23692,10 @@
 {
 "t": "AI Systems",
 "u": "https://aicollege.kaist.ac.kr/ais"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "AI hardware and systems: AI computing architecture, system software, on-device AI and hardware-software co-design.",
@@ -23337,6 +23728,10 @@
 {
 "t": "Programme Notices",
 "u": "https://gdi.kaist.ac.kr/boards/view/board_notice_en/12609"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "A master's without a thesis in technology and innovation, open to any bachelor's degree. IELTS 6.5 or TOEFL iBT 83. KAIST's usual full scholarship does not cover this course. The course page says fall applications close at the end of April, but KAIST's main window closes on 5 February, so use the earlier date.",
@@ -23395,6 +23790,10 @@
 {
 "t": "Who Can Apply (FAQ)",
 "u": "https://quantum.kaist.ac.kr/english/faq"
+},
+{
+"t": "Yearly Timelines",
+"u": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines"
 }
 ],
 "note": "Quantum computing, algorithms, cryptography and machine learning. Takes science and engineering degrees; its list of examples doesn't include computer science, but the research covers it. A document check, then an interview.",
@@ -23444,7 +23843,7 @@
 "You need a degree equal to a 4-year Korean bachelor's. English: TOEFL iBT 83 (or 4.5 on the new scale from 21 Jan 2026), IELTS 6.5, TOEIC 720 or TEPS 326. From Fall 2027, Indian applicants whose bachelor's was taught in English can skip the test by sending an English-medium certificate.",
 "One application only; up to two recommenders (optional but strongly recommended); departments may interview. For the visa you need a bank balance of US$16,000.",
 "KAIST isn't listed in QS's 2026 Data Science & AI or CS & IS subject tables.",
-"Left out: AX (AI for science), the KAIST-KIST AI Robotics programme, Electrical Engineering, Industrial Design and Quantum.",
+"Left out: AX (AI for science), the KAIST-KIST AI Robotics programme, Electrical Engineering and Industrial Design.",
 "Physics: the Physics department's own master's names no degree subject, but it works through an adviser you should find first, and a CS graduate would need physics courses.",
 "Startup: the K-School Master of Entrepreneurship & Innovation isn't listed; its application pages ask for a Korean resident number and look meant for people working in Korea."
 ],
@@ -23954,8 +24353,12 @@
 ],
 "deadlines": [
 {
-"l": "Quarter Four starts",
-"d": "2027-09-27"
+"l": "Quarter Two closes (starts 12 April)",
+"d": "2027-02-01"
+},
+{
+"l": "Quarter Four closes (starts 27 September)",
+"d": "2027-07-01"
 }
 ],
 "links": [
@@ -23964,7 +24367,7 @@
 "u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-business-analytics.html"
 }
 ],
-"note": "Takes non-business degrees such as engineering, science and technology, with a GPA of 5.0 out of 9 and a university statistics course. 15 months. The date shown is when classes start.",
+"note": "Takes non-business degrees such as engineering, science and technology, with a GPA of 5.0 out of 9 and a university statistics course. 15 months. The closing dates shown are for international applicants.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -24000,12 +24403,20 @@
 [
 "Student Services Fee",
 "NZ$9.65 per point (about NZ$1,158 for 120 points)"
+],
+[
+"Application fee",
+"NZ$100 (degree from outside New Zealand)"
 ]
 ],
 "links": [
 {
 "t": "Fees on Each Programme Page (e.g. MAI)",
 "u": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-artificial-intelligence--mai-.html"
+},
+{
+"t": "Application Fee",
+"u": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/application-fees.html"
 }
 ],
 "foot": "Figures are from each programme page; they include 15% GST but not insurance or living costs."
@@ -24575,6 +24986,10 @@
 {
 "t": "Course Page",
 "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
 "note": "2:1 in computing or a closely related subject, with solid programming and algorithms. Also starts in January, but the January 2027 round is closed for visa applicants.",
@@ -24600,6 +25015,10 @@
 {
 "t": "Course Page",
 "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/artificial-intelligence-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
 "note": "2:1 in a numerate subject (CS, maths, physics, engineering, economics); at least one programming language recommended.",
@@ -24625,6 +25044,10 @@
 {
 "t": "Course Page",
 "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/cyber-security-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
 "note": "2:1 in computer science or a closely related subject, with a solid programming foundation.",
@@ -24706,6 +25129,10 @@
 {
 "t": "Course Details & Requirements",
 "u": "https://www.birmingham.ac.uk/study/postgraduate/subjects/aerospace-engineering-courses/space-engineering-msc"
+},
+{
+"t": "How to Apply & Deadlines",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
 "note": "2:1 in a physical science or an engineering subject. IELTS 6.5. You may need ATAS clearance, a UK security check for some science courses.",
@@ -24790,12 +25217,20 @@
 [
 "Joint MSc DS & AI, option 2",
 "INR 600,000 (IIT Madras) + £7,245 (Birmingham)"
+],
+[
+"Application fee",
+"None"
 ]
 ],
 "links": [
 {
 "t": "Postgraduate Taught Fees",
 "u": "https://www.birmingham.ac.uk/study/postgraduate/taught/fees-funding/taught-fees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.birmingham.ac.uk/study/postgraduate/taught/apply"
 }
 ],
 "foot": "Course pages show international fees once you choose India as your location; the joint-MSc fees are the 2026 figures on its page."
@@ -24980,6 +25415,10 @@
 {
 "t": "Programme Page",
 "u": "https://masters.pratt.duke.edu/aipi/"
+},
+{
+"t": "Application Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
 }
 ],
 "note": "Campus programme: two semesters and a summer (online version also offered). Round 1 (3 Nov 2026) has passed.",
@@ -25010,6 +25449,10 @@
 {
 "t": "Programme Page",
 "u": "https://masters.pratt.duke.edu/cybersecurity/"
+},
+{
+"t": "Application Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
 }
 ],
 "note": "Campus or online. Round 1 (3 Nov 2026) has passed.",
@@ -25039,6 +25482,10 @@
 {
 "t": "ECE Master's Admissions",
 "u": "https://ece.duke.edu/admissions/masters/"
+},
+{
+"t": "Application Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
 }
 ],
 "note": "Keep for the computer-engineering and software/ML areas of ECE.",
@@ -25068,6 +25515,10 @@
 {
 "t": "ECE Master's Admissions",
 "u": "https://ece.duke.edu/admissions/masters/"
+},
+{
+"t": "Application Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
 }
 ],
 "note": "Professional (coursework + internship) version of ECE; same campus MEng rounds.",
@@ -25182,6 +25633,10 @@
 {
 "t": "Degree Details",
 "u": "https://masters.pratt.duke.edu/photonics/degree/"
+},
+{
+"t": "Application Deadlines",
+"u": "https://masters.pratt.duke.edu/apply/deadlines/"
 }
 ],
 "note": "Takes an undergraduate degree in a STEM or closely related subject, with no work experience needed. 30 credits, with an internship or project and two business courses. Quantum information courses are available. GRE is optional.",
@@ -25227,9 +25682,13 @@
 {
 "t": "Application Portal & 2027 Dates",
 "u": "https://admissions.fuqua.duke.edu/portal/oneyear"
+},
+{
+"t": "Application Instructions & Test Waiver",
+"u": "https://www.fuqua.duke.edu/programs/mqm-business-analytics/application-instructions"
 }
 ],
-"note": "Open to any subject, but your quantitative courses count heavily. No minimum work experience. Needs a GMAT or GRE score, or a waiver with a GPA of 3.4 out of 4.",
+"note": "Open to any subject, but your quantitative courses count heavily. No minimum work experience. Needs a GMAT or GRE score, or a waiver. Duke only considers a waiver if your degree was graded on a 4.0 scale with 3.4 or more, so plan on taking a test. English: IELTS 7.0 or TOEFL 95 at least.",
 "fit": {
 "k": "test",
 "w": "GMAT or GRE needed unless you get a waiver"
@@ -25761,9 +26220,13 @@
 {
 "t": "Admission Requirements & Deadlines",
 "u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/on-campus/admissions"
+},
+{
+"t": "Application Process & Deadlines",
+"u": "https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/on-campus/admissions/application-process/"
 }
 ],
-"note": "Needs programming courses or work. C, C++, Python or Java is preferred. GMAT or GRE is optional. Ten months.",
+"note": "Needs programming courses or work. C, C++, Python or Java is preferred. GMAT or GRE is optional. Ten months. After the form you have until 19 January to finish the remaining steps, including a short video assessment.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -26572,12 +27035,21 @@
 "MSc Computer Science (all four strands, 1 year full-time)",
 "€28,760",
 "€9,140"
+],
+[
+"Application fee",
+"€55 per course",
+"€55 per course"
 ]
 ],
 "links": [
 {
 "t": "Postgraduate Fees (filter: School of Computer Science & Statistics)",
 "u": "https://www.tcd.ie/courses/postgraduate/fees/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.tcd.ie/study/international/how-to-apply/"
 }
 ],
 "foot": "On the fee table the taught degree is listed as 'Masters in Computer Science'."
@@ -26910,6 +27382,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uwa.edu.au/study/courses/master-of-information-technology"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://www.uwa.edu.au/study/how-to-apply/postgraduate"
 }
 ],
 "note": "1.5 years with an IT background (2 years with conversion units otherwise). Bachelor's with a UWA-equivalent WAM of 65% and Mathematics Methods (or equivalent).",
@@ -26939,6 +27415,10 @@
 {
 "t": "Course Page",
 "u": "https://www.uwa.edu.au/study/courses/master-of-data-science"
+},
+{
+"t": "How to Apply & Dates",
+"u": "https://www.uwa.edu.au/study/how-to-apply/postgraduate"
 }
 ],
 "note": "1.5-2 years depending on background; same entry rules (WAM 65%, Mathematics Methods).",
@@ -27757,6 +28237,14 @@
 "d": "2027-02-04"
 },
 {
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
+},
+{
 "l": "Final round (6) closes",
 "d": "2027-07-08"
 }
@@ -27788,6 +28276,14 @@
 {
 "l": "Round 3 closes",
 "d": "2027-02-04"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
 },
 {
 "l": "Final round (6) closes",
@@ -27823,6 +28319,14 @@
 "d": "2027-02-04"
 },
 {
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
+},
+{
 "l": "Final round (6) closes",
 "d": "2027-07-08"
 }
@@ -27854,6 +28358,14 @@
 {
 "l": "Round 3 closes",
 "d": "2027-02-04"
+},
+{
+"l": "Round 4 closes",
+"d": "2027-03-25"
+},
+{
+"l": "Round 5 closes",
+"d": "2027-05-13"
 },
 {
 "l": "Final round (6) closes",
@@ -27894,6 +28406,10 @@
 {
 "l": "Round 5 closes",
 "d": "2027-05-13"
+},
+{
+"l": "Final round (6) closes",
+"d": "2027-07-08"
 }
 ],
 "links": [
@@ -27927,6 +28443,10 @@
 {
 "l": "Round 5 closes",
 "d": "2027-05-13"
+},
+{
+"l": "Final round (6) closes",
+"d": "2027-07-08"
 }
 ],
 "links": [
@@ -28227,6 +28747,10 @@
 {
 "l": "Round 3 (summer 2027 start)",
 "d": "2027-01-15"
+},
+{
+"l": "Round 4, last for international applicants",
+"d": "2027-03-15"
 }
 ],
 "links": [
@@ -28267,12 +28791,20 @@
 [
 "Total",
 "$38,087"
+],
+[
+"Application fee",
+"$155 (international); $150 for Business Analytics"
 ]
 ],
 "links": [
 {
 "t": "Graduate Registration Fees 2026-27",
 "u": "https://students.ucsd.edu/finances/fees/registration/2026-27/graduate.html"
+},
+{
+"t": "Application Fee",
+"u": "https://mds.ucsd.edu/admissions/index.html"
 }
 ],
 "foot": "Charged per quarter (about $12,660-12,770). 2027-28 rates not published yet."
@@ -28648,7 +29180,7 @@
 "notes": [
 "Apply on universityadmissions.se between 16 Oct 2026 and 15 Jan 2027; documents and the SEK 900 fee by 1 Feb 2027.",
 "KTH India Scholarship (Indian citizens with an Indian bachelor's) and the general KTH Scholarship: full tuition; apply 1 Dec 2026-15 Jan 2027, results 1 Apr 2027. The KTH programme must be your first priority and the application fee paid.",
-"Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance and EIT ICT Innovation, and Sustainable Digitalisation.",
+"Left out: Information & Communication Engineering, Systems Control & Robotics, Data-driven Health, Biostatistics & Data Science, Applied & Computational Mathematics, the joint Cybersecurity & Assurance, and Sustainable Digitalisation.",
 "Physics: MSc Engineering Physics is left out; it needs about 45 ECTS of physics, including quantum mechanics.",
 "Physics: Electromagnetics, Fusion & Space Engineering is left out; it needs earlier courses in electrical engineering and electromagnetic field theory or plasma physics (https://www.kth.se/en/studies/master/electromagnetics-fusion-and-space-engineering/entry-requirements-electromagnetics-fusion-space-engineering-1.13049)."
 ],
@@ -29506,6 +30038,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering"
+},
+{
+"t": "Deadlines",
+"u": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines"
 }
 ],
 "note": "2 years in English at Milano Leonardo; areas include AI, big data, HCI, cybersecurity and advanced hardware. Needs a minimum grade average and an English certificate; extra courses may be assigned to fill gaps.",
@@ -29928,6 +30464,11 @@
 "Master of Interaction Design",
 "A$28,935",
 "3"
+],
+[
+"Application fee",
+"A$100",
+"-"
 ]
 ],
 "links": [
@@ -30633,6 +31174,10 @@
 {
 "t": "Programme Page",
 "u": "https://ist.psu.edu/degree-programs/graduate/m-s-cybersecurity-analytics-and-operations"
+},
+{
+"t": "Master's Admission & Deadlines",
+"u": "https://ist.psu.edu/admissions/master-of-science"
 }
 ],
 "note": "Residential version.",
@@ -30736,6 +31281,10 @@
 [
 "Great Valley, per credit",
 "$2,072"
+],
+[
+"Application fee",
+"$85 (international)"
 ]
 ],
 "links": [
@@ -30746,6 +31295,10 @@
 {
 "t": "Great Valley Rates, Fall 2027",
 "u": "https://tuition.psu.edu/rates-effective-2027-fall-semester-medicine-law-great-valley-school-graduate-professional-studies"
+},
+{
+"t": "Application Fee",
+"u": "https://gradschool.psu.edu/faqs/how-much-is-the-application-fee"
 }
 ],
 "foot": "Penn State has already published its Fall 2027 rates."
@@ -30844,6 +31397,10 @@
 {
 "l": "Round 3 deadline",
 "d": "2027-03-24"
+},
+{
+"l": "Round 4 deadline",
+"d": "2027-06-10"
 },
 {
 "l": "Final round (5)",
@@ -31077,6 +31634,10 @@
 [
 "MS Computational Linguistics (2026-27 rate)",
 "$1,058 per credit; 43 credits ≈ $45,494 + quarterly fees"
+],
+[
+"Application fee",
+"$90"
 ]
 ],
 "links": [
@@ -31091,6 +31652,10 @@
 {
 "t": "MHCI+D Cost (apply page)",
 "u": "https://mhcid.washington.edu/apply/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.washington.edu/datasciencemasters/admission-requirements/"
 }
 ],
 "foot": "Both are fee-based programmes; everyone pays the same per-credit rate. MSIM needs a $500 deposit on accepting."
@@ -31474,6 +32039,10 @@
 [
 "MS Data Science total (tuition & fees)",
 "$74,072 before scholarship"
+],
+[
+"Application fee",
+"$95; $85 for Metropolitan College courses"
 ]
 ],
 "links": [
@@ -31484,6 +32053,10 @@
 {
 "t": "MSDS Tuition & Scholarships",
 "u": "https://www.bu.edu/cds-faculty/programs-admissions/ms-data-science/msds-tuition-scholarship-and-financial-aid/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.bu.edu/cds-faculty/programs-admissions/graduate-admissions-requirements/"
 }
 ],
 "foot": "Medical insurance (about $4,054 a year) is extra unless waived. 2027-28 rates not published yet."
@@ -32284,7 +32857,7 @@
 "u": "https://www.nottingham.ac.uk/study/postgraduate-taught/applying.html"
 }
 ],
-"note": "2:1 in any subject. A direct way to use a computing degree in business.",
+"note": "2:1 in any subject. A direct way to use a computing degree in business. You shouldn't already have studied much business analytics, and you need a 2:1 in at least one quantitative module.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -32538,6 +33111,10 @@
 {
 "t": "Programme Page",
 "u": "https://www.fu-berlin.de/en/studium/studienangebot/master/informatik/index.html"
+},
+{
+"t": "Application Deadlines",
+"u": "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html"
 }
 ],
 "note": "Taught in German: if your bachelor's wasn't taught in German, FU requires the DSH or an equivalent German exam. Deadlines: 31 May for winter, 15 Jan for summer.",
@@ -32958,12 +33535,20 @@
 [
 "Per academic year",
 "$30,318"
+],
+[
+"Application fee",
+"$75 (international)"
 ]
 ],
 "links": [
 {
 "t": "Graduate Tuition and Fees 2026-27",
 "u": "https://www.purdue.edu/treasurer/finance/bursar-office/tuition/fee-rates-2026-2027/graduate-tuition-and-fees-2026-2027/"
+},
+{
+"t": "Application Fee",
+"u": "https://business.purdue.edu/graduate-programs/residential/ms-business-analytics-and-information-management/application.php"
 }
 ],
 "foot": "Includes nonresident tuition $9,401, general service $4,859, international fee $200 and differential fee $562 per semester. 2027-28 rates not published yet."
@@ -33521,12 +34106,20 @@
 [
 "Course length",
 "33 units (11 courses)"
+],
+[
+"Application fee",
+"C$145"
 ]
 ],
 "links": [
 {
 "t": "Tuition per Course",
 "u": "https://calendar.ucalgary.ca/pages/416de8d4b1f340f6bbf17cb8cf6817d5"
+},
+{
+"t": "Application Fee",
+"u": "https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply"
 }
 ],
 "foot": "General student fees are extra."
@@ -33780,12 +34373,20 @@
 [
 "Tuition (first year)",
 "€16,000 plus regional tax"
+],
+[
+"Application fee",
+"€150 (admission test)"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Management",
 "u": "https://www.luiss.it/en/courses-and-masters-programmes/graduate-school/management"
+},
+{
+"t": "Application Fee",
+"u": "https://www.luiss.it/sites/default/files/media-documents/Bando%20di%20concorso%20Test%20Magistrale%202027%202028%20Studenti%20Extra-Ue%20INGLESE.pdf"
 }
 ],
 "foot": ""
@@ -34004,12 +34605,20 @@
 [
 "Course materials",
 "About C$2,600"
+],
+[
+"Application fee",
+"C$150"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Ivey MSc in Management: Digital Management",
 "u": "https://www.ivey.uwo.ca/msc/admission/cost/"
+},
+{
+"t": "Application Fee",
+"u": "https://www.registrar.uwo.ca/student_finances/fees_refunds/2026-27-Application-Fees.pdf"
 }
 ],
 "foot": ""
@@ -34176,12 +34785,20 @@
 [
 "Tuition, as listed on the course page",
 "$54,158.40"
+],
+[
+"Application fee",
+"$90 (international), plus a small service fee"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Entrepreneurial Leadership",
 "u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/"
+},
+{
+"t": "Application Fee",
+"u": "https://catalog.tamu.edu/graduate/admission/"
 }
 ],
 "foot": ""
@@ -35016,12 +35633,20 @@
 [
 "Student fees per semester",
 "$149-$445"
+],
+[
+"Application fee",
+"$80 (international)"
 ]
 ],
 "links": [
 {
 "t": "Professional Master's Tuition",
 "u": "https://www.colorado.edu/bursar/costs/graduate-costs/professional-masters/professional-masters-engineering"
+},
+{
+"t": "Application Fee",
+"u": "https://www.colorado.edu/ecee/admissions/graduate-admissions"
 }
 ],
 "foot": "The whole degree is 30 credits."
@@ -35320,12 +35945,20 @@
 [
 "With 60% waiver (per year)",
 "€7,720"
+],
+[
+"Application fee",
+"€100"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Innovation, Technology & Entrepreneurship",
 "u": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees"
+},
+{
+"t": "Application Fee",
+"u": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions"
 }
 ],
 "foot": ""
@@ -35394,12 +36027,20 @@
 [
 "Per course",
 "$4,484"
+],
+[
+"Application fee",
+"$90 (international)"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Quantum Computing",
 "u": "https://exst.umd.edu/professionals-post-baccalaureates/professional-graduate-programs/science-academy/tuition-fees"
+},
+{
+"t": "Application Fee",
+"u": "https://gradschool.umd.edu/admissions/international-admissions"
 }
 ],
 "foot": "Mandatory fees are extra. 2027-28 rates aren't out yet."
@@ -35482,6 +36123,10 @@
 [
 "First-year total",
 "₹35,800"
+],
+[
+"Application fee",
+"₹800 (₹400 for SC, ST and PwD)"
 ]
 ],
 "links": [
@@ -35614,12 +36259,21 @@
 "Length",
 "12 months",
 "24 months"
+],
+[
+"Application fee",
+"C$150",
+"C$150"
 ]
 ],
 "links": [
 {
 "t": "International Master's Tuition",
 "u": "https://uwaterloo.ca/finance/masters-and-phd-program-tuition-winter-2027-international"
+},
+{
+"t": "Application Fee",
+"u": "https://uwaterloo.ca/future-graduate-students/admissions/how-to-apply"
 }
 ],
 "foot": "Waterloo has three terms a year."
@@ -35792,12 +36446,20 @@
 [
 "Programme cost",
 "$51,000"
+],
+[
+"Application fee",
+"$81 ($75 + $6 for international applicants)"
 ]
 ],
 "links": [
 {
 "t": "Fee source: Quantum Computing",
 "u": "https://www.physics.wisc.edu/graduate/msqc-program/"
+},
+{
+"t": "Application Fee",
+"u": "https://grad.wisc.edu/apply/"
 }
 ],
 "foot": ""
@@ -35984,6 +36646,10 @@
 [
 "Total",
 "€29,680"
+],
+[
+"Application fee",
+"€115"
 ]
 ],
 "links": [
@@ -36150,6 +36816,10 @@
 [
 "Tuition, whole course (with GST)",
 "S$63,220"
+],
+[
+"Application fee",
+"S$100"
 ]
 ],
 "links": [
