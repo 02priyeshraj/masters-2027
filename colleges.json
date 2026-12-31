@@ -33583,9 +33583,13 @@
 {
 "t": "Fees and Contributions",
 "u": "https://www.uzh.ch/en/studies/application/fees.html"
+},
+{
+"t": "Swiss University Fees 2026-27 (swissuniversities)",
+"u": "https://www.swissuniversities.ch/en/themen/lehre-studium/information-on-studies/tuition-fees/tuition-fees-at-universities"
 }
 ],
-"foot": "Roughly CHF 879 per semester in total."
+"foot": "CHF 879 per semester in total (2026-27)."
 },
 "notes": [
 "Applicants who need a visa (as Indian citizens do) must apply 1 Jan-28 Feb 2027 for fall 2027; others have until 30 Apr.",
@@ -33596,19 +33600,11 @@
 "recheck": [
 {
 "w": "Fall 2027 dates and GRE rule: read again when Zurich's site is back",
-"x": "The site didn't answer on 24 December, so the 1 January to 28 February window and the GRE rule come from search copies of its own pages",
+"x": "Zurich's site hasn't opened for us since 24 December (last tried on 31 December, on two different connections). The 1 January to 28 February window and the GRE rule come from search copies of its own pages. An older copy calls the GRE only recommended, so check before you book the test",
 "u": "https://www.uzh.ch/en/studies/application/deadlines.html",
 "s": "conf",
-"t": "date",
-"d": "2026-12-25"
-},
-{
-"w": "Semester fees (CHF 720 + 100 + 59)",
-"x": "Zurich's site still didn't open on 25 December, so the fee couldn't be read again",
-"u": "https://www.uzh.ch/en/studies/application/fees.html",
-"d": "2026-12-25",
-"s": "conf",
-"t": "fee"
+"d": "2026-12-31",
+"t": "date"
 }
 ],
 "pages": [

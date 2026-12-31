@@ -2700,9 +2700,9 @@
    "recheck": [
     {
      "w": "2027 call, amount and deadline",
-     "x": "The Charpak Master page is closed to visitors. Campus France's main Charpak page currently describes only the short training and exchange awards, so don't count on this one.",
+     "x": "The Charpak Master page is closed to visitors. Campus France India now says Charpak offers two types of funding, summer training and exchange, and lists no full master's award, so don't count on this one.",
      "u": "https://www.inde.campusfrance.org/charpak-master-s-scholarship",
-     "d": "2026-12-25",
+     "d": "2026-12-31",
      "s": "conf",
      "t": "award"
     }
@@ -2715,6 +2715,57 @@
    "cover": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
+  },
+  {
+   "id": "fr-legrand",
+   "region": "France",
+   "name": "Legrand Empowering Scholarship",
+   "provider": "Legrand India with the Franco-Indian Education Trust (listed by Campus France India)",
+   "kind": "ext",
+   "scope": {
+    "countries": [
+     "France"
+    ]
+   },
+   "apply": "separate",
+   "value": "₹59,500 a month from September to June, plus visa and Campus France fees waived; can be renewed for a second year",
+   "coverNote": "Living money only (about ₹5.95 lakh for ten months); doesn't pay tuition",
+   "deadlines": [],
+   "elig": [
+    "Indian citizens living in India, under 30 when they apply, with a place on a master's in France.",
+    "Low-income families only: yearly income below ₹8 lakh from all sources. They ask for two years of tax returns or Form 16, so a salary above that can rule you out.",
+    "Management, science, engineering, finance or social science. Good school and bachelor's marks.",
+    "Preference for people with disabilities, LGBTQ applicants, children of single mothers, and children of armed forces personnel who died in service."
+   ],
+   "links": [
+    {
+     "t": "Legrand scholarship (2026 round)",
+     "u": "https://www.inde.campusfrance.org/legrand-empowering-scholarship"
+    },
+    {
+     "t": "Franco-Indian Education Trust",
+     "u": "https://www.inde.campusfrance.org/franco-indian-education-trust-0"
+    }
+   ],
+   "tag": "Family income below ₹8 lakh",
+   "recheck": [
+    {
+     "w": "2027 round: dates and amount",
+     "x": "Not out yet. The 2026 round ran from 18 May to 5 June 2026.",
+     "u": "https://www.inde.campusfrance.org/legrand-empowering-scholarship",
+     "d": "2026-12-31",
+     "s": "pub",
+     "t": "award"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "when": "In 2026, results were due at the end of June or early July, after you have your admission.",
+   "paid": "A monthly stipend during the academic year; tuition isn't paid."
   },
   {
    "id": "fr-psl-cs-grant",
