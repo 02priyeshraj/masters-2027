@@ -16204,11 +16204,11 @@
 "recheck": [
 {
 "w": "Detailed Fall 2027 admission guideline",
-"x": "Comes out in March 2027 (window 6-13 Apr)",
+"x": "Comes out in March 2027. The Graduate School's site hasn't opened for us (last tried on 31 December), so the 6 to 13 April window comes from a search copy of its schedule page",
 "u": "https://graduate.yonsei.ac.kr/graduate_en/admission/forein_fall_schedule.do",
+"d": "2026-12-31",
 "s": "pub",
-"t": "date",
-"d": "2026-12-25"
+"t": "date"
 },
 {
 "w": "Yonsei tuition for Fall 2027",

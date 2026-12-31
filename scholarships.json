@@ -6649,12 +6649,23 @@
    ],
    "deadlines": [],
    "elig": [
-    "Automatic for non-Korean students admitted through the international track."
+    "Automatic for full-time international students admitted through the international track.",
+    "Not for students who already get a full-tuition scholarship from the Graduate School."
    ],
    "links": [
     {
-     "t": "Yonsei graduate scholarships for international students",
-     "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
+     "t": "Yonsei Graduate School scholarships",
+     "u": "https://graduate.yonsei.ac.kr/graduate_en/academic/scholarship02.do"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "Amount and rules: read again when the site opens",
+     "x": "Yonsei's Graduate School site hasn't opened for us (last tried on 31 December), so these details come from search copies of its own pages.",
+     "u": "https://graduate.yonsei.ac.kr/graduate_en/academic/scholarship02.do",
+     "d": "2026-12-31",
+     "s": "conf",
+     "t": "award"
     }
    ],
    "fields": [
@@ -6662,7 +6673,6 @@
     "biz",
     "phys"
    ],
-   "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Paid each semester while you're enrolled."
   },
@@ -6697,13 +6707,22 @@
      "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do"
     }
    ],
+   "recheck": [
+    {
+     "w": "Amounts and rules: read again when the site opens",
+     "x": "Yonsei's Graduate School site hasn't opened for us (last tried on 31 December), so these details come from search copies of its own pages.",
+     "u": "https://graduate.yonsei.ac.kr/graduate_en/scholar/foreigner_scholar.do",
+     "d": "2026-12-31",
+     "s": "conf",
+     "t": "award"
+    }
+   ],
    "fields": [
     "it",
     "biz",
     "phys"
    ],
    "noDate": "No form: your department recommends you",
-   "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -16440,9 +16459,9 @@
    "recheck": [
     {
      "w": "2027 round",
-     "x": "Only the 2026 form is published.",
+     "x": "Only the 2026 form was published when we last read the page. On 31 December the site only showed a server error.",
      "u": "https://shastriinstitute.org/pradeepkharescholarships2026",
-     "d": "2026-12-25",
+     "d": "2026-12-31",
      "s": "pub",
      "t": "award"
     }
