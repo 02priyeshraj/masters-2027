@@ -536,7 +536,14 @@
    "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly.",
+   "nx": {
+    "m": "2027-06",
+    "v": "Opens",
+    "s": "est",
+    "x": "Rhodes says applications reopen in 2027 for 2028 entry. The India round usually opens in June and closes in late July.",
+    "u": ""
+   }
   },
   {
    "id": "cam-gates",
@@ -2215,7 +2222,14 @@
    "closed": true,
    "recheck": [],
    "when": "Decision at the end of March 2027.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly.",
+   "nx": {
+    "m": "2027-11",
+    "v": "Opens",
+    "s": "est",
+    "x": "You apply with the master's application, and the last window was 1-30 November 2026.",
+    "u": ""
+   }
   },
   {
    "id": "ch-epfl-excellence",
@@ -2700,7 +2714,14 @@
    ],
    "nom": true,
    "when": "Results from 12 Apr 2027.",
-   "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France."
+   "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France.",
+   "nx": {
+    "m": "2027-10",
+    "v": "Opens",
+    "s": "est",
+    "x": "Expect the call in October 2027. Your university nominates you and its own deadline is usually in November. You can't get it if you're already studying in France.",
+    "u": ""
+   }
   },
   {
    "id": "fr-charpak-master",
@@ -3816,7 +3837,14 @@
    "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly.",
+   "nx": {
+    "m": "2027-06",
+    "v": "Opens",
+    "s": "est",
+    "x": "Stanford says the application for the 2028 cohort opens in summer 2027. The round usually opens in June and closes in early October.",
+    "u": ""
+   }
   },
   {
    "id": "mit-eecs-funding",
@@ -6354,7 +6382,14 @@
    "closed": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly.",
+   "nx": {
+    "m": "2027-04",
+    "v": "Opens",
+    "s": "est",
+    "x": "The India round usually takes preliminary forms in April and May 2027, for 2028 entry.",
+    "u": ""
+   }
   },
   {
    "id": "jp-jasso-honors",
@@ -7913,7 +7948,14 @@
    "cover": [],
    "recheck": [],
    "when": "Results in April 2027.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
+   "paid": "Usually credited against your tuition after enrolment; check the terms.",
+   "nx": {
+    "m": "2027-10",
+    "v": "Opens",
+    "s": "est",
+    "x": "Universities usually choose their candidates in October, so ask yours in September.",
+    "u": ""
+   }
   },
   {
    "id": "ca-ogs-intl",
@@ -11079,7 +11121,14 @@
    "closed": true,
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
+   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full).",
+   "nx": {
+    "m": "",
+    "v": "Opens",
+    "s": "est",
+    "x": "It goes to people who apply in the first admission round, so apply in that round for 2028-29. Padua hasn't published the dates.",
+    "u": ""
+   }
   },
   {
    "id": "it-gsom",
@@ -14692,7 +14741,14 @@
    "closed": true,
    "deadlines": [],
    "when": "Check your status on the application site; the 2026/27 results went up from 8 October 2026.",
-   "paid": "Tuition goes straight to the university. The living allowance is paid every four months, after your progress report."
+   "paid": "Tuition goes straight to the university. The living allowance is paid every four months, after your progress report.",
+   "nx": {
+    "m": "",
+    "v": "Opens",
+    "s": "est",
+    "x": "The application site says 2027/2028 is closed and gives no date for the next round.",
+    "u": ""
+   }
   },
   {
    "id": "my-mtcp",
@@ -16495,7 +16551,14 @@
    ],
    "closed": true,
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly.",
+   "nx": {
+    "m": "2027-06",
+    "v": "Opens",
+    "s": "est",
+    "x": "The last round opened in June 2026 and closed for international students on 19 August.",
+    "u": ""
+   }
   },
   {
    "id": "ca-khare",

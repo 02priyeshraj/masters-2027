@@ -2082,6 +2082,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "The last round ran from 15 September to 8 December 2026, so expect the same months in 2027.",
+"u": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines"
 }
 },
 {
@@ -3632,6 +3639,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "set",
+"x": "Cambridge says it expects to take new applications again in early September. The last round ran from 9 September to 8 December 2026.",
+"u": ""
 }
 },
 {
@@ -3668,6 +3682,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "set",
+"x": "Cambridge says it expects to take new applications again in early September. The last round ran from 9 September to 8 December 2026.",
+"u": ""
 }
 },
 {
@@ -5051,6 +5072,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-11",
+"v": "Opens",
+"s": "est",
+"x": "ETH's last window ran 1-30 November 2026. Expect November 2027 for autumn 2028.",
+"u": ""
 }
 },
 {
@@ -5083,6 +5111,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-11",
+"v": "Opens",
+"s": "est",
+"x": "ETH's last window ran 1-30 November 2026. Expect November 2027 for autumn 2028.",
+"u": ""
 }
 },
 {
@@ -5115,6 +5150,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-11",
+"v": "Opens",
+"s": "est",
+"x": "ETH's last window ran 1-30 November 2026. Expect November 2027 for autumn 2028.",
+"u": ""
 }
 },
 {
@@ -5148,6 +5190,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-11",
+"v": "Opens",
+"s": "est",
+"x": "ETH's last window ran 1-30 November 2026. Expect November 2027 for autumn 2028.",
+"u": ""
 }
 }
 ],
@@ -9184,6 +9233,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Berkeley's yearly calendar shows applications opening in September. The last round closed on 1 December 2026.",
+"u": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/"
 }
 },
 {
@@ -9209,6 +9265,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Berkeley's yearly calendar shows applications opening in September. The last round closed on 1 December 2026.",
+"u": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions/"
 }
 },
 {
@@ -11967,6 +12030,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-08",
+"v": "Closes",
+"s": "est",
+"x": "The department lists a Winter 2028 start with an international deadline of 1 August 2027, but McGill's admissions page shows no winter intake, so ask first. Otherwise, fall applications open on 15 September and close on 15 December.",
+"u": "https://www.mcgill.ca/compsci/programs/graduate-studies/masters-thesis"
 }
 },
 {
@@ -11996,6 +12066,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "McGill lists 15 September as the opening date for fall intakes and 15 December as the international deadline.",
+"u": ""
 }
 },
 {
@@ -12119,6 +12196,14 @@
 "s": "pub",
 "t": "fee",
 "d": "2026-12-25"
+},
+{
+"w": "MSc Computer Science (Thesis): is there a Winter 2028 start?",
+"x": "The department lists one, with an international deadline of 1 August 2027. McGill's admissions page shows no winter intake for this course.",
+"u": "https://www.mcgill.ca/compsci/programs/graduate-studies/masters-thesis",
+"d": "2027-01-02",
+"s": "conf",
+"t": "date"
 }
 ],
 "pages": [
@@ -12506,6 +12591,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-10",
+"v": "Opens",
+"s": "set",
+"x": "Toronto says Fall 2028 applications open in October 2027. The last round closed on 1 December.",
+"u": "https://web.cs.toronto.edu/graduate/how-to-apply"
 }
 },
 {
@@ -12539,6 +12631,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-10",
+"v": "Opens",
+"s": "set",
+"x": "Toronto says Fall 2028 applications open in October 2027. They usually close in early December.",
+"u": "https://mscac.utoronto.ca/apply/"
 }
 },
 {
@@ -15052,6 +15151,13 @@
 "fit": {
 "k": "test",
 "w": "Entrance exam in August plus a TOEFL score"
+},
+"nx": {
+"m": "2027-05",
+"v": "Opens",
+"s": "est",
+"x": "Next is the summer exam for April 2028 entry. Applications are expected in late May to early June 2027, and the guide is due in late April 2027.",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
 }
 },
 {
@@ -15113,6 +15219,13 @@
 "fit": {
 "k": "test",
 "w": "Entrance exam in August plus a TOEFL score"
+},
+"nx": {
+"m": "2027-05",
+"v": "Opens",
+"s": "est",
+"x": "Next is the summer exam for April 2028 entry. Applications are expected in late May to early June 2027, and the guide is due in late April 2027.",
+"u": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml"
 }
 }
 ],
@@ -19662,6 +19775,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Korea University's last international round ran 1-10 September 2026, so expect a short window around September 2027.",
+"u": "https://graduate2.korea.ac.kr/admission/schedule.html"
 }
 },
 {
@@ -19687,6 +19807,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Korea University's last international round ran 1-10 September 2026, so expect a short window around September 2027.",
+"u": "https://graduate2.korea.ac.kr/admission/schedule.html"
 }
 }
 ],
@@ -20141,6 +20268,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20170,6 +20304,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20199,6 +20340,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20229,6 +20377,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20258,6 +20413,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20287,6 +20449,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20320,6 +20489,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "set",
+"x": "Carnegie Mellon says applications open in September 2027 for fall 2028 entry. The last round closed on 9 December.",
+"u": "https://www.ri.cmu.edu/education/graduate/mscv/apply"
 }
 },
 {
@@ -20357,6 +20533,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20390,6 +20573,13 @@
 "fit": {
 "k": "test",
 "w": "GRE score needed"
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "set",
+"x": "Carnegie Mellon says applications open in September 2027 for fall 2028 entry. The last round closed on 9 December.",
+"u": "https://mrsd.ri.cmu.edu/apply/"
 }
 },
 {
@@ -20423,6 +20613,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "est",
+"x": "Carnegie Mellon's School of Computer Science says its application reopens in fall 2027 for fall 2028 entry. The last round ran from 9 September to 9 December 2026.",
+"u": "https://www.csd.cmu.edu/academics/masters/admissions"
 }
 },
 {
@@ -20456,6 +20653,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-09",
+"v": "Opens",
+"s": "set",
+"x": "Carnegie Mellon says applications open in September 2027 for fall 2028 entry. The last round closed on 9 December.",
+"u": "https://privacy.cs.cmu.edu/masters/admissions/index.html"
 }
 },
 {
@@ -24467,6 +24671,13 @@
 "fit": {
 "k": "yes",
 "w": ""
+},
+"nx": {
+"m": "2027-12",
+"v": "Closes",
+"s": "est",
+"x": "Semester One 2028 starts on 28 February 2028. Its closing date isn't out yet; for 2027 it was 8 December.",
+"u": ""
 }
 },
 {

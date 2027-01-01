@@ -28,6 +28,9 @@ WORD = re.compile(r"(?i)deadline|clos(?:e|es|ing)\b|apply|application|admission|
 NOISE = re.compile(r"(?i)cookie|©|copyright|last (?:updated|modified)|webinar|seminar|workshop|newsletter|open day|info(?:rmation)? session|posted on|published on|read more|press release|event\b")
 COUNT = re.compile(r"(?i)\b\d+\s+(?:days?|hours?|weeks?)\s+(?:remaining|left|to go|ago)\b")
 NEW = re.compile(r"2027\s?[-–/]\s?(?:20)?28|(?i:(?:fall|autumn|september|october|spring|summer|winter)\s+(?:semester\s+)?202[78])")
+Y28 = re.compile(r"(?i)(?<!\d[-–/])(?<!\d [-–/] )(?:\bAY\s?)?2028\s?[-–/]\s?(?:20)?29|\b(?:fall|autumn|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?)\s+(?:semester\s+)?2028\b|(?<![-–/])\b2028\s+(?:entry|intake|admissions?|applications?|cohort)\b|\bentry in 2028\b|\bin 2028\b")
+NEXT = re.compile(r"(?i)\bre-?open|\bnext (?:application |admissions? )?(?:round|window|cycle|call)\b.{0,80}\b(?:open|start|begin|2027|2028)|\b(?:applications?|admissions?|portal) (?:for .{0,40} )?will (?:next )?open\b")   # when a closed round comes back, even without a date
+Y28_NOT = re.compile(r"(?i)juniors?\b|20(?:25|26|27)\s?/\s?\d\d to academic year|estimate|defer|January 2028|second year|tuition|through to|residency|class of 2028|– August 2028|ordinary passport")   # not news about a new round
 HOST = defaultdict(lambda: threading.Semaphore(2))   # at most two requests at a time to one site
 
 
@@ -73,7 +76,12 @@ def fetch(url):
         return {"status": "broken", "why": "HTTP %d" % r.status_code}
     if "pdf" in r.headers.get("content-type", "") or page.lower().endswith(".pdf"):
         return {"status": "ok", "pdf": hashlib.sha256(r.content).hexdigest()[:16], "lines": []}
-    return {"status": "ok", "lines": facts(r.content, "" if anchor.startswith(":~") or "=" in anchor else anchor)}
+    lines = facts(r.content, "" if anchor.startswith(":~") or "=" in anchor else anchor)
+    soup = BeautifulSoup(r.content, "html.parser")
+    for t in soup(["script", "style", "nav", "footer", "header"]):
+        t.decompose()
+    nx = [l for l in (re.sub(r"\s+", " ", x).strip() for x in soup.get_text("\n").split("\n")) if NEXT.search(l) and len(l) < 500 and not NOISE.search(l)]
+    return {"status": "ok", "lines": lines, **({"nx": list(dict.fromkeys(nx))[:5]} if nx else {})}
 
 
 def collect():
@@ -89,6 +97,8 @@ def collect():
         for x in c["courses"]:
             for l in x["links"]:
                 add(l["u"], "course", x["id"], x["name"] + ", " + c["short"], l["t"])
+            if x.get("nx", {}).get("u"):
+                add(x["nx"]["u"], "course", x["id"], x["name"] + ", " + c["short"], "Next round (2028)")
         for f in [c["fees"]] + c.get("feesMore", []):
             for l in f["links"]:
                 add(l["u"], "college", c["id"], c["short"] + ", fees", l["t"])
@@ -100,11 +110,30 @@ def collect():
     for x in s["scholarships"]:
         for l in x["links"]:
             add(l["u"], "schol", x["id"], x["name"], l["t"])
+        if x.get("nx", {}).get("u"):
+            add(x["nx"]["u"], "schol", x["id"], x["name"], "Next round (2028)")
         for r in x.get("recheck", []):
             add(r["u"], "schol", x["id"], x["name"], r["w"]); open_.add(r["u"])
     for w in s.get("work", []):
         add(w["u"], "guide", "", "Part-time work, " + w["r"], "Official page")
     return dict(where), open_
+
+
+def snip(l, n=220):
+    """The part of a long line that stands around the 2028 mention."""
+    m = Y28.search(l)
+    a = max(0, m.end() - n + 40) if m and m.end() > n else 0
+    return ("…" if a else "") + l[a:a + n]
+
+
+def y28(state, where, prev, day):
+    """Every page that mentions entry in 2028 or says when it reopens, with the day it was first seen: the site's 2028 backup page lists them."""
+    old = {x["u"]: x["d"] for x in prev.get("y28", [])}; out = []
+    for u, p in sorted(state.items()):
+        ls = list(dict.fromkeys([snip(l) for l in p.get("lines", []) + p.get("nx", []) if Y28.search(l) and not Y28_NOT.search(l)] + [l[:220] for l in p.get("nx", []) if re.search(r"(?i)\bre-?open", l) and not re.search(r"2026|doors", l)]))
+        if ls and u in where:
+            out.append({"u": u, "d": old.get(u, day), "now": ls[:3], "where": where[u][:6]})
+    return sorted(out, key=lambda x: (x["d"], x["u"]), reverse=True)
 
 
 def main():
@@ -137,13 +166,13 @@ def main():
                 came = ["The PDF was replaced with a new version."]
             if gone or came:
                 changed.append({"u": u, "d": TODAY.isoformat(), "before": [l[:220] for l in gone[:4]], "now": [l[:220] for l in came[:4]],
-                                "np": u in open_ and any(NEW.search(l) for l in came), "where": where[u][:6]})
-    changed.sort(key=lambda x: (not x["np"], not x["now"], x["where"][0]["l"]))
+                                "np": u in open_ and any(NEW.search(l) for l in came), "y": any(Y28.search(l) and not Y28_NOT.search(l) for l in came), "where": where[u][:6]})
+    changed.sort(key=lambda x: (not x["y"], not x["np"], not x["now"], x["where"][0]["l"]))
     prev = json.loads(UPDATES.read_text(encoding="utf8")) if UPDATES.exists() else {}
     seen = {x["u"] for x in changed}
     kept = [x for x in prev.get("changed", []) if x["u"] not in seen and x["u"] in where and (TODAY - dt.date.fromisoformat(x["d"])).days < KEEP_DAYS]
     dead = [x for x in broken if x["n"] >= 2]   # two weeks in a row, so a short outage doesn't count
-    UPDATES.write_text(json.dumps({"checked": TODAY.isoformat(), "pages": len(res), "blocked": len(blocked), "changed": changed + kept,
+    UPDATES.write_text(json.dumps({"checked": TODAY.isoformat(), "pages": len(res), "blocked": len(blocked), "changed": changed + kept, "y28": y28(state, where, prev, TODAY.isoformat()),
                                    "broken": [{k: x[k] for k in ("u", "why", "where")} for x in dead]}, ensure_ascii=False, indent=0), encoding="utf8")
     STATE.write_text(json.dumps({"v": 2, "pages": state}, indent=0, ensure_ascii=False, sort_keys=True), encoding="utf8")
 
@@ -154,7 +183,7 @@ def main():
         head += ["First run in this format: this week's lines were saved, and changes are reported from the next run.", ""]
     body = []
     for x in changed:
-        body.append("- **%s** (%s)%s  \n  %s" % (x["where"][0]["l"], x["where"][0]["p"], " **may answer a not-confirmed item**" if x["np"] else "", x["u"]))
+        body.append("- **%s** (%s)%s  \n  %s" % (x["where"][0]["l"], x["where"][0]["p"], (" **mentions 2028**" if x["y"] else "") + (" **may answer a not-confirmed item**" if x["np"] else ""), x["u"]))
         body += ["  - before: " + q(l) for l in x["before"]] + ["  - now: " + q(l) for l in x["now"]]
     if broken:
         body += ["", "## Didn't open", ""] + ["- %s: %s, %d in a row  \n  %s" % (x["where"][0]["l"], x["why"], x["n"], x["u"]) for x in broken]

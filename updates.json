@@ -84,5 +84,718 @@
 ]
 }
 ],
-"broken": []
+"broken": [],
+"y28": [
+{
+"u": "https://www.ri.cmu.edu/education/graduate/mscv/apply",
+"d": "2027-01-02",
+"now": [
+"The application portal will open in September 2027. All admitted students will begin the program in Fall 2028."
+],
+"where": [
+{
+"t": "course",
+"id": "cmu-mscv",
+"l": "MS Computer Vision, CMU",
+"p": "How to Apply"
+},
+{
+"t": "course",
+"id": "cmu-mscv",
+"l": "MS Computer Vision, CMU",
+"p": "Next round (2028)"
+}
+]
+},
+{
+"u": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
+"d": "2027-01-02",
+"now": [
+"to be notified when applications reopen in 2027, for entry to University of Oxford in 2028."
+],
+"where": [
+{
+"t": "schol",
+"id": "ox-rhodes-india",
+"l": "Rhodes Scholarship for India",
+"p": "What the scholarship covers"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmphia/requirements",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Human-Inspired Artificial Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-hiai",
+"l": "MPhil Human-Inspired Artificial Intelligence, Cambridge",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmphia/finance",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Human-Inspired Artificial Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-hiai",
+"l": "MPhil Human-Inspired Artificial Intelligence, Cambridge",
+"p": "Fees & Funding"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmphia/apply",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Human-Inspired Artificial Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-hiai",
+"l": "MPhil Human-Inspired Artificial Intelligence, Cambridge",
+"p": "How to Apply"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/iethmphia",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Human-Inspired Artificial Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-hiai",
+"l": "MPhil Human-Inspired Artificial Intelligence, Cambridge",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl/requirements",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Machine Learning and Machine Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-mlmi",
+"l": "MPhil Machine Learning & Machine Intelligence, Cambridge",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl/finance",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Machine Learning and Machine Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-mlmi",
+"l": "MPhil Machine Learning & Machine Intelligence, Cambridge",
+"p": "Fees & Funding"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl/apply",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Machine Learning and Machine Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-mlmi",
+"l": "MPhil Machine Learning & Machine Intelligence, Cambridge",
+"p": "How to Apply"
+}
+]
+},
+{
+"u": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl",
+"d": "2027-01-02",
+"now": [
+"Course closed for this cycle: Machine Learning and Machine Intelligence is no longer accepting applications for this cycle. It is expected to re-open for new applications in early September."
+],
+"where": [
+{
+"t": "course",
+"id": "cam-mlmi",
+"l": "MPhil Machine Learning & Machine Intelligence, Cambridge",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
+"d": "2027-01-02",
+"now": [
+"Apply for 2028 entry",
+"Applications for entry in 2028 will open in September 2027.",
+"If you are interested in starting your studies in 2028, please complete our web form and we will let you know as soon as our application portal opens for 2028 entry."
+],
+"where": [
+{
+"t": "course",
+"id": "lan-biem",
+"l": "MSc Business Innovation & Entrepreneurial Management, Lancaster",
+"p": "Application Deadline"
+},
+{
+"t": "course",
+"id": "lan-mai",
+"l": "MSc Management & Artificial Intelligence, Lancaster",
+"p": "Application Deadline"
+}
+]
+},
+{
+"u": "https://www.ku.dk/studies/masters/quantum-information-science",
+"d": "2027-01-02",
+"now": [
+"Starting in 2028, you can apply for focused 1-year master’s degrees, 2-year master’s degrees, and several new types of degrees for working professionals, combining study and relevant work."
+],
+"where": [
+{
+"t": "course",
+"id": "ku-qis",
+"l": "MSc Quantum Information Science, Copenhagen",
+"p": "Course Details & Admission Requirements"
+}
+]
+},
+{
+"u": "https://www.ku.dk/studies/masters/it-and-cognition",
+"d": "2027-01-02",
+"now": [
+"Starting in 2028, you can apply for focused 1-year master’s degrees, 2-year master’s degrees, and several new types of degrees for working professionals, combining study and relevant work."
+],
+"where": [
+{
+"t": "course",
+"id": "ku-itc",
+"l": "MSc IT and Cognition, Copenhagen",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.ku.dk/studies/masters/computer-science",
+"d": "2027-01-02",
+"now": [
+"Starting in 2028, you can apply for focused 1-year master’s degrees, 2-year master’s degrees, and several new types of degrees for working professionals, combining study and relevant work."
+],
+"where": [
+{
+"t": "course",
+"id": "ku-cs-dk",
+"l": "MSc Computer Science, Copenhagen",
+"p": "Programme Page"
+}
+]
+},
+{
+"u": "https://www.csd.cmu.edu/academics/masters/admissions",
+"d": "2027-01-02",
+"now": [
+"The application will reopen in fall 2027 for entry fall 2028"
+],
+"where": [
+{
+"t": "course",
+"id": "cmu-mscs",
+"l": "MS Computer Science, CMU",
+"p": "Admission Requirements"
+},
+{
+"t": "course",
+"id": "cmu-mscs",
+"l": "MS Computer Science, CMU",
+"p": "Next round (2028)"
+},
+{
+"t": "course",
+"id": "cmu-msml",
+"l": "MS Machine Learning, CMU",
+"p": "Next round (2028)"
+},
+{
+"t": "course",
+"id": "cmu-mcds",
+"l": "Master of Computational Data Science (MCDS), CMU",
+"p": "Next round (2028)"
+},
+{
+"t": "course",
+"id": "cmu-msaii",
+"l": "MS Artificial Intelligence and Innovation (MSAII), CMU",
+"p": "Next round (2028)"
+},
+{
+"t": "course",
+"id": "cmu-miis",
+"l": "MS Intelligent Information Systems (MIIS), CMU",
+"p": "Next round (2028)"
+}
+]
+},
+{
+"u": "https://web.cs.toronto.edu/graduate/msc",
+"d": "2027-01-02",
+"now": [
+"Applications for Fall 2028 will open in October 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "uoft-mscs",
+"l": "MSc Computer Science (research, thesis), U of T",
+"p": "Programme Details & Funding"
+},
+{
+"t": "schol",
+"id": "ca-uoft-mscs",
+"l": "U of T MSc Computer Science funding package",
+"p": "Course page"
+}
+]
+},
+{
+"u": "https://web.cs.toronto.edu/graduate/how-to-apply",
+"d": "2027-01-02",
+"now": [
+"Applications for Fall 2028 will open in October 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "uoft-mscs",
+"l": "MSc Computer Science (research, thesis), U of T",
+"p": "How to Apply (deadline)"
+},
+{
+"t": "course",
+"id": "uoft-mscs",
+"l": "MSc Computer Science (research, thesis), U of T",
+"p": "Next round (2028)"
+},
+{
+"t": "college",
+"id": "toronto",
+"l": "U of T, fees",
+"p": "Application Fee"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-cyber",
+"l": "MSc Cyber Security, Privacy and Trust, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/971-cyber-security-privacy-and-trust",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-cyber",
+"l": "MSc Cyber Security, Privacy and Trust, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-statds",
+"l": "MSc Statistics with Data Science, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-statds",
+"l": "MSc Statistics with Data Science, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-ds",
+"l": "MSc Data Science, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/902-data-science",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-ds",
+"l": "MSc Data Science, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/897-entrepreneurship-and-innovation",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early July 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-ei",
+"l": "MSc Entrepreneurship & Innovation, Edinburgh",
+"p": "Course Details & Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/871-high-performance-computing-with-data-science#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-hpcds",
+"l": "MSc High Performance Computing with Data Science (EPCC), Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/871-high-performance-computing-with-data-science",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-hpcds",
+"l": "MSc High Performance Computing with Data Science (EPCC), Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-di",
+"l": "MSc Design Informatics, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/803-design-informatics",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-di",
+"l": "MSc Design Informatics, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/290-speech-and-language-processing#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-slp",
+"l": "MSc Speech and Language Processing, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/290-speech-and-language-processing",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-slp",
+"l": "MSc Speech and Language Processing, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/187-high-performance-computing#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-hpc",
+"l": "MSc High Performance Computing (EPCC), Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/187-high-performance-computing",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-hpc",
+"l": "MSc High Performance Computing (EPCC), Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/1153-statistics-with-artificial-intelligence#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-statai",
+"l": "MSc Statistics with Artificial Intelligence, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/1153-statistics-with-artificial-intelligence",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-statai",
+"l": "MSc Statistics with Artificial Intelligence, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-cs",
+"l": "MSc Computer Science, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/110-computer-science",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-cs",
+"l": "MSc Computer Science, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence#entry-requirements",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-ai",
+"l": "MSc Artificial Intelligence, Edinburgh",
+"p": "Entry Requirements"
+}
+]
+},
+{
+"u": "https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence",
+"d": "2027-01-02",
+"now": [
+"These entry requirements are for the 2027-28 academic year and requirements for future academic years may differ. Entry requirements for the 2028-29 academic year will be published in early Oct 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "ed-ai",
+"l": "MSc Artificial Intelligence, Edinburgh",
+"p": "Course Details"
+}
+]
+},
+{
+"u": "https://privacy.cs.cmu.edu/masters/admissions/index.html",
+"d": "2027-01-02",
+"now": [
+"Admissions for 2027-28 is closed. Admissions for 2028-29 will open in September 2027."
+],
+"where": [
+{
+"t": "course",
+"id": "cmu-privacy",
+"l": "Master's in Privacy Engineering and AI Governance, CMU",
+"p": "Admission Requirements"
+},
+{
+"t": "course",
+"id": "cmu-privacy",
+"l": "Master's in Privacy Engineering and AI Governance, CMU",
+"p": "Next round (2028)"
+}
+]
+},
+{
+"u": "https://mscac.utoronto.ca/apply/",
+"d": "2027-01-02",
+"now": [
+"Fall 2027 applications are now closed. The application deadline was December 1, 2026, at 11:59 p.m. ET. Fall 2028 applications will open in October 2027.",
+"Fall 2027 applications are now closed. The application deadline was December 1, 2026, at 11:59 p.m. ET. Fall 2028 applications will open in October 2027.​"
+],
+"where": [
+{
+"t": "course",
+"id": "uoft-mscac",
+"l": "MSc in Applied Computing (MScAC), U of T",
+"p": "Entry Requirements & Application"
+},
+{
+"t": "course",
+"id": "uoft-mscac",
+"l": "MSc in Applied Computing (MScAC), U of T",
+"p": "Next round (2028)"
+}
+]
+},
+{
+"u": "https://mrsd.ri.cmu.edu/apply/",
+"d": "2027-01-02",
+"now": [
+"The application portal will open in September 2027. All admitted students will begin the program in Fall 2028."
+],
+"where": [
+{
+"t": "course",
+"id": "cmu-mrsd",
+"l": "Master of Robotic Systems Development (MRSD), CMU",
+"p": "How to Apply"
+},
+{
+"t": "course",
+"id": "cmu-mrsd",
+"l": "Master of Robotic Systems Development (MRSD), CMU",
+"p": "Next round (2028)"
+}
+]
+},
+{
+"u": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+"d": "2027-01-02",
+"now": [
+"The KHS application to join the 2028 cohort will open in summer 2027."
+],
+"where": [
+{
+"t": "schol",
+"id": "us-knight-hennessy",
+"l": "Knight-Hennessy Scholars",
+"p": "Application deadlines"
+}
+]
+}
+]
 }
