@@ -1690,6 +1690,174 @@
 ]
 }
 },
+"steps": [
+{
+"id": "fr-ipp",
+"c": "France",
+"f": [
+"ipparis"
+],
+"d": "2027-01-14",
+"t": "Send your IP Paris choices",
+"x": "This is session 1, the one IP Paris recommends. You can make up to 5 choices for the year, all in the same session, ranked in the order you want them. Ask two referees now, because they get an online form once you submit. You also need transcripts, a CV of two pages at most, and a statement of purpose for each course.",
+"l": [
+{
+"t": "Dates",
+"u": "https://www.ip-paris.fr/en/education/useful-information/admissions"
+},
+{
+"t": "Guide to 2027 admissions",
+"u": "https://www.ip-paris.fr/en/news/masters-and-phd-tracks-your-guide-2027-admissions"
+}
+]
+},
+{
+"id": "fr-ipp-phd",
+"c": "France",
+"f": [
+"ipparis"
+],
+"d": "2027-01-14",
+"t": "Add the PhD Track, if you want to do research",
+"h": "course-ipp-phd",
+"x": "It's a five-year master's plus PhD with one session only. Every admitted student pays reduced fees, and the best applicants get €10,000 a year during the master's without a separate form. It counts as one of your 5 choices.",
+"l": [
+{
+"t": "Scholarships",
+"u": "https://www.ip-paris.fr/en/education/useful-information/scholarships"
+},
+{
+"t": "Data & AI PhD Track",
+"u": "https://www.ip-paris.fr/en/education/phd-track/data-artificial-intelligence"
+}
+]
+},
+{
+"id": "fr-eef",
+"c": "France",
+"f": [
+"sorbonne",
+"psl"
+],
+"d": "2027-01-15",
+"t": "Submit your Études en France file",
+"x": "Needed for Sorbonne and PSL. Create an account, upload your CV, photo, passport, marksheets and certificates, then choose up to 7 institutions and write your motivation for each programme. Campus France checks the file and may call you for an interview. Pay the ₹20,000 fee only through the link they send after checking. Don't leave it to the last day.",
+"l": [
+{
+"t": "How it works",
+"u": "https://www.inde.campusfrance.org/application-and-admission-procedure"
+},
+{
+"t": "Calendar",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
+}
+]
+},
+{
+"id": "fr-saclay",
+"c": "France",
+"f": [
+"saclay"
+],
+"s": "2027-01-15",
+"d": "2027-03-16",
+"t": "Apply to Paris-Saclay on Inception",
+"x": "Apply soon after it opens: its €10,000-a-year scholarship is only for people already admitted. You need the contact details of two people who can recommend you. MPRI's first round closes earlier, on 1 March. Études en France comes after you're admitted, under 'I am accepted'.",
+"l": [
+{
+"t": "How to apply",
+"u": "https://www.universite-paris-saclay.fr/en/admission/etudiants-internationaux/international-students-applying-masters-degree"
+}
+]
+},
+{
+"id": "fr-saclay-ims",
+"c": "France",
+"f": [
+"saclay"
+],
+"w": "Around March",
+"t": "Be ready for the Paris-Saclay scholarship",
+"h": "scholarship-fr-saclay-ims",
+"x": "You can't start this one yourself. Course coordinators pick admitted students, who then get a form by email. In 2026 they had to choose by 25 March and students had to reply by 31 March. The 2027 dates aren't published yet.",
+"l": [
+{
+"t": "Scholarship rules",
+"u": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program"
+}
+]
+},
+{
+"id": "fr-psl",
+"c": "France",
+"f": [
+"psl"
+],
+"s": "2027-03-26",
+"d": "2027-06-07",
+"t": "Apply on Dauphine's own portal too",
+"x": "These dates are for IASD (Year 2). Year 1's dates aren't out yet, so check its page through January. Applicants from India need both this portal and Études en France. Tick the scholarship box (€1,200 a month for 10 months) and add a short motivation letter.",
+"l": [
+{
+"t": "IASD dates",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/admissions"
+},
+{
+"t": "Year 1 dates",
+"u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m1-i2d/admissions"
+},
+{
+"t": "PSL's rule on both portals",
+"u": "https://www.psl.eu/en/admission/international-students/international-admissions-procedures-at-psl/"
+},
+{
+"t": "Scholarship",
+"u": "https://pginfo.ens.psl.eu/last/scholarship_grants_en.html"
+}
+]
+},
+{
+"id": "fr-reply",
+"c": "France",
+"f": [
+"sorbonne",
+"psl"
+],
+"d": "2027-05-31",
+"t": "Answer your Études en France offers",
+"x": "Universities reply by 15 March. If you don't answer an offer by 31 May, it counts as a refusal. Compare the scholarships you've been given before you accept.",
+"l": [
+{
+"t": "Calendar",
+"u": "https://www.inde.campusfrance.org/etudes-en-france-studying-in-france-procedure-calendar"
+}
+]
+},
+{
+"id": "fr-eiffel",
+"c": "France",
+"f": [
+"ipparis",
+"saclay",
+"sorbonne",
+"psl"
+],
+"w": "October 2027",
+"t": "No good funding? Prepare Eiffel for 2028",
+"h": "scholarship-fr-eiffel",
+"x": "Don't enrol in France in 2027 if you want this, because students already there can't get it. Have your passport, CV, transcripts, degree, class rank certificate and a professional project of one or two pages ready by September. Contact one university as soon as the call opens; the last one opened in October. You get only one nomination at master's level.",
+"l": [
+{
+"t": "How to apply at Paris-Saclay",
+"u": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship"
+},
+{
+"t": "Campus France",
+"u": "https://www.inde.campusfrance.org/eiffel_scholarship_2024"
+}
+]
+}
+],
 "colleges": [
 {
 "id": "mit",
@@ -13229,6 +13397,10 @@
 "deg": "MSc",
 "deadlines": [
 {
+"l": "Études en France closes for applicants in India",
+"d": "2027-01-15"
+},
+{
 "l": "1st session closes",
 "d": "2027-06-07"
 },
@@ -13247,7 +13419,7 @@
 "u": "https://dauphine.psl.eu/en/training/masters-degrees/computer-science/m2-artificial-intelligence-systems-data/admissions"
 }
 ],
-"note": "1-year direct entry for holders of a 4-year (240 ECTS) degree in computer science or maths-with-CS, so a 4-year Indian B.Tech/BE can apply. Session 1 opens 26 Mar 2027.",
+"note": "1-year direct entry for holders of a 4-year (240 ECTS) degree in computer science or maths-with-CS, so a 4-year Indian B.Tech/BE can apply. Session 1 opens 26 Mar 2027. From India you also need an Études en France file.",
 "fields": [
 "it"
 ],
@@ -13290,8 +13462,8 @@
 },
 "notes": [
 "Applicants living in India must apply through Campus France's 'Études en France' platform and also on Dauphine's MyCandidature site (Dauphine requires both).",
-"The PSL PhD Track, which is fully funded, closed on 14 Dec 2026; the master's routes are not funded.",
-"Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 4 Dec 2026). Last year's national-platform window was 17 Feb-16 Mar 2026.",
+"The PSL PhD Track, which is fully funded, closed on 14 Dec 2026; the master's routes have a scholarship of €1,200 a month for 10 months.",
+"Year-1 dates for 2027 aren't posted yet: Dauphine's Year-1 page lists a '1st application session' with no date set (rechecked 1 Jan 2027). The national platform, Mon Master, runs 8 Feb-23 Mar 2027, but applicants living in India use Études en France instead.",
 "Left out: the AI & Society master's (social-science focus; applications 14 Jan-24 Feb 2027), MIAGE (business IT), Mathematics & Applications, and the Tunis-campus tracks.",
 "Physics: the Quantum Engineering master's is left out; it needs an excellent physics background.",
 "Startup: Dauphine's Entrepreneurship & Innovative Projects master's needs a four-year degree in management, social science, engineering or similar, but it's a second-year entry and applications for 2027 are not open yet (https://dauphine.psl.eu/en/training/masters-degrees/management-and-organizations/masters-year-2-entrepreneurship-and-innovative-projects-264/admissions). Innovation Management is taught in French.",

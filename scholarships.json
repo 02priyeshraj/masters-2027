@@ -4534,7 +4534,12 @@
      "pct": 100
     }
    ],
-   "deadlines": [],
+   "deadlines": [
+    {
+     "l": "PhD Track application",
+     "d": "2027-01-14"
+    }
+   ],
    "elig": [
     "No extra steps: admitted PhD Track applicants are reviewed by a jury for a Full Package, Master's-only or Doctoral-only award, or put on a waiting list.",
     "All admitted PhD Track students get subsidised tuition."

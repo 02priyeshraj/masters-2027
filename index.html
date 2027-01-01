@@ -173,6 +173,14 @@ main{padding-block:28px 48px;min-height:70vh}
  .row.plan{grid-template-columns:58px minmax(0,1fr) 42px}.row.plan .st{grid-column:2/-1;grid-row:3;margin-top:4px}}
 .more{display:flex;justify-content:center;margin-top:16px}
 
+/* next steps */
+.row.step{grid-template-columns:58px minmax(0,1fr) 42px;align-items:start}
+.row.step .sub{margin-top:4px}.row.step .bl{font-size:.92rem;margin-top:2px}
+.row.step .meta{gap:4px 16px;font-weight:600}.row.step .meta a{position:relative;z-index:1}
+.row.step.shut h3{color:var(--ink-3)}
+.tick{position:relative;z-index:1;width:42px;height:42px;display:grid;place-items:center;cursor:pointer}
+.tick input{width:22px;height:22px;accent-color:var(--accent);margin:0}
+
 /* closed: stays in its place in the list, with a label */
 .tag.shut{background:var(--hot-soft);color:var(--hot)}
 .row.shut h3 a,.row.shut .pct b,.col.shut h3,.col.shut .rk{color:var(--ink-3)}
@@ -373,7 +381,7 @@ const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLo
 
 /* ---------- your plan: kept in this browser (same store as before, so nothing is lost) ---------- */
 const KEY="ms27-v3";let S={courses:{},colleges:{},schol:{}};
-const shape=v=>Object.assign({courses:{},colleges:{},schol:{},docs:{},myDocs:[]},v);
+const shape=v=>Object.assign({courses:{},colleges:{},schol:{},docs:{},steps:{},myDocs:[]},v);
 function load(){
   try{const v=JSON.parse(localStorage.getItem(KEY)||"null");if(v&&v.courses){S=shape(v);return}}catch(e){}
   S=shape({});
@@ -456,6 +464,12 @@ const rows=h=>`<div class="card rows">${h}</div>`;
 const linkGrid=l=>`<div class="links">${l.map(x=>out(x.u,`<span>${esc(x.t)}</span>${I("ext",1)}`)).join("")}</div>`;
 const feeTable=(f,t)=>`<div class="card fee"${t?' style="margin-bottom:12px"':""}><div class="tw"><table>${t?`<caption class="sr">${esc(t)}</caption>`:""}<thead><tr>${f.cols.map(h=>`<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${f.rows.map(r=>`<tr>${r.map((v,i)=>i?`<td>${esc(v)}</td>`:`<th scope="row">${esc(v)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>${f.foot||f.links.length?`<div class="under">${f.foot?`<p>${noteHtml(f.foot)}</p>`:""}${f.links.map(l=>out(l.u,`${esc(l.t)} ${I("ext",1)}`)).join(" ")}</div>`:""}</div>`;
 const ncItem=(r,o)=>`<article class="nci"><div><h3>${esc(r.w)}</h3>${o&&o.who?`<p class="who"><a href="${esc(r.href)}">${esc(r.who)}</a></p>`:""}<p>${r.x?esc(r.x)+(/[.?!]$/.test(r.x)?"":".")+" ":""}Checked ${fmt(r.d||DATA.updated,{day:"numeric",month:"short"})}.</p></div>${r.u?out(r.u,`Official page ${I("ext",1)}`,"btn sm"):""}</article>`;
+/* dated next steps for a country, with ticks saved in this browser */
+const stepsFor=cols=>(DATA.steps||[]).filter(s=>s.f.some(f=>cols.some(c=>c.id===f)));
+const stepRow=s=>{const n=s.d?daysTo(s.d):null,wait=s.s&&daysTo(s.s)>0,ok=!!S.steps[s.id],lf=s.d?{d:wait?s.s:s.d}:null;
+  const when=ok||!s.d?"":wait?`Opens ${fmt(s.s)}, closes ${fmt(s.d)}`:n<0?"Closed":`${leftText(n)}, by ${fmt(s.d)}`;
+  return `<article class="row step${ok||n!==null&&n<0?" shut":""}">${ok?`<div class="leaf none">Done</div>`:lf?leaf(lf):`<div class="leaf none">${esc(s.w)}</div>`}<div><h3>${s.h?`<a href="#${esc(s.h)}">${esc(s.t)}</a>`:esc(s.t)}</h3>${ok||!s.d?"":`<p class="bl ${wait?"":urg(n)}">${esc(when)}</p>`}<p class="sub">${esc(s.x)}</p><p class="meta">${s.l.map(l=>out(l.u,`${esc(l.t)} ${I("ext",1)}`)).join(" ")}</p></div><label class="tick"><input type="checkbox" data-step="${esc(s.id)}"${ok?" checked":""}><span class="sr">Done: ${esc(s.t)}</span></label></article>`};
+const stepBox=l=>rows(l.map(stepRow).join(""));
 const crumb=(h,t)=>`<a class="crumb" href="${h}">${I("back",1)}${esc(t)}</a>`;
 const upFor=(t,id)=>UPD?(UPD.changed||[]).filter(x=>(x.where||[]).some(w=>w.t===t&&w.id===id)):[];
 const upNote=l=>l.length?`<div class="callout warm" style="margin-bottom:18px">${I("clock")}<div><b>An official page for this changed recently.</b> The weekly check noticed it on ${fmt(l[0].d)}. Open the page and compare before you rely on the details here: ${l.slice(0,3).map(x=>out(x.u,esc((x.where[0]||{}).p||"official page"))).join(", ")}.</div></div>`:"";
@@ -530,12 +544,13 @@ function vCollege(col){const cs=COURSES.filter(c=>c.college===col),ss=IDX.ls.get
   const srt=l=>[...l].sort((a,b)=>{const x=next(a.deadlines),y=next(b.deadlines);return (fitK(a)==="no")-(fitK(b)==="no")||(x?0:a.deadlines.length?2:1)-(y?0:b.deadlines.length?2:1)||(x&&y?x.d.localeCompare(y.d):0)||a.name.localeCompare(b.name)});
   const fs=Object.keys(FIELD).map(f=>[f,cs.filter(c=>c.fields[0]===f)]).filter(x=>x[1].length);
   return `${crumb(BACK.colleges||"#colleges","Colleges")}<header class="dhead ph" style="margin-bottom:20px"><div><h1 tabindex="-1">${esc(col.name)}</h1><p class="sub">${esc(col.city)}, ${esc(col.country)}${col.route?`. Apply through ${esc(col.route)}`:""}</p><dl class="ranks">${Object.entries(RANK).map(([k,t])=>`<div><dt>${t}</dt><dd>${esc(rtxt(col,k))}</dd></div>`).join("")}</dl></div>${cs.length?planBtn("college",col.id,all):""}</header>
-  ${tabBar([["s-courses","Courses"],["s-fees","Fees"],["s-schol","Scholarships"],...(nc.length?[["s-nc","Not confirmed"]]:[]),...((col.pages||[]).length?[["s-pages","How to apply"]]:[]),...(col.notes.length?[["s-notes","Notes"]]:[]),["s-my","My notes"]])}
+  ${tabBar([["s-courses","Courses"],["s-fees","Fees"],["s-schol","Scholarships"],...(nc.length?[["s-nc","Not confirmed"]]:[]),...(stepsFor([col]).length?[["s-steps","Next steps"]]:[]),...((col.pages||[]).length?[["s-pages","How to apply"]]:[]),...(col.notes.length?[["s-notes","Notes"]]:[]),["s-my","My notes"]])}
   ${upNote(upFor("college",col.id))}${alertBox(col.alert)}
   <section class="sec" id="s-courses" style="margin-top:0">${fs.length?fs.map(([f,l],i)=>`<div class="gh"${i?"":' style="margin-top:0"'}><h2>${FIELDL[f]}</h2><span>${l.length}</span></div>${rows(srt(l).map(c=>rowCourse(c,{col:false})).join(""))}`).join(""):`<div class="card empty"><h3>No course you can enter here</h3><p>The notes below say why.</p></div>`}</section>
   <section class="sec" id="s-fees"><div class="sh"><h2>Fees</h2></div>${feeTable(col.fees,"Fees")}${(col.feesMore||[]).map(f=>`<h3 style="margin:18px 2px 8px">${esc(f.title)}</h3>${feeTable(f,f.title)}`).join("")}</section>
   <section class="sec" id="s-schol"><div class="sh"><h2>Scholarships</h2></div>${ss.length?rows([...ss].sort(bySchol).map(s=>rowSchol(s,col)).join("")):`<div class="card empty">No scholarship on this site applies here.</div>`}${ck.length?`<ul class="list small muted" style="margin-top:14px">${ck.map(x=>`<li>${I("check",1)}<span>${esc(x.t)} ${out(x.u,"Source")}</span></li>`).join("")}</ul>`:""}</section>
   ${nc.length?`<section class="sec" id="s-nc"><div class="sh"><h2>Not confirmed</h2><p>Not published yet, or not clear on the official page. Check it before you decide.</p></div><div class="card">${nc.map(r=>ncItem(r)).join("")}</div></section>`:""}
+  ${stepsFor([col]).length?`<section class="sec" id="s-steps"><div class="sh"><h2>Next steps</h2><p>In date order. Tick what you've done.</p></div>${stepBox(stepsFor([col]))}</section>`:""}
   ${(col.pages||[]).length?`<section class="sec" id="s-pages"><div class="sh"><h2>How to apply</h2><p>Official pages for this college.</p></div>${col.pages.map(g=>`<h3 style="margin:14px 2px 8px">${esc(g.cat)}</h3>${linkGrid(g.items)}`).join("")}</section>`:""}
   ${col.notes.length?`<section class="sec" id="s-notes"><div class="sh"><h2>Notes</h2><p>What the official pages say that doesn't fit in a table.</p></div><div class="card pad"><ul class="list">${col.notes.map(n=>`<li>${I("dot",1)}<span>${noteHtml(n)}</span></li>`).join("")}</ul></div></section>`:""}
   <section class="sec" id="s-my"><div class="sh"><h2>My notes</h2><p>Only you can see these. They're saved in this browser.</p></div><label class="sr" for="mn">My notes for ${esc(col.name)}</label><textarea class="inp" id="mn" data-note="college" data-id="${esc(col.id)}" placeholder="Portal login ID, documents still needed, who is writing my references">${esc(rec(S.colleges,col.id).notes||"")}</textarea></section>`}
@@ -602,11 +617,12 @@ function vPlan(){const all=planItems();
   const L=all.filter(x=>P.v==="all"||P.v==="table"||x.k===P.v),todo=L.filter(x=>!x.done&&x.d),nod=L.filter(x=>!x.done&&!x.d&&!(x.has)),mis=L.filter(x=>!x.done&&!x.d&&x.has),dn=L.filter(x=>x.done);
   const block=(t,l,p)=>l.length?`<div class="gh"><h2>${t}</h2><span>${l.length}</span></div>${p?`<p class="muted small" style="margin:-4px 2px 10px">${p}</p>`:""}${rows(l.map(planRow).join(""))}`:"";
   const pc=COURSES.filter(cPlan),com=SCHOLS.filter(s=>s.apply!=="separate"&&sPlan(s)).sort(bySchol),tests=pc.filter(c=>fitK(c)!=="yes"&&c.fit.w&&!done("course",c.id)&&(next(c.deadlines)||!c.deadlines.length)),steps=uniq(pc.map(c=>c.college.country)).map(ct=>[ct,uniq(pc.filter(c=>c.college.country===ct).flatMap(c=>c.college.alert||[]))]).filter(x=>x[1].length);
+  const sl=stepsFor(uniq(pc.map(c=>c.college))),next7=P.v!=="all"?"":uniq(sl.map(s=>s.c)).map(ct=>{const l=sl.filter(s=>s.c===ct);return `<div class="gh"><h2>${esc(ct)}: next steps</h2><span>${l.filter(s=>S.steps[s.id]).length} of ${l.length} done</span></div>${stepBox(l)}`}).join("");
   const off=all.filter(x=>statusOf(x.k,x.id)==="Offer").length;
   const table=()=>`<div class="card tw"><table><thead><tr><th>Course</th><th>QS</th><th>Next deadline</th><th>Match</th><th>Best scholarship</th><th>Status</th></tr></thead><tbody>${all.filter(x=>x.k==="course").map(x=>{const c=x.o,b=IDX.cs.get(c).filter(s=>!sClosed(s)&&cover(s,c.college)).sort((p,q)=>cover(q,c.college)[1]-cover(p,c.college)[1])[0];return `<tr><td style="min-width:220px"><a href="${x.href}"><b>${esc(c.name)}</b></a><br><span class="muted small">${esc(x.who)}</span></td><td>${esc(rtxt(c.college,"overall"))}</td><td style="white-space:nowrap">${x.d?fmt(x.d.d):esc(x.has?"Closed":x.why)}</td><td>${tag(FIT[fitK(c)][0],FIT[fitK(c)][1])}</td><td>${b?`<a href="#scholarship-${esc(b.id)}">${esc(b.name)}</a>, up to ${cover(b,c.college)[1]}%`:"None with a known amount"}</td><td>${STAT[statusOf("course",c.id)]}</td></tr>`}).join("")}</tbody></table></div>`;
   return `<div class="ph"><div><h1>My plan</h1></div></div><div class="card pad" style="margin-bottom:22px"><dl class="facts"><div><dt>in your plan</dt><dd>${all.length}</dd></div><div><dt>still to apply</dt><dd>${all.filter(x=>!x.done&&x.d).length}</dd></div><div><dt>applied</dt><dd>${all.filter(x=>x.done).length}</dd></div><div><dt>${off===1?"offer":"offers"}</dt><dd>${off}</dd></div></dl></div>
   ${segF("v",[["all","Everything"],["course","Courses"],["schol","Scholarships"],["table","Compare courses"]],"Show",1)}
-  <div class="split${P.v==="table"?" one":""}" style="margin-top:4px"><div>${P.v==="table"?`<div style="margin-top:20px">${table()}</div>`:(block("To apply",todo)+block("No date yet",nod,"These have no published date, or stay open until they're full.")+block("Applied",dn)+block("Closed",mis)||`<div class="card empty" style="margin-top:20px">Nothing of this kind in your plan yet.</div>`)}
+  <div class="split${P.v==="table"?" one":""}" style="margin-top:4px"><div>${P.v==="table"?`<div style="margin-top:20px">${table()}</div>`:next7+(block("To apply",todo)+block("No date yet",nod,"These have no published date, or stay open until they're full.")+block("Applied",dn)+block("Closed",mis)||`<div class="card empty" style="margin-top:20px">Nothing of this kind in your plan yet.</div>`)}
    ${com.length&&P.v!=="course"&&P.v!=="table"?`<div class="gh"><h2>Scholarships that come with these courses</h2><span>${com.length}</span></div><p class="muted small" style="margin:-4px 2px 10px">You're considered for these when you apply to the course.</p>${rows(com.map(s=>rowSchol(s,null,{brief:1})).join(""))}`:""}</div>
   <div>${tests.length?`<section class="sec"><div class="sh"><h2>Settle before you apply</h2></div><div class="card pad"><ul class="list">${uniq(tests.map(c=>c.fit.w)).map(w=>`<li>${I("info",1)}<span><b>${esc(w)}</b><br>${tests.filter(c=>c.fit.w===w).map(c=>`<a href="#course-${esc(c.id)}">${esc(c.name)}</a>, ${esc(c.college.short)}`).join("<br>")}</span></li>`).join("")}</ul></div></section>`:""}
    ${steps.length?`<section class="sec"><div class="sh"><h2>Country steps</h2></div>${steps.map(([ct,l])=>`<details class="fold"><summary>${esc(ct)}</summary><div><ul class="list">${l.map(x=>`<li>${I("flag",1)}<span>${noteHtml(x)}</span></li>`).join("")}</ul></div></details>`).join("")}</section>`:""}
@@ -665,12 +681,12 @@ function doCsv(){if(PAGE==="scholarships")csv("scholarships-2027.csv",...sCsv(li
 function doIcs(items){const X=s=>String(s).replace(/\\/g,"\\\\").replace(/([,;])/g,"\\$1").replace(/\n/g,"\\n"),D=d=>d.replace(/-/g,""),st=new Date().toISOString().replace(/[-:]|\.\d+/g,"");let n=0;
   const fold=l=>{const o=[];let b=l;while(new TextEncoder().encode(b).length>73){let k=Math.min(70,b.length);while(new TextEncoder().encode(b.slice(0,k)).length>73)k--;o.push(b.slice(0,k));b=" "+b.slice(k)}o.push(b);return o.join("\r\n")};
   const ev=items.flatMap(x=>(x.o.deadlines||[]).filter(d=>daysTo(d.d)>=0).map(d=>{n++;const e=parse(d.d);e.setDate(e.getDate()+1);
-    return ["BEGIN:VEVENT",`UID:${x.id}-${D(d.d)}-${n}@masters-2027`,`DTSTAMP:${st}`,`DTSTART;VALUE=DATE:${D(d.d)}`,`DTEND;VALUE=DATE:${D(iso(e))}`,`SUMMARY:${X(x.name+" ("+(x.k==="course"?x.o.college.short:"scholarship")+"): "+d.l)}`,`DESCRIPTION:${X("Check the exact time on the official page: "+((x.o.links[0]||{}).u||""))}`,...[7,1].flatMap(k=>["BEGIN:VALARM","ACTION:DISPLAY",`DESCRIPTION:${X(x.name)} closes in ${k} ${k===1?"day":"days"}`,`TRIGGER:-P${k}D`,"END:VALARM"]),"END:VEVENT"].map(fold).join("\r\n")}));
+    return ["BEGIN:VEVENT",`UID:${x.id}-${D(d.d)}-${n}@masters-2027`,`DTSTAMP:${st}`,`DTSTART;VALUE=DATE:${D(d.d)}`,`DTEND;VALUE=DATE:${D(iso(e))}`,`SUMMARY:${X(x.name+" ("+(x.k==="course"?x.o.college.short:x.k==="step"?x.o.c:"scholarship")+"): "+d.l)}`,`DESCRIPTION:${X("Check the exact time on the official page: "+((x.o.links[0]||{}).u||""))}`,...[7,1].flatMap(k=>["BEGIN:VALARM","ACTION:DISPLAY",`DESCRIPTION:${X(x.name)} closes in ${k} ${k===1?"day":"days"}`,`TRIGGER:-P${k}D`,"END:VALARM"]),"END:VEVENT"].map(fold).join("\r\n")}));
   if(!n){toast("There are no upcoming dates to add.");return}
   dl("masters-2027-deadlines.ics","text/calendar;charset=utf-8",["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Masters 2027 planner//EN","CALSCALE:GREGORIAN",...ev,"END:VCALENDAR"].join("\r\n")+"\r\n");toast(`${plural(n,"date")} saved. Open the file to add ${n===1?"it":"them"} to your calendar.`)}
 function restore(file){const r=new FileReader();r.onload=()=>{try{const v=JSON.parse(r.result),o=x=>x&&typeof x==="object"&&!Array.isArray(x);if(!o(v)||!o(v.courses)||!o(v.colleges)||!o(v.schol))throw 0;const old=JSON.stringify(S);
     const n=shape({});for(const k of ["courses","colleges","schol"])for(const [id,x] of Object.entries(v[k]))if(o(x)){const y={};for(const f of ["short","status","applied","notes"])if(["string","boolean"].includes(typeof x[f]))y[f]=x[f];if(y.applied&&!/^\d{4}-\d\d-\d\d$/.test(y.applied))delete y.applied;n[k][id]=y}
-    for(const [d] of DOCS)if(v.docs&&v.docs[d]===true)n.docs[d]=true;if(Array.isArray(v.myDocs))n.myDocs=v.myDocs.filter(o).slice(0,60).map(d=>({t:String(d.t||"").slice(0,120),done:!!d.done})).filter(d=>d.t);
+    for(const [d] of DOCS)if(v.docs&&v.docs[d]===true)n.docs[d]=true;for(const s of DATA.steps||[])if(v.steps&&v.steps[s.id]===true)n.steps[s.id]=true;if(Array.isArray(v.myDocs))n.myDocs=v.myDocs.filter(o).slice(0,60).map(d=>({t:String(d.t||"").slice(0,120),done:!!d.done})).filter(d=>d.t);
     S=n;save();render();toast("Backup restored.",{undo:()=>{S=JSON.parse(old);save();render()}})}catch(e){toast("That file isn't a backup from this site.")}};r.readAsText(file)}
 
 /* ---------- drawing and moving between pages ---------- */
@@ -678,7 +694,7 @@ const app=$("#app"),PAGES={home:vHome,courses:vCourses,colleges:vColleges,schola
 const TITLE={home:"Home",courses:"Courses",colleges:"Colleges",scholarships:"Scholarships",plan:"My plan",confirm:"Not confirmed",guide:"Guide"};
 const OLD={"short/colleges":"plan","short/scholarships":"plan?v=schol","courses/deadlines":"courses","deadlines":"courses","courses/colleges":"colleges","courses/rankings":"colleges?r=biz","courses/recheck":"confirm","recheck":"confirm","schol/all":"scholarships","schol/recheck":"confirm"};
 const POS={},BACK={};let CUR="",VIEW=null,OBJ=null;
-function render(o){o=o||{};if(!VIEW)return;const y=scrollY,act=document.activeElement,keep=act&&app.contains(act)&&(act.dataset.star?`[data-star="${act.dataset.star}"][data-id="${act.dataset.id}"]`:act.dataset.seg?`[data-seg="${act.dataset.seg}"][data-v="${act.dataset.v}"]`:act.dataset.p?`[data-p="${act.dataset.p}"]`:act.dataset.status?`[data-status="${act.dataset.status}"][data-id="${act.dataset.id}"]`:act.dataset.doc?`[data-doc="${act.dataset.doc}"]`:act.dataset.mydoc?`[data-mydoc="${act.dataset.mydoc}"]`:"");
+function render(o){o=o||{};if(!VIEW)return;const y=scrollY,act=document.activeElement,keep=act&&app.contains(act)&&(act.dataset.star?`[data-star="${act.dataset.star}"][data-id="${act.dataset.id}"]`:act.dataset.seg?`[data-seg="${act.dataset.seg}"][data-v="${act.dataset.v}"]`:act.dataset.p?`[data-p="${act.dataset.p}"]`:act.dataset.status?`[data-status="${act.dataset.status}"][data-id="${act.dataset.id}"]`:act.dataset.step?`[data-step="${act.dataset.step}"]`:act.dataset.doc?`[data-doc="${act.dataset.doc}"]`:act.dataset.mydoc?`[data-mydoc="${act.dataset.mydoc}"]`:"");
   if(o.part&&$("#res"))$("#res").innerHTML=VIEW.res();else{const op=$("#fl")&&$("#fl").classList.contains("open");app.innerHTML=VIEW(OBJ);if($("#res"))$("#res").innerHTML=VIEW.res();if(op){$("#fl").classList.add("open");$(".fbtn").setAttribute("aria-expanded","true")}}
   const n=planItems().length;$("#nPlan").textContent=n||"";$("#nPlan").hidden=!n;
   if(!o.fresh){scrollTo(0,y);if(keep){const e=$(keep,app);if(e)e.focus({preventScroll:true})}}}
@@ -720,7 +736,7 @@ document.addEventListener("click",e=>{
   else if(x==="more"){SHOWN+=60;render({part:1})}
   else if(x==="clear"){P={...DEF[PAGE]};setP("q","");render()}
   else if(x==="filters"){const o=$("#fl").classList.toggle("open");a.setAttribute("aria-expanded",o)}
-  else if(x==="csv")doCsv();else if(x==="ics")doIcs(planItems().filter(i=>!i.done));
+  else if(x==="csv")doCsv();else if(x==="ics")doIcs([...planItems().filter(i=>!i.done),...stepsFor(uniq(COURSES.filter(cPlan).map(c=>c.college))).filter(s=>s.d&&!S.steps[s.id]).map(s=>({k:"step",id:"step-"+s.id,name:s.t,o:{c:s.c,links:s.l,deadlines:[...(s.s?[{l:"opens",d:s.s}]:[]),{l:"last day",d:s.d}]}}))]);
   else if(x==="ics1"){const c=COURSES.find(c=>c.id===a.dataset.id);doIcs([{k:"course",id:c.id,name:c.name,o:c}])}
   else if(x==="print")print();
   else if(x==="backup"){dl(`masters-2027-backup-${iso(today)}.json`,"application/json",JSON.stringify(S,null,1));toast("Backup saved to your downloads.")}
@@ -738,6 +754,7 @@ document.addEventListener("change",e=>{const t=e.target;
   if(t.dataset.p&&t.dataset.p!=="q"){setP(t.dataset.p,t.value);render();return}
   if(t.dataset.status){const o=t.dataset.status==="course"?S.courses:S.schol,r={...o[t.dataset.id],status:t.value};if(["Applied","Offer","Rejected"].includes(t.value)){if(!r.applied&&t.value==="Applied")r.applied=iso(today)}else delete r.applied;o[t.dataset.id]=r;save();render();return}
   if(t.dataset.applied){const o=t.dataset.applied==="course"?S.courses:S.schol;o[t.dataset.id]={...o[t.dataset.id],applied:t.value};save();return}
+  if(t.dataset.step){S.steps[t.dataset.step]=t.checked;save();render();return}
   if(t.dataset.doc){S.docs[t.dataset.doc]=t.checked;save();render();return}
   if(t.dataset.mydoc){S.myDocs[+t.dataset.mydoc].done=t.checked;save();render()}});
 addEventListener("storage",e=>{if(e.key===KEY){load();render()}});
