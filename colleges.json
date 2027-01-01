@@ -5609,7 +5609,7 @@
 "u": "https://cde.nus.edu.sg/isem/masters-of-science-management-of-technology-and-innovation-programme/"
 }
 ],
-"note": "Second-class honours or equivalent in any STEM subject. 1-2 years of work is preferred, not required. A good GMAT or GRE gives priority. Merit fee rebates can cut the fee to as little as S$20,055.",
+"note": "Second-class honours or equivalent in any STEM subject. 1-2 years of work is preferred, not required. A good GMAT or GRE gives priority. The best merit rebate for international students is 30%, which brings the S$57,300 fee down to S$40,110.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -5634,7 +5634,7 @@
 "u": "https://msba.nus.edu.sg/programme/"
 }
 ],
-"note": "Run jointly by the business and computing schools. Prefers a degree in business, computing, maths or similar with strong maths and statistics. GMAT or GRE is optional. You write a statement about AI and analytics. The scholarship round closed on 15 December 2026.",
+"note": "Run jointly by the business and computing schools. Prefers a degree in business, computing, maths or similar with strong maths and statistics. GMAT or GRE isn't compulsory, but NUS highly recommends one. You write a statement about AI and analytics. The scholarship round closed on 15 December 2026.",
 "fit": {
 "k": "yes",
 "w": ""
@@ -22660,8 +22660,16 @@
 ],
 "deadlines": [
 {
+"l": "Scholarship applicants: register in Studielink by",
+"d": "2027-01-14"
+},
+{
 "l": "Deadline if applying for a scholarship",
 "d": "2027-01-15"
+},
+{
+"l": "Visa needed: register in Studielink by",
+"d": "2027-03-30"
 },
 {
 "l": "Non-EU deadline (visa needed)",
@@ -22682,7 +22690,7 @@
 "u": "https://www.uva.nl/en/masters/masters-programmes/business-information-technology-management"
 }
 ],
-"note": "Built for people with a computing background: needs 6 EC of programming, 6 EC of information systems and 15 EC of research skills, 10 of them quantitative. Check your transcript for the research credits. Business courses are recommended, not required. GMAT Focus 535 or more (565 preferred); a GRE quantitative score of 152 may be accepted. IELTS 6.5. One year.",
+"note": "Built for people with a computing background: needs 6 EC of programming, 6 EC of information systems and 15 EC of research skills, 10 of them quantitative. Check your transcript for the research credits. Business courses are recommended, not required. GMAT Focus 535 or more (565 preferred); a GRE quantitative score of 152 may be accepted, and either score must be sent before your deadline. IELTS 6.5 (6.5 in speaking and writing); an English-taught Indian degree doesn't exempt you, and the test must be taken before the deadline. One recommendation letter. One year.",
 "fit": {
 "k": "ask",
 "w": "Needs research-methods credits, plus a GMAT"
@@ -22730,13 +22738,23 @@
 },
 "notes": [
 "Non-EU/EEA deadline for the six UvA-run programmes: 31 Jan 2027 (23:59 CET); the joint Computer Science master's follows VU's 1 Apr 2027 deadline (VU's advised date for its scholarships, 1 Dec 2026, has passed). Applying for a UvA scholarship means an earlier deadline.",
+"Register in Studielink first: UvA then emails you the link to its own application form, which can take 48 hours, so you can't start on the last day. UvA advises applying at least a week before the deadline.",
 "UvA says its Faculty of Science programmes are in 'shortage sectors', so new Dutch limits on international students don't apply to them.",
 "Left out: Logic, Behavioural/Cultural data programmes and the business-school data science master's.",
 "Startup & analytics: Data Science & Business Analytics is left out; it needs a business analytics, econometrics or closely related degree with econometrics and operations research (https://www.uva.nl/en/masters/masters-programmes/data-science-and-business-analytics/application-and-admission/international-applicants).",
 "Startup: the joint Entrepreneurship master's with VU isn't listed. It's only open to you if you've done 6 credits of entrepreneurship courses, or run a business as founder or owner for six months in the past three years, plus 12 credits of research methods (https://vu.nl/en/education/master/entrepreneurship/admissions).",
 "Physics: Physics & Astronomy, run with VU Amsterdam, is left out; it needs a bachelor's in physics, astronomy or something comparable."
 ],
-"recheck": [],
+"recheck": [
+{
+"w": "Data Science: is the non-EU deadline 31 January or 30 April?",
+"x": "The application page now shows 30 April, and 31 January only for some non-EU students. UvA's other science courses say 31 January for everyone from outside the EU, so use 31 January",
+"u": "https://www.uva.nl/en/masters/masters-programmes/data-science/application-and-admission/international-prior-education-foldout-menu",
+"d": "2027-01-01",
+"s": "conf",
+"t": "date"
+}
+],
 "pages": [
 {
 "cat": "Apply",

@@ -3038,7 +3038,8 @@
    ],
    "elig": [
     "Non-EU/EEA, top 10% of your class (e.g. first class / GPA 3.5), previous degree finished within 3 years.",
-    "Applied for as part of the master's application: motivation letter (max 500 words) and CV. Selection in March, results in April."
+    "Applied for as part of the master's application: motivation letter (max 500 words) and CV. Selection in March, results in April.",
+    "Register in Studielink a few days before 15 January: UvA's form link can take 48 hours to arrive."
    ],
    "links": [
     {
@@ -5773,8 +5774,8 @@
     ]
    },
    "apply": "optin",
-   "value": "Full or partial scholarship (terms set by each university)",
-   "coverNote": "Full or partial; see each university's terms",
+   "value": "Fudan: full tuition, free dorm (or housing subsidy), CNY 3,000 a month and medical insurance. SJTU: full or partial",
+   "coverNote": "Full at Fudan; full or partial at SJTU",
    "deadlines": [
     {
      "l": "Fudan (Round 1 only)",
@@ -5787,7 +5788,7 @@
    ],
    "elig": [
     "SJTU: no separate application; choose 'Apply for scholarships through SJTU' in the programme application.",
-    "Fudan: only Round 1 applicants are considered for the Chinese Government and Shanghai Government scholarships."
+    "Fudan: Round 1 only, so its 2027 window has closed. Under 35, with the Shanghai Government form uploaded in Fudan's application system."
    ],
    "links": [
     {
@@ -5797,6 +5798,10 @@
     {
      "t": "SJTU 2027 admissions guide, with scholarship dates (PDF)",
      "u": "https://en.sjtu.edu.cn/storage/global/web/en/page/2026/11/add6c176490f982cb3a41a734ac463f2.pdf"
+    },
+    {
+     "t": "Fudan 2027 admission information (scholarship table)",
+     "u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm"
     }
    ],
    "fields": [
@@ -5807,7 +5812,7 @@
    "cover": [],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
+   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
   {
    "id": "cn-zhejiang",
@@ -10494,7 +10499,8 @@
    ],
    "elig": [
     "Non-EU nationality only, with results at the very top: UvA asks for first-class honours (UK), 3.7 (USA) or cum laude.",
-    "Upload a motivation letter (300 words at most) and a recommendation letter in the scholarship part of the application, with your English test."
+    "Upload a motivation letter (300 words at most) and a recommendation letter in the scholarship part of the application, with your English test.",
+    "Register in Studielink by 14 January 2027, a day before the scholarship deadline: you can't open UvA's form without it."
    ],
    "links": [
     {
@@ -10539,7 +10545,8 @@
    ],
    "elig": [
     "Non-EU nationality only, results at the very top (first-class honours or 3.7) and no means to pay for a master's.",
-    "Needs a motivation letter (300 words at most) and proof of your parents' income: latest tax statements or three recent salary slips, in English."
+    "Needs a motivation letter (300 words at most) and proof of your parents' income: latest tax statements or three recent salary slips, in English.",
+    "Register in Studielink by 14 January 2027, a day before the scholarship deadline: you can't open UvA's form without it."
    ],
    "links": [
     {
@@ -12286,7 +12293,7 @@
      "w": "2027-28 application window",
      "x": "The 2026-27 round has closed. Applications generally open in March or April.",
      "u": "https://carey.jhu.edu/admissions/financial-aid/institutional-aid",
-     "d": "2026-12-24",
+     "d": "2027-01-01",
      "s": "conf",
      "t": "award"
     }
@@ -18023,6 +18030,55 @@
    "cover": [],
    "when": "Results come out around the end of June 2027.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
+  },
+  {
+   "id": "cn-fudan-merit",
+   "region": "China",
+   "name": "Fudan University International Students' Scholarship",
+   "provider": "Fudan University",
+   "kind": "uni",
+   "scope": {
+    "colleges": [
+     "fudan"
+    ]
+   },
+   "apply": "auto",
+   "value": "Merit scholarship; the amount isn't published",
+   "coverNote": "Amount not published",
+   "deadlines": [
+    {
+     "l": "Course application, Round 2 (opens 1 March)",
+     "d": "2027-03-31"
+    }
+   ],
+   "elig": [
+    "For admitted international students, chosen on merit after a full review.",
+    "No separate form. It's the one Fudan award still open to Round 2 applicants; the government scholarships closed with Round 1."
+   ],
+   "links": [
+    {
+     "t": "Fudan 2027 admission information (scholarships)",
+     "u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm"
+    }
+   ],
+   "recheck": [
+    {
+     "w": "How much the Fudan merit scholarship pays",
+     "x": "Fudan's 2027 guide names the award but gives no amount",
+     "u": "https://iso.fudan.edu.cn/isoenglish/33/97/c51328a799639/page.htm",
+     "d": "2027-01-01",
+     "s": "conf",
+     "t": "award"
+    }
+   ],
+   "fields": [
+    "it",
+    "biz",
+    "phys"
+   ],
+   "cover": [],
+   "when": "For students who have been admitted; Round 2 admission results come in late June 2027.",
+   "paid": "Usually credited against your tuition after enrolment; check the terms."
   }
  ],
  "fieldsDone": [
