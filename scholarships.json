@@ -2597,7 +2597,6 @@
      "psl-phdtrack",
      "psl-cs",
      "psl-iasd",
-     "ipp-dataai",
      "ipp-cyber",
      "ipp-ds",
      "ipp-phd",
@@ -2614,30 +2613,35 @@
     ]
    },
    "apply": "separate",
-   "value": "€1,200 a month (up to 24 months from M1, 12 from M2) plus flights, insurance and housing help; tuition not covered",
+   "value": "€1,200 a month (up to 24 months from M1, 12 from M2) plus flights, insurance and housing help",
    "cover": [
     {
-     "for": "PSL, IP Paris, Paris-Saclay and Sorbonne courses on this site (not QMI)",
+     "for": "PSL, IP Paris, Paris-Saclay and Sorbonne courses on this site (not QMI or Data & AI at IP Paris)",
      "fee": "Full tuition",
      "amount": "€1,200/month (more than the fees)",
      "pct": 100
     }
    ],
+   "closed": true,
    "deadlines": [
     {
-     "l": "Sorbonne internal deadline (passed)",
+     "l": "Sorbonne's own deadline (closed)",
      "d": "2026-11-23"
     },
     {
-     "l": "Universities submit to Campus France by",
-     "d": "2027-01-06"
+     "l": "Paris-Saclay's own deadline (closed)",
+     "d": "2026-11-26"
     }
    ],
    "elig": [
-    "Aged 29 or under; nominated by the French university, you can't apply directly.",
-    "Each university sets an earlier internal deadline (Sorbonne's was 23 Nov 2026; Sorbonne also needs 15/20 average). Results from 12 Apr 2027.",
-    "Can't be combined with another French government scholarship.",
-    "QMI at IP Paris: its Eiffel applications are closed for 2027-28. emlyon may put forward Data Science & AI Strategy applicants; its own deadline is in December each year."
+    "You can't apply yourself: you apply to the French university, and it nominates you to Campus France. The universities' own deadlines fall weeks before Campus France's (6 January 2027 this year).",
+    "For 2027 entry: aged 29 or under (born after 31 March 1997), not French, and not already studying in France.",
+    "You get one try at master's level. If a nomination isn't selected, no university can nominate you again, so don't rush a weak file.",
+    "Only one university may nominate you. If two do, your application is rejected.",
+    "Sorbonne wants an average of at least 15/20 over the last three years. Paris-Saclay asks for an official class ranking certificate.",
+    "Can't be combined with another French government scholarship or an Erasmus+ scholarship.",
+    "Tuition: award holders don't pay tuition for national degrees at public universities under the Ministry of Higher Education. Elsewhere Eiffel doesn't pay it.",
+    "IP Paris: the Data & AI master doesn't nominate anyone, and QMI's deadline was 15 November 2026."
    ],
    "links": [
     {
@@ -2659,12 +2663,33 @@
     {
      "t": "Sorbonne Eiffel 2027/2028",
      "u": "https://www.sorbonne-universite.fr/en/news/france-excellence-eiffel-scholarship-programme-2027/2028"
+    },
+    {
+     "t": "Paris-Saclay: how to apply for Eiffel",
+     "u": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship"
+    },
+    {
+     "t": "Dauphine: Eiffel",
+     "u": "https://dauphine.psl.eu/en/training/scholarships-and-social-assistance"
+    },
+    {
+     "t": "2027 rules for universities (PDF, in French)",
+     "u": "https://www.campusfrance.org/system/files/medias/documents/2026-10/guide_depot_candidatures_eiffel_2027_V2.pdf"
     }
    ],
-   "note": "Most universities' internal deadlines were in November 2026, so ask your programme now if it still accepts nominations.",
-   "recheck": [],
+   "note": "Closed for 2027 entry at Paris-Saclay and Sorbonne. For 2028 entry, expect the call in October 2027, and contact the university in October because its own deadline is usually in November. Starting a master's in France in 2027 would rule you out, because people already studying there can't get it.",
+   "recheck": [
+    {
+     "w": "2027 nomination deadline at Dauphine and for IP Paris Cybersecurity",
+     "x": "Dauphine's page still shows last year's date (14 November 2025) and IP Paris Cybersecurity's page doesn't mention Eiffel, so both have probably closed too.",
+     "u": "https://dauphine.psl.eu/en/training/scholarships-and-social-assistance",
+     "d": "2027-01-01",
+     "s": "conf",
+     "t": "award"
+    }
+   ],
    "when": "Results from 12 Apr 2027.",
-   "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France; tuition isn't paid by Eiffel."
+   "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France."
   },
   {
    "id": "fr-charpak-master",
