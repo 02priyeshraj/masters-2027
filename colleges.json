@@ -1699,7 +1699,7 @@
 ],
 "d": "2027-01-14",
 "t": "Send your IP Paris choices",
-"x": "This is session 1, the one IP Paris recommends. You can make up to 5 choices for the year, all in the same session, ranked in the order you want them. Ask two referees now, because they get an online form once you submit. You also need transcripts, a CV of two pages at most, and a statement of purpose for each course.",
+"x": "This is session 1, the one IP Paris recommends. You can make up to 5 choices for the year, all in the same session, ranked in the order you want them. Ask two referees now, because they get an online form once you submit. You also need transcripts, a CV of two pages at most, and a statement of purpose for each course. IP Paris has no scholarship of its own for master's students, so plan the fees before you rank it first.",
 "l": [
 {
 "t": "Dates",
@@ -1708,27 +1708,6 @@
 {
 "t": "Guide to 2027 admissions",
 "u": "https://www.ip-paris.fr/en/news/masters-and-phd-tracks-your-guide-2027-admissions"
-}
-]
-},
-{
-"id": "fr-ipp-phd",
-"c": "France",
-"f": [
-"ipparis"
-],
-"d": "2027-01-14",
-"t": "Add the PhD Track, if you want to do research",
-"h": "course-ipp-phd",
-"x": "It's a five-year master's plus PhD with one session only. Every admitted student pays reduced fees, and the best applicants get €10,000 a year during the master's without a separate form. It counts as one of your 5 choices.",
-"l": [
-{
-"t": "Scholarships",
-"u": "https://www.ip-paris.fr/en/education/useful-information/scholarships"
-},
-{
-"t": "Data & AI PhD Track",
-"u": "https://www.ip-paris.fr/en/education/phd-track/data-artificial-intelligence"
 }
 ]
 },
