@@ -249,11 +249,13 @@
     },
     {
      "l": "Unconditional offer / meet conditions",
-     "d": "2027-04-18"
+     "d": "2027-04-18",
+     "k": "info"
     },
     {
-     "l": "Scholarship form (invited applicants)",
-     "d": "2027-05-09"
+     "l": "Scholarship form (only if invited)",
+     "d": "2027-05-09",
+     "k": "info"
     }
    ],
    "elig": [
@@ -685,7 +687,8 @@
     },
     {
      "l": "Hold a UCL offer by",
-     "d": "2027-05-22"
+     "d": "2027-05-22",
+     "k": "info"
     }
    ],
    "elig": [
@@ -709,7 +712,7 @@
      "w": "Application form",
      "x": "UCL says how to apply will be updated in January 2027.",
      "u": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -2327,12 +2330,13 @@
    ],
    "deadlines": [
     {
-     "l": "LMU: apply by (students already enrolled)",
-     "d": "2027-01-31"
-    },
-    {
      "l": "KIT: apply by (opens 14 April)",
      "d": "2027-04-29"
+    },
+    {
+     "l": "LMU: only for students already enrolled",
+     "d": "2027-01-31",
+     "k": "info"
     }
    ],
    "elig": [
@@ -2609,7 +2613,8 @@
      "sor-hpc",
      "sor-mind",
      "sor-qi",
-     "eml-dsai"
+     "eml-dsai",
+     "edh-ei"
     ]
    },
    "apply": "separate",
@@ -2631,6 +2636,10 @@
     {
      "l": "Paris-Saclay's own deadline (closed)",
      "d": "2026-11-26"
+    },
+    {
+     "l": "EDHEC: confirm your place by (closed)",
+     "d": "2026-12-01"
     }
    ],
    "elig": [
@@ -2641,7 +2650,8 @@
     "Sorbonne wants an average of at least 15/20 over the last three years. Paris-Saclay asks for an official class ranking certificate.",
     "Can't be combined with another French government scholarship or an Erasmus+ scholarship.",
     "Tuition: award holders don't pay tuition for national degrees at public universities under the Ministry of Higher Education. Elsewhere Eiffel doesn't pay it.",
-    "IP Paris: the Data & AI master doesn't nominate anyone, and QMI's deadline was 15 November 2026."
+    "IP Paris: the Data & AI master doesn't nominate anyone, and QMI's deadline was 15 November 2026.",
+    "EDHEC also nominates, but only people who have confirmed their place by 1 December, and not together with an EDHEC scholarship."
    ],
    "links": [
     {
@@ -2688,6 +2698,7 @@
      "t": "award"
     }
    ],
+   "nom": true,
    "when": "Results from 12 Apr 2027.",
    "paid": "Monthly allowance (€1,200) after you start; flights and insurance arranged by Campus France."
   },
@@ -2903,8 +2914,9 @@
    ],
    "deadlines": [],
    "elig": [
-    "Admitted to a Paris-Saclay master's before the scholarship deadline; under 30; aimed at students heading for a PhD.",
-    "A second year is possible when moving from M1 to M2 at Paris-Saclay. Can't be combined with other Paris-Saclay scholarships."
+    "Admitted to a Paris-Saclay master's before the scholarship deadline; under 30 in the year you apply; never enrolled at a French university before (exchanges don't count); aimed at students heading for a PhD.",
+    "A second year is possible when moving from M1 to M2 at Paris-Saclay. Can't be combined with other Paris-Saclay scholarships.",
+    "Not with other funding above €600 a month (2026 rules)."
    ],
    "links": [
     {
@@ -2921,7 +2933,7 @@
      "w": "2027-28 call and deadlines",
      "x": "Last year candidates had to apply by 31 Mar 2026; 2027 dates not published.",
      "u": "https://www.universite-paris-saclay.fr/en/admissions/scholarships-and-financial-support/scholarships-and-training-grants",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -3361,7 +3373,8 @@
    "elig": [
     "Non-EU/EEA citizen paying fees; the Lund programme must be your first choice at University Admissions.",
     "Apply in the scholarship portal after the programme application and fee.",
-    "Entrepreneurship & Innovation also has its own full-tuition award; you ask for it on this same form."
+    "Entrepreneurship & Innovation also has its own full-tuition award; you ask for it on this same form.",
+    "The scholarship form opens in early February, after the course deadline of 15 January, so the course application comes first."
    ],
    "links": [
     {
@@ -3374,7 +3387,7 @@
      "w": "2027 application window",
      "x": "Usually opens in early February; last deadline was 16 Feb 2026.",
      "u": "https://www.lunduniversity.lu.se/study/admission-degree-studies/scholarships-and-awards/lund-university-global-scholarship",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -3504,7 +3517,8 @@
    "deadlines": [],
    "elig": [
     "Domiciled outside the EU (India qualifies), with an offer from an eligible Irish institution; must live in Ireland during the course.",
-    "Institutions shortlist; an independent panel decides. At most two applications."
+    "Institutions shortlist; an independent panel decides. At most two applications.",
+    "You need the offer before the call closes (a conditional one is fine), so apply for the course early. Not if you've held this award before."
    ],
    "links": [
     {
@@ -3526,7 +3540,7 @@
      "w": "2027 call and deadline",
      "x": "The HEA says details of the 2027 call will be published in due course.",
      "u": "https://hea.ie/policy/internationalisation/goi-ies/",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -3722,7 +3736,8 @@
    "elig": [
     "2026-27: open to Indian citizens resident in India, for English-taught master's in engineering, economics or design at participating universities.",
     "Physics of Data at Padova is on the 2026-27 course list. Bocconi and Luiss courses aren't, and Politecnico's business school doesn't accept this award.",
-    "Pre-admission to a participating course first; a mandatory internship is part of the programme."
+    "Pre-admission to a participating course first; a mandatory internship is part of the programme.",
+    "2026-27 rules: born on or after 1 January 2000, and not already studying at an Italian university or holding an Italian degree."
    ],
    "links": [
     {
@@ -3743,7 +3758,7 @@
      "w": "2027-28 call, participating courses and deadline",
      "x": "The site says 2027-2028 applications aren't open yet.",
      "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/current-call",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -5461,7 +5476,6 @@
      "Sweden",
      "Switzerland",
      "Taiwan",
-     "UK",
      "USA"
     ]
    },
@@ -5471,7 +5485,9 @@
    "deadlines": [],
    "elig": [
     "Outstanding students from listed countries (India is one) with no other means to fund their studies and a multi-source funding plan.",
-    "Must be starting the first year of a full-time postgraduate programme; master's degrees get priority."
+    "Must be starting the first year of a full-time postgraduate programme; master's degrees get priority.",
+    "Not for study in the UK or Russia.",
+    "People under 30 come first, and you can't already be on the course you want it for."
    ],
    "links": [
     {
@@ -5484,7 +5500,7 @@
      "w": "2027-28 cycle",
      "x": "The 2026-27 cycle is closed; the next opens in early 2027.",
      "u": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -5710,19 +5726,14 @@
    "kind": "ext",
    "scope": {
     "courses": [
-     "thu-ac",
-     "thu-sigs-ai",
-     "thu-sigs-dsit",
-     "thu-sigs-bdte",
-     "thu-sigs-llm",
-     "thu-sigs-ct"
+     "thu-ac"
     ]
    },
    "apply": "separate",
    "value": "Tuition plus a living allowance (housing, books etc.) for 1-2 years",
    "cover": [
     {
-     "for": "Tsinghua courses on this site except GIX",
+     "for": "Advanced Computing (Beijing campus)",
      "fee": "Full tuition",
      "amount": "Tuition + living allowance",
      "pct": 100
@@ -5736,7 +5747,8 @@
    ],
    "elig": [
     "Non-Chinese citizens from Asia applying for a full-time Tsinghua master's.",
-    "Apply for the programme first (by February 2027), then email the scholarship form to the target department."
+    "Apply for the programme first (by February 2027), then email the scholarship form to the target department.",
+    "Not open to students of Tsinghua's Shenzhen campus (SIGS)."
    ],
    "links": [
     {
@@ -6439,7 +6451,7 @@
    ],
    "deadlines": [],
    "elig": [
-    "Citizen of an invited country; bachelor's by 31 July of the inviting year; age limit applies.",
+    "Citizen of an invited country; bachelor's by 31 July of the inviting year; under 40 on 1 September (2026 rule).",
     "CGPA of 80% or more; no Korean high school or university degree.",
     "Apply via the Korean Embassy (embassy track) or a GKS-designated university (university track)."
    ],
@@ -6753,6 +6765,7 @@
     "phys"
    ],
    "noDate": "No form: your department recommends you",
+   "nom": true,
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
   },
@@ -8004,13 +8017,14 @@
    ],
    "deadlines": [
     {
-     "l": "Apply via McGill by (2027 round)",
-     "d": "2027-06-11"
+     "l": "McGill departments send their choice by",
+     "d": "2027-06-11",
+     "k": "info"
     }
    ],
    "elig": [
     "Master's or doctoral study in Computer Science, Engineering or Management; financial need matters.",
-    "Only one international applicant per McGill unit is forwarded; see the Foundation's site for full rules."
+    "You can't apply yourself: your department puts you forward. Each department may send one international applicant, and McGill can send two in total."
    ],
    "links": [
     {
@@ -8018,12 +8032,14 @@
      "u": "https://www.mcgill.ca/gps/funding/fac-staff/awards/arbour-foundation"
     }
    ],
-   "note": "McGill lists the deadline as 13 June, or the Friday before if it falls on a weekend (13 Jun 2027 is a Sunday).",
+   "note": "11 June is the departments' date, not yours. McGill gives it as 13 June, or the Friday before if that falls on a weekend.",
    "fields": [
     "it",
     "biz",
     "phys"
    ],
+   "noDate": "Ask your McGill department for its own earlier date",
+   "nom": true,
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
@@ -10221,10 +10237,11 @@
     }
    ],
    "elig": [
-    "Indian passport holder living in India, aged 30 or under, with a degree from an Indian university.",
+    "Indian passport holder living in India, born on or after 1 January 1996 (2026 rule), with a degree from an Indian university.",
     "At least 70% or CGPA 7.2/10 for sciences, and an offer letter when you apply.",
     "Physics, astronomy and astrophysics are on its subject list. Computer science, engineering, business and finance are excluded.",
-    "Interviews online, then a final one in Mumbai."
+    "Interviews online, then a final one in Mumbai.",
+    "Not if you're already studying abroad or already hold a postgraduate degree from abroad."
    ],
    "links": [
     {
@@ -10243,7 +10260,7 @@
      "w": "2027 application dates",
      "x": "The page still shows the 2026 round, when applications were reviewed in April.",
      "u": "https://inlaksfoundation.org/opportunities/scholarship/",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "pub",
      "t": "award"
     }
@@ -11453,10 +11470,10 @@
    ],
    "recheck": [
     {
-     "w": "2027 scholarship deadline",
-     "x": "The page still shows 15 June 2025.",
+     "w": "Whether the scholarship runs in 2027",
+     "x": "KIT's page says the scholarship programme is under review, and the last deadline it shows is 15 June 2025",
      "u": "https://www.ksop.kit.edu/scholarships.php",
-     "d": "2026-12-25",
+     "d": "2027-01-01",
      "s": "conf",
      "t": "award"
     }
@@ -14649,15 +14666,15 @@
      "u": "https://biasiswa.mohe.gov.my/INTER/doc/MIS/Guidelines%20MIS%202026.pdf"
     }
    ],
-   "note": "The 2026/27 round is closed. No paid work without the university's written approval.",
+   "note": "The application site says 2027/2028 applications are closed. No paid work without the university's written approval.",
    "recheck": [
     {
-     "w": "2027/28 application dates",
-     "x": "The site only says the 2026/27 round is closed.",
+     "w": "Whether 2027/28 is really closed",
+     "x": "The application site says the 2027/2028 round is closed, but the newest published guidelines are for 2026. Check whether a new round opens in 2027",
      "u": "https://biasiswa.mohe.gov.my/INTER/index.php",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
+     "s": "conf",
+     "t": "award",
+     "d": "2027-01-01"
     }
    ],
    "fields": [
@@ -14665,6 +14682,7 @@
     "biz",
     "phys"
    ],
+   "closed": true,
    "deadlines": [],
    "when": "Check your status on the application site; the 2026/27 results went up from 8 October 2026.",
    "paid": "Tuition goes straight to the university. The living allowance is paid every four months, after your progress report."
@@ -14960,22 +14978,24 @@
    ],
    "deadlines": [
     {
-     "l": "Semester 1 2027 starters: closes",
-     "d": "2027-03-19"
-    },
-    {
      "l": "Semester 2 2027 starters: opens",
      "d": "2027-05-10"
     },
     {
      "l": "Semester 2 2027 starters: closes",
      "d": "2027-09-10"
+    },
+    {
+     "l": "Semester 1 2027 starters, with an offer already: closes",
+     "d": "2027-03-19",
+     "k": "info"
     }
    ],
    "elig": [
     "Citizens of 21 countries, India included, who are newly coming to Western Australia to study.",
     "You need a UWA offer for at least two years of full-time study. These courses can be shorter if UWA gives you credit, so check the length on your offer.",
-    "Send a 500-1,000 word statement, plus proof of community service and of an academic, community or sporting achievement."
+    "Send a 500-1,000 word statement, plus proof of community service and of an academic, community or sporting achievement.",
+    "Not if you have already started studying in Western Australia. Courses shortened to 18 months by credit don't count."
    ],
    "links": [
     {
@@ -15653,6 +15673,7 @@
     "biz",
     "phys"
    ],
+   "nom": true,
    "deadlines": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "One payment into a Canadian bank account, so plan to pay your first fees yourself."
@@ -15682,7 +15703,8 @@
    "deadlines": [
     {
      "l": "2026 round: departments nominated by",
-     "d": "2026-04-14"
+     "d": "2026-04-14",
+     "k": "info"
     }
    ],
    "elig": [
@@ -15710,6 +15732,8 @@
     "biz",
     "phys"
    ],
+   "noDate": "Your department nominates you; ask it early",
+   "nom": true,
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "C$10,000 goes straight to your fees; the rest is paid to you."
   },
@@ -16089,7 +16113,8 @@
     },
     {
      "l": "Universities must nominate by",
-     "d": "2027-03-17"
+     "d": "2027-03-17",
+     "k": "info"
     }
    ],
    "elig": [
@@ -16108,6 +16133,8 @@
     }
    ],
    "note": "Open to master's courses across Ontario, so Ivey and Waterloo applicants with an AI-focused plan can ask too.",
+   "noDate": "Ask your course office to nominate you, well before 17 March",
+   "nom": true,
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
    "paid": "Vector pays the university, which pays you."
@@ -16242,6 +16269,7 @@
      "u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/scholarships-and-awards"
     }
    ],
+   "nom": true,
    "deadlines": [],
    "recheck": [],
    "when": "Decided alongside your admission; you're told with or after the offer.",
@@ -17608,7 +17636,7 @@
      "d": "2027-02-07"
     },
     {
-     "l": "Self-funded deadline (23:59 UTC)",
+     "l": "Self-funded round (23:59 UTC)",
      "d": "2027-04-15"
     }
    ],
