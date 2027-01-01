@@ -243,29 +243,6 @@
 ]
 },
 {
-"u": "https://www.lancaster.ac.uk/study/postgraduate/applying-for-postgraduate-study/",
-"d": "2027-01-02",
-"now": [
-"Apply for 2028 entry",
-"Applications for entry in 2028 will open in September 2027.",
-"If you are interested in starting your studies in 2028, please complete our web form and we will let you know as soon as our application portal opens for 2028 entry."
-],
-"where": [
-{
-"t": "course",
-"id": "lan-biem",
-"l": "MSc Business Innovation & Entrepreneurial Management, Lancaster",
-"p": "Application Deadline"
-},
-{
-"t": "course",
-"id": "lan-mai",
-"l": "MSc Management & Artificial Intelligence, Lancaster",
-"p": "Application Deadline"
-}
-]
-},
-{
 "u": "https://www.ku.dk/studies/masters/quantum-information-science",
 "d": "2027-01-02",
 "now": [

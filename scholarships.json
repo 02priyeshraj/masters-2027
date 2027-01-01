@@ -2299,8 +2299,7 @@
      "tum",
      "lmu",
      "fuberlin",
-     "heidelberg",
-     "kit"
+     "heidelberg"
     ]
    },
    "apply": "separate",
@@ -2333,20 +2332,9 @@
      "fee": "€6,759.20 (tuition + semester fees)",
      "amount": "€7,200",
      "pct": 100
-    },
-    {
-     "for": "KIT: MSc Optics & Photonics (KSOP)",
-     "college": "kit",
-     "fee": "€6,806 (tuition + fees, 4 semesters)",
-     "amount": "€3,600 (one year)",
-     "pct": 53
     }
    ],
    "deadlines": [
-    {
-     "l": "KIT: apply by (opens 14 April)",
-     "d": "2027-04-29"
-    },
     {
      "l": "LMU: only for students already enrolled",
      "d": "2027-01-31",
@@ -2356,17 +2344,12 @@
    "elig": [
     "Open to international students admitted to or enrolled at the university; selection on grades and personal contribution.",
     "TUM: to accept, you need to live in Germany and have a German bank account.",
-    "KIT: open to people who will start at KIT that year; you must be enrolled when the scholarship starts and have a German bank account.",
     "LMU: you can only apply once you are enrolled, so a winter 2027 starter has to wait for the next round."
    ],
    "links": [
     {
      "t": "TUM Deutschlandstipendium",
      "u": "https://www.tum.de/en/studies/fees-and-financial-aid/scholarships/tum-scholarships/deutschlandstipendium/application"
-    },
-    {
-     "t": "KIT Deutschlandstipendium",
-     "u": "https://www.careerservice.kit.edu/en/studierende/foerderprogramme/deutschlandstipendium/"
     },
     {
      "t": "LMU application period",
@@ -2389,7 +2372,7 @@
     "biz",
     "phys"
    ],
-   "when": "KIT: October to November. LMU: March for its January round.",
+   "when": "LMU: March for its January round.",
    "paid": "Paid monthly (€300) during your studies; TUM needs a German address and bank account."
   },
   {
@@ -2626,9 +2609,7 @@
      "sor-digit",
      "sor-hpc",
      "sor-mind",
-     "sor-qi",
-     "eml-dsai",
-     "edh-ei"
+     "sor-qi"
     ]
    },
    "apply": "separate",
@@ -2650,10 +2631,6 @@
     {
      "l": "Paris-Saclay's own deadline (closed)",
      "d": "2026-11-26"
-    },
-    {
-     "l": "EDHEC: confirm your place by (closed)",
-     "d": "2026-12-01"
     }
    ],
    "elig": [
@@ -2664,8 +2641,7 @@
     "Sorbonne wants an average of at least 15/20 over the last three years. Paris-Saclay asks for an official class ranking certificate.",
     "Can't be combined with another French government scholarship or an Erasmus+ scholarship.",
     "Tuition: award holders don't pay tuition for national degrees at public universities under the Ministry of Higher Education. Elsewhere Eiffel doesn't pay it.",
-    "IP Paris: the Data & AI master doesn't nominate anyone, and QMI's deadline was 15 November 2026.",
-    "EDHEC also nominates, but only people who have confirmed their place by 1 December, and not together with an EDHEC scholarship."
+    "IP Paris: the Data & AI master doesn't nominate anyone, and QMI's deadline was 15 November 2026."
    ],
    "links": [
     {
@@ -2675,10 +2651,6 @@
     {
      "t": "2027 call",
      "u": "https://www.campusfrance.org/en/actu/call-for-france-excellence-eiffel-applications-2027"
-    },
-    {
-     "t": "emlyon Data Science & AI Strategy (Eiffel)",
-     "u": "https://em-lyon.com/en/student/master/master-data-science-and-ai-strategy"
     },
     {
      "t": "Eiffel regulations 2027 (PDF)",
@@ -2734,10 +2706,7 @@
      "psl",
      "ipparis",
      "saclay",
-     "sorbonne",
-     "emlyon",
-     "edhec",
-     "essec"
+     "sorbonne"
     ]
    },
    "apply": "separate",
@@ -3740,15 +3709,14 @@
    "kind": "gov",
    "scope": {
     "courses": [
-     "polimi-cse",
-     "pad-pod"
+     "polimi-cse"
     ]
    },
    "apply": "separate",
    "value": "€10,800 a year plus exemption from enrolment fees and university contributions (2026-27 terms)",
    "cover": [
     {
-     "for": "Padova: Physics of Data; Polimi: Computer Science and Engineering (if in the programme)",
+     "for": "Polimi: Computer Science and Engineering (if in the programme)",
      "fee": "Full tuition",
      "amount": "Tuition exemption + €10,800",
      "pct": 100
@@ -3757,7 +3725,7 @@
    "deadlines": [],
    "elig": [
     "2026-27: open to Indian citizens resident in India, for English-taught master's in engineering, economics or design at participating universities.",
-    "Physics of Data at Padova is on the 2026-27 course list. Bocconi and Luiss courses aren't, and Politecnico's business school doesn't accept this award.",
+    "Check that your course is on the list. Politecnico's business school doesn't accept this award.",
     "Pre-admission to a participating course first; a mandatory internship is part of the programme.",
     "2026-27 rules: born on or after 1 January 2000, and not already studying at an Italian university or holding an Italian degree."
    ],
@@ -5290,7 +5258,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -5362,7 +5329,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -5434,7 +5400,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -5501,7 +5466,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -5570,8 +5534,7 @@
      "zju-ai",
      "zju-piegl",
      "nju-mct",
-     "nju-ai",
-     "ustc-phys"
+     "nju-ai"
     ]
    },
    "apply": "separate",
@@ -5606,10 +5569,6 @@
      "d": "2027-01-20"
     },
     {
-     "l": "USTC",
-     "d": "2027-01-20"
-    },
-    {
      "l": "SJTU (final)",
      "d": "2027-02-15"
     }
@@ -5631,10 +5590,6 @@
     {
      "t": "Zhejiang University application guide (scholarship deadlines)",
      "u": "https://iczu.zju.edu.cn/admissionsen/95467/list.htm"
-    },
-    {
-     "t": "USTC Fellowship, Type B (Chinese Government Scholarship)",
-     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
     },
     {
      "t": "PKU 2027 application information",
@@ -6342,8 +6297,7 @@
      "utokyo",
      "kyoto",
      "osaka",
-     "sciencetokyo",
-     "nagoya"
+     "sciencetokyo"
     ]
    },
    "apply": "separate",
@@ -6402,8 +6356,7 @@
      "utokyo",
      "kyoto",
      "osaka",
-     "sciencetokyo",
-     "nagoya"
+     "sciencetokyo"
     ]
    },
    "apply": "separate",
@@ -6436,13 +6389,6 @@
      "fee": "¥1,552,800 (2 years incl. admission fee)",
      "amount": "¥576,000 (12 months)",
      "pct": 37
-    },
-    {
-     "for": "Nagoya",
-     "college": "nagoya",
-     "fee": "¥1,353,600 (2 years incl. admission fee)",
-     "amount": "¥576,000 (12 months)",
-     "pct": 43
     }
    ],
    "deadlines": [],
@@ -7917,8 +7863,7 @@
    "kind": "gov",
    "scope": {
     "courses": [
-     "mcg-msc-thesis",
-     "hecm-ux"
+     "mcg-msc-thesis"
     ]
    },
    "apply": "separate",
@@ -8754,7 +8699,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -8824,7 +8768,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -8884,7 +8827,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -8993,7 +8935,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -10040,215 +9981,6 @@
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
-   "id": "bath-som",
-   "name": "Bath School of Management Scholarships",
-   "provider": "University of Bath",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "bath-em",
-     "bath-itm"
-    ]
-   },
-   "apply": "separate",
-   "value": "£10,000 (Academic Excellence or Outstanding Individual, up to 20 each) or £15,000 (Dream Big Fly High, up to 10)",
-   "deadlines": [
-    {
-     "l": "Round 1 (decision by 27 Feb)",
-     "d": "2027-02-04"
-    },
-    {
-     "l": "Round 2 (decision by 8 May)",
-     "d": "2027-04-08"
-    }
-   ],
-   "elig": [
-    "An offer for a full-time School of Management master's, held before the scholarship deadline.",
-    "Apply in Bath's Application Tracker with the form for the award you want.",
-    "Some offers also come with a discretionary award of up to £10,000; there's no form for that one."
-   ],
-   "links": [
-    {
-     "t": "School of Management MSc funding",
-     "u": "https://www.bath.ac.uk/corporate-information/school-of-management-msc-funding-and-scholarships/"
-    }
-   ],
-   "region": "United Kingdom",
-   "cover": [
-    {
-     "for": "Bath: both courses (smallest award)",
-     "college": "bath",
-     "fee": "£32,300",
-     "amount": "£10,000",
-     "pct": 31
-    },
-    {
-     "for": "Bath: both courses (largest award)",
-     "college": "bath",
-     "fee": "£32,300",
-     "amount": "£15,000",
-     "pct": 46
-    }
-   ],
-   "recheck": [],
-   "when": "By 27 Feb 2027 (round 1) or 8 May 2027 (round 2).",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "lan-india",
-   "name": "Lancaster Postgraduate India Scholarship",
-   "provider": "Lancaster University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "lancaster"
-    ]
-   },
-   "apply": "auto",
-   "value": "£10,000 off tuition",
-   "elig": [
-    "National of India or with a permanent home there, with a first or 2:1 equivalent.",
-    "Automatic when you accept an offer for a full-time on-campus master's in 2027."
-   ],
-   "links": [
-    {
-     "t": "Postgraduate India Scholarship",
-     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-india-scholarship/"
-    },
-    {
-     "t": "Management School scholarships",
-     "u": "https://www.lancaster.ac.uk/lums/postgraduate/scholarships-and-funding/"
-    }
-   ],
-   "tag": "India only",
-   "note": "Lancaster's Management School shows this together with the £2,000 Early Acceptance award (£18,900 to pay), but the scholarship page says it can't be combined with other awards. Ask Lancaster to confirm.",
-   "region": "United Kingdom",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [
-    {
-     "for": "Lancaster: both courses",
-     "college": "lancaster",
-     "fee": "£30,900",
-     "amount": "£10,000",
-     "pct": 32
-    }
-   ],
-   "deadlines": [],
-   "recheck": [],
-   "when": "Awarded when you meet your offer conditions or accept an unconditional offer.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "lan-early",
-   "name": "Lancaster Early Acceptance Scholarship",
-   "provider": "Lancaster University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "lancaster"
-    ]
-   },
-   "apply": "auto",
-   "value": "£2,000 off tuition",
-   "deadlines": [
-    {
-     "l": "Accept your offer by",
-     "d": "2027-04-07"
-    }
-   ],
-   "elig": [
-    "International fee payer who accepts an offer for a full-time on-campus master's by the deadline.",
-    "Automatic; no form."
-   ],
-   "links": [
-    {
-     "t": "Early Acceptance Scholarship",
-     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/postgraduate-international-early-acceptance-scholarship/"
-    }
-   ],
-   "region": "United Kingdom",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [
-    {
-     "for": "Lancaster: both courses",
-     "college": "lancaster",
-     "fee": "£30,900",
-     "amount": "£2,000",
-     "pct": 6
-    }
-   ],
-   "recheck": [],
-   "when": "Awarded when you accept your offer.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "lan-chancellor",
-   "name": "Lancaster Chancellor's Scholarship",
-   "provider": "Lancaster University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "lancaster"
-    ]
-   },
-   "apply": "separate",
-   "value": "£3,000, £5,000 or £10,000 off tuition (27 awards)",
-   "deadlines": [
-    {
-     "l": "Form opens",
-     "d": "2027-01-13"
-    },
-    {
-     "l": "Apply by (5 pm UK)",
-     "d": "2027-04-29"
-    }
-   ],
-   "elig": [
-    "Full-time master's applicants in any subject; choose one theme: Sustainable Futures, Opportunity or Community Impact.",
-    "Up to 300 words on what you want to contribute and how the course helps.",
-    "Lancaster says it can be combined with the India and Early Acceptance scholarships."
-   ],
-   "links": [
-    {
-     "t": "Chancellor's Scholarship",
-     "u": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/chancellors-scholarship/"
-    }
-   ],
-   "region": "United Kingdom",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [
-    {
-     "for": "Lancaster: both courses (smallest award)",
-     "college": "lancaster",
-     "fee": "£30,900",
-     "amount": "£3,000",
-     "pct": 10
-    },
-    {
-     "for": "Lancaster: both courses (largest award)",
-     "college": "lancaster",
-     "fee": "£30,900",
-     "amount": "£10,000",
-     "pct": 32
-    }
-   ],
-   "recheck": [],
-   "when": "By 27 May 2027.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
    "id": "in-inlaks",
    "region": "India (study anywhere)",
    "name": "Inlaks Shivdasani Scholarship (physics and astronomy)",
@@ -10267,10 +9999,8 @@
      "tcd-qst",
      "ucd-phys",
      "ucd-space",
-     "pad-pod",
      "cmu-mp",
-     "col-qst",
-     "wisc-qc"
+     "col-qst"
     ]
    },
    "apply": "separate",
@@ -10315,108 +10045,6 @@
    "deadlines": [],
    "when": "In 2026: online interviews in May and a final interview in Mumbai in late May.",
    "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "dk-cbs",
-   "region": "Denmark",
-   "name": "Danish Government Scholarship (Copenhagen Business School)",
-   "provider": "Danish Government via Copenhagen Business School",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "cbs"
-    ]
-   },
-   "apply": "optin",
-   "value": "Free tuition plus DKK 8,000 a month for up to 22 months (about 25 awards a year)",
-   "cover": [
-    {
-     "for": "All CBS courses on this site",
-     "fee": "Full tuition",
-     "amount": "Full tuition + DKK 8,000/month",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply inside the course application by (23:59 CET)",
-     "d": "2027-01-15"
-    }
-   ],
-   "elig": [
-    "Non-EU/EEA citizen who has to pay tuition.",
-    "Tick the scholarship option in the application portal, pay the application fee and upload a Statement of Purpose.",
-    "Based on merit, not financial need."
-   ],
-   "links": [
-    {
-     "t": "CBS application and admission",
-     "u": "https://www.cbs.dk/en/study-programmes/master-programmes/application-and-admission"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "By 15 March 2027.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "se-sse",
-   "region": "Sweden",
-   "name": "SSE Tuition Fee Waivers",
-   "provider": "Stockholm School of Economics",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "sse"
-    ]
-   },
-   "apply": "optin",
-   "value": "Several half waivers and a few full waivers of tuition",
-   "cover": [
-    {
-     "for": "SSE: MSc Business Innovation (half waiver)",
-     "college": "sse",
-     "fee": "SEK 360,000 (2 years)",
-     "amount": "50% of tuition",
-     "pct": 50
-    },
-    {
-     "for": "SSE: MSc Business Innovation (full waiver)",
-     "college": "sse",
-     "fee": "SEK 360,000 (2 years)",
-     "amount": "Full tuition",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply inside the course application by",
-     "d": "2027-01-15"
-    }
-   ],
-   "elig": [
-    "Non-EU/EEA applicants who pay tuition.",
-    "Fill in the \"Scholarships\" tab of the application and write a motivation letter.",
-    "Based on merit and need; it doesn't affect your admission."
-   ],
-   "links": [
-    {
-     "t": "SSE scholarships",
-     "u": "https://www.hhs.se/education/information/scholarships/"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "With the admission decision.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "se-lund-skj",
@@ -10714,423 +10342,6 @@
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
-   "id": "it-bocconi-merit",
-   "region": "Italy",
-   "name": "Bocconi Graduate Merit Award",
-   "provider": "Bocconi University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "bocconi"
-    ]
-   },
-   "apply": "auto",
-   "value": "Full tuition waiver",
-   "cover": [
-    {
-     "for": "Bocconi: MSc Innovation, Technology & Entrepreneurship",
-     "college": "bocconi",
-     "fee": "€19,300 a year",
-     "amount": "€19,300",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "No form: every applicant to the course is considered.",
-    "Most awards go out in the first admission rounds, so apply early."
-   ],
-   "links": [
-    {
-     "t": "Graduate Merit Awards 2027-28",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "With your admission result.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "it-bocconi-isu",
-   "region": "Italy",
-   "name": "ISU Bocconi Scholarship (Lombardy regional grant)",
-   "provider": "Bocconi University / Lombardy Region",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "bocconi"
-    ]
-   },
-   "apply": "separate",
-   "value": "Cash of €4,838 to €7,229 a year for students living away from home, plus a free daily meal (2026-27 amounts)",
-   "cover": [
-    {
-     "for": "Bocconi: MSc Innovation, Technology & Entrepreneurship (lowest amount)",
-     "college": "bocconi",
-     "fee": "€19,300 a year",
-     "amount": "€4,838",
-     "pct": 25
-    },
-    {
-     "for": "Bocconi: MSc Innovation, Technology & Entrepreneurship (highest amount)",
-     "college": "bocconi",
-     "fee": "€19,300 a year",
-     "amount": "€7,229",
-     "pct": 37
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Round 1 closes (opens 28 Jan)",
-     "d": "2027-02-08"
-    },
-    {
-     "l": "Round 2 closes (opens 4 Mar)",
-     "d": "2027-03-18"
-    },
-    {
-     "l": "Round 3 closes (opens 13 Apr)",
-     "d": "2027-04-27"
-    },
-    {
-     "l": "Round 4 closes (opens 10 Jun)",
-     "d": "2027-06-18"
-    }
-   ],
-   "elig": [
-    "Need-based: family income (ISEEU parificato) no higher than €26,887.93 and assets (ISPEU) no higher than €58,452.06, on 2026-27 rules.",
-    "There's also a minimum: a family living outside the EU must show at least €10,179.85 of income for 2025. Below that, you can't get it.",
-    "Your first enrolment at this level, and 39 credits by 10 August 2028 to keep it."
-   ],
-   "links": [
-    {
-     "t": "ISU scholarship, first-year students",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/isu-bocconi-scholarship-first-year-students-ay-2027-28"
-    },
-    {
-     "t": "Income requirements",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/economic-requirements-isu-bocconi-ay-2027-28"
-    },
-    {
-     "t": "Amounts",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/amount-cash-stipend-ay-2027-28"
-    },
-    {
-     "t": "Timeline",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/introduction-isu-bocconi-scholarship-ay-2027-28-timeline"
-    }
-   ],
-   "tag": "Need-based",
-   "recheck": [
-    {
-     "w": "2027-28 amounts and income limits",
-     "x": "The Lombardy Region sets them in June or July 2027; the page shows 2026-27.",
-     "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/amount-cash-stipend-ay-2027-28",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "The ranking comes out by the end of October 2027, after the course starts.",
-   "paid": "Paid to you after the ranking, so you need money for the first months. It doesn't reduce tuition."
-  },
-  {
-   "id": "it-luiss-intl",
-   "region": "Italy",
-   "name": "Luiss Scholarships for International Students (admission test)",
-   "provider": "Luiss University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "luiss"
-    ]
-   },
-   "apply": "separate",
-   "value": "10 full and 15 half waivers of the annual fee",
-   "cover": [
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (half waiver)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€8,000",
-     "pct": 50
-    },
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (full waiver)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€16,000",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply by (12:00 noon Italy, opens 28 Jan)",
-     "d": "2027-04-15"
-    }
-   ],
-   "elig": [
-    "Not an Italian citizen, and admitted to a Luiss master's through the Luiss admission test.",
-    "Ranked on the admission test score. You can apply before your result is out."
-   ],
-   "links": [
-    {
-     "t": "Call: 25 scholarships",
-     "u": "https://www.luiss.it/en/university/bandi/call-applications-awarding-25-scholarships-international-students-admitted-first-year-luiss-masters-degree-programme-ay-20272028-admission-test"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "By June 2027.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "it-luiss-gmat",
-   "region": "Italy",
-   "name": "Luiss Scholarships for GMAT/GRE Applicants",
-   "provider": "Luiss University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "luiss"
-    ]
-   },
-   "apply": "separate",
-   "value": "57 fee waivers; 26 are for the management and finance group (16 full, 5 half, 5 of one instalment)",
-   "cover": [
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (half waiver)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€8,000",
-     "pct": 50
-    },
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (full waiver)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€16,000",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply by (12:00 noon Italy, opens 28 Jan)",
-     "d": "2027-04-07"
-    }
-   ],
-   "elig": [
-    "Admitted to a Luiss master's with a GMAT or GRE score; at least 645 on GMAT Focus.",
-    "Winners still pay the first instalment and get it back by the end of March 2028."
-   ],
-   "links": [
-    {
-     "t": "Call: 57 scholarships",
-     "u": "https://www.luiss.it/en/university/bandi/call-applications-awarding-57-scholarships-students-admitted-first-year-luiss-guido-carli-masters-degree-programme-following-admission-gmat-or-gre-ay-20272028"
-    }
-   ],
-   "tag": "Needs GMAT/GRE",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "By the end of May 2027.",
-   "paid": "Fees are waived, but you pay the first instalment and get it back by the end of March 2028."
-  },
-  {
-   "id": "it-disco-lazio",
-   "region": "Italy",
-   "name": "DiSCo Lazio Right-to-Study Scholarship + Luiss fee exemption",
-   "provider": "Lazio Region (DiSCo) and Luiss University",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "luiss"
-    ]
-   },
-   "apply": "separate",
-   "value": "Up to €7,556.78 a year plus free meals from the region (2026-27), and one of 150 Luiss fee exemptions",
-   "cover": [
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (regional grant only)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€7,556.78",
-     "pct": 47
-    },
-    {
-     "for": "Luiss: Master's in Management (Innovation & Entrepreneurship major) (with a Luiss exemption)",
-     "college": "luiss",
-     "fee": "€16,000 (first year)",
-     "amount": "€16,000",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "Need-based. On 2026-27 rules, family income (ISEEUP) up to €28,339.88; the top amount is for €14,169.94 or less.",
-    "Families living abroad need the ISEEUP certificate from an approved Italian tax centre.",
-    "Luiss plans 150 fee exemptions for 2027-28 first-years who qualify in the regional ranking. You still pay the regional tax."
-   ],
-   "links": [
-    {
-     "t": "Regional call 2026/27 in English (PDF)",
-     "u": "https://laziodisco.it/wp-content/uploads/2026/07/BANDO-DIRITTO-ALLO-STUDIO-ENG-26-27.pdf"
-    },
-    {
-     "t": "Luiss fee exemption",
-     "u": "https://www.luiss.it/en/orientation-and-admissions/incentives-and-support/exemptions-and-scholarships/esonero-contributo-unico-disco-lazio"
-    }
-   ],
-   "tag": "Need-based",
-   "recheck": [
-    {
-     "w": "2027/28 regional call",
-     "x": "Not published yet; the 2026/27 call ran from 10 June to 22 July 2026.",
-     "u": "https://laziodisco.it/borse-di-studio-e-contributi/borse-di-studio/",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "After the summer call closes, once the course has started.",
-   "paid": "Paid after enrolment, so you need money for the first months."
-  },
-  {
-   "id": "it-padova-regional",
-   "region": "Italy",
-   "name": "Padua Regional Scholarship (Veneto)",
-   "provider": "University of Padua / Veneto Region",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "padova"
-    ]
-   },
-   "apply": "separate",
-   "value": "Up to €8,246 a year for students living away from home, part of it as housing and meals, plus free tuition (2026-27 amounts)",
-   "cover": [
-    {
-     "for": "Padova: MSc Physics of Data (lowest amount)",
-     "college": "padova",
-     "fee": "€2,950 a year",
-     "amount": "€3,585.50",
-     "pct": 100
-    },
-    {
-     "for": "Padova: MSc Physics of Data (highest amount)",
-     "college": "padova",
-     "fee": "€2,950 a year",
-     "amount": "€8,246",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "In the first year it's decided on family finances alone: on 2026-27 rules, income (ISEE) up to €26,306.25 and assets (ISPE) up to €43,125.94.",
-    "Families living abroad need an ISEE Parificato from the tax centre that works with the university.",
-    "To keep it you need 20 credits by 10 August of your first year."
-   ],
-   "links": [
-    {
-     "t": "Regional scholarships",
-     "u": "https://www.unipd.it/borse-studio-regionali"
-    },
-    {
-     "t": "2026-27 call in English (PDF)",
-     "u": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20Borse%20Studio%202026-27_ENG_0.pdf"
-    }
-   ],
-   "tag": "Need-based",
-   "recheck": [
-    {
-     "w": "2027-28 call",
-     "x": "Not published yet; for 2026-27 the application deadline was 30 September 2026.",
-     "u": "https://www.unipd.it/borse-studio-regionali",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "Late: for 2026-27 the first ranking came on 15 October and the final one on 25 November.",
-   "paid": "For 2026-27: half by December, the rest once you have 20 credits. Winners don't pay tuition."
-  },
-  {
-   "id": "it-padova-excellence",
-   "region": "Italy",
-   "name": "Padua International Excellence Scholarship",
-   "provider": "University of Padua",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "padova"
-    ]
-   },
-   "apply": "auto",
-   "value": "€8,000 a year plus free tuition for up to 2 years",
-   "cover": [
-    {
-     "for": "Padova: Physics of Data",
-     "fee": "Full tuition",
-     "amount": "Free tuition + €8,000/year",
-     "pct": 100
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "Non-EU applicant living outside Italy; considered automatically with the course application."
-   ],
-   "links": [
-    {
-     "t": "Padua International Excellence programme",
-     "u": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme"
-    }
-   ],
-   "note": "Physics of Data's scholarship and its fee waiver were both given out in the first round for 2027-28. The second round only covers courses that still have awards, so this one is closed unless a winner turns it down.",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "closed": true,
-   "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full).",
-   "nx": {
-    "m": "",
-    "v": "Opens",
-    "s": "est",
-    "x": "It goes to people who apply in the first admission round, so apply in that round for 2028-29. Padua hasn't published the dates.",
-    "u": ""
-   }
-  },
-  {
    "id": "it-gsom",
    "region": "Italy",
    "name": "POLIMI Graduate School of Management Fee Reductions",
@@ -11197,55 +10408,6 @@
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
-   "id": "es-esade",
-   "region": "Spain",
-   "name": "Esade MSc Excellence Awards",
-   "provider": "Esade Business School",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "esade"
-    ]
-   },
-   "apply": "optin",
-   "value": "10% to 50% of tuition (26% on average last year)",
-   "cover": [
-    {
-     "for": "Esade: MSc Innovation & Entrepreneurship (smallest award)",
-     "college": "esade",
-     "fee": "€39,000",
-     "amount": "€3,900",
-     "pct": 10
-    },
-    {
-     "for": "Esade: MSc Innovation & Entrepreneurship (largest award)",
-     "college": "esade",
-     "fee": "€39,000",
-     "amount": "€19,500",
-     "pct": 50
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "You can go for one award only: the Asian Talent Award (strong results, GMAT/GRE helps) or the MSc for Entrepreneurs Award (an essay about what you've started or built).",
-    "Apply for it with your course application."
-   ],
-   "links": [
-    {
-     "t": "Fees and financing",
-     "u": "https://www.esade.edu/master-of-science/en/fees-and-financing"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided alongside your admission; you're told with or after the offer.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
    "id": "fr-ipp-qmi",
    "region": "France",
    "name": "IP Paris PhD Track Scholarship for Quantum (QMI)",
@@ -11283,264 +10445,6 @@
    "recheck": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
    "paid": "Paid during the master's years."
-  },
-  {
-   "id": "fr-edhec",
-   "region": "France",
-   "name": "EDHEC Scholarships",
-   "provider": "EDHEC Business School",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "edhec"
-    ]
-   },
-   "apply": "auto",
-   "value": "Academic Excellence up to 50% of tuition, or Cultural Diversity up to 40%",
-   "cover": [
-    {
-     "for": "EDHEC: MSc Entrepreneurship & Innovation (Cultural Diversity)",
-     "college": "edhec",
-     "fee": "€29,900",
-     "amount": "up to €11,960",
-     "pct": 40
-    },
-    {
-     "for": "EDHEC: MSc Entrepreneurship & Innovation (Academic Excellence)",
-     "college": "edhec",
-     "fee": "€29,900",
-     "amount": "up to €14,950",
-     "pct": 50
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "€1,500 early-application discount ends",
-     "d": "2027-01-15"
-    }
-   ],
-   "elig": [
-    "No form: every admitted candidate is considered.",
-    "Based on results, experience and activities outside class. The scholarships can't be combined."
-   ],
-   "links": [
-    {
-     "t": "EDHEC master's scholarships",
-     "u": "https://www.edhec.edu/en/programmes/masters-degree/scholarships"
-    },
-    {
-     "t": "Course page (early discount)",
-     "u": "https://www.edhec.edu/en/programmes/masters-degree/business-degrees/msc-in-entrepreneurship-and-innovation"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "With your admission result.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "fr-essec",
-   "region": "France",
-   "name": "ESSEC Scholarship",
-   "provider": "ESSEC Business School",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "essec"
-    ]
-   },
-   "apply": "optin",
-   "value": "Part of the tuition; ESSEC doesn't say how much",
-   "coverNote": "Partial tuition; amount not published",
-   "deadlines": [],
-   "elig": [
-    "Open to all international applicants; based on results, management test score and motivation.",
-    "You must say you're interested in the scholarship section of the application form. Nothing else to send."
-   ],
-   "links": [
-    {
-     "t": "CentraleSupélec-ESSEC Entrepreneurs",
-     "u": "https://www.essec.edu/en/program/msc-centralesupelec-essec-entrepreneurs/"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "cover": [],
-   "recheck": [],
-   "when": "With your admission result.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "fr-emlyon",
-   "region": "France",
-   "name": "emlyon Scholarships",
-   "provider": "emlyon business school",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "emlyon"
-    ]
-   },
-   "apply": "separate",
-   "value": "5% to 50% of tuition",
-   "cover": [
-    {
-     "for": "emlyon: both courses (smallest test-score award)",
-     "college": "emlyon",
-     "fee": "Tuition",
-     "amount": "5% of tuition",
-     "pct": 5
-    },
-    {
-     "for": "emlyon: both courses (largest award)",
-     "college": "emlyon",
-     "fee": "Tuition",
-     "amount": "up to 50% of tuition",
-     "pct": 50
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "Individual Scholarship: open to everyone; send the request form with your application.",
-    "Excellence Scholarship: 10% off for GMAT 700+ (Focus 645+), 5% off for 650+ (Focus 595+), or the same level on the GRE.",
-    "Dean's Choice: up to 35% off; the school picks people, you can't apply."
-   ],
-   "links": [
-    {
-     "t": "Global Innovation & Entrepreneurship",
-     "u": "https://em-lyon.com/en/student/master/msc-global-innovation-entrepreneurship"
-    },
-    {
-     "t": "Data Science & AI Strategy",
-     "u": "https://em-lyon.com/en/student/master/master-data-science-and-ai-strategy"
-    }
-   ],
-   "note": "The 10% early-bird discount for Global Innovation & Entrepreneurship ended on 26 November 2026.",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "noDate": "Send the form with your course application",
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "fr-escp",
-   "region": "France",
-   "name": "ESCP Product Management Scholarships",
-   "provider": "ESCP Business School",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "escp"
-    ]
-   },
-   "apply": "separate",
-   "value": "£1,000 to £4,000 off tuition",
-   "cover": [
-    {
-     "for": "ESCP: MSc Product Management & Technology (smallest award)",
-     "college": "escp",
-     "fee": "£28,750",
-     "amount": "£1,000",
-     "pct": 3
-    },
-    {
-     "for": "ESCP: MSc Product Management & Technology (largest award)",
-     "college": "escp",
-     "fee": "£28,750",
-     "amount": "£4,000",
-     "pct": 14
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Access Opportunity and Diversity forms by",
-     "d": "2027-06-01"
-    }
-   ],
-   "elig": [
-    "Global Citizen Talent (£3,000): on merit, everyone is considered at the end of each admission round.",
-    "Access Opportunity (£1,000 to £4,000): for financial need. Diversity (£2,500)."
-   ],
-   "links": [
-    {
-     "t": "Product Management for Technology",
-     "u": "https://escp.eu/programmes/specialised-masters-MSc/MSc-product-management-technology"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Merit award with your offer; the other two by the end of June 2027.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "de-ksop",
-   "region": "Germany",
-   "name": "KSOP Scholarship (with ZEISS)",
-   "provider": "Karlsruhe School of Optics & Photonics, KIT",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "kit"
-    ]
-   },
-   "apply": "separate",
-   "value": "Up to €400 a month for one year, with a chance to work as a research assistant",
-   "cover": [
-    {
-     "for": "KIT: MSc Optics & Photonics (KSOP)",
-     "college": "kit",
-     "fee": "€6,806 (tuition + fees, 4 semesters)",
-     "amount": "up to €4,800",
-     "pct": 71
-    }
-   ],
-   "deadlines": [],
-   "elig": [
-    "In the top 5% of your class.",
-    "Send the scholarship form together with your application for the course; separate applications aren't read."
-   ],
-   "links": [
-    {
-     "t": "KSOP scholarships",
-     "u": "https://www.ksop.kit.edu/scholarships.php"
-    },
-    {
-     "t": "Other scholarship providers",
-     "u": "https://www.ksop.kit.edu/external_scholarship_providers.php"
-    }
-   ],
-   "recheck": [
-    {
-     "w": "Whether the scholarship runs in 2027",
-     "x": "KIT's page says the scholarship programme is under review, and the last deadline it shows is 15 June 2025",
-     "u": "https://www.ksop.kit.edu/scholarships.php",
-     "d": "2027-01-01",
-     "s": "conf",
-     "t": "award"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Paid monthly for one year."
   },
   {
    "id": "us-quad",
@@ -11675,12 +10579,7 @@
      "bu-qse",
      "pur-cs",
      "pur-ece",
-     "pur-swe",
-     "usc-qis",
-     "cub-qe",
-     "ari-opt",
-     "umd-qc",
-     "wisc-qc"
+     "pur-swe"
     ]
    },
    "apply": "separate",
@@ -11853,27 +10752,6 @@
      "fee": "$30,318 a year",
      "amount": "$40,000",
      "pct": 100
-    },
-    {
-     "for": "Maryland: MS Quantum Computing",
-     "college": "umd",
-     "fee": "$44,840",
-     "amount": "$40,000",
-     "pct": 89
-    },
-    {
-     "for": "Wisconsin: MS Quantum Computing",
-     "college": "wisc",
-     "fee": "$51,000",
-     "amount": "$40,000",
-     "pct": 78
-    },
-    {
-     "for": "Arizona: MS Optical Sciences",
-     "college": "arizona",
-     "fee": "$36,000 a year",
-     "amount": "$40,000",
-     "pct": 100
     }
    ],
    "deadlines": [],
@@ -11920,9 +10798,7 @@
    "kind": "ext",
    "scope": {
     "courses": [
-     "duke-pos",
-     "ari-opt",
-     "kit-ksop"
+     "duke-pos"
     ]
    },
    "apply": "separate",
@@ -11941,20 +10817,6 @@
      "fee": "$107,040",
      "amount": "$11,000",
      "pct": 10
-    },
-    {
-     "for": "Arizona: MS Optical Sciences (smallest award)",
-     "college": "arizona",
-     "fee": "$36,000 a year",
-     "amount": "$3,000",
-     "pct": 8
-    },
-    {
-     "for": "Arizona: MS Optical Sciences (largest award)",
-     "college": "arizona",
-     "fee": "$36,000 a year",
-     "amount": "$11,000",
-     "pct": 31
     }
    ],
    "deadlines": [
@@ -13216,268 +12078,6 @@
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
-   "id": "asu-wpc-schol",
-   "region": "USA",
-   "name": "W. P. Carey Scholarship",
-   "provider": "Arizona State University W. P. Carey School of Business",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "asu-ei"
-    ]
-   },
-   "apply": "separate",
-   "value": "A limited number of scholarships",
-   "coverNote": "Amount not published; the course costs about $63,000",
-   "deadlines": [
-    {
-     "l": "International priority deadline for the course",
-     "d": "2027-02-01"
-    },
-    {
-     "l": "International final deadline for the course",
-     "d": "2027-04-01"
-    }
-   ],
-   "elig": [
-    "A short form that you fill in after you've been admitted.",
-    "Based on grades, leadership, community involvement and goals. ASU calls it extremely competitive."
-   ],
-   "links": [
-    {
-     "t": "Cost and financial aid",
-     "u": "https://wpcarey.asu.edu/masters-programs/entrepreneurship/cost-financial-aid"
-    }
-   ],
-   "note": "If your employer signs up as an ASU academic partner, its staff can get scholarships of $2,000 to $25,000.",
-   "cover": [],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "usc-marshall-merit",
-   "region": "USA",
-   "name": "USC Marshall MS Scholarship",
-   "provider": "USC Marshall School of Business",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "usc-msei",
-     "usc-mse",
-     "usc-ba"
-    ]
-   },
-   "apply": "auto",
-   "value": "A limited number of scholarships",
-   "coverNote": "Amount set at admission (not published); tuition is about $68,607 for the two entrepreneurship courses and $83,853 for Business Analytics at 2025-26 rates",
-   "deadlines": [
-    {
-     "l": "Round 2 (last round with priority)",
-     "d": "2027-01-15"
-    },
-    {
-     "l": "Round 3",
-     "d": "2027-04-15"
-    }
-   ],
-   "elig": [
-    "US and international students are eligible; no separate form.",
-    "Rounds 1 and 2 get priority."
-   ],
-   "links": [
-    {
-     "t": "Entrepreneurship & Innovation admissions",
-     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-entrepreneurship-innovation/admissions"
-    },
-    {
-     "t": "Social Entrepreneurship admissions",
-     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-social-entrepreneurship/admissions"
-    },
-    {
-     "t": "Business Analytics tuition and aid",
-     "u": "https://www.marshall.usc.edu/programs/graduate-programs/specialized-masters/ms-business-analytics/tuition-and-fees"
-    }
-   ],
-   "cover": [],
-   "recheck": [],
-   "when": "Within 10 days of your admission. If you aren't picked, you won't hear anything.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "usc-viterbi-deans",
-   "region": "USA",
-   "name": "USC Viterbi Dean's Scholarship",
-   "provider": "USC Viterbi School of Engineering",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "usc-qis"
-    ]
-   },
-   "apply": "auto",
-   "value": "$10,000 to $30,000",
-   "coverNote": "USC's engineering tuition for 2027-28 isn't out, so there's no percentage yet",
-   "deadlines": [
-    {
-     "l": "Scholarship deadline for autumn 2027 (passed)",
-     "d": "2026-12-15"
-    }
-   ],
-   "elig": [
-    "Open to all international and US students on a full-time, on-campus Viterbi master's.",
-    "No separate form, but the whole application had to be in by 15 December."
-   ],
-   "links": [
-    {
-     "t": "Viterbi master's scholarships",
-     "u": "https://viterbigradadmission.usc.edu/programs/masters/tuition-funding/gradscholarships/"
-    }
-   ],
-   "note": "Closed for autumn 2027. You can still apply for the course itself until 15 January.",
-   "closed": true,
-   "cover": [],
-   "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "rice-psm-merit",
-   "region": "USA",
-   "name": "Rice Professional Science Master's Scholarships",
-   "provider": "Rice University",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "rice-space"
-    ]
-   },
-   "apply": "auto",
-   "value": "About 15% off tuition at admission; corporate scholarships of $7,000 to $9,000 later",
-   "cover": [
-    {
-     "for": "Rice: MS Space Studies (at admission)",
-     "college": "rice",
-     "fee": "$60,900 (three semesters)",
-     "amount": "about 15% of tuition",
-     "pct": 15
-    },
-    {
-     "for": "Rice: MS Space Studies (corporate, lowest)",
-     "college": "rice",
-     "fee": "$60,900 (three semesters)",
-     "amount": "$7,000",
-     "pct": 11
-    },
-    {
-     "for": "Rice: MS Space Studies (corporate, highest)",
-     "college": "rice",
-     "fee": "$60,900 (three semesters)",
-     "amount": "$9,000",
-     "pct": 15
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Course application by",
-     "d": "2027-02-15"
-    }
-   ],
-   "elig": [
-    "The 15% reduction goes to a few exceptionally qualified applicants, picked during admission.",
-    "Corporate scholarships are open to all enrolled students: apply in your first autumn, and it's paid towards the spring term."
-   ],
-   "links": [
-    {
-     "t": "Financial assistance",
-     "u": "https://profms.rice.edu/financial-assistance"
-    },
-    {
-     "t": "FAQs",
-     "u": "https://profms.rice.edu/faqs"
-    }
-   ],
-   "note": "There are no teaching or graduate assistant posts for this degree.",
-   "recheck": [],
-   "when": "The 15% reduction comes with your offer. Corporate scholarships are decided in your first autumn.",
-   "paid": "The 15% comes off your tuition; a corporate scholarship is credited to the spring term."
-  },
-  {
-   "id": "ari-opt-schol",
-   "region": "USA",
-   "name": "Wyant College First-Year Scholarships (Wyant and Goodman)",
-   "provider": "University of Arizona Wyant College of Optical Sciences",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "ari-opt"
-    ]
-   },
-   "apply": "separate",
-   "value": "Usually one award a year each",
-   "coverNote": "Amounts not published",
-   "deadlines": [],
-   "elig": [
-    "Open to first-year graduate students from anywhere in the world, on academic excellence.",
-    "Goodman names computer science as a suitable degree and looks for a GPA of 3.7 out of 4 or better.",
-    "The college says its internal scholarships are applied for each spring, for the next academic year, in Arizona's Scholarship Universe."
-   ],
-   "links": [
-    {
-     "t": "James C. Wyant scholarship",
-     "u": "https://optics.arizona.edu/james-c-wyant-graduate-student-scholarship-optical-sciences"
-    },
-    {
-     "t": "Joseph W. Goodman scholarship",
-     "u": "https://optics.arizona.edu/joseph-w-goodman-graduate-student-endowed-scholarship-optical-sciences"
-    },
-    {
-     "t": "Graduate FAQs",
-     "u": "https://optics.arizona.edu/prospective-students/grad-faqs"
-    }
-   ],
-   "noDate": "Once enrolled: each spring",
-   "cover": [],
-   "recheck": [],
-   "when": "Applied for each spring for the next academic year.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "asst-arizona-opt",
-   "region": "USA",
-   "name": "Arizona Optical Sciences Research / Teaching Assistantship",
-   "provider": "University of Arizona Wyant College of Optical Sciences",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "ari-opt"
-    ]
-   },
-   "apply": "separate",
-   "value": "Part or all of tuition, health cover and a small stipend",
-   "coverNote": "Part or all of tuition while you hold the post",
-   "deadlines": [],
-   "elig": [
-    "Master's students are funded case by case, with no guarantee.",
-    "Research posts: write to professors yourself once you've accepted your place. Teaching posts need direct experience of the course's material."
-   ],
-   "links": [
-    {
-     "t": "Scholarships & funding",
-     "u": "https://optics.arizona.edu/osc-students/scholarships-funding"
-    },
-    {
-     "t": "Graduate FAQs",
-     "u": "https://optics.arizona.edu/prospective-students/grad-faqs"
-    }
-   ],
-   "tag": "Assistantship (job)",
-   "cover": [],
-   "recheck": [],
-   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
-   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
-  },
-  {
    "id": "psu-gv-musser",
    "region": "USA",
    "name": "Musser Fellowship in Entrepreneurial Studies (Penn State Great Valley)",
@@ -13867,49 +12467,6 @@
    "recheck": [],
    "when": "The scholarship letter comes with your offer.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "sg-smu-mei",
-   "region": "Singapore",
-   "name": "SMU Entrepreneurship & Innovation scholarships",
-   "provider": "Singapore Management University",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "smu-mei"
-    ]
-   },
-   "apply": "optin",
-   "value": "Up to 30% of tuition, with no work bond",
-   "cover": [
-    {
-     "for": "SMU: MSc Entrepreneurship & Innovation (up to)",
-     "college": "smu",
-     "fee": "Tuition",
-     "amount": "30% of tuition",
-     "pct": 30
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Last scholarship applications (rolling)",
-     "d": "2027-05-31"
-    }
-   ],
-   "elig": [
-    "Awards include Academic Excellence, Global Awareness, Leadership, Impact on Asia and Community Impact.",
-    "The Leadership, Impact on Asia and Community Impact awards need a 500-word essay after admission."
-   ],
-   "links": [
-    {
-     "t": "SMU MSc Entrepreneurship & Innovation",
-     "u": "https://masters.smu.edu.sg/programme/master-entrepreneurship-innovation"
-    }
-   ],
-   "note": "SMU gives the closing month (May 2027) but no exact day, so apply well before. It also has awards only for women and only for ASEAN nationals.",
-   "recheck": [],
-   "when": "Decided alongside your admission; you're told with or after the offer.",
-   "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
   },
   {
    "id": "hk-hku-cs-intl",
@@ -14405,103 +12962,6 @@
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
-   "id": "cn-cas-anso",
-   "region": "China",
-   "name": "CAS-ANSO Scholarship (USTC Fellowship, Type A)",
-   "provider": "Chinese Academy of Sciences",
-   "kind": "gov",
-   "scope": {
-    "colleges": [
-     "ustc"
-    ]
-   },
-   "apply": "separate",
-   "value": "Tuition waiver, CNY 3,000 a month for up to 36 months, health insurance, one trip to China, visa allowance and a dorm place or housing subsidy",
-   "cover": [
-    {
-     "for": "USTC: Physics",
-     "fee": "Full tuition",
-     "amount": "Full tuition + stipend",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply by",
-     "d": "2027-02-28"
-    }
-   ],
-   "elig": [
-    "Not a Chinese citizen, born on or after 1 January 1997, and not already on a master's course in China.",
-    "Apply in USTC's own system and choose Type A. You don't need to find a supervisor first.",
-    "You can also apply for USTC's other two scholarships but can hold only one, and you can't apply for CAS-ANSO at UCAS as well."
-   ],
-   "links": [
-    {
-     "t": "USTC Fellowship for master's programmes 2027",
-     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
-    },
-    {
-     "t": "CAS-ANSO Scholarship 2027 call",
-     "u": "https://www.anso.org.cn/programmes/talent/scholarship/"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
-   "id": "cn-ustc-c",
-   "region": "China",
-   "name": "USTC Scholarship (Type C)",
-   "provider": "University of Science and Technology of China",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "ustc"
-    ]
-   },
-   "apply": "separate",
-   "value": "Level A: tuition waiver, stipend, medical insurance and dorm; Level B: tuition waiver only",
-   "cover": [
-    {
-     "for": "USTC: Physics",
-     "fee": "Full tuition",
-     "amount": "Full tuition (+ stipend at Level A)",
-     "pct": 100
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Apply by",
-     "d": "2027-02-28"
-    }
-   ],
-   "elig": [
-    "Under 35 on 1 September 2027.",
-    "Apply in USTC's own system and choose Type C."
-   ],
-   "links": [
-    {
-     "t": "USTC Fellowship for master's programmes 2027",
-     "u": "https://ic.ustc.edu.cn/?abroad=ustc-fellowship-for-masters-programs"
-    }
-   ],
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Tuition is waived or paid straight to the university, so you aren't billed for it; the living stipend is paid to you after you enrol, usually monthly."
-  },
-  {
    "id": "cn-gix-tuition",
    "region": "China",
    "name": "Tsinghua Tuition Scholarship (GIX dual master's)",
@@ -14634,57 +13094,6 @@
    "cover": [],
    "when": "For the April 2027 round, interview results were due in mid-January. The October 2027 timetable isn't out.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "jp-nagoya-waiver",
-   "region": "Japan",
-   "name": "Nagoya University registration and tuition fee waiver",
-   "provider": "Nagoya University",
-   "kind": "uni",
-   "scope": {
-    "colleges": [
-     "nagoya"
-    ]
-   },
-   "apply": "separate",
-   "value": "50% to 100% off registration and tuition fees",
-   "cover": [
-    {
-     "for": "Nagoya: both courses (50% award)",
-     "college": "nagoya",
-     "fee": "Tuition",
-     "amount": "50% of tuition",
-     "pct": 50
-    },
-    {
-     "for": "Nagoya: both courses (100% award)",
-     "college": "nagoya",
-     "fee": "Tuition",
-     "amount": "100% of tuition",
-     "pct": 100
-    }
-   ],
-   "elig": [
-    "Students who need financial help.",
-    "The registration fee you paid is refunded after you enrol if you're chosen."
-   ],
-   "links": [
-    {
-     "t": "Nagoya scholarships and financial aid",
-     "u": "https://admissions.g30.nagoya-u.ac.jp/studentlife/scholarships/"
-    }
-   ],
-   "note": "Nagoya says about 10-15% of its students get a full scholarship. It also has paid teaching and research assistant work; ask your graduate school.",
-   "fields": [
-    "it",
-    "biz",
-    "phys"
-   ],
-   "noDate": "Once enrolled",
-   "deadlines": [],
-   "recheck": [],
-   "when": "After you enrol.",
-   "paid": "Taken off your fees; the registration fee you already paid is refunded after you enrol."
   },
   {
    "id": "my-mis",
@@ -14864,156 +13273,6 @@
    "deadlines": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
    "paid": "Taken off your tuition bill when you enrol - you pay the reduced amount (deposits are often still due in full)."
-  },
-  {
-   "id": "in-iisc-stipend",
-   "region": "India",
-   "name": "IISc M.Tech monthly scholarship",
-   "provider": "Indian Institute of Science (Government of India funding)",
-   "kind": "gov",
-   "scope": {
-    "courses": [
-     "iisc-qt"
-    ]
-   },
-   "apply": "auto",
-   "value": "₹12,400 a month for up to two years",
-   "cover": [
-    {
-     "for": "IISc: MTech Quantum Technology",
-     "college": "iisc",
-     "fee": "₹35,800 (first year)",
-     "amount": "₹1,48,800 a year",
-     "pct": 100
-    }
-   ],
-   "elig": [
-    "M.Tech. students who join through the normal route (GATE), depending on how they were admitted.",
-    "Not for students who still get a salary from an employer.",
-    "If you leave the course midway you must pay it back."
-   ],
-   "links": [
-    {
-     "t": "IISc fees and scholarships",
-     "u": "https://www.iisc.ac.in/admissions/fees-and-scholarships/"
-    }
-   ],
-   "note": "The stipend is far more than the fees. IISc also lists company scholarships for deserving students.",
-   "deadlines": [],
-   "recheck": [],
-   "when": "It starts when you join and send in your joining report.",
-   "paid": "Paid monthly from the date you join."
-  },
-  {
-   "id": "in-pmvidyalaxmi",
-   "region": "India",
-   "name": "PM-Vidyalaxmi education loan and interest support",
-   "provider": "Government of India (Ministry of Education)",
-   "kind": "gov",
-   "scope": {
-    "courses": [
-     "iisc-qt"
-    ]
-   },
-   "apply": "separate",
-   "value": "Loan with no collateral or guarantor, and 3% interest support on up to ₹10 lakh during the course plus one year",
-   "coverNote": "A loan, not a grant",
-   "elig": [
-    "Admitted on merit to one of the listed institutions in India; not for study abroad.",
-    "The loan has no income limit. The interest support is for family income up to ₹8 lakh, and the rules count your own pay as well as your parents' (and a spouse's), so a salary can rule you out.",
-    "You also can't combine the interest support with another scholarship, which could include IISc's stipend."
-   ],
-   "links": [
-    {
-     "t": "Scheme guidelines (Ministry of Education)",
-     "u": "https://www.dohe-education.gov.in/offerings/schemes_and_services/details/pm-vidyalaxmi-scheme-guidelines-gjM3AjMtQWa"
-    },
-    {
-     "t": "Government explainer, July 2026 (PDF)",
-     "u": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026729936401.pdf"
-    },
-    {
-     "t": "Scheme page on myScheme",
-     "u": "https://www.myscheme.gov.in/schemes/pmvs"
-    }
-   ],
-   "tag": "Loan",
-   "cover": [],
-   "deadlines": [],
-   "recheck": [],
-   "when": "Decided by the bank after you have your admission letter.",
-   "paid": "The bank pays the loan; the interest support is credited to your loan account through the scheme's app."
-  },
-  {
-   "id": "in-gscc",
-   "region": "India",
-   "name": "Guruji Student Credit Card (Jharkhand)",
-   "provider": "Government of Jharkhand",
-   "kind": "gov",
-   "scope": {
-    "courses": [
-     "iisc-qt"
-    ]
-   },
-   "apply": "separate",
-   "value": "Education loan of up to ₹15 lakh at 4% simple interest",
-   "coverNote": "A loan, not a grant",
-   "elig": [
-    "Class 10 and Class 12 both completed at a recognised school in Jharkhand; aged 40 or under.",
-    "Admitted to a well-ranked institution in India (IISc is named in the rules); not for study abroad.",
-    "No other bank education loan for the same course."
-   ],
-   "links": [
-    {
-     "t": "Scheme guidelines (PDF)",
-     "u": "https://gscc.jharkhand.gov.in/sample%20files/guruji_guidelines.pdf"
-    }
-   ],
-   "tag": "Loan",
-   "cover": [],
-   "deadlines": [],
-   "recheck": [],
-   "when": "Decided by the bank after you have your admission letter.",
-   "paid": "The bank pays your course fees to the college."
-  },
-  {
-   "id": "in-jh-postmatric",
-   "region": "India",
-   "name": "Jharkhand Backward Classes Post-Matric Scholarship",
-   "provider": "Government of Jharkhand (e-Kalyan)",
-   "kind": "gov",
-   "scope": {
-    "courses": [
-     "iisc-qt"
-    ]
-   },
-   "apply": "separate",
-   "value": "Yearly help with study costs",
-   "coverNote": "Set by course group",
-   "elig": [
-    "Jharkhand students in the backward classes. The rules set the limit on parents' or guardian's family income: ₹2.5 lakh a year or less, shown by an income certificate.",
-    "The institution must be registered on Jharkhand's scholarship portal, so ask IISc first."
-   ],
-   "links": [
-    {
-     "t": "Official FAQ",
-     "u": "https://ekalyan.cgg.gov.in/Faqs.do"
-    },
-    {
-     "t": "Scheme rules, 2022 (PDF, Hindi)",
-     "u": "https://ekalyan.cgg.gov.in/downloads/Post_Matric_Scholarship_sankalp_2022.pdf"
-    },
-    {
-     "t": "Scheme page on myScheme",
-     "u": "https://www.myscheme.gov.in/schemes/jsbcpmss"
-    }
-   ],
-   "tag": "Income limit ₹2.5 lakh",
-   "cover": [],
-   "deadlines": [],
-   "recheck": [],
-   "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
    "id": "au-wa-premier",
@@ -15641,7 +13900,6 @@
      "Saudi Arabia",
      "Singapore",
      "South Korea",
-     "Spain",
      "Sweden",
      "Switzerland",
      "Taiwan",
@@ -15834,83 +14092,6 @@
    "deadlines": [],
    "recheck": [],
    "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "ca-ivey-intl",
-   "region": "Canada",
-   "name": "Ivey International Student Entrance Scholarship",
-   "provider": "Ivey Business School, Western University",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "ivey-dm",
-     "ivey-ba"
-    ]
-   },
-   "apply": "auto",
-   "value": "C$20,000",
-   "cover": [
-    {
-     "for": "Western (Ivey): both courses",
-     "college": "western",
-     "fee": "C$93,770",
-     "amount": "C$20,000",
-     "pct": 21
-    }
-   ],
-   "elig": [
-    "Given automatically to every student paying international fees who is admitted to any stream of the MSc in Management."
-   ],
-   "links": [
-    {
-     "t": "Ivey MSc scholarships",
-     "u": "https://www.ivey.uwo.ca/msc/admission/funding/"
-    }
-   ],
-   "deadlines": [],
-   "recheck": [],
-   "when": "With your offer.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "ca-ivey-excellence",
-   "region": "Canada",
-   "name": "Richard Ivey MSc Excellence and Financial Need Awards",
-   "provider": "Ivey Business School, Western University",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "ivey-dm",
-     "ivey-ba"
-    ]
-   },
-   "apply": "optin",
-   "value": "Up to C$20,000 each",
-   "cover": [
-    {
-     "for": "Western (Ivey): both courses (largest award)",
-     "college": "western",
-     "fee": "C$93,770",
-     "amount": "C$20,000",
-     "pct": 21
-    }
-   ],
-   "elig": [
-    "Excellence Awards: everyone is considered, on grades, leadership, experience and the admissions interview.",
-    "Financial Need Awards: you must fill in the whole scholarship section of the application, essays and finances included.",
-    "About 30% of the class gets a scholarship, C$7,500 on average."
-   ],
-   "links": [
-    {
-     "t": "Ivey MSc scholarships",
-     "u": "https://www.ivey.uwo.ca/msc/admission/funding/"
-    }
-   ],
-   "note": "The page doesn't say whether these add to the C$20,000 international scholarship, so ask Ivey.",
-   "deadlines": [],
-   "recheck": [],
-   "when": "With your offer.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
@@ -16195,7 +14376,7 @@
      "u": "https://vectorinstitute.ai/research-talent/students/ai-masters-programs/"
     }
    ],
-   "note": "Open to master's courses across Ontario, so Ivey and Waterloo applicants with an AI-focused plan can ask too.",
+   "note": "Open to master's courses across Ontario, if the plan is AI-focused.",
    "noDate": "Ask your course office to nominate you, well before 17 March",
    "nom": true,
    "recheck": [],
@@ -16240,225 +14421,6 @@
    "cover": [],
    "deadlines": [],
    "when": "Decided after the scholarship deadline - usually after you get the admission offer and before the course starts.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "ca-mbet",
-   "region": "Canada",
-   "name": "Waterloo MBET Entrance Scholarships",
-   "provider": "Conrad School of Entrepreneurship and Business, University of Waterloo",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "wat-mbet"
-    ]
-   },
-   "apply": "auto",
-   "value": "C$10,000 (three Norman Esch awards, plus the Beynon and Nicol awards), C$6,500 (two Dixon awards), or C$5,000-20,000 (Conrad Family)",
-   "cover": [
-    {
-     "for": "Waterloo: Master of Business, Entrepreneurship & Technology (MBET) (Dixon award)",
-     "college": "waterloo",
-     "fee": "C$72,774 (2026/27)",
-     "amount": "C$6,500",
-     "pct": 9
-    },
-    {
-     "for": "Waterloo: Master of Business, Entrepreneurship & Technology (MBET) (Norman Esch award)",
-     "college": "waterloo",
-     "fee": "C$72,774 (2026/27)",
-     "amount": "C$10,000",
-     "pct": 14
-    }
-   ],
-   "deadlines": [
-    {
-     "l": "Complete course application by",
-     "d": "2027-06-01"
-    }
-   ],
-   "elig": [
-    "All full-time MBET students are considered on admission, on grades and entrepreneurial outlook.",
-    "The Norman Esch awards favour people already working on a technology or engineering venture.",
-    "The Conrad Family awards prefer Canadians, but exceptional international applicants may be considered."
-   ],
-   "links": [
-    {
-     "t": "MBET scholarships",
-     "u": "https://uwaterloo.ca/conrad-school-entrepreneurship-business/graduate-students/master-business-entrepreneurship-and-technology/tuition-scholarships-and-financial-aid/scholarships"
-    }
-   ],
-   "recheck": [],
-   "when": "Usually told with or soon after your admission offer, before you pay the deposit or fees.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "ca-iqc",
-   "region": "Canada",
-   "name": "IQC Fellowships and Awards (incl. Mike & Ophelia Lazaridis)",
-   "provider": "Institute for Quantum Computing, University of Waterloo",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "wat-amqi"
-    ]
-   },
-   "apply": "optin",
-   "value": "Lazaridis Fellowship: C$31,000 a year plus an award equal to tuition. Entrance Award: C$5,000. Sharma Scholarship: at least C$3,000",
-   "cover": [
-    {
-     "for": "Waterloo: MMath Applied Mathematics (Quantum Information) (Lazaridis Fellowship)",
-     "college": "waterloo",
-     "fee": "C$46,176 (6 terms, winter 2027 rate)",
-     "amount": "All tuition + C$31,000 a year",
-     "pct": 100
-    },
-    {
-     "for": "Waterloo: MMath Applied Mathematics (Quantum Information) (Entrance Award)",
-     "college": "waterloo",
-     "fee": "C$46,176 (6 terms, winter 2027 rate)",
-     "amount": "C$5,000",
-     "pct": 11
-    }
-   ],
-   "elig": [
-    "The Lazaridis Fellowship is for international students, on academic excellence and research potential in quantum information.",
-    "A supervisor in the quantum information programme must nominate you, so contact possible supervisors before you apply.",
-    "Apply by the course deadline to be considered for everything."
-   ],
-   "links": [
-    {
-     "t": "IQC graduate scholarships",
-     "u": "https://uwaterloo.ca/institute-for-quantum-computing/graduate-studies/scholarships-and-awards"
-    }
-   ],
-   "nom": true,
-   "deadlines": [],
-   "recheck": [],
-   "when": "Decided alongside your admission; you're told with or after the offer.",
-   "paid": "Awards go to your student account and pay your fees first."
-  },
-  {
-   "id": "ca-wat-am",
-   "region": "Canada",
-   "name": "Waterloo Applied Mathematics funding (thesis master's)",
-   "provider": "University of Waterloo",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "wat-amqi"
-    ]
-   },
-   "apply": "auto",
-   "value": "Normally enough to cover study and living costs for two years, from teaching and research posts and scholarships",
-   "coverNote": "Normally covers study and living costs, but the amount isn't promised",
-   "elig": [
-    "Master's thesis students normally get this; you apply for funding automatically when you apply for the course.",
-    "Teaching work is at most 10 hours a week.",
-    "Your faculty may add the International Master's Award of Excellence: C$2,500 a term for up to five terms."
-   ],
-   "links": [
-    {
-     "t": "Applied Mathematics funding",
-     "u": "https://uwaterloo.ca/applied-mathematics/graduate-students/funding-and-awards"
-    },
-    {
-     "t": "International student funding",
-     "u": "https://uwaterloo.ca/current-graduate-students/awards-and-funding/international-student-funding"
-    }
-   ],
-   "note": "This is for the thesis route. Get the exact amount in writing in your offer.",
-   "tag": "Assistantship (job)",
-   "cover": [],
-   "deadlines": [],
-   "recheck": [],
-   "when": "You apply for or are offered posts around admission or after you arrive; nothing is guaranteed.",
-   "paid": "Salary paid while you work; any tuition waiver is applied to your bill for the terms you hold the post."
-  },
-  {
-   "id": "ca-hec-exempt",
-   "region": "Canada",
-   "name": "HEC Montréal International Fee Exemption (thesis MSc)",
-   "provider": "HEC Montréal",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "hecm-ux"
-    ]
-   },
-   "apply": "auto",
-   "value": "You pay the Quebec rate for your first term, sometimes for a second",
-   "coverNote": "Quebec rate for a term or two. For scale, the whole course costs C$7,200 at that rate and C$34,500 at the international rate",
-   "elig": [
-    "For new full-time thesis students paying international fees; User Experience is on the list. Chosen entirely on your admission file.",
-    "Thesis students who have finished a term are considered for more exemptions each term."
-   ],
-   "links": [
-    {
-     "t": "Exemption for new students",
-     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/1683?lang=en"
-    },
-    {
-     "t": "Exemption for current students",
-     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/17900?lang=en"
-    }
-   ],
-   "recheck": [
-    {
-     "w": "Fall 2027 exemptions",
-     "x": "Only the Fall 2026 and Winter 2027 terms are shown.",
-     "u": "https://inscription.hec.ca/rep_bourses/app/bourse/1683?lang=en",
-     "d": "2026-12-25",
-     "s": "pub",
-     "t": "award"
-    }
-   ],
-   "cover": [],
-   "deadlines": [],
-   "when": "A few days after your admission letter.",
-   "paid": "Usually credited against your tuition after enrolment; check the terms."
-  },
-  {
-   "id": "ca-hec-entrance",
-   "region": "Canada",
-   "name": "HEC Montréal MSc Entrance Scholarships",
-   "provider": "HEC Montréal",
-   "kind": "uni",
-   "scope": {
-    "courses": [
-     "hecm-ux"
-    ]
-   },
-   "apply": "auto",
-   "value": "C$2,000-10,000",
-   "cover": [
-    {
-     "for": "HEC Montréal: MSc User Experience (HEC Montréal) (smallest award)",
-     "college": "hecm",
-     "fee": "C$34,500",
-     "amount": "C$2,000",
-     "pct": 6
-    },
-    {
-     "for": "HEC Montréal: MSc User Experience (HEC Montréal) (largest award)",
-     "college": "hecm",
-     "fee": "C$34,500",
-     "amount": "C$10,000",
-     "pct": 29
-    }
-   ],
-   "elig": [
-    "For the top candidates admitted, on their academic record. There's nothing to fill in."
-   ],
-   "links": [
-    {
-     "t": "User Experience: fees and scholarships",
-     "u": "https://www.hec.ca/en/programs/masters/master-user-experience"
-    }
-   ],
-   "deadlines": [],
-   "recheck": [],
-   "when": "By email, after your admission letter.",
    "paid": "Usually credited against your tuition after enrolment; check the terms."
   },
   {
@@ -18217,30 +16179,6 @@
     "u": "https://www.mccormick.northwestern.edu/academics/graduate/prospective-student-resources/financial-aid.html"
    }
   ],
-  "colorado": [
-   {
-    "t": "Colorado's department says it very rarely funds master's students, and applicants are considered automatically if it can.",
-    "u": "https://www.colorado.edu/ecee/admissions/graduate-admissions/funding-opportunities"
-   }
-  ],
-  "umd": [
-   {
-    "t": "Maryland's Science Academy doesn't offer or guarantee assistantships or fellowships, but you can apply for posts in other departments.",
-    "u": "https://cmns.umd.edu/graduate/science-academy/about/frequently-asked-questions"
-   }
-  ],
-  "wisc": [
-   {
-    "t": "Wisconsin's Quantum Computing students may work as teaching, research or project assistants, but can't take the tuition waiver that comes with those posts.",
-    "u": "https://www.physics.wisc.edu/graduate/msqc-program/"
-   }
-  ],
-  "tamu": [
-   {
-    "t": "Texas A&M's Entrepreneurial Leadership page names no scholarship of its own; it sends you to the university's aid office.",
-    "u": "https://mays.tamu.edu/graduate/masters/ms-programs/entrepreneurial-leadership/"
-   }
-  ],
   "duke": [
    {
     "t": "Duke Fuqua's scholarship page for the Quantitative Management course wouldn't open on 24 December 2026, so its awards aren't confirmed here. Check the page before you apply.",
@@ -18269,24 +16207,6 @@
    {
     "t": "Trinity Business School and the School of Physics list no scholarship of their own for 2027/28 (its Global Excellence award leaves business and science courses out). The Government of Ireland award is the main one for these courses.",
     "u": "https://www.tcd.ie/physics/quantumtech/scholarships/"
-   }
-  ],
-  "luiss": [
-   {
-    "t": "Italy's Invest Your Talent programme doesn't list any Luiss course for 2026-27.",
-    "u": "https://investyourtalentapplication.esteri.it/SitoIYT/EN/courses"
-   }
-  ],
-  "bocconi": [
-   {
-    "t": "Bocconi4Access waivers are only for Bocconi and Italian applicants, and the AI and women's awards don't fit this course or profile.",
-    "u": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/isu-bocconi-scholarship-first-year-students-ay-2027-28"
-   }
-  ],
-  "kit": [
-   {
-    "t": "The Max Planck School of Photonics (stipend and no tuition, chosen by a physics test) closed on 1 December 2026 for autumn 2027.",
-    "u": "https://photonics.maxplanckschools.org/application"
    }
   ],
   "uzh": [
@@ -18419,16 +16339,6 @@
     "u": "https://www.bristol.ac.uk/students/support/finances/scholarships/msc-nuclear-engineering-bursary/"
    }
   ],
-  "bath": [
-   {
-    "t": "Bath's full CMA CGM scholarship doesn't include these two courses for international students, and its GREAT awards are for Germany, Kenya, Malaysia and Vietnam.",
-    "u": "https://www.bath.ac.uk/guides/applying-for-the-cma-cgm-excellence-fund-for-education/"
-   },
-   {
-    "t": "Bath Global Excellence Scholarship isn't for School of Management courses.",
-    "u": "https://www.bath.ac.uk/campaigns/bath-global-excellence-scholarship/"
-   }
-  ],
   "manchester": [
    {
     "t": "Alliance Manchester Business School: its own scholarships are for UK students in accounting and finance; Global Futures is the award for India.",
@@ -18451,18 +16361,6 @@
    {
     "t": "Rotman's Ontario Graduate Scholarships for Management Analytics go to Canadian students only.",
     "u": "https://www.rotman.utoronto.ca/programs/specialized-programs/master-of-management-analytics/tuition-scholarships/"
-   }
-  ],
-  "waterloo": [
-   {
-    "t": "Waterloo's Ontario Graduate Scholarship isn't open to international students who haven't started yet. In a two-year course you can apply in your first winter for the second year (C$15,000); it had five international awards last year.",
-    "u": "https://uwaterloo.ca/current-graduate-students/current-students/awards-and-funding/OGS-QEII"
-   }
-  ],
-  "calgary": [
-   {
-    "t": "Quantum Computing: the university's main award competition, which also decides Alberta's international scholarship there, is only for thesis students. This course isn't one.",
-    "u": "https://grad.ucalgary.ca/awards-and-funding/award-opportunities/ages"
    }
   ],
   "ubc": [
