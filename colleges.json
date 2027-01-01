@@ -1699,7 +1699,7 @@
 ],
 "d": "2027-01-14",
 "t": "Send your IP Paris choices",
-"x": "This is session 1, the one IP Paris recommends. You can make up to 5 choices for the year, all in the same session, ranked in the order you want them. Ask two referees now, because they get an online form once you submit. You also need transcripts, a CV of two pages at most, and a statement of purpose for each course. IP Paris has no scholarship of its own for master's students, so plan the fees before you rank it first.",
+"x": "This is session 1, the one IP Paris recommends. You can make up to 5 choices for the year, all in the same session, ranked in the order you want them. Ask two referees now, because they get an online form once you submit. You also need transcripts, a CV of two pages at most, and a statement of purpose for each course. IP Paris's own awards are only for PhD Track students, and the Data & AI master's has none. Its member schools list their own aid on the scholarships page, so check that and the fees.",
 "l": [
 {
 "t": "Dates",
@@ -1708,6 +1708,10 @@
 {
 "t": "Guide to 2027 admissions",
 "u": "https://www.ip-paris.fr/en/news/masters-and-phd-tracks-your-guide-2027-admissions"
+},
+{
+"t": "Scholarships",
+"u": "https://www.ip-paris.fr/en/education/useful-information/scholarships"
 }
 ]
 },
